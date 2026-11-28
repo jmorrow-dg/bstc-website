@@ -139,13 +139,13 @@ export function perksMetaDescription(checkedLabel: string): string {
   const f = perkFacts();
   const offer = f.withTerms === 1 ? "offer has" : "offers have";
   const claim = f.withTerms === 1 ? "is" : "are";
-  const dated = `${f.open} open founder perks, checked on each vendor's page by ${checkedLabel}.`;
+  const dated = `${f.open} open startup programmes, each read on the vendor's own page by ${checkedLabel}.`;
   const terms = `${f.withTerms} ${offer} agreed terms and ${claim} not claimable on this page yet.`;
   const full = `${dated} ${terms}`;
   // Search titles stay at 155 characters or fewer. The page still lists the
   // activation, terms and example counts in the body.
   if (full.length <= 155) return full;
-  const shorter = `${f.open} open founder perks, checked by ${checkedLabel}. ${terms}`;
+  const shorter = `${f.open} open startup programmes, read by ${checkedLabel}. ${terms}`;
   return shorter.length <= 155 ? shorter : dated;
 }
 

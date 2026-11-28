@@ -28,7 +28,7 @@ const FACTS = perkFacts();
 const CHECKED = formatChecked(PERKS_CHECKED);
 const DESCRIPTION = perksMetaDescription(CHECKED);
 const GROUPS = memberGroups();
-const PERKS_TITLE = "Member Perks: Open Programmes You Apply For | BSTC";
+const PERKS_TITLE = "Startup Perks and Programmes for Founders | BSTC";
 
 export const metadata: Metadata = {
   title: pageTitle(PERKS_TITLE),
