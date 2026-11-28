@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PerkFinder from "@/components/perks/PerkFinder";
+import PerkMark from "@/components/perks/PerkMark";
+import Stamp from "@/components/perks/Stamp";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import {
   catalogueCount,
@@ -11,7 +13,6 @@ import {
   isOpen,
   isUnavailable,
   memberCount,
-  memberDateLabel,
   memberGroups,
   memberStamp,
   perkFacts,
@@ -42,8 +43,8 @@ export const metadata: Metadata = {
 function MemberCard({ perk }: { perk: Perk }) {
   const status = perk.member_status;
   if (!status) return null;
+  if (isOpen(perk)) return <PerkCard perk={perk} />;
   const headingId = `perk-${perk.id}-h`;
-  const letter = perk.company.trim().charAt(0).toUpperCase();
   const stamp = memberStamp(status);
   const waiting = status !== "available_now";
 
@@ -54,11 +55,9 @@ function MemberCard({ perk }: { perk: Perk }) {
       data-perk-id={perk.id}
       aria-labelledby={headingId}
     >
-      <span className={`gl-stamp${stamp.length > 10 ? " gl-stamp--long" : ""}`}>{stamp}</span>
+      <Stamp label={stamp} />
       <div className="gl-pk-top">
-        <span className="gl-mark" aria-hidden="true">
-          {letter}
-        </span>
+        <PerkMark perk={perk} />
         <div>
           <h3 className="gl-pk-co" id={headingId}>
             {perk.company}
@@ -94,12 +93,6 @@ function MemberCard({ perk }: { perk: Perk }) {
       </dl>
       <p className="gl-pk-tags">
         {perk.bootstrapped_ok && <span className="gl-boot">Bootstrapped OK</span>}
-        {perk.agreed_on && (
-          <span className="gl-checked">
-            {memberDateLabel(status)}{" "}
-            <time dateTime={perk.agreed_on}>{formatChecked(perk.agreed_on)}</time>
-          </span>
-        )}
       </p>
     </article>
   );
@@ -107,20 +100,18 @@ function MemberCard({ perk }: { perk: Perk }) {
 
 function PerkCard({ perk }: { perk: Perk }) {
   const headingId = `perk-${perk.id}-h`;
-  const letter = perk.company.trim().charAt(0).toUpperCase();
 
   if (isOpen(perk)) {
     return (
       <article
-        className="gl-pk gl-pk--open"
+        className={`gl-pk gl-pk--open${perk.member_status ? " gl-pk--status" : ""}`}
         id={`perk-${perk.id}`}
         data-perk-id={perk.id}
         aria-labelledby={headingId}
       >
+        {perk.member_status && <Stamp label={memberStamp(perk.member_status)} />}
         <div className="gl-pk-top">
-          <span className="gl-mark" aria-hidden="true">
-            {letter}
-          </span>
+          <PerkMark perk={perk} />
           <div>
             <h3 className="gl-pk-co" id={headingId}>
               {perk.company}
@@ -192,11 +183,9 @@ function PerkCard({ perk }: { perk: Perk }) {
         data-perk-id={perk.id}
         aria-labelledby={headingId}
       >
-        <span className="gl-stamp gl-stamp--long">Not available</span>
+        <Stamp label="Not available" />
         <div className="gl-pk-top">
-          <span className="gl-mark" aria-hidden="true">
-            {letter}
-          </span>
+          <PerkMark perk={perk} />
           <div>
             <h3 className="gl-pk-co" id={headingId}>
               {perk.company}
@@ -233,9 +222,7 @@ function PerkCard({ perk }: { perk: Perk }) {
     >
       <span className="gl-stamp">Example</span>
       <div className="gl-pk-top">
-        <span className="gl-mark" aria-hidden="true">
-          {letter}
-        </span>
+        <PerkMark perk={perk} />
         <div>
           <h3 className="gl-pk-co" id={headingId}>
             {perk.company}
@@ -286,8 +273,8 @@ export default function PerksPage() {
               and remote builders in Bali, and wherever you build from next.
               Public startup programmes are listed with a link to each vendor.
               Community offers are listed separately as Available now, Coming
-              soon or In discussion. None can be claimed from this page yet:
-              member codes and unique partner links stay off it.
+              soon or In discussion. Community offers cannot be claimed from this
+              page yet: member codes and unique partner links stay off it.
             </p>
             <div className="gl-head-ctas">
               <Link className="gl-btn gl-btn-paper" href="/join?src=perks-head">
@@ -312,10 +299,14 @@ export default function PerksPage() {
             <div className="gl-kind-tile gl-kind-terms">
               <b>{FACTS.availableNow}</b>
               <h2>Available now</h2>
-              <p className="gl-k-sub">Community offers with agreed terms</p>
+              <p className="gl-k-sub">
+                {FACTS.availableCommunity} community offers, {FACTS.availablePublic} public
+                programmes
+              </p>
               <p>
-                Terms are stated on each card. Claiming is not open on this page.
-                Member codes and unique partner links are not published here.
+                Terms are stated on each card. Community offers cannot be claimed on
+                this page, and member codes and unique partner links are not published
+                here. The public programmes link to the vendor&apos;s own page.
               </p>
             </div>
             {FACTS.comingSoon + FACTS.inDiscussion > 0 && (

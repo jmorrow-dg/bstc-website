@@ -17,7 +17,12 @@
 // not open here). coming_soon: a benefit is agreed and the claim route or a
 // remaining detail is still being set up. in_discussion: a live conversation
 // with no agreed benefit, so no figure is stated. None of them render a claim
-// link. Counts below are derived from these entries.
+// link. An open programme can also carry member_status "available_now": it is
+// then shown in the Available now group instead of its category. Counts below
+// are derived from these entries.
+//
+// "logo" is a file in public/logos (Simple Icons or the vendor's own brand
+// page). Cards without one fall back to the letter tile.
 import perksFile from "@/data/perks.json";
 import memberOffersFile from "@/data/member-offers.json";
 
@@ -30,6 +35,7 @@ export type Perk = {
   company: string;
   programme?: string;
   website?: string;
+  logo?: string;
   type: PerkType;
   status: string;
   verified: boolean;
@@ -91,6 +97,11 @@ export const OPEN_PERKS = ALL_PERKS.filter(isOpen);
 export const EXAMPLE_PERKS = ALL_PERKS.filter(isExample);
 export const LOCAL_EXAMPLES = ALL_PERKS.filter((p) => p.type === "local");
 export const MEMBER_PERKS = ALL_PERKS.filter(isMember);
+// Community offers first, then open programmes that carry a member status.
+export const STATUS_PERKS = [
+  ...MEMBER_PERKS,
+  ...OPEN_PERKS.filter((p) => p.member_status),
+];
 
 export type PerkFacts = {
   open: number;
@@ -103,6 +114,8 @@ export type PerkFacts = {
   unavailable: number;
   local: number;
   availableNow: number;
+  availableCommunity: number;
+  availablePublic: number;
   comingSoon: number;
   inDiscussion: number;
 };
@@ -111,8 +124,8 @@ export function perkFacts(): PerkFacts {
   const partner = OPEN_PERKS.filter((p) => p.claim_route === "partner").length;
   const negotiating = EXAMPLE_PERKS.filter((p) => !isUnavailable(p));
   const unavailable = EXAMPLE_PERKS.filter(isUnavailable);
-  const withStatus = (status: MemberStatus) =>
-    MEMBER_PERKS.filter((p) => p.member_status === status).length;
+  const withStatus = (status: MemberStatus, perks: Perk[] = STATUS_PERKS) =>
+    perks.filter((p) => p.member_status === status).length;
   const negotiatingLocal = negotiating.filter((p) => p.type === "local").length;
   return {
     open: OPEN_PERKS.length,
@@ -125,6 +138,8 @@ export function perkFacts(): PerkFacts {
     unavailable: unavailable.length,
     local: LOCAL_EXAMPLES.length,
     availableNow: withStatus("available_now"),
+    availableCommunity: withStatus("available_now", MEMBER_PERKS),
+    availablePublic: withStatus("available_now", OPEN_PERKS),
     comingSoon: withStatus("coming_soon"),
     inDiscussion: withStatus("in_discussion"),
   };
@@ -134,7 +149,7 @@ export function perksMetaDescription(checkedLabel: string): string {
   const f = perkFacts();
   const parts = [
     `${f.open} open startup programmes, each checked on the vendor's own page by ${checkedLabel}.`,
-    `Community offers: ${f.availableNow} available now, ${f.comingSoon} coming soon and ${f.inDiscussion} in discussion. None can be claimed on this page yet.`,
+    `${f.availableNow} available now (${f.availableCommunity} community offers and ${f.availablePublic} public programmes), ${f.comingSoon} coming soon and ${f.inDiscussion} in discussion. Community offers cannot be claimed on this page yet.`,
     `${f.negotiating} example ${f.negotiating === 1 ? "listing is" : "listings are"} still being negotiated.`,
   ];
   if (f.unavailable) {
@@ -152,7 +167,7 @@ export type MemberGroup = {
   perks: Perk[];
 };
 
-export function memberGroups(perks: Perk[] = MEMBER_PERKS): MemberGroup[] {
+export function memberGroups(perks: Perk[] = STATUS_PERKS): MemberGroup[] {
   const pick = (status: MemberStatus) => perks.filter((p) => p.member_status === status);
   const now = pick("available_now");
   const soon = pick("coming_soon");
@@ -161,7 +176,7 @@ export function memberGroups(perks: Perk[] = MEMBER_PERKS): MemberGroup[] {
     {
       id: "available-now",
       title: "Available now",
-      intro: `${now.length} ${now.length === 1 ? "offer has" : "offers have"} agreed terms, stated on each card. Members claim through a member link or code, and those stay off this public page, so claiming is not open here yet.`,
+      intro: availableIntro(now),
       perks: now,
     },
     {
@@ -180,6 +195,20 @@ export function memberGroups(perks: Perk[] = MEMBER_PERKS): MemberGroup[] {
   return groups.filter((group) => group.perks.length > 0);
 }
 
+function availableIntro(now: Perk[]): string {
+  const community = now.filter(isMember).length;
+  const open = now.filter(isOpen).length;
+  const parts = [
+    `${community} community ${community === 1 ? "offer has" : "offers have"} agreed terms, stated on each card. Members claim through a member link or code, and those stay off this public page, so claiming is not open here yet.`,
+  ];
+  if (open) {
+    parts.push(
+      `${open} ${open === 1 ? "is a public programme" : "are public programmes"} you apply for on the vendor's own page.`
+    );
+  }
+  return parts.join(" ");
+}
+
 export function memberStamp(status: MemberStatus): string {
   switch (status) {
     case "available_now":
@@ -188,16 +217,6 @@ export function memberStamp(status: MemberStatus): string {
       return "Coming soon";
     case "in_discussion":
       return "In discussion";
-  }
-}
-
-export function memberDateLabel(status: MemberStatus): string {
-  switch (status) {
-    case "available_now":
-    case "coming_soon":
-      return "Agreed";
-    case "in_discussion":
-      return "Offer recorded";
   }
 }
 
@@ -255,7 +274,10 @@ export function groupPerks(perks: Perk[] = ALL_PERKS): PerkGroup[] {
   return PERK_CATEGORIES.map((category) => {
     const inCat = perks
       .map((perk, index) => ({ perk, index }))
-      .filter(({ perk }) => perk.category === category && (isOpen(perk) || isExample(perk)))
+      .filter(
+        ({ perk }) =>
+          perk.category === category && !perk.member_status && (isOpen(perk) || isExample(perk))
+      )
       .sort((a, b) => rank(a.perk) - rank(b.perk) || a.index - b.index)
       .map(({ perk }) => perk);
     const open = inCat.filter(isOpen).length;
@@ -280,8 +302,14 @@ export function catalogueCount(group: Pick<PerkGroup, "open" | "examples" | "una
   return bits.join(", ");
 }
 
+// Same wording and order as the finder's live count line.
 export function memberCount(perks: Perk[]): string {
-  return `${perks.length} ${perks.length === 1 ? "member offer" : "member offers"}`;
+  const open = perks.filter(isOpen).length;
+  const member = perks.length - open;
+  const bits: string[] = [];
+  if (open) bits.push(`${open} ${open === 1 ? "programme" : "programmes"}`);
+  if (member) bits.push(`${member} ${member === 1 ? "member offer" : "member offers"}`);
+  return bits.join(", ");
 }
 
 /** The minimal index the client-side finder needs. */

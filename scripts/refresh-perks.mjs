@@ -34,9 +34,11 @@ const PRESERVE = {
 };
 const KEEP_IF_MISSING = ["fibery"];
 const byId = new Map(current.perks.map((p) => [p.id, p]));
+// Logos and the Available now label are set in this repo, not in the feed.
+const KEEP_ALWAYS = ["logo", "member_status"];
 for (const row of open) {
   const kept = byId.get(row.id);
-  for (const field of PRESERVE[row.id] || []) {
+  for (const field of [...KEEP_ALWAYS, ...(PRESERVE[row.id] || [])]) {
     if (kept && kept[field] !== undefined) row[field] = kept[field];
   }
 }

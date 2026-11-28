@@ -1,6 +1,6 @@
 // Checks community-offer classification against src/data. Does not refresh
 // the open-programme feed and does not write files.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 const perks = JSON.parse(readFileSync(new URL("../src/data/perks.json", import.meta.url), "utf8"));
 const members = JSON.parse(
@@ -29,6 +29,9 @@ const expected = {
     "algolia-community",
   ],
 };
+
+// Public programmes shown in the Available now group alongside the community offers.
+const openAvailable = ["fibery", "amplitude", "carta"];
 
 const byStatus = Object.fromEntries(Object.keys(expected).map((status) => [status, []]));
 for (const perk of members.perks) {
@@ -147,6 +150,34 @@ if (!/declined on 4 Nov 2026/.test(openai?.status_note || "")) fail("OpenAI decl
 if (/negotiat/i.test(openai?.status_note || "")) fail("OpenAI note must not say we are negotiating");
 
 const open = perks.perks.filter((p) => p.type === "open");
+const openStatus = open.filter((p) => p.member_status);
+if (openStatus.map((p) => p.id).sort().join() !== [...openAvailable].sort().join()) {
+  fail(`open programmes with a member status: expected ${openAvailable.join(", ")} but got ${openStatus.map((p) => p.id).join(", ")}`);
+}
+for (const p of openStatus) {
+  if (p.member_status !== "available_now") fail(`${p.id} must be available_now`);
+}
+for (const p of perks.perks) {
+  if (p.type !== "open" && p.member_status) fail(`${p.id} is an example and must not carry a member status`);
+}
+
+// Logos: a local file in public/logos for every community offer and for the
+// Available now programmes; other cards may fall back to the letter tile.
+for (const p of [...members.perks, ...open]) {
+  if (p.logo === undefined) {
+    if (p.type === "member" || p.member_status) fail(`${p.id} has no logo`);
+    continue;
+  }
+  if (!/^\/logos\/[a-z0-9-]+\.(svg|png)$/.test(p.logo)) fail(`${p.id} logo must be a local /logos/ file`);
+  else if (!existsSync(new URL(`../public${p.logo}`, import.meta.url))) fail(`${p.id} logo file is missing`);
+  else if (p.logo.endsWith(".svg") && /<script|\son\w+=|href="https?:/i.test(readFileSync(new URL(`../public${p.logo}`, import.meta.url), "utf8"))) {
+    fail(`${p.id} logo SVG carries script or an external reference`);
+  }
+}
+
+// Agreed and recorded dates stay in the data but are not rendered.
+if (/agreed_on|memberDateLabel|Offer recorded/.test(page + home)) fail("a card still renders an agreed or recorded date");
+
 const examples = perks.perks.filter((p) => p.type === "exclusive" || p.type === "local");
 const partner = open.filter((p) => p.claim_route === "partner").length;
 if (open.length !== 146) fail(`open programmes changed: ${open.length}`);
@@ -210,7 +241,7 @@ const negotiating = examples.filter((p) => p.status !== "unavailable").length;
 const unavailable = examples.filter((p) => p.status === "unavailable").length;
 const sentence = [
   `${open.length} open startup programmes (each checked on the vendor's own page by ${checked}; ${open.length - partner} you apply for direct, ${partner} through a partner referral).`,
-  `Community offers: ${expected.available_now.length} available now, ${expected.coming_soon.length} coming soon and ${expected.in_discussion.length} in discussion, and claiming is not open on this page.`,
+  `${expected.available_now.length + openAvailable.length} available now (${expected.available_now.length} community offers and ${openAvailable.length} public programmes: Fibery, Amplitude and Carta Launch), ${expected.coming_soon.length} coming soon and ${expected.in_discussion.length} in discussion. Community offers cannot be claimed on this page.`,
   `${noun(negotiating, "example listing is", "example listings are")} still being negotiated, each labelled Example, and ${noun(unavailable, "example is", "examples are")} not currently available.`,
 ].join(" ");
 if (!llms.includes(sentence)) fail(`llms.txt is missing the derived perks sentence:\n${sentence}`);
