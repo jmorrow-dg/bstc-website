@@ -115,7 +115,7 @@ export default async function EventPage({
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden border border-ink/15">
             <Image
               src={e.coverImage}
-              alt={e.title}
+              alt={e.coverImageAlt || e.title}
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 1200px"

@@ -60,7 +60,7 @@ function EventCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: 
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
             src={(e.cardImage || e.coverImage)!}
-            alt={e.cardImage ? e.cardImageAlt || e.title : e.title}
+            alt={e.cardImage ? e.cardImageAlt || e.title : e.coverImageAlt || e.title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, 50vw"

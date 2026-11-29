@@ -8,7 +8,8 @@ type: networking
 status: completed
 capacity: 80
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/
-coverImage: /images/events/networking-night.png
+coverImage: /images/photos/events/undated_bstc_night-17.jpg
+coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our flagship monthly networking night. The room where Bali's best founders, engineers, and VCs come together. Free entry, real connections, zero pitching."
 seo:
   title: "BSTC Flagship Networking Night: May 2026 | Bali Tech Events"
