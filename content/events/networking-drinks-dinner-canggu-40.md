@@ -10,7 +10,8 @@ status: upcoming
 capacity: 80
 announced: "2026-11-02T13:01:00+08:00"
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvyjcqbnb/
-coverImage: /images/events/networking-night.png
+coverImage: /images/photos/events/2024-05_bstc_networking-and-mingling.jpg
+coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 40th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
 seo:
   title: "Bali Startup and Tech Networking Drinks & Dinner - Canggu #40 | Bali Tech Events"
