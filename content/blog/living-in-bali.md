@@ -120,6 +120,7 @@ Tax is its own topic, and it depends on where you live and how your business is 
 - **Getting around.** Most people ride a scooter ($60-100/month). Ride-hailing apps (Gojek, Grab) are cheap and easy. For comfort or family life, rent a car, with or without a driver.
 - **Healthcare.** Use international-standard clinics for routine care and carry insurance with medical evacuation for anything serious. Don't skip this line item.
 - **Safety.** Generally very safe. The real risks are road accidents and petty theft, not violent crime. Use reputable ATMs to avoid card skimming.
+- **Time zone.** Bali runs on WITA, UTC+8, all year with no daylight saving ([timeanddate.com](https://www.timeanddate.com/worldclock/indonesia/denpasar), checked 29 November 2026). Because other places change their clocks, the gap moves: from 1 November 2026 Bali is 13 hours ahead of New York ([Worldometer](https://www.worldometers.info/time/new-york-city-ny-usa/)) until 14 March 2027, 7 hours ahead of Berlin ([Worldometer](https://www.worldometers.info/time/berlin-germany/)) until 28 March 2027, and 3 hours behind Sydney ([Worldometer](https://www.worldometers.info/time/sydney-australia/)) until 4 April 2027 (all checked 29 November 2026). 9 AM in Berlin is 4 PM in Bali, which makes for a good afternoon overlap.
 
 ## How to settle in fast (your first 30 days)
 

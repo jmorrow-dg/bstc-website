@@ -87,6 +87,18 @@ The all-rounder. Newer than Tropical Nomad, slightly more polished, similar wifi
 - **Founder density:** High.
 - **Vibe:** Balanced. Mix of founders, designers, and freelance engineers.
 - **Downside:** Can get loud near the cafe area in the afternoon.
+- **Cheaper plans (checked 29 November 2026 on [BWork's Canggu page](https://bwork.id/membership/canggu/)):** a non-peak weekly pass is Rp800K and a non-peak monthly pass is Rp2,000K, both covering 3 PM to 10 AM, and a weekend pass is Rp200K. Holders of an Indonesian ID pay Rp199K for the day pass. The Rp3,850K month above is the unlimited plan, a different product from the non-peak month.
+
+### PUCO Rooftop
+
+*Added 29 November 2026. Prices from [PUCO Rooftop's own coworking page](https://pucorooftop.com/coworking-space/), checked 29 November 2026. We haven't ranked it.*
+
+A Canggu space in Tibubeneng with an eatery on site. It's open 24 hours Monday to Friday and 8 AM to 10.30 PM at weekends. It publishes a long price list, which makes it easy to try before you commit:
+
+- **Day passes:** IDR 100K for 6 hours from 5 PM, IDR 150K for 8 hours, IDR 200K for 24 hours.
+- **Week and month:** IDR 750K for 7 days and IDR 2,000K for 30 days.
+- **Dedicated desk:** IDR 2,500K a month, or IDR 2,900K for the version with an adjustable desk and ergonomic chair.
+- **Hour bundles for 30 days:** 30 hours for IDR 800K, 50 hours for IDR 1,000K and 100 hours for IDR 1,500K.
 
 ### Genesis (coworking discontinued)
 
@@ -179,7 +191,8 @@ If you want to skip the trial-and-error and meet other founders in Bali immediat
 
 ## Sources (read 25 October 2026)
 
-- BWork: [bwork.id](https://bwork.id/), [Canggu prices](https://bwork.id/membership/canggu), [Uluwatu opening, Industry.co.id, 12 Feb 2026](https://www.industry.co.id/read/147945/dari-canggu-ke-uluwatu-bwork-bali-rayakan-5-tahun-perjalanan-dan-perluas-komunitas-digital-nomad)
+- PUCO Rooftop: [coworking page](https://pucorooftop.com/coworking-space/) (read 29 November 2026)
+- BWork: [bwork.id](https://bwork.id/), [Canggu prices](https://bwork.id/membership/canggu) (non-peak plans read 29 November 2026), [Uluwatu opening, Industry.co.id, 12 Feb 2026](https://www.industry.co.id/read/147945/dari-canggu-ke-uluwatu-bwork-bali-rayakan-5-tahun-perjalanan-dan-perluas-komunitas-digital-nomad)
 - Outpost: [Ubud prices](https://destinationoutpost.co/cowork-in-ubud/), [locations](https://destinationoutpost.co/location/)
 - Tropical Nomad: [own site](https://www.tropicalnomad.org/) (not loading); [Finns Beach Club, updated 21 Jul 2026](https://finnsbeachclub.com/guides/best-coworking-in-canggu/)
 - Biliq: [biliqbali.com](https://www.biliqbali.com/)
