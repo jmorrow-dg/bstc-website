@@ -126,6 +126,8 @@ What that means in practice:
 
 Start with what your visa allows. The visa on arrival, the C1 visit visa and the E33G remote worker visa pages all say holders can't take pay from people or companies in Indonesia ([B1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1), [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1), [E33G](https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923), checked 26 Oct 2026). So the usual setup is an overseas company or sole-trader structure, paid into an overseas business account, with clients outside Indonesia. Whether that's right for you depends on your tax residency; see the Remote Builders guide to [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-banking-in-bali-for-foreigners).
 
+If you plan to take card payments through Stripe, note that [Stripe's global availability page](https://stripe.com/global) listed Indonesia as a "Preview" market when we checked on 29 November 2026, which is a different label from the countries it lists as fully available. Check Stripe before you build around it.
+
 The how-to lives on Remote Builders, because it's the same wherever you live:
 
 - **A business account that works from anywhere:** [business accounts for remote founders](https://remotebuilders.io/guides/business-account-for-remote-founders/?src=bstc-banking-in-bali-for-foreigners).
