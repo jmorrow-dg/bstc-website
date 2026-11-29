@@ -104,13 +104,15 @@ For a deeper, founder-focused look at the main hub, see our **[Canggu neighbourh
 You can live and work remotely from Bali legally - you just need to pick the right visa for your situation. The short version:
 
 - **B211A visit visa** - the common starting point; 60 days, extendable to ~180. Good for testing the waters.
-- **Remote Worker Visa (E33G)** - Indonesia's "digital nomad visa" for people earning from a company based outside Indonesia; longer stays without repeated extensions.
-- **KITAS** - a work/stay permit sponsored by an Indonesian company (your PT PMA); for those committing long-term.
+- **[Remote Worker Visa (E33G)](/blog/indonesia-startup-visa-guide)** - Indonesia's "digital nomad visa" for people earning from a company based outside Indonesia; longer stays without repeated extensions.
+- **KITAS** - a work/stay permit sponsored by an Indonesian company (your [PT PMA](/blog/pt-pma-indonesia-founder-playbook-2026)); for those committing long-term.
 - **Second Home & Golden Visas** - longer-term options for those with savings or investment.
 
 The full walkthrough, including company setup (PT PMA vs offshore) and tax, is here:
 
 **→ [The Bali visa guide for digital nomads and founders](/blog/indonesia-startup-visa-guide)**
+
+Tax is its own topic, and it depends on where you live and how your business is structured. Our [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) covers residency and the structures founders in our community use, and the [PT PMA setup playbook](/blog/pt-pma-indonesia-founder-playbook-2026) covers setting up an Indonesian company.
 
 ## The practical stuff: health, safety, connectivity, getting around
 
@@ -127,7 +129,7 @@ A simple first-month playbook:
 
 1. **Stay flexible for the first two weeks.** Book a month somewhere central (Canggu or Pererenan) before signing a longer lease anywhere.
 2. **Plug into the community on day one.** Don't wait until you're "settled." The fastest path to a good life here is people.
-3. **Sort the basics in week one** - scooter, SIM, coworking trial, a go-to warung and cafe.
+3. **Sort the basics in week one** - scooter, SIM, [coworking](/blog/best-coworking-spaces-bali-founders-2026) trial, a go-to warung and cafe.
 4. **Test, then commit.** Try a couple of neighbourhoods and coworking spaces on short passes before locking in.
 5. **Get your visa and insurance right** before you overstay or get caught underinsured.
 
@@ -140,6 +142,15 @@ Everything above is the short version of conversations that happen every day ins
 - Come to the next **[BSTC Networking Night](/events)** and meet 60-80 founders in person.
 - Join the **[BSTC community](/community)** and ask your real questions - villa prices, visa agents, doctors, coworking - to people who answered them last month.
 - Read the companion guides on the **[cost of living in Bali](/blog/cost-of-living-bali-founder-2026)**, **[visas](/blog/indonesia-startup-visa-guide)**, and **[why founders are choosing Bali](/blog/why-bali-for-startups)**.
+
+Go deeper:
+
+- **Visas:** [Bali digital nomad and founder visa guide](/blog/indonesia-startup-visa-guide)
+- **Tax:** [Bali founder tax guide](/blog/bali-founder-tax-guide-2026)
+- **Company setup:** [PT PMA playbook for founders](/blog/pt-pma-indonesia-founder-playbook-2026)
+- **Cost of living:** [real monthly numbers from founders and builders](/blog/cost-of-living-bali-founder-2026)
+- **Coworking:** [best coworking spaces in Bali](/blog/best-coworking-spaces-bali-founders-2026)
+- **Money and banking:** [cards, Wise, QRIS and local accounts](/blog/banking-in-bali-for-foreigners)
 
 Living in Bali isn't a frictionless paradise, and anyone who tells you it is, is selling something. But for thousands of founders and builders in 2026, the honest math - lifestyle, cost, community, environment - adds up. If you do it with the right people around you, it's hard to beat.
 
