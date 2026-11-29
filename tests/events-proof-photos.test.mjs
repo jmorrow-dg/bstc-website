@@ -143,7 +143,7 @@ test("a history row links this site's page only for the same series, date and nu
 });
 
 test("photos exist at their stated size, and captions never name a night, series or venue", () => {
-  assert.equal(P.EVENT_PHOTOS.length, 25);
+  assert.equal(P.EVENT_PHOTOS.length, 31);
   for (const p of P.EVENT_PHOTOS) {
     assert.ok(fs.existsSync(path.join(root, "public", p.src)), p.src);
     assert.ok(p.alt && p.width > 0 && p.height > 0, p.src);
@@ -151,7 +151,7 @@ test("photos exist at their stated size, and captions never name a night, series
   }
   assert.match(P.PHOTO_CAPTION, /Bali Startup & Tech nights in Canggu/);
   assert.doesNotMatch(P.PHOTO_CAPTION, /yema|seoul|how i ai|drinks & dinner|#\d/i);
-  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 25);
+  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 31);
 });
 
 test("unknown event slugs are real 404s (dynamicParams = false on both event routes)", () => {

@@ -1,5 +1,6 @@
 // Real photos from Bali Startup & Tech nights in Canggu (src/data/event-photos.json,
-// the 25 the Remote Builders site publishes, copied 11 Nov 2026).
+// 25 from the Remote Builders site, copied 11 Nov 2026, plus 6 from the
+// Meetup event albums added 29 Nov 2026).
 //
 // Nobody recorded which night, series or venue each photo shows. So captions
 // only ever say they're from Bali Startup & Tech nights in Canggu, never a
@@ -22,8 +23,8 @@ export const PHOTO_CAPTION =
 const byName = (name: string) => EVENT_PHOTOS.find((p) => p.src.endsWith(`undated_bstc_${name}.jpg`));
 
 // Table and crowd shots first for the dinner, talk shots first for How I AI.
-const DINNER_FIRST = ["founder-long-table", "canggu-packed-night", "night-12", "night-13", "night-06", "night-08", "night-11", "night-14"];
-const TALKS_FIRST = ["speaker-slides", "audience-talk", "night-19", "night-05", "canggu-crowd-garden", "night-18", "speaker-time-to-scale", "night-09"];
+const DINNER_FIRST = ["founder-long-table", "canggu-packed-night", "night-12", "night-13", "night-06", "night-08", "night-11", "night-14", "long-table-smiles", "standing-by-dining-tables", "full-table-conversation", "group-photo-smiling"];
+const TALKS_FIRST = ["speaker-slides", "audience-talk", "night-19", "night-05", "canggu-crowd-garden", "night-18", "speaker-time-to-scale", "night-09", "garden-talk-crowd", "watching-talk-wooden-roof"];
 
 export type PhotoMix = "dinner" | "talks" | "all";
 
