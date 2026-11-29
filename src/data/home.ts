@@ -26,16 +26,6 @@ export const FORMATS = [
     badge: "Every Wednesday",
     imagePosition: "50% 60%",
   },
-  {
-    title: "Hackathon",
-    desc: "Build something real in one day. Teams compete to ship products, demo in 3 minutes, and win prizes.",
-    image: "/images/events/hackathon-edition-1.png",
-    alt: "Illustrated poster for the BSTC Hackathon",
-    href: "/events/hackathon-edition-1",
-    linkLabel: "About the Hackathon",
-    badge: "One day",
-    imagePosition: "50% 50%",
-  },
 ] as const;
 
 // Confirmed true by Lachlan, 28 Oct 2026

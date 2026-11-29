@@ -59,7 +59,7 @@ const HOMEPAGE_FAQS = [
   {
     question: "Is BSTC free to join?",
     answer:
-      "Yes. Joining BSTC is free. Sign up at balistartupandtech.com/join, get the Telegram community link straight after, and RSVP to most networking events at no cost. Some specialised formats like hackathons, founder roundtables, and ticketed editions of How I Build with AI may have a ticket fee to cover venue and operations.",
+      "Yes. Joining BSTC is free. Sign up at balistartupandtech.com/join, get the Telegram community link straight after, and RSVP to most networking events at no cost. Some specialised formats like founder roundtables and ticketed editions of How I Build with AI may have a ticket fee to cover venue and operations.",
   },
   {
     question: "Who should join BSTC?",
@@ -74,7 +74,7 @@ const HOMEPAGE_FAQS = [
   {
     question: "What events does BSTC run?",
     answer:
-      "Three core formats. (1) Networking Nights: 40 to 80 builders, on the second Thursday of every month. (2) How I Build with AI: live AI builds from real practitioners with Intel Drops and Builder Spotlights. (3) Hackathons: one-day builds with team demos and prizes. Cadence is 4 to 6 events per month.",
+      "Two core formats. (1) Networking Nights: 40 to 80 builders, on the second Thursday of every month. (2) How I AI, every Wednesday: live AI builds from real practitioners with Intel Drops, Builder Spotlights and the Money Round. Cadence is 4 to 6 events per month.",
   },
   {
     question: "How do I join BSTC?",
@@ -382,16 +382,16 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 5. Three ways to connect, at the home ground */}
+      {/* 5. Two ways to connect, at the home ground */}
       <section className="gl-sec gl-sec-tight" id="home-ground" aria-labelledby="hg-title">
         <div className="gl-wrap">
           <div className="gl-sec-head">
             <div>
               <p className="gl-eyebrow">The home ground</p>
-              <h2 id="hg-title">Three ways to connect</h2>
+              <h2 id="hg-title">Two ways to connect</h2>
             </div>
             <p>
-              Monthly networking. Live AI builds. Full-day hackathons. Every format
+              Monthly networking nights. Live AI builds every Wednesday. Every format
               designed for signal over noise.
             </p>
           </div>
