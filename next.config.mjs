@@ -17,6 +17,13 @@ const nextConfig = {
     { source: "/join/:path*", destination: "https://bstc-join.vercel.app/join/:path*" },
   ],
   redirects: async () => [
+    // Hackathon Edition #1 (14 Jun 2026) never ran, so its page came down on
+    // 29 Nov 2026 (Lachlan). Old links land on the events list.
+    {
+      source: "/events/hackathon-edition-1",
+      destination: "/events",
+      permanent: true,
+    },
     // Duplicate of the 18 Jun 2026 flagship networking night (same date,
     // time, venue and RSVP link); removed in favour of the fuller listing.
     {
