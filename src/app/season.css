@@ -495,6 +495,9 @@
   .gl-page { font-size: 16px; }
   .gl-hero-grid { grid-template-columns: 1fr; min-height: 0; }
   .gl-hero-copy { padding: 40px var(--gl-gut) 36px; }
+  /* The join button comes before the How I AI note on phones (30 Nov 2026): after it, the button sat
+     about 714px down at 390px wide, below a phone's first screen. */
+  .gl-hero-ai { order: 1; }
   .gl-duo { height: 300px; }
   .gl-sec-head { grid-template-columns: 1fr; }
   .gl-score dd { font-size: 44px; }
