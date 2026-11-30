@@ -369,6 +369,8 @@
 .gl-lede { font-size: clamp(17px, 1.5vw, 20px); max-width: 44ch; }
 .gl-head-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
 .gl-head-ctas .gl-link { color: var(--gl-white); }
+/* "Already a member? Sign in" under the members page's buttons: padding makes the link a 44 px tall target. */
+.gl-head-signin .gl-link { display: inline-block; padding-block: 12px; }
 .gl-kinds { display: grid; gap: 16px; }
 .gl-kind-tile { padding: clamp(18px, 2.2vw, 26px); display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 18px; row-gap: 8px; align-items: end; }
 .gl-kind-tile b { grid-row: 1 / span 2; font: 900 clamp(72px, 8vw, 120px)/0.8 var(--gl-display); font-variant-numeric: tabular-nums; }

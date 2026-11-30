@@ -7,11 +7,16 @@
 // Plain JavaScript, so scripts/sign-in-link.test.mjs can import it with no
 // build step.
 
-// Switching it on is its own PR: set this, and change the "it ships off" test
-// in scripts/sign-in-link.test.mjs to expect the same address. Open the address
+// Switching it on is its own PR: set this, and change the "it ships" test in
+// scripts/sign-in-link.test.mjs to expect the same address. Open the address
 // first: only the https check below runs on it, so a wrong host still builds.
+//
+// On since 30 Nov 2026: the members' area's sign-in page, one sign-in for
+// both communities. The link goes straight there, with no redirect on the
+// way. The address people type is remotebuilders.io/login, which leads to the
+// same page. The footer's Connect list carries the same link, beside Join.
 /** @type {string} */
-export const MEMBERS_APP_URL = "";
+export const MEMBERS_APP_URL = "https://members.remotebuilders.io/app/signin";
 
 export const SIGN_IN_LABEL = "Sign in";
 

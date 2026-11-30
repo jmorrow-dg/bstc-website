@@ -1,8 +1,13 @@
 import Link from "next/link";
 import { SITE } from "@/lib/constants";
+import { MEMBERS_APP_URL, signInLink } from "@/lib/members-app.mjs";
 import NewsletterSignup from "./NewsletterSignup";
 
 type FooterLink = { label: string; href: string; external?: boolean };
+
+// Sign in to the members' area, from the same switch as the header's
+// (src/lib/members-app.mjs). Null, so nothing in the footer, while it's off.
+const SIGN_IN = signInLink(MEMBERS_APP_URL);
 
 // Every link the footer carried before the Global league restyle, plus About,
 // Perks and Remote Builders. External links keep their old targets.
@@ -21,6 +26,9 @@ const COMMUNITY: FooterLink[] = [
 const CONNECT: FooterLink[] = [
   { label: "Meetup", href: SITE.meetup, external: true },
   { label: "Join", href: `${SITE.joinForm}?src=footer` },
+  // The members' area is another site, so a plain <a> (no next/link
+  // prefetch), like the footer's other links off this site.
+  ...(SIGN_IN ? [{ label: SIGN_IN.label, href: SIGN_IN.href, external: true }] : []),
   { label: "LinkedIn", href: SITE.linkedin, external: true },
   { label: "Instagram", href: SITE.instagram, external: true },
   { label: "Remote Builders", href: "https://remotebuilders.io", external: true },
