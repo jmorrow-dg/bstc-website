@@ -258,7 +258,8 @@ export function initialsOf(name: string): string {
 }
 
 export type GoingView = {
-  total: number;
+  /** The registration total, or null under the show-from line (people show, no number does). */
+  total: number | null;
   platforms: { key: string; label: string; count: number; url?: string }[];
   unread: string[];
   readTime: string | null;
@@ -275,19 +276,36 @@ export function visibleTotal(night: GoingNight | null, now: Date): number | null
   return Number.isInteger(night.total) && night.total >= SHOW_FROM ? night.total : null;
 }
 
-function goingText(people: GoingPerson[], more: number): string | null {
+function goingText(people: GoingPerson[], more: number, showMore: boolean): string | null {
   const names = people.slice(0, PEOPLE_MAX).map((p) => keepInitialWithName(p.name));
-  const rest = more + Math.max(0, people.length - PEOPLE_MAX);
+  const rest = showMore ? more + Math.max(0, people.length - PEOPLE_MAX) : 0;
   if (names.length === 0) return null;
   if (rest > 0) return `Going: ${names.join(", ")} and ${rest} more.`;
-  if (names.length === 1) return `Going: ${names[0]}.`;
-  return `Going: ${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}.`;
+  // The same shape as remotebuilders.io: "Going: A, B, C." (no double full stop after an initial).
+  const list = names.join(", ");
+  return `Going: ${list}${list.endsWith(".") ? "" : "."}`;
 }
 
-/** Everything the page shows for a night, or null when it shows nothing. */
+/**
+ * Everything the page shows for a night, or null when it shows nothing. Under
+ * the show-from line the faces and names still show (every detail we have), but
+ * no number does: no total, no platform counts, no "and N more".
+ */
 export function viewNight(night: GoingNight | null, read: string, now: Date): GoingView | null {
+  if (!night || isOver(night, now)) return null;
   const total = visibleTotal(night, now);
-  if (total === null || !night) return null;
+  if (total === null) {
+    if (night.people.length === 0) return null;
+    return {
+      total: null,
+      platforms: [],
+      unread: [],
+      readTime: null,
+      overlapNote: false,
+      faces: night.people.slice(0, PEOPLE_MAX),
+      goingText: goingText(night.people, night.more, false),
+    };
+  }
   const keys = platformKeys(night.platforms);
   const platforms = keys
     .filter((k) => !night.platforms[k].error && (night.platforms[k].count ?? 0) > 0)
@@ -305,7 +323,7 @@ export function viewNight(night: GoingNight | null, read: string, now: Date): Go
     readTime: formatReadTime(read),
     overlapNote: platforms.length > 1,
     faces: night.people.slice(0, PEOPLE_MAX),
-    goingText: goingText(night.people, night.more),
+    goingText: goingText(night.people, night.more, true),
   };
 }
 
@@ -327,8 +345,8 @@ export function platformOfUrl(value: string | null | undefined): string | null {
   const host = n.split("/")[0];
   if (host === "luma.com") return "luma";
   if (host === "meetup.com") return "meetup";
-  if (host === "balisquad.com" || host.endsWith(".balisquad.com")) return "balisquad";
-  if (host === "nomeo.com" || host.endsWith(".nomeo.com") || host === "nomeo.app" || host.endsWith(".nomeo.app")) return "nomeo";
+  if (host === "balisquad.com") return "balisquad";
+  if (host === "nomeo.io") return "nomeo";
   return null;
 }
 

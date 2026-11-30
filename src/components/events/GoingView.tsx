@@ -65,11 +65,13 @@ export function PanelView({ view }: { view: GoingView }) {
 
   return (
     <div className="mt-6 max-w-xl min-w-0 text-brand-grey" data-going="panel">
-      <p className="text-base text-brand-white">
-        <strong>{view.total} registrations</strong> so far
-      </p>
+      {view.total !== null && (
+        <p className="text-base text-brand-white">
+          <strong>{view.total} registrations</strong> so far
+        </p>
+      )}
       {view.faces.length > 0 && (
-        <ul className="mt-3 flex flex-wrap gap-2 list-none p-0 m-0">
+        <ul className={`${view.total !== null ? "mt-3" : ""} flex flex-wrap gap-2 list-none p-0 m-0`}>
           {view.faces.map((person, i) => (
             <li key={`${person.name}-${i}`}>
               <Face person={person} />

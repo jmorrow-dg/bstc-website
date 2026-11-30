@@ -249,11 +249,64 @@ test("the going line: up to 12 names, then 'and N more'", () => {
   const view = (p, more) => going.viewNight(night({ people: p, more }), "2026-11-30T09:08:00.000Z", NOW);
   assert.equal(view([], 23).goingText, null);
   assert.equal(view(people(1), 0).goingText, "Going: Test\u00a0A.");
-  assert.equal(view(people(3), 0).goingText, "Going: Test\u00a0A, Test\u00a0B and Test\u00a0C.");
+  assert.equal(view(people(3), 0).goingText, "Going: Test\u00a0A, Test\u00a0B, Test\u00a0C.");
   assert.equal(view(people(2), 21).goingText, "Going: Test\u00a0A, Test\u00a0B and 21 more.");
   const many = view(people(15), 8);
   assert.equal(many.faces.length, 12);
   assert.ok(many.goingText.endsWith(" and 11 more."));
+});
+
+test("people under 10: faces and names show, with no number anywhere", () => {
+  const people = ["Ana Example", "Sarah K.", "Tom B.", "Wayan", "Priya S."].map((name) => ({ name, photo: null }));
+  const n = night({
+    total: 9,
+    more: 4,
+    people,
+    platforms: { meetup: { count: 4, url: "https://www.meetup.com/x/events/1/" }, luma: { count: 5, url: "https://luma.com/x" } },
+  });
+  const v = going.viewNight(n, "2026-11-30T09:08:00.000Z", NOW);
+  assert.ok(v, "people under 10 still show");
+  assert.equal(v.total, null);
+  assert.deepEqual(v.platforms, []);
+  assert.deepEqual(v.unread, []);
+  assert.equal(v.readTime, null);
+  assert.equal(v.overlapNote, false);
+  assert.equal(v.faces.length, 5);
+  assert.equal(v.goingText.replace(/\u00a0/g, " "), "Going: Ana Example, Sarah K., Tom B., Wayan, Priya S.");
+  const html = renderToStaticMarkup(createElement(PanelView, { view: v }));
+  assert.ok(!/\d/.test(html.replace(/<[^>]*>/g, "")), "no digit anywhere in the visible text");
+  assert.ok(!html.includes("registrations"));
+  assert.ok(!html.includes(" more"));
+  // The card pill stays hidden under 10.
+  assert.equal(going.pillText(n, NOW), null);
+});
+
+test("under 10 with no people shows nothing, and an ended night shows no people either", () => {
+  assert.equal(going.viewNight(night({ total: 9, more: 9, people: [] }), "2026-11-30T09:08:00.000Z", NOW), null);
+  const people = [{ name: "Test Aaa", photo: null }];
+  assert.equal(going.viewNight(night({ total: 9, people }), "2026-11-30T09:08:00.000Z", new Date("2026-12-03T00:00:00Z")), null);
+});
+
+test("'and N more' appears only when the total itself shows", () => {
+  const people = [{ name: "Test Aaa", photo: null }];
+  assert.ok(going.viewNight(night({ total: 10, more: 9, people }), "2026-11-30T09:08:00.000Z", NOW).goingText.endsWith("and 9 more."));
+  assert.ok(!going.viewNight(night({ total: 9, more: 8, people }), "2026-11-30T09:08:00.000Z", NOW).goingText.includes("more"));
+});
+
+test("the four real listing hosts are recognised, lu.ma stays a Luma alias", () => {
+  const p = going.platformOfUrl;
+  assert.equal(p("https://www.meetup.com/some-group/events/1/"), "meetup");
+  assert.equal(p("https://luma.com/abc123"), "luma");
+  assert.equal(p("https://lu.ma/abc123"), "luma");
+  assert.equal(p("https://balisquad.com/events/x"), "balisquad");
+  assert.equal(p("https://nomeo.io/events/x"), "nomeo");
+  assert.equal(p("https://nomeo.com/events/x"), null);
+  assert.equal(p("https://nomeo.app/events/x"), null);
+  assert.equal(p("https://example.com/x"), null);
+});
+
+test("the default endpoint is exactly https://remotebuilders.io/api/going/", () => {
+  assert.equal(going.GOING_URL, "https://remotebuilders.io/api/going/");
 });
 
 // --- one read per page ------------------------------------------------------
