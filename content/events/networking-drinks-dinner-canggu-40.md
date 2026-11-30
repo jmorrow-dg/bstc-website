@@ -14,7 +14,7 @@ registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 
 status: upcoming
 capacity: 80
 announced: "2026-11-02T13:01:00+08:00"
-rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvyjcqbnb/
+rsvpUrl: https://luma.com/bqa10v0m?utm_source=website
 coverImage: /images/photos/events/2024-05_bstc_networking-and-mingling.jpg
 coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 40th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
@@ -41,4 +41,4 @@ Our 40th Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 10 Decemb
 
 Hosted at Yema Kitchen, Canggu · Moderated by Bali Start-Up & Tech Community.
 
-Free entry. [RSVP on Meetup](https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvyjcqbnb/), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry. [RSVP on Luma](https://luma.com/bqa10v0m?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
