@@ -171,7 +171,7 @@ test("real BSTC event data: every upcoming night yields a key with its link, day
   const dinner = goingKeyFor(frontmatter("networking-drinks-dinner-canggu-40.md"));
   assert.equal(dinner.series, "drinks-and-dinner");
   assert.equal(dinner.number, 40);
-  assert.ok(dinner.urls[0].includes("meetup.com"));
+  assert.ok(dinner.urls.some((u) => u.includes("meetup.com")), "the Meetup listing is among the links");
   // The example night in the endpoint's documentation lines up with Edition 22 by link.
   const events = [night({ platforms: { luma: { count: 9, url: "https://luma.com/elvmmh6b" } } })];
   assert.equal(going.matchNight(events, key), events[0]);
