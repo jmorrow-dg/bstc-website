@@ -14,13 +14,14 @@ import {
 import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, SITE, MEMBERS_PLUS } from "@/lib/constants";
 import { getFAQSchema } from "@/lib/schema";
 import { getEventPhotos, PHOTO_CAPTION } from "@/lib/event-photos";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Community",
   description:
     `Join ${MEMBERS_PLUS} founders, engineers, and operators (Meetup, ${MEETUP_CHECKED}) in Southeast Asia's most active tech community. Learn about our values, events, and how to get involved.`,
   alternates: { canonical: "/community" },
-};
+});
 
 const COMMUNITY_FAQS = [
   {

@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- Share-card source. render.mjs screenshots this at 1200x630 and picks the card with ?card=default|join.
+     Everything important sits inside the centre 1000x500 (x 100-1100, y 65-565) because some apps crop.
+     No member counts or ratings: a static image can't update them. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Big Shoulders Display"; src: url("fonts/BigShouldersDisplay-latin.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "Archivo"; src: url("fonts/Archivo-latin.woff2") format("woff2"); font-weight: 100 900; }
+  :root { --red: #b5241f; --red-deep: #7e1714; --paper: #f4f4f1; --navy: #13213c; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; background: var(--red); color: #fff; font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-weight: 600; }
+  .bg { position: absolute; inset: 0; background: linear-gradient(115deg, var(--red) 0%, var(--red) 55%, var(--red-deep) 130%); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: var(--navy); }
+
+  .brand { position: absolute; left: 100px; top: 70px; display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 64px; height: 56px; display: block; border-radius: 10px; }
+  .brand span { font: 900 40px/1 "Big Shoulders Display", "Arial Narrow", sans-serif; letter-spacing: .01em; }
+
+  .copy { position: absolute; left: 100px; top: 168px; width: 600px; }
+  h1 { white-space: nowrap; font: 900 88px/.94 "Big Shoulders Display", "Arial Narrow", sans-serif; letter-spacing: 0; }
+  .join h1 { font-size: 90px; }
+  .sub { margin-top: 26px; font-size: 32px; line-height: 1.3; font-weight: 600; max-width: 520px; }
+  .pill { display: inline-block; margin-top: 26px; background: var(--paper); color: var(--navy); font: 800 30px/1 "Big Shoulders Display", sans-serif; letter-spacing: .03em; padding: 12px 22px 10px; }
+
+  /* faces: 7 round portraits in a 2-3-2 cluster, right of centre */
+  .faces { position: absolute; left: 700px; top: 119px; width: 400px; height: 392px; }
+  .faces img { position: absolute; width: 124px; height: 124px; border-radius: 50%; object-fit: cover; border: 5px solid var(--paper); background: var(--paper); box-shadow: 0 6px 16px rgba(0,0,0,.28); }
+  .r1a { left: 62px;  top: 0; }   .r1b { left: 214px; top: 0; }
+  .r2a { left: 0;     top: 134px; } .r2b { left: 138px; top: 134px; } .r2c { left: 276px; top: 134px; }
+  .r3a { left: 62px;  top: 268px; } .r3b { left: 214px; top: 268px; }
+
+  .only-join, .only-default { display: none; }
+  .join .only-join, .default .only-default { display: block; }
+</style>
+</head>
+<body class="default">
+<div class="bg"></div>
+<div class="brand"><img src="../../public/images/logo.png" alt=""><span>Bali Startup &amp; Tech</span></div>
+<div class="copy">
+  <div class="only-default">
+    <h1>Southeast Asia's<br>largest tech<br>community</h1>
+    <p class="sub">Founders, builders and tech people in Bali. Free to join.</p>
+  </div>
+  <div class="only-join">
+    <h1>Join Bali<br>Startup &amp; Tech</h1>
+    <p class="sub">Free. Takes about 30 seconds.</p>
+    <span class="pill">balistartupandtech.com/join</span>
+  </div>
+</div>
+<div class="faces">
+  <img class="r1a" src="../../public/images/members/amanda.webp" alt="">
+  <img class="r1b" src="../../public/images/members/ivy-editor.webp" alt="">
+  <img class="r2a" src="../../public/images/members/carla-jimenez.webp" alt="">
+  <img class="r2b" src="../../public/images/members/retalent-agency.webp" alt="">
+  <img class="r2c" src="../../public/images/members/arete-ventures.webp" alt="">
+  <img class="r3a" src="../../public/images/members/semerez-growth-agency.webp" alt="">
+  <img class="r3b" src="../../public/images/members/pulsemail.webp" alt="">
+</div>
+<div class="bar"></div>
+<script>document.body.className = new URLSearchParams(location.search).get("card") === "join" ? "join" : "default";</script>
+</body>
+</html>

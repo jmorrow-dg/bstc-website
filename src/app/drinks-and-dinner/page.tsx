@@ -18,6 +18,7 @@ import {
   shortDate,
 } from "@/lib/event-history";
 import { VENUES, formatVenueAddress, venueMapsUrl } from "@/lib/venues";
+import { withShareCard } from "@/lib/og";
 
 // The next dates come from the event files, judged on the Bali date: re-render hourly.
 export const revalidate = 3600;
@@ -26,7 +27,7 @@ const STATS = getHistoryStats("drinks-and-dinner");
 const YEMA_NIGHTS = getNights("drinks-and-dinner").filter((n) => n.venue === "Yema Kitchen").length;
 const YEMA = VENUES.find((v) => v.name === "Yema Kitchen")!;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Founder Networking Dinner in Canggu, Bali: Drinks & Dinner",
   description: `Drinks & Dinner is Bali Startup & Tech's free monthly founder night at Yema Kitchen, Canggu: a couple of short founder talks, then open networking. ${STATS.nights} nights since ${shortDate(STATS.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
   alternates: { canonical: "/drinks-and-dinner" },
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
       "A free monthly networking dinner for founders, builders and remote workers at Yema Kitchen in Canggu, Bali.",
     type: "website",
   },
-};
+});
 
 const FAQS = [
   {

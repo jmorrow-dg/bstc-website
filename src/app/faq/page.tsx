@@ -4,8 +4,9 @@ import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { getFAQSchema } from "@/lib/schema";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "FAQ: Everything You Need to Know About BSTC",
   description:
     "Founder events in Canggu run at Seoul Soul Project (How I AI, Wednesdays) and Yema Kitchen (Networking Drinks & Dinner). Meet investors and VCs at BSTC events in Canggu. All events are free.",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     "investor events Bali",
   ],
   alternates: { canonical: "/faq" },
-};
+});
 
 // Direct answers for the two questions answer engines were missing.
 // Facts: operating rules section 5, and Josh 28 Oct 2026 (free events;

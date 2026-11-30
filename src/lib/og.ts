@@ -1,0 +1,88 @@
+import type { Metadata } from "next";
+import { SITE } from "@/lib/constants";
+
+// Share cards: the image WhatsApp, Telegram, LinkedIn, X, Slack and iMessage
+// show when a link is pasted. Source and render script: scripts/og-cards/.
+//
+// Next replaces a layout's openGraph/twitter object wholesale when a page sets
+// its own, and it never fills in og:url from the canonical. A page that set
+// `openGraph` without `images`, or only `alternates`, therefore shared with the
+// home page's url and title and sometimes no image. Wrap every page's metadata
+// in withShareCard() and it can't go wrong: it fills whatever the page left out
+// from the page's own title, description and canonical, and keeps what it set.
+
+/** The default 1200x630 card (also named by src/lib/schema.ts). */
+export const OG_IMAGE_PATH = "/og-image.png";
+/** The card for the /join link (bstc-join points at it too). */
+export const OG_JOIN_IMAGE_PATH = "/og-join.png";
+
+export const OG_WIDTH = 1200;
+export const OG_HEIGHT = 630;
+
+/** What the cards say, for alt text. */
+export const OG_IMAGE_ALT =
+  "Bali Startup & Tech. Southeast Asia's largest tech community. Founders, builders and tech people in Bali. Free to join. Member portraits.";
+export const OG_JOIN_IMAGE_ALT =
+  "Join Bali Startup & Tech. Free. Takes about 30 seconds. balistartupandtech.com/join. Member portraits.";
+
+export function ogImage(alt: string = OG_IMAGE_ALT, path: string = OG_IMAGE_PATH) {
+  return { url: path, width: OG_WIDTH, height: OG_HEIGHT, alt };
+}
+
+type Titleish = Metadata["title"];
+
+function plainTitle(title: Titleish): string | undefined {
+  if (!title) return undefined;
+  if (typeof title === "string") {
+    // The root layout's title template appends " | BSTC"; share titles do the
+    // same, except where the title already names BSTC (see pageTitle()).
+    return /\bBSTC\b/.test(title) ? title : `${title} | ${SITE.name}`;
+  }
+  if ("absolute" in title && title.absolute) return title.absolute;
+  if ("default" in title && title.default) return title.default;
+  return undefined;
+}
+
+function asList<T>(v: T | T[] | undefined | null): T[] {
+  return v == null ? [] : Array.isArray(v) ? v : [v];
+}
+
+/** Gives a page's metadata a complete share card: og:image (with size and alt), og:url, og:title,
+ *  og:description and a summary_large_image Twitter card. Whatever the page already set wins. */
+export function withShareCard(meta: Metadata): Metadata {
+  const og = (meta.openGraph ?? {}) as NonNullable<Metadata["openGraph"]>;
+  const tw = (meta.twitter ?? {}) as NonNullable<Metadata["twitter"]>;
+
+  const title = (og.title as string | undefined) ?? plainTitle(meta.title) ?? SITE.fullName;
+  const description = (og.description as string | undefined) ?? meta.description ?? SITE.description;
+  const canonical = meta.alternates?.canonical;
+  const url = og.url ?? (typeof canonical === "string" ? canonical : undefined);
+
+  const images = (asList(og.images).length ? asList(og.images) : [ogImage()]).map((img) => {
+    const d = (typeof img === "string" || img instanceof URL ? { url: img } : img) as {
+      url: string | URL; width?: number; height?: number; alt?: string;
+    };
+    return { ...d, width: d.width ?? OG_WIDTH, height: d.height ?? OG_HEIGHT, alt: d.alt ?? title };
+  });
+
+  return {
+    ...meta,
+    openGraph: {
+      type: "website",
+      locale: "en_US",
+      siteName: SITE.fullName,
+      ...og,
+      title,
+      description,
+      ...(url ? { url } : {}),
+      images,
+    } as Metadata["openGraph"],
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images,
+      ...tw,
+    } as Metadata["twitter"],
+  };
+}

@@ -25,16 +25,17 @@ import {
   getNights,
   shortDate,
 } from "@/lib/event-history";
+import { withShareCard } from "@/lib/og";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "How I Build with AI",
   description:
     "Watch real builders share their actual AI workflows. Live demos, real tools, real products. BSTC's flagship practitioner-led event series.",
   alternates: { canonical: "/how-i-build-with-ai" },
-};
+});
 
 const HIWA_FAQS = [
   {

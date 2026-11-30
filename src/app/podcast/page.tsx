@@ -3,8 +3,9 @@ import { Metadata } from "next";
 import { ArrowRight, Mic, Headphones, Radio } from "lucide-react";
 import { SITE } from "@/lib/constants";
 import { getFAQSchema } from "@/lib/schema";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Podcast: Signal from Southeast Asia's Builder Community",
   description:
     "The BSTC podcast features founders, engineers, and operators building from Bali and Southeast Asia. AI workflows, startup stories, and real revenue numbers.",
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     "builder podcast",
   ],
   alternates: { canonical: "/podcast" },
-};
+});
 
 const PODCAST_FAQS = [
   {

@@ -1,6 +1,7 @@
 import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE, STATS } from "./constants";
 import { canRsvpToEvent, isValidEventDate } from "./event-status";
 import { getVenue, organizerWebsite } from "./venues";
+import { OG_IMAGE_PATH } from "./og";
 
 export function getOrganizationSchema() {
   return {
@@ -16,7 +17,7 @@ export function getOrganizationSchema() {
       width: 512,
       height: 512,
     },
-    image: `${SITE.url}/og-image.png`,
+    image: `${SITE.url}${OG_IMAGE_PATH}`,
     description: SITE.description,
     slogan: "Signal over noise. Builders first.",
     foundingDate: SITE.founded,

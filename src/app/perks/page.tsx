@@ -22,6 +22,7 @@ import {
   tidy,
   type Perk,
 } from "@/lib/perks";
+import { ogImage } from "@/lib/og";
 
 const FACTS = perkFacts();
 const CHECKED = formatChecked(PERKS_CHECKED);
@@ -36,6 +37,13 @@ export const metadata: Metadata = {
     title: "Member perks for founders and remote builders | BSTC",
     description: DESCRIPTION,
     url: "/perks",
+    images: [ogImage()],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Member perks for founders and remote builders | BSTC",
+    description: DESCRIPTION,
+    images: [ogImage()],
   },
 };
 

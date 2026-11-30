@@ -1,4 +1,5 @@
 import { pageTitle } from "@/lib/seo";
+import { withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -53,7 +54,7 @@ export async function generateMetadata({
   if (!event) return { title: "Episode Not Found" };
 
   const { frontmatter: e } = event;
-  return {
+  return withShareCard({
     title: pageTitle(e.seo?.title || `${e.title} | How I Build with AI`),
     description: e.seo?.description || e.description,
     // Same content as /events/<slug>, which is the page we rank.
@@ -71,7 +72,7 @@ export async function generateMetadata({
         },
       ],
     },
-  };
+  });
 }
 
 export default async function HIWAEpisodePage({

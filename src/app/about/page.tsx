@@ -2,8 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, MEMBERS_PLUS } from "@/lib/constants";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "About",
   description:
     // Confirmed true by Lachlan, 28 Oct 2026
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   alternates: { canonical: "/about" },
-};
+});
 
 export default function AboutPage() {
   return (

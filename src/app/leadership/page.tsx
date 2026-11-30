@@ -2,8 +2,9 @@ import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import { getPersonSchema } from "@/lib/schema";
 import { FOUNDERS, initials } from "@/data/founders";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Leadership",
   description:
     "Meet the leaders behind BSTC: Lachlan McRitchie, Josh Morrow, and Matthew Carr. Our tiered leadership model recognises contribution and consistency, not titles.",
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
     "Bali tech community organisers",
   ],
   alternates: { canonical: "/leadership" },
-};
+});
 
 const TIERS = [
   {
