@@ -4,12 +4,15 @@ import {
   HistoryNight,
   formatCount,
   nightLabel,
+  registrationsOf,
   shortDate,
 } from "@/lib/event-history";
 
 // Every past night, newest first. A row links to this site's page for that
 // night when there is one, otherwise to its Meetup listing. Labels are
 // consistent ("Drinks & Dinner #37") even where the old page title differs.
+// The last column adds up the night's registrations on every platform it was
+// listed on, with those platforms named under the number.
 export default function HistoryTable({
   nights,
   pageFor,
@@ -30,23 +33,21 @@ export default function HistoryTable({
       <div className="max-w-full overflow-x-auto rounded-lg border border-ink/10 bg-white/70">
         <table className="w-full text-sm text-left">
           <caption className="sr-only">
-            {title}. RSVPs on Meetup, checked {HISTORY_CHECKED}.
+            {title}. Registrations on each platform a night was listed on, with Meetup's checked {HISTORY_CHECKED}.
           </caption>
           <thead className="text-xs uppercase tracking-wider text-brand-grey border-b border-ink/10">
             <tr>
               <th scope="col" className="px-3 md:px-4 py-3 font-medium">Night</th>
               <th scope="col" className="px-3 md:px-4 py-3 font-medium">Date</th>
               <th scope="col" className="hidden md:table-cell px-3 md:px-4 py-3 font-medium">Venue</th>
-              <th scope="col" className="px-3 md:px-4 py-3 font-medium text-right">
-                <span className="md:hidden">Meetup RSVPs</span>
-                <span className="hidden md:inline">RSVPs on Meetup</span>
-              </th>
+              <th scope="col" className="px-3 md:px-4 py-3 font-medium text-right">Registrations</th>
             </tr>
           </thead>
           <tbody>
             {nights.map((n) => {
               const page = pageFor(n);
               const label = nightLabel(n);
+              const reg = registrationsOf(n);
               return (
                 <tr key={n.url} className="border-b border-ink/5 last:border-0">
                   <th scope="row" className="px-3 md:px-4 py-2.5 font-medium text-brand-white">
@@ -76,7 +77,8 @@ export default function HistoryTable({
                     {n.venue}, {n.locality}
                   </td>
                   <td className="px-3 md:px-4 py-2.5 text-brand-grey text-right tabular-nums">
-                    {formatCount(n.rsvps)}
+                    {formatCount(reg.total)}
+                    <span className="block text-xs">{reg.label}</span>
                   </td>
                 </tr>
               );
