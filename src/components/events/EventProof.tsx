@@ -9,8 +9,10 @@ import {
 } from "@/lib/event-history";
 
 // Dated proof from the BSTC Meetup group. Every figure shows the date it was
-// checked and its source, and RSVP counts are labelled "RSVPs on Meetup":
-// many people register on Luma instead, and those aren't counted here.
+// checked and its source. The RSVP total is Meetup's alone; each night's row in
+// the history tables adds its registrations on every platform it was listed on.
+const COUNT_NOTE = "The RSVP total counts Meetup alone; a night's registrations add every platform it was listed on.";
+
 export default function EventProof({
   series,
   title = "The record so far",
@@ -46,7 +48,7 @@ export default function EventProof({
     {
       value: formatCount(own.rsvps),
       label: series ? "RSVPs on Meetup for these nights" : "RSVPs on Meetup",
-      note: "Luma sign-ups aren't counted.",
+      note: "Meetup RSVPs alone. A night's registrations add every platform it was on.",
     },
     {
       value: `${group.ratingAverage}`,
@@ -96,7 +98,7 @@ export default function EventProof({
         >
           Bali Startup &amp; Tech on Meetup
         </a>
-        , checked {HISTORY_CHECKED}. RSVP counts are Meetup RSVPs only; many people register on Luma instead.
+        , checked {HISTORY_CHECKED}. {COUNT_NOTE}
       </p>
     </div>
   );
