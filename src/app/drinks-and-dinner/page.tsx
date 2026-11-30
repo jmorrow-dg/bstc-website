@@ -270,7 +270,7 @@ export default async function DrinksAndDinnerPage() {
               return page ? `/events/${page.slug}` : undefined;
             }}
             title="Every past Drinks & Dinner"
-            caption={`All ${nights.length} nights on Meetup since ${shortDate(STATS.firstDate)}, newest first: ${YEMA_NIGHTS} at Yema Kitchen, plus Berawa and Melbourne. RSVPs on Meetup, checked ${HISTORY_CHECKED}. Many people register on Luma instead, so these are Meetup RSVPs only.`}
+            caption={`All ${nights.length} nights on Meetup since ${shortDate(STATS.firstDate)}, newest first: ${YEMA_NIGHTS} at Yema Kitchen, plus Berawa and Melbourne. Registrations add up Meetup, Luma, BaliSquad and Nomeo wherever a night was listed, and some people register on more than one. A night marked "on Meetup" counts Meetup RSVPs only, checked ${HISTORY_CHECKED}, so read it as a floor.`}
           />
         </div>
       </section>

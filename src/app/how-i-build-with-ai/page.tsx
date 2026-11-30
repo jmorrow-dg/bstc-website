@@ -262,7 +262,7 @@ export default async function HIWAPage() {
               return page ? `/events/${page.slug}` : undefined;
             }}
             title="Every past How I AI"
-            caption={`All ${nights.length} editions on Meetup since ${shortDate(stats.firstDate)}, newest first. RSVPs on Meetup, checked ${HISTORY_CHECKED}. Many people register on Luma instead, so these are Meetup RSVPs only.`}
+            caption={`All ${nights.length} editions on Meetup since ${shortDate(stats.firstDate)}, newest first. Registrations add up Meetup, Luma, BaliSquad and Nomeo wherever a night was listed, and some people register on more than one. A night marked "on Meetup" counts Meetup RSVPs only, checked ${HISTORY_CHECKED}, so read it as a floor.`}
           />
         </div>
       </section>
