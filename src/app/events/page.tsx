@@ -18,13 +18,14 @@ import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import { getEventPhotos } from "@/lib/event-photos";
 import { HISTORY_CHECKED, getHistoryStats, shortDate } from "@/lib/event-history";
+import { withShareCard } from "@/lib/og";
 
 const HISTORY = getHistoryStats();
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Startup and Tech Events in Bali",
   description: `Free startup and tech events in Canggu, Bali: Drinks & Dinner, the monthly founder dinner at Yema Kitchen, and How I AI every Wednesday at Seoul Soul Project. ${HISTORY.nights} nights since ${shortDate(HISTORY.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
   keywords: [
@@ -46,7 +47,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   alternates: { canonical: "/events" },
-};
+});
 
 function EventCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: Date }) {
   const { frontmatter: e } = event;

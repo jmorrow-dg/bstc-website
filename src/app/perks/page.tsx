@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PerkFinder from "@/components/perks/PerkFinder";
+import { ogImage } from "@/lib/og";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import {
   catalogueCount,
@@ -36,6 +37,13 @@ export const metadata: Metadata = {
     title: "Member perks for founders and remote builders | BSTC",
     description: DESCRIPTION,
     url: "/perks",
+    images: [ogImage()],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Member perks for founders and remote builders | BSTC",
+    description: DESCRIPTION,
+    images: [ogImage()],
   },
 };
 

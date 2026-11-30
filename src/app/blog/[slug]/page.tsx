@@ -1,4 +1,5 @@
 import { pageTitle } from "@/lib/seo";
+import { withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -23,7 +24,7 @@ export async function generateMetadata({
   if (!post) return { title: "Post Not Found" };
 
   const { frontmatter: p } = post;
-  return {
+  return withShareCard({
     title: pageTitle(p.seo?.title || p.title),
     description: p.seo?.description || p.excerpt,
     keywords: p.seo?.keywords,
@@ -42,7 +43,7 @@ export async function generateMetadata({
         },
       ],
     },
-  };
+  });
 }
 
 function getArticleSchema(post: BlogFrontmatter) {
