@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PerkFinder from "@/components/perks/PerkFinder";
-import { ogImage } from "@/lib/og";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import {
   catalogueCount,
@@ -23,6 +22,7 @@ import {
   tidy,
   type Perk,
 } from "@/lib/perks";
+import { ogImage } from "@/lib/og";
 
 const FACTS = perkFacts();
 const CHECKED = formatChecked(PERKS_CHECKED);
