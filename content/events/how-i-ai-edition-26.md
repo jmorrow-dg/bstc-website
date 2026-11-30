@@ -6,6 +6,11 @@ time: "18:00"
 endTime: "21:00" # from the Luma ujbswlfq listing, read 13 Nov 2026
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
+registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 2026
+  meetup: https://www.meetup.com/bali-start-ups-tech-community/events/317409525/
+  luma: https://luma.com/ujbswlfq
+  balisquad: https://balisquad.com/event/bali-startup-tech-community-_K5LB0
+  nomeo: https://nomeo.io/m/hEqXS
 status: upcoming
 capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
