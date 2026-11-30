@@ -28,6 +28,16 @@ test("no next/link points at /join (its prefetch gets a 404 on the rewrite)", ()
   assert.deepEqual(bad, [], "join links are plain <a> tags");
 });
 
+test("the footer's Join, passed as data, is a plain <a> too", () => {
+  // The test above reads <Link href="/join..."> written out; the footer builds its links from a list, so its
+  // Join went through next/link until 30 Nov 2026.
+  const footer = read("src/components/layout/Footer.tsx");
+  const joins = footer.split("\n").filter((l) => l.includes("SITE.joinForm"));
+  assert.ok(joins.length > 0, "found the footer's Join entry");
+  for (const j of joins) assert.match(j, /plain: true/, j);
+  assert.match(footer, /link\.plain \? \(\s*<a href=\{link\.href\}>\{link\.label\}<\/a>/);
+});
+
 test("the rewrite that makes /join a different app is still there", () => {
   assert.match(read("next.config.mjs"), /source: "\/join", destination: "https:\/\/bstc-join\.vercel\.app\/join"/);
 });
