@@ -17,12 +17,13 @@ const require = createRequire(import.meta.url);
 
 // Transpile the lib modules to CommonJS in a temp dir (no build needed).
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "bstc-events-test-"));
-for (const name of ["schema", "constants", "event-status", "venues", "event-history", "event-photos"]) {
+for (const name of ["schema", "constants", "event-status", "venues", "event-history", "event-photos", "og"]) {
   const src = fs.readFileSync(path.join(root, "src/lib", `${name}.ts`), "utf8");
   let out = ts.transpileModule(src, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, esModuleInterop: true, resolveJsonModule: true },
   }).outputText;
-  out = out.replace(/require\("\.\/([\w-]+)"\)/g, 'require("./$1.cjs")');
+  // "./venues" and "@/lib/constants" (og.ts) both name a module compiled into this folder.
+  out = out.replace(/require\("(?:\.|@\/lib)\/([\w-]+)"\)/g, 'require("./$1.cjs")');
   out = out.replace(/require\("\.\.\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }

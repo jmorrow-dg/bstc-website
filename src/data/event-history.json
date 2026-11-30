@@ -368,7 +368,11 @@
       "venue": "Yema Kitchen",
       "locality": "Canggu",
       "rsvps": 16,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/312174562/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/312174562/",
+      "registrations": {
+        "meetup": 16,
+        "balisquad": 46
+      }
     },
     {
       "date": "2026-03-05",
@@ -380,7 +384,11 @@
       "venue": "Yema Kitchen",
       "locality": "Canggu",
       "rsvps": 60,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/313110693/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/313110693/",
+      "registrations": {
+        "meetup": 60,
+        "balisquad": 22
+      }
     },
     {
       "date": "2026-03-24",
@@ -464,7 +472,11 @@
       "venue": "Mata Berawa",
       "locality": "Berawa",
       "rsvps": 27,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/313501887/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/313501887/",
+      "registrations": {
+        "meetup": 27,
+        "balisquad": 1
+      }
     },
     {
       "date": "2026-05-06",
@@ -560,7 +572,11 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 15,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/314360306/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/314360306/",
+      "registrations": {
+        "meetup": 15,
+        "balisquad": 1
+      }
     },
     {
       "date": "2026-07-01",
@@ -572,7 +588,11 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 15,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339457/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339457/",
+      "registrations": {
+        "meetup": 15,
+        "balisquad": 4
+      }
     },
     {
       "date": "2026-07-08",
@@ -584,7 +604,11 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 13,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339461/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339461/",
+      "registrations": {
+        "meetup": 13,
+        "balisquad": 2
+      }
     },
     {
       "date": "2026-07-15",
@@ -596,7 +620,11 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 28,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339465/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339465/",
+      "registrations": {
+        "meetup": 28,
+        "balisquad": 4
+      }
     },
     {
       "date": "2026-07-16",
@@ -620,7 +648,11 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 19,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339466/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339466/",
+      "registrations": {
+        "meetup": 19,
+        "balisquad": 3
+      }
     },
     {
       "date": "2026-07-29",
@@ -632,7 +664,11 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 14,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339471/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/315339471/",
+      "registrations": {
+        "meetup": 14,
+        "balisquad": 4
+      }
     },
     {
       "date": "2026-11-04",
@@ -644,7 +680,12 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 9,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128078/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128078/",
+      "registrations": {
+        "meetup": 9,
+        "luma": 29,
+        "balisquad": 11
+      }
     },
     {
       "date": "2026-11-12",
@@ -656,7 +697,12 @@
       "venue": "Yema Kitchen",
       "locality": "Canggu",
       "rsvps": 41,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128684/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128684/",
+      "registrations": {
+        "meetup": 41,
+        "luma": 49,
+        "balisquad": 14
+      }
     },
     {
       "date": "2026-11-17",
@@ -668,7 +714,13 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 19,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128203/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128203/",
+      "registrations": {
+        "meetup": 19,
+        "luma": 18,
+        "balisquad": 10,
+        "nomeo": 0
+      }
     },
     {
       "date": "2026-11-25",
@@ -680,7 +732,13 @@
       "venue": "Seoul Soul Project",
       "locality": "Canggu",
       "rsvps": 22,
-      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128209/"
+      "url": "https://www.meetup.com/bali-start-ups-tech-community/events/317128209/",
+      "registrations": {
+        "meetup": 22,
+        "luma": 32,
+        "balisquad": 7,
+        "nomeo": 2
+      }
     }
   ]
 }
