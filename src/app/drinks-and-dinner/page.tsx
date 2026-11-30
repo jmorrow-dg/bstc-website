@@ -7,6 +7,8 @@ import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
 import { getAllEvents, getUpcomingEvents, formatEventDate } from "@/lib/content";
 import { getFAQSchema } from "@/lib/schema";
+import { goingKeyFor } from "@/lib/going-key";
+import { GoingPill } from "@/components/events/Going";
 import { getEventPhotos } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
@@ -151,6 +153,7 @@ export default async function DrinksAndDinnerPage() {
                         {e.time}
                         {e.endTime ? ` to ${e.endTime}` : ""} WITA, {e.venue}
                       </span>
+                      <GoingPill going={goingKeyFor(e)} variant="row" />
                     </span>
                     <ArrowRight size={16} className="flex-shrink-0 text-brand-red" aria-hidden="true" />
                   </Link>

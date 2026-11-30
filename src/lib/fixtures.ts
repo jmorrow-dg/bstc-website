@@ -3,6 +3,8 @@
 // added or its date passes (see event-status.ts).
 import type { ContentItem, EventFrontmatter } from "./content";
 import { canRsvpToEvent, isValidEventDate } from "./event-status";
+import { goingKeyFor } from "./going-key";
+import type { GoingKey } from "./going";
 
 const SHORT_DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const LONG_DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -31,6 +33,8 @@ export type Fixture = {
   description: string;
   isDinner: boolean;
   rsvpUrl: string | null;
+  /** What the registration count is matched on; the count itself is read in the browser. */
+  going: GoingKey;
 };
 
 /** Frontmatter dates are Bali calendar dates ("2026-11-04"). */
@@ -88,6 +92,7 @@ export function toFixture(event: ContentItem<EventFrontmatter>): Fixture | null 
     description: fm.description || "",
     isDinner,
     rsvpUrl: canRsvpToEvent(fm) ? fm.rsvpUrl : null,
+    going: goingKeyFor(fm),
   };
 }
 

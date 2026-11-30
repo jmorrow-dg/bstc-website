@@ -33,6 +33,7 @@ import {
   VALUES,
 } from "@/data/home";
 import LiveClock, { TimeDiff, VisitorClock } from "@/components/season/LiveClock";
+import { GoingPill } from "@/components/events/Going";
 
 export const metadata: Metadata = {
   alternates: {
@@ -109,7 +110,10 @@ function FixtureRow({ fixture, isNext }: { fixture: Fixture; isNext: boolean }) 
       </h3>
       {fixture.description && <p className="gl-fx-desc">{fixture.description}</p>}
       <p className="gl-fx-where">{fixture.venue}</p>
-      <p className="gl-fx-time">{fixture.time ? `${fixture.time}, Bali time` : "Time to be confirmed"}</p>
+      <p className="gl-fx-time">
+        {fixture.time ? `${fixture.time}, Bali time` : "Time to be confirmed"}
+        <GoingPill going={fixture.going} variant="board" />
+      </p>
       <div className="gl-fx-cta">
         {fixture.rsvpUrl ? (
           <a

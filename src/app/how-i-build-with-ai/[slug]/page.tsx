@@ -20,10 +20,13 @@ import {
 } from "@/lib/content";
 import { getEventOrganizer, getEventSchema } from "@/lib/schema";
 import { SITE } from "@/lib/constants";
+import { goingKeyFor, eventRegistrationUrls } from "@/lib/going-key";
+import { GoingPanel } from "@/components/events/Going";
 import { canRsvpToEvent, getEventState, rsvpPlatform } from "@/lib/event-status";
 import {
   EventPageProof,
   EventVenueLine,
+  RegistrationsOpen,
   eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
@@ -173,6 +176,8 @@ export default async function HIWAEpisodePage({
                   <ExternalLink size={16} />
                 </a>
               )}
+              {eventState === "upcoming" && <RegistrationsOpen urls={eventRegistrationUrls(e)} />}
+              {eventState === "upcoming" && <GoingPanel going={goingKeyFor(e)} />}
             </div>
 
             {/* Sidebar: Builder + Tools */}
