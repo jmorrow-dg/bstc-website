@@ -1,7 +1,7 @@
 ---
 title: "BSTC Networking Night: April 2026"
 slug: networking-night-april-2026
-date: "2026-04-17"
+date: "2026-04-16"
 time: "18:30"
 venue: Yema Kitchen, Canggu
 type: networking
