@@ -156,7 +156,8 @@ async function membersPage(address) {
 
 const DESKTOP = `<a href="${ADDRESS}" class="gl-top-signin">Sign in</a>`;
 const PHONE = `<a href="${ADDRESS}" class="gl-btn gl-btn-line">Sign in</a>`;
-const FOOTER = `<li><a href="${ADDRESS}" target="_blank" rel="noopener noreferrer">Sign in</a></li>`;
+// The footer names the place it opens (30 Nov 2026): the member portal.
+const FOOTER = `<li><a href="${ADDRESS}" target="_blank" rel="noopener noreferrer">Member portal</a></li>`;
 const MEMBERS = `<p class="gl-head-signin">Already a member? <a class="gl-link" href="${ADDRESS}">Sign in</a></p>`;
 const count = (html, part) => html.split(part).length - 1;
 const connect = (html) => html.slice(html.indexOf('aria-labelledby="fc-connect"'), html.indexOf("</nav>", html.indexOf('aria-labelledby="fc-connect"')));
@@ -193,13 +194,13 @@ test("a mistyped address stops the header rendering, so the build fails", { skip
   assert.throws(() => header("members.example.com/app"), /must be a full https:\/\/ address/);
 });
 
-test("unset, the footer has no Sign in link", { skip }, () => {
+test("unset, the footer has no member portal link", { skip }, () => {
   const html = footer("");
   assert.match(html, /aria-labelledby="fc-connect"/, "the footer rendered");
-  assert.doesNotMatch(html, /\bsign ?in/i);
+  assert.doesNotMatch(html, /\bsign ?in|member portal/i);
 });
 
-test("set, the footer's Connect list links the address right after Join, as a plain <a>", { skip }, () => {
+test("set, the footer's Connect list links the address right after Join, as a plain <a> named Member portal", { skip }, () => {
   const html = footer(ADDRESS);
   assert.equal(count(html, ADDRESS), 1, "once in the footer");
   assert.equal(count(connect(html), FOOTER), 1, "in Connect");
