@@ -24,7 +24,8 @@ for (const name of ["schema", "constants", "event-status", "venues", "event-hist
   }).outputText;
   // "./venues" and "@/lib/constants" (og.ts) both name a module compiled into this folder.
   out = out.replace(/require\("(?:\.|@\/lib)\/([\w-]+)"\)/g, 'require("./$1.cjs")');
-  out = out.replace(/require\("\.\.\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
+  // "../data/x.json" and "@/data/x.json" (og.ts, since 30 Nov) both name a file in src/data.
+  out = out.replace(/require\("(?:\.\.|@)\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }
 const { getEventSchema, getEventOrganizer } = require(path.join(tmp, "schema.cjs"));

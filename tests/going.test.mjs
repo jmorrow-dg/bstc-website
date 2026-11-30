@@ -168,10 +168,12 @@ test("real BSTC event data: every upcoming night yields a key with its link, day
   const fm = frontmatter("how-i-ai-edition-22.md");
   const key = goingKeyFor(fm);
   assert.deepEqual(key, { urls: ["https://luma.com/elvmmh6b"], date: "2026-12-02", series: "how-i-ai", number: 22 });
-  const dinner = goingKeyFor(frontmatter("networking-drinks-dinner-canggu-40.md"));
+  const dinnerFm = frontmatter("networking-drinks-dinner-canggu-40.md");
+  const dinner = goingKeyFor(dinnerFm);
   assert.equal(dinner.series, "drinks-and-dinner");
   assert.equal(dinner.number, 40);
-  assert.ok(dinner.urls[0].includes("meetup.com"));
+  // The night's own RSVP link comes first, whichever platform it is on (Dinner #40 moved to Luma on 30 Nov).
+  assert.equal(dinner.urls[0], dinnerFm.rsvpUrl);
   // The example night in the endpoint's documentation lines up with Edition 22 by link.
   const events = [night({ platforms: { luma: { count: 9, url: "https://luma.com/elvmmh6b" } } })];
   assert.equal(going.matchNight(events, key), events[0]);
