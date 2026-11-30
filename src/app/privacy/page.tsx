@@ -1,11 +1,12 @@
 import { Metadata } from "next";
 import { CONTACT_EMAIL, SITE } from "@/lib/constants";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Privacy Policy",
   description: `Privacy policy for ${SITE.fullName}. How we collect, use, and protect your data.`,
   alternates: { canonical: "/privacy" },
-};
+});
 
 export default function PrivacyPage() {
   return (

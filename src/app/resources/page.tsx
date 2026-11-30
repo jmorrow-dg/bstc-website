@@ -11,8 +11,9 @@ import {
   Megaphone,
   Wrench,
 } from "lucide-react";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Resources: Tools & Stack Used by BSTC Founders",
   description:
     `The tools, platforms, and resources used by ${MEMBERS_PLUS} founders in the BSTC community (Meetup, ${MEETUP_CHECKED}). AI, development, automation, sales, design: curated from real builder workflows.`,
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     "tech stack founders",
   ],
   alternates: { canonical: "/resources" },
-};
+});
 
 interface Tool {
   name: string;

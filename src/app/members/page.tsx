@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getBreadcrumbSchema } from "@/lib/schema";
+import { withShareCard } from "@/lib/og";
 import {
   MIN_INDEXABLE_MEMBERS,
   RB_DIRECTORY_URL,
@@ -29,14 +30,14 @@ function initials(name: string) {
 export async function generateMetadata(): Promise<Metadata> {
   const { members } = await getBaliMembers();
   const indexable = members.length >= MIN_INDEXABLE_MEMBERS;
-  return {
+  return withShareCard({
     title: "Bali members: who you'll meet at the dinners",
     description:
       "Founders, entrepreneurs and remote builders in the Bali Startup & Tech community, based in Canggu, Ubud, Uluwatu and across Bali. Each links to their member profile.",
     alternates: { canonical: "/members" },
     // A short list stays out of search until it's worth finding.
     robots: indexable ? { index: true, follow: true } : { index: false, follow: true },
-  };
+  });
 }
 
 function MemberCard({ member }: { member: BaliMember }) {

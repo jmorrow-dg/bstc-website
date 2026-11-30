@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { withShareCard } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
@@ -29,7 +30,7 @@ export async function generateMetadata({
   if (!c) return { title: "Comparison Not Found" };
 
   const title = `Bali vs ${c.city} for Founders (2026): Honest Comparison`;
-  return {
+  return withShareCard({
     title,
     description: c.metaDescription,
     keywords: [
@@ -54,7 +55,7 @@ export async function generateMetadata({
         },
       ],
     },
-  };
+  });
 }
 
 function getFaqSchema(c: CityComparison) {
