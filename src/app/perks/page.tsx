@@ -290,9 +290,9 @@ export default function PerksPage() {
               being set up.
             </p>
             <div className="gl-head-ctas">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=perks-head">
+              <a className="gl-btn gl-btn-paper" href="/join?src=perks-head">
                 Join the community
-              </Link>
+              </a>
               <a className="gl-link" href="#member-offers">
                 Member offers
               </a>
@@ -511,9 +511,9 @@ export default function PerksPage() {
             once the terms are agreed, and claiming opens when the code or partner
             link is ready.
           </p>
-          <Link className="gl-btn gl-btn-paper" href="/join?src=perks-foot">
+          <a className="gl-btn gl-btn-paper" href="/join?src=perks-foot">
             Join the community
-          </Link>
+          </a>
         </div>
       </section>
     </div>

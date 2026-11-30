@@ -418,13 +418,13 @@ export default function CommunityPage() {
             It takes 30 seconds. Sign up, get the Telegram link straight after, RSVP on Meetup, and show up.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
+            <a
               href="/join?src=community"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors glow-red"
             >
               <MessageCircle size={18} />
               Join the Community
-            </Link>
+            </a>
             <Link
               href="/events"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"

@@ -177,13 +177,13 @@ export default function AboutPage() {
             if you&apos;re building something, you belong here.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
+            <a
               href="/join?src=about"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
             >
               Join the Community
               <ArrowRight size={16} />
-            </Link>
+            </a>
             <Link
               href="/leadership"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"

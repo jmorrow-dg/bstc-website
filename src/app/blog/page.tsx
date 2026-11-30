@@ -172,13 +172,13 @@ export default async function BlogPage() {
             Get the latest on Bali&apos;s tech scene, AI insights, and
             community updates. No spam: just signal.
           </p>
-          <Link
+          <a
             href="/join?src=blog-index"
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join the Community
             <ArrowRight size={16} />
-          </Link>
+          </a>
         </div>
       </section>
     </>
