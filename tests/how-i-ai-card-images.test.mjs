@@ -38,6 +38,19 @@ test("each card image exists, matches its night's edition and date, and has matc
   }
 });
 
-test("the series artwork stays the cover everywhere else", () => {
-  for (const e of withCard) assert.equal(e.coverImage, "/images/events/how-i-ai-season-2.jpg", e.slug);
+// 30 Nov 2026: the event page cover is a real photo of a past talk night, not the series artwork
+// (Lachlan, 29 Nov: images for every upcoming event from the event photos we have). The alt text
+// says it's a past night, so it never reads as this night's photo.
+test("each edition's cover is a real photo of a past night, with alt text that says so", () => {
+  for (const e of withCard) {
+    assert.match(e.coverImage, /^\/images\/photos\/events\/[\w.-]+\.jpg$/, `${e.slug}: cover is not an event photo`);
+    assert.ok(fs.existsSync(path.join(root, "public", e.coverImage)), `${e.slug}: ${e.coverImage} is missing`);
+    assert.match(e.coverImageAlt ?? "", /past Bali Startup & Tech night/, `${e.slug}: alt must say it's a past night`);
+    assert.doesNotMatch(e.coverImageAlt, /[–—]/, e.slug);
+  }
+});
+
+test("neighbouring editions never share a cover photo", () => {
+  const sorted = [...withCard].sort((a, b) => a.date.localeCompare(b.date));
+  for (let i = 1; i < sorted.length; i++) assert.notEqual(sorted[i].coverImage, sorted[i - 1].coverImage, sorted[i].slug);
 });
