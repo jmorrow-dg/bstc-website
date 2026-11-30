@@ -4,7 +4,7 @@
 // loads (never at build time, so crawlers and AI answers see no figure). Every
 // card on a page shares one read through the store in src/lib/going-store.ts.
 // A failed read renders nothing and the page stays as built.
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore, type ReactNode } from "react";
 import { createGoingStore } from "@/lib/going-store";
 import {
   loadGoing,
@@ -15,7 +15,7 @@ import {
   type GoingKey,
   type GoingNight,
 } from "@/lib/going";
-import { PanelView, PillView } from "./GoingView";
+import { GoingBlockView, PillView } from "./GoingView";
 
 const store = createGoingStore(() => loadGoing((url, init) => fetch(url, init)));
 
@@ -34,9 +34,13 @@ export function GoingPill({ going, variant = "card" }: { going: GoingKey; varian
   return text ? <PillView text={text} variant={variant} /> : null;
 }
 
-/** The total, who is going and where they registered, under the RSVP button on an event page. */
-export function GoingPanel({ going }: { going: GoingKey }) {
+/**
+ * The total, who is going and where they registered, under the RSVP button on an
+ * event page. Give openLine (the "Registrations are open on ..." line) and it shows
+ * until there is a total to show instead.
+ */
+export function GoingPanel({ going, openLine }: { going: GoingKey; openLine?: ReactNode }) {
   const { night, answer } = useNight(going);
   const view = answer ? viewNight(night, answer.read, new Date()) : null;
-  return view ? <PanelView view={view} /> : null;
+  return <GoingBlockView view={view} openLine={openLine} />;
 }

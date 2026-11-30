@@ -167,7 +167,7 @@ test("dinners match the answer's dinner series", () => {
 test("real BSTC event data: every upcoming night yields a key with its link, day, series and number", () => {
   const fm = frontmatter("how-i-ai-edition-22.md");
   const key = goingKeyFor(fm);
-  assert.deepEqual(key, { urls: ["https://luma.com/elvmmh6b"], date: "2026-12-02", series: "how-i-ai", number: 22 });
+  assert.deepEqual(key, { urls: ["https://luma.com/elvmmh6b", "https://www.meetup.com/bali-start-ups-tech-community/events/317128211/", "https://balisquad.com/event/bali-startup-tech-community-S0sbI4", "https://nomeo.io/m/4wX9a"], date: "2026-12-02", series: "how-i-ai", number: 22 });
   const dinner = goingKeyFor(frontmatter("networking-drinks-dinner-canggu-40.md"));
   assert.equal(dinner.series, "drinks-and-dinner");
   assert.equal(dinner.number, 40);

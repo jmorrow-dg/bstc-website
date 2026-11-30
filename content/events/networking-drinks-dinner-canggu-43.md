@@ -6,6 +6,11 @@ time: "18:30"
 endTime: "22:00" # from the Luma 0g3vo4yw listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
+registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 2026
+  meetup: https://www.meetup.com/bali-start-ups-tech-community/events/317336539/
+  luma: https://luma.com/0g3vo4yw
+  balisquad: https://balisquad.com/event/bali-startup-tech-community-_1ZfZo
+  nomeo: https://nomeo.io/m/C0kk4
 status: upcoming
 capacity: 80
 announced: "2026-11-09T08:59:55+08:00"

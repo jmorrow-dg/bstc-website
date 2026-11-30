@@ -14,11 +14,12 @@ type KeyEvent = {
   registerUrls?: { meetup?: string; luma?: string; balisquad?: string; nomeo?: string };
 };
 
-/** Every registration link the event's own data carries. */
+/** Every registration link the event's own data carries, each once (the RSVP link is often listed again). */
 export function eventRegistrationUrls(e: Pick<KeyEvent, "rsvpUrl" | "registerUrls">): string[] {
-  return [e.rsvpUrl, ...Object.values(e.registerUrls ?? {})].filter(
+  const urls = [e.rsvpUrl, ...Object.values(e.registerUrls ?? {})].filter(
     (u): u is string => typeof u === "string" && u.length > 0
   );
+  return Array.from(new Set(urls));
 }
 
 export function goingKeyFor(e: KeyEvent): GoingKey {

@@ -215,8 +215,9 @@ export default async function EventPage({
                 <ExternalLink size={16} />
               </a>
             )}
-            {isUpcoming && <RegistrationsOpen urls={eventRegistrationUrls(e)} />}
-            {isUpcoming && <GoingPanel going={goingKeyFor(e)} />}
+            {isUpcoming && (
+              <GoingPanel going={goingKeyFor(e)} openLine={<RegistrationsOpen urls={eventRegistrationUrls(e)} />} />
+            )}
           </div>
         </div>
       </section>
