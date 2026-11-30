@@ -83,6 +83,8 @@ export const ATTENDEES_LINE =
 // - attendees: about 4,500 people at BSTC nights since October 2023, the
 //   organisers' own approximate count given 28 Nov 2026. Never shown as exact.
 // - countries stays "100+" (STATS.countries): another site reads that phrase.
+// - /join shows attendees, members, rating and ratingCount with this date too
+//   (the join app's index.html, behind the /join rewrite): change both together.
 export const HOME_COUNTS_CHECKED = "28 Nov 2026";
 export const HOME_COUNTS = {
   attendees: 4500,
