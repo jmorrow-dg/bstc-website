@@ -21,10 +21,13 @@ import {
 } from "@/lib/content";
 import { getEventOrganizer, getEventSchema } from "@/lib/schema";
 import { SITE } from "@/lib/constants";
+import { goingKeyFor, eventRegistrationUrls } from "@/lib/going-key";
+import { GoingPanel } from "@/components/events/Going";
 import { canRsvpToEvent, getEventState, rsvpPlatform } from "@/lib/event-status";
 import {
   EventPageProof,
   EventVenueLine,
+  RegistrationsOpen,
   eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
@@ -201,6 +204,8 @@ export default async function EventPage({
                 <ExternalLink size={16} />
               </a>
             )}
+            {isUpcoming && <RegistrationsOpen urls={eventRegistrationUrls(e)} />}
+            {isUpcoming && <GoingPanel going={goingKeyFor(e)} />}
           </div>
         </div>
       </section>

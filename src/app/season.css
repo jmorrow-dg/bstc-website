@@ -155,6 +155,7 @@
 .gl-fx-time { grid-area: time; font-size: 15px; }
 .gl-fx-cta { grid-area: cta; justify-self: end; }
 .gl-fx-flag { display: none; }
+.gl-going { display: inline-block; margin-left: 10px; padding: 2px 9px; border: 2px solid currentColor; border-radius: 999px; font-size: 13px; font-weight: 700; line-height: 1.3; white-space: nowrap; }
 .gl-fx .gl-btn { min-width: 88px; min-height: 44px; padding: 10px 16px; font-size: 15px; }
 .gl-fx--dinner { background: var(--gl-navy); color: var(--gl-white); border-top-color: var(--gl-navy); }
 .gl-fx--dinner + .gl-fx { border-top-color: var(--gl-navy); }

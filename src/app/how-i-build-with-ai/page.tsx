@@ -11,6 +11,8 @@ import {
 } from "@/lib/content";
 import { getFAQSchema } from "@/lib/schema";
 import { getEventState } from "@/lib/event-status";
+import { goingKeyFor } from "@/lib/going-key";
+import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
@@ -90,7 +92,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
       )}
 
       <div className="p-6">
-        <div className="flex items-center gap-3 mb-3">
+        <div className="flex flex-wrap items-center gap-3 mb-3">
           <span
             className={`text-xs font-medium uppercase tracking-wider px-2 py-0.5 rounded ${
               isUpcoming
@@ -100,6 +102,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
           >
             {isUpcoming ? "Upcoming": "Episode"}
           </span>
+          {isUpcoming && <GoingPill going={goingKeyFor(e)} />}
           <span className="text-xs text-brand-grey">
             {formatEventDate(e.date)}
           </span>

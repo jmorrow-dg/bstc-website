@@ -22,6 +22,10 @@ export interface EventFrontmatter {
   status: "upcoming" | "completed";
   capacity: number;
   rsvpUrl: string;
+  // Other registration links for the same night, when it is also listed on
+  // Meetup, Luma, BaliSquad or Nomeo. Only real listing URLs; they feed the
+  // "Registrations are open on ..." line and the registration count match.
+  registerUrls?: { meetup?: string; luma?: string; balisquad?: string; nomeo?: string };
   // When the event page first went live on main (ISO 8601 with offset). Used as
   // Event schema `offers.validFrom`. Required on upcoming events with an RSVP link.
   announced?: string;

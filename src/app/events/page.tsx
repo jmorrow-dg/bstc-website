@@ -12,6 +12,8 @@ import {
   ContentItem,
 } from "@/lib/content";
 import { getEventState } from "@/lib/event-status";
+import { goingKeyFor } from "@/lib/going-key";
+import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import { getEventPhotos } from "@/lib/event-photos";
@@ -76,14 +78,17 @@ function EventCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: 
 
       <div className="p-6">
       <div className="flex items-start justify-between gap-4 mb-4">
-        <span
-          className={`text-xs font-medium uppercase tracking-wider px-2 py-1 rounded ${
-            isUpcoming
-              ? "bg-brand-red/10 text-brand-red"
-              : "bg-ink/5 text-brand-grey"
-          }`}
-        >
-          {isUpcoming ? "Upcoming": "Past Event"}
+        <span className="flex flex-wrap items-center gap-2 min-w-0">
+          <span
+            className={`text-xs font-medium uppercase tracking-wider px-2 py-1 rounded ${
+              isUpcoming
+                ? "bg-brand-red/10 text-brand-red"
+                : "bg-ink/5 text-brand-grey"
+            }`}
+          >
+            {isUpcoming ? "Upcoming": "Past Event"}
+          </span>
+          {isUpcoming && <GoingPill going={goingKeyFor(e)} />}
         </span>
         <span className="text-xs font-medium uppercase tracking-wider text-brand-grey">
           {formatEventType(e.type)}
