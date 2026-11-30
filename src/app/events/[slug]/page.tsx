@@ -1,5 +1,5 @@
 import { pageTitle } from "@/lib/seo";
-import { withShareCard } from "@/lib/og";
+import { eventShareImage, withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -62,8 +62,9 @@ export async function generateMetadata({
       title: e.seo?.title || e.title,
       description: e.seo?.description || e.description,
       type: "article",
+      // The cover cut to a light 1200x630 JPEG (scripts/og-cards/event-covers.mjs), not the full-size photo.
       images: [
-        {
+        eventShareImage(e.coverImage, e.coverImageAlt) ?? {
           url: e.coverImage || `/api/og?title=${encodeURIComponent(e.title)}&subtitle=${encodeURIComponent(e.description.slice(0, 100))}&type=event`,
           width: 1200,
           height: 630,

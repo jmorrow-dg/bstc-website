@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/constants";
+import eventShareImageList from "@/data/event-share-images.json";
 
 // Share cards: the image WhatsApp, Telegram, LinkedIn, X, Slack and iMessage
 // show when a link is pasted. Source and render script: scripts/og-cards/.
@@ -27,6 +28,17 @@ export const OG_JOIN_IMAGE_ALT =
 
 export function ogImage(alt: string = OG_IMAGE_ALT, path: string = OG_IMAGE_PATH) {
   return { url: path, width: OG_WIDTH, height: OG_HEIGHT, alt };
+}
+
+// An event page shares its cover cut to a light 1200x630 JPEG in public/images/og/events/, not the cover
+// itself, which can be an original of up to 8 MB. scripts/og-cards/event-covers.mjs makes them and this list.
+const EVENT_SHARE_IMAGES: Record<string, { url: string; alt: string } | undefined> = eventShareImageList;
+
+/** An event's share image, or undefined when its cover has none (a cover with an AI provenance marker is
+ *  never re-encoded). The alt is the event's coverImageAlt, else a short description of the photo. */
+export function eventShareImage(coverImage?: string, coverImageAlt?: string) {
+  const img = coverImage ? EVENT_SHARE_IMAGES[coverImage] : undefined;
+  return img ? ogImage(coverImageAlt || img.alt, img.url) : undefined;
 }
 
 type Titleish = Metadata["title"];
