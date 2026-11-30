@@ -1,5 +1,7 @@
 <!doctype html>
-<!-- Share-card source. render.mjs screenshots this at 1200x630 and picks the card with ?card=default|join.
+<!-- Share-card source. render.mjs screenshots this at 1200x630 and picks the card with ?card=default|join|room.
+     room (30 Nov 2026): the default card's words with a real crowd photo in place of the faces, for the
+     events, community, about and sponsors pages. The photo has no caption naming a night or venue.
      Everything important sits inside the centre 1000x500 (x 100-1100, y 65-565) because some apps crop.
      No member counts or ratings: a static image can't update them. -->
 <html lang="en">
@@ -32,8 +34,15 @@
   .r2a { left: 0;     top: 134px; } .r2b { left: 138px; top: 134px; } .r2c { left: 276px; top: 134px; }
   .r3a { left: 62px;  top: 268px; } .r3b { left: 214px; top: 268px; }
 
+  /* room: a real crowd photo on the right, faded into the red on its left edge */
+  .photo { position: absolute; left: 690px; top: 0; width: 510px; height: 616px; overflow: hidden; display: none; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block; }
+  .photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--red) 0%, rgba(181, 36, 31, 0) 22%); }
+  .room .photo { display: block; }
+  .room .faces { display: none; }
+
   .only-join, .only-default { display: none; }
-  .join .only-join, .default .only-default { display: block; }
+  .join .only-join, .default .only-default, .room .only-default { display: block; }
 </style>
 </head>
 <body class="default">
@@ -50,6 +59,7 @@
     <span class="pill">balistartupandtech.com/join</span>
   </div>
 </div>
+<div class="photo"><img src="../../public/images/photos/events/undated_bstc_packed-garden-under-trees.jpg" alt=""></div>
 <div class="faces">
   <img class="r1a" src="../../public/images/members/amanda.webp" alt="">
   <img class="r1b" src="../../public/images/members/ivy-editor.webp" alt="">
@@ -60,6 +70,6 @@
   <img class="r3b" src="../../public/images/members/pulsemail.webp" alt="">
 </div>
 <div class="bar"></div>
-<script>document.body.className = new URLSearchParams(location.search).get("card") === "join" ? "join" : "default";</script>
+<script>const card = new URLSearchParams(location.search).get("card"); document.body.className = ["join", "room"].includes(card) ? card : "default";</script>
 </body>
 </html>

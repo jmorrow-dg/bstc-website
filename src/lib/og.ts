@@ -15,6 +15,10 @@ import { SITE } from "@/lib/constants";
 export const OG_IMAGE_PATH = "/og-image.png";
 /** The card for the /join link (bstc-join points at it too). */
 export const OG_JOIN_IMAGE_PATH = "/og-join.png";
+/** The room card (30 Nov 2026): the default card's words beside a real crowd photo. Used by /events,
+ *  /drinks-and-dinner, /how-i-build-with-ai, /community, /about and /sponsors; event and edition pages
+ *  keep their own photo. */
+export const OG_ROOM_IMAGE_PATH = "/og-room.jpg";
 
 export const OG_WIDTH = 1200;
 export const OG_HEIGHT = 630;
@@ -22,8 +26,15 @@ export const OG_HEIGHT = 630;
 /** What the cards say, for alt text. */
 export const OG_IMAGE_ALT =
   "Bali Startup & Tech. Southeast Asia's largest tech community. Founders, builders and tech people in Bali. Free to join. Member portraits.";
+export const OG_ROOM_IMAGE_ALT =
+  "Bali Startup & Tech. Southeast Asia's largest tech community. Founders, builders and tech people in Bali. Free to join. A packed garden crowd at a Bali Startup & Tech night.";
 export const OG_JOIN_IMAGE_ALT =
   "Join Bali Startup & Tech. Free. Takes about 30 seconds. balistartupandtech.com/join. Member portraits.";
+
+/** The room card, ready for a page's openGraph.images. */
+export function roomShareImage() {
+  return ogImage(OG_ROOM_IMAGE_ALT, OG_ROOM_IMAGE_PATH);
+}
 
 export function ogImage(alt: string = OG_IMAGE_ALT, path: string = OG_IMAGE_PATH) {
   return { url: path, width: OG_WIDTH, height: OG_HEIGHT, alt };

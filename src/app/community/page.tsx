@@ -13,13 +13,15 @@ import {
 } from "lucide-react";
 import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, SITE, MEMBERS_PLUS } from "@/lib/constants";
 import { getFAQSchema } from "@/lib/schema";
-import { getEventPhotos, PHOTO_CAPTION } from "@/lib/event-photos";
-import { withShareCard } from "@/lib/og";
+import { getEventPhotos, PHOTO_CAPTION, HERO_PHOTOS } from "@/lib/event-photos";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 export const metadata: Metadata = withShareCard({
   title: "Community",
   description:
     `Join ${MEMBERS_PLUS} founders, engineers, and operators (Meetup, ${MEETUP_CHECKED}) in Southeast Asia's most active tech community. Learn about our values, events, and how to get involved.`,
+  openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/community" },
 });
 
@@ -86,7 +88,7 @@ export default function CommunityPage() {
 
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               The Community
@@ -105,6 +107,7 @@ export default function CommunityPage() {
               {ATTENDEES_LINE}
             </p>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.community} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 

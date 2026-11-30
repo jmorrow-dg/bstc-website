@@ -1,7 +1,8 @@
-// Renders the two share cards: public/og-image.png (default) and public/og-join.png (the /join link).
-// Headless Chrome over the DevTools protocol, 1200x630 at deviceScaleFactor 1, then pngquant to a palette
-// so each file stays under 300 KB. No npm dependencies; needs Google Chrome and pngquant (brew install pngquant).
-// Run from anywhere: node scripts/og-cards/render.mjs
+// Renders the share cards: public/og-image.png (default), public/og-join.png (the /join link) and
+// public/og-room.jpg (the room card: a crowd photo, so a JPEG). Headless Chrome over the DevTools protocol,
+// 1200x630 at deviceScaleFactor 1; PNGs then go through pngquant to a palette so each stays under 300 KB.
+// No npm dependencies; needs Google Chrome and pngquant (brew install pngquant).
+// Run from anywhere: node scripts/og-cards/render.mjs [card ...]   (no names renders them all)
 import { spawn, spawnSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync, statSync, renameSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -10,10 +11,14 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const pub = resolve(here, "../../public");
-const CARDS = [
+const ALL_CARDS = [
   { card: "default", out: join(pub, "og-image.png") },
   { card: "join", out: join(pub, "og-join.png") },
+  { card: "room", out: join(pub, "og-room.jpg"), jpeg: 82 },
 ];
+const only = process.argv.slice(2);
+const CARDS = only.length ? ALL_CARDS.filter((c) => only.includes(c.card)) : ALL_CARDS;
+if (!CARDS.length) throw new Error(`No card named ${only.join(", ")}; cards: ${ALL_CARDS.map((c) => c.card).join(", ")}`);
 const MAX_BYTES = 300 * 1024;
 const chrome = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
@@ -41,7 +46,7 @@ try {
   const once = (method) => new Promise((res) => waiters.push({ method, resolve: res }));
   await send("Page.enable");
   await send("Emulation.setDeviceMetricsOverride", { width: 1200, height: 630, deviceScaleFactor: 1, mobile: false });
-  for (const { card, out } of CARDS) {
+  for (const { card, out, jpeg } of CARDS) {
     const url = `${pathToFileURL(join(here, "card.html")).href}?card=${card}`;
     const loaded = once("Page.loadEventFired");
     await send("Page.navigate", { url });
@@ -50,11 +55,17 @@ try {
     const ok = await send("Runtime.evaluate", { returnByValue: true, expression:
       "[...document.images].every(i => i.complete && i.naturalWidth > 0) && document.fonts.check('900 40px \"Big Shoulders Display\"')" });
     if (ok.result?.result?.value !== true) throw new Error(`${card}: an image or font did not load`);
-    const shot = await send("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: 1200, height: 630, scale: 1 } });
-    const raw = `${out}.raw.png`;
-    writeFileSync(raw, Buffer.from(shot.result.data, "base64"));
-    const q = spawnSync("pngquant", ["--quality=80-95", "--speed", "1", "--strip", "--force", "--output", out, raw]);
-    if (q.status !== 0) renameSync(raw, out); else rmSync(raw);
+    const clip = { x: 0, y: 0, width: 1200, height: 630, scale: 1 };
+    if (jpeg) {
+      const shot = await send("Page.captureScreenshot", { format: "jpeg", quality: jpeg, clip });
+      writeFileSync(out, Buffer.from(shot.result.data, "base64"));
+    } else {
+      const shot = await send("Page.captureScreenshot", { format: "png", clip });
+      const raw = `${out}.raw.png`;
+      writeFileSync(raw, Buffer.from(shot.result.data, "base64"));
+      const q = spawnSync("pngquant", ["--quality=80-95", "--speed", "1", "--strip", "--force", "--output", out, raw]);
+      if (q.status !== 0) renameSync(raw, out); else rmSync(raw);
+    }
     const size = statSync(out).size;
     console.log(`${card}: ${out} ${size} bytes${size > MAX_BYTES ? "  OVER 300 KB" : ""}`);
     if (size > MAX_BYTES) process.exitCode = 1;

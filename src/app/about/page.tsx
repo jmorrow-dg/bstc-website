@@ -2,7 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, MEMBERS_PLUS } from "@/lib/constants";
-import { withShareCard } from "@/lib/og";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import { HERO_PHOTOS } from "@/lib/event-photos";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 export const metadata: Metadata = withShareCard({
   title: "About",
@@ -21,6 +23,7 @@ export const metadata: Metadata = withShareCard({
     "about BSTC",
   ],
   openGraph: {
+    images: [roomShareImage()],
     title: "About Bali Startup & Tech Community",
     description:
       `How BSTC grew from 20 founders in Canggu to ${MEMBERS_PLUS} builders (Meetup, ${MEETUP_CHECKED}) across Southeast Asia. Signal over noise.`,
@@ -34,7 +37,7 @@ export default function AboutPage() {
     <>
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               About BSTC
@@ -50,6 +53,7 @@ export default function AboutPage() {
               highest-signal tech community in Southeast Asia.
             </p>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.about} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 

@@ -143,12 +143,12 @@ test("a history row links this site's page only for the same series, date and nu
   assert.equal(link("2023-11-09", "drinks-and-dinner"), undefined);
 });
 
-// 30 Nov 2026: 20 of the organisers' own photos joined the 31 from Canggu nights. Their venue
+// 30 Nov 2026: 24 of the organisers' own photos (20, then 4 more) joined the 31 from Canggu nights. Their venue
 // isn't recorded, so the shared caption no longer says Canggu. An alt may say "over drinks"; it
 // must never name the Drinks & Dinner series.
 test("photos exist at their stated size, and captions never name a night, series or venue", () => {
-  assert.equal(P.EVENT_PHOTOS.length, 51);
-  assert.equal(new Set(P.EVENT_PHOTOS.map((p) => p.src)).size, 51);
+  assert.equal(P.EVENT_PHOTOS.length, 55);
+  assert.equal(new Set(P.EVENT_PHOTOS.map((p) => p.src)).size, 55);
   for (const p of P.EVENT_PHOTOS) {
     const file = path.join(root, "public", p.src);
     assert.ok(fs.existsSync(file), p.src);
@@ -158,7 +158,7 @@ test("photos exist at their stated size, and captions never name a night, series
   }
   assert.match(P.PHOTO_CAPTION, /^Photos from Bali Startup & Tech nights\./);
   assert.doesNotMatch(P.PHOTO_CAPTION, /canggu|yema|seoul|how i ai|drinks & dinner|#\d/i);
-  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 51);
+  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 55);
 });
 
 test("the biggest rooms lead each photo mix, and the home band names real photos", () => {

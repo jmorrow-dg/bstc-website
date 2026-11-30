@@ -17,7 +17,7 @@ import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
 import { EventVenueLine } from "@/components/events/EventPageExtras";
-import { getEventPhotos } from "@/lib/event-photos";
+import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
   findEventPageForNight,
@@ -25,7 +25,8 @@ import {
   getNights,
   shortDate,
 } from "@/lib/event-history";
-import { withShareCard } from "@/lib/og";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
@@ -34,6 +35,7 @@ export const metadata: Metadata = withShareCard({
   title: "How I Build with AI",
   description:
     "Watch real builders share their actual AI workflows. Live demos, real tools, real products. BSTC's flagship practitioner-led event series.",
+  openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/how-i-build-with-ai" },
 });
 
@@ -150,7 +152,7 @@ export default async function HIWAPage() {
 
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               Flagship Series
@@ -175,6 +177,7 @@ export default async function HIWAPage() {
               </span>
             </p>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.howIBuildWithAi} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Metadata } from "next";
 import {
   ArrowRight,
@@ -13,12 +14,15 @@ import {
 } from "lucide-react";
 import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, WHATSAPP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/ui/AnimatedSection";
-import { withShareCard } from "@/lib/og";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import { HERO_PHOTOS, SPONSOR_STRIP, photosByName } from "@/lib/event-photos";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 export const metadata: Metadata = withShareCard({
   title: "Sponsor BSTC: Reach Southeast Asia's Top Founder Community",
   description:
     `Weekly How I AI nights, monthly networking dinners and ${MEMBERS_PLUS} Meetup members in Bali (${MEETUP_CHECKED}). Event, quarterly and annual sponsor packages from US$2,000.`,
+  openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/sponsors" },
 });
 
@@ -209,7 +213,7 @@ export default function SponsorsPage() {
 
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <FadeIn className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               Partnerships
@@ -255,6 +259,7 @@ export default function SponsorsPage() {
               <span>{STATS.countries}+ countries represented</span>
             </div>
           </FadeIn>
+          <HeroPhoto name={HERO_PHOTOS.sponsors} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
@@ -278,6 +283,26 @@ export default function SponsorsPage() {
               </FadeInItem>
             ))}
           </FadeInStagger>
+          {/* The room a sponsor reaches: real nights beside the figures above (no new figures). */}
+          <figure className="m-0 mt-4">
+            <ul className="grid grid-cols-2 md:grid-cols-4 gap-4 list-none p-0 m-0">
+              {photosByName(SPONSOR_STRIP).map((photo) => (
+                <li
+                  key={photo.src}
+                  className="relative aspect-[4/3] min-w-0 overflow-hidden rounded-lg border border-ink/10 bg-ink/5"
+                >
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 767px) 50vw, 290px"
+                  />
+                </li>
+              ))}
+            </ul>
+            <figcaption className="mt-2 text-xs text-brand-grey">Bali Startup &amp; Tech nights.</figcaption>
+          </figure>
         </div>
       </section>
 
