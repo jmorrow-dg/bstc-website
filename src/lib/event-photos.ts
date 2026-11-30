@@ -60,14 +60,15 @@ export function landscape(photos: EventPhoto[]): EventPhoto[] {
 }
 
 // The crowd photo in each page's first screen (HeroPhoto). One per page, true colour, 4:3.
+// Leads avoid full-house-wide and packed-room-standing: their blurred table-tent QR codes show at hero size.
 // The home hero isn't here: its duotone photo is part of the home design.
 export const HERO_PHOTOS = {
   about: "shoulder-to-shoulder-crowd",
-  events: "packed-room-standing",
+  events: "crowd-at-the-screen",
   drinksAndDinner: "long-table-dinner-group",
   howIBuildWithAi: "crowd-listening-wide",
   community: "packed-garden-under-trees",
-  sponsors: "full-house-wide",
+  sponsors: "networking-busy-room",
 } as const;
 
 // The /sponsors strip beside the stat tiles: the room a sponsor reaches.

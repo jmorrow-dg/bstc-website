@@ -38,11 +38,11 @@ const PAGES = {
 };
 const WANT = {
   about: "shoulder-to-shoulder-crowd",
-  events: "packed-room-standing",
+  events: "crowd-at-the-screen",
   drinksAndDinner: "long-table-dinner-group",
   howIBuildWithAi: "crowd-listening-wide",
   community: "packed-garden-under-trees",
-  sponsors: "full-house-wide",
+  sponsors: "networking-busy-room",
 };
 
 test("HeroPhoto loads with priority, in a fixed 4:3 box, with sizes and the neutral caption", () => {
