@@ -137,10 +137,18 @@ export function eventNumber(e: { slug: string; title: string }): number | null {
   return m ? Number(m[1]) : null;
 }
 
-/** "104 registrations on Meetup, Luma and BaliSquad", or "41 RSVPs on Meetup" for a Meetup-only night. */
+/** Said after a total summed across platforms, as Remote Builders' page does. */
+export const OVERLAP_NOTE = "Some people register on more than one platform.";
+
+/**
+ * "104 registrations on Meetup, Luma and BaliSquad. Some people register on more than one platform.",
+ * "15 registrations on Luma" for one other platform, or "41 RSVPs on Meetup" for a Meetup-only night.
+ */
 export function registrationsLine(n: Pick<HistoryNight, "rsvps" | "registrations">): string {
   const { total, label } = registrationsOf(n);
-  return label === "on Meetup" ? `${formatCount(total)} RSVPs on Meetup` : `${formatCount(total)} registrations ${label}`;
+  if (label === "on Meetup") return `${formatCount(total)} RSVPs on Meetup`;
+  const line = `${formatCount(total)} registrations ${label}`;
+  return label.includes(" and ") ? `${line}. ${OVERLAP_NOTE}` : line;
 }
 
 /**
