@@ -123,9 +123,9 @@ export default async function DrinksAndDinnerPage() {
                   Next dinner: {shortDate(nextDates[0].frontmatter.date)}
                 </Link>
               )}
-              <Link href="/join?src=drinks-and-dinner-hero" className="gl-btn gl-btn-line">
+              <a href="/join?src=drinks-and-dinner-hero" className="gl-btn gl-btn-line">
                 Join the community
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -299,9 +299,9 @@ export default async function DrinksAndDinnerPage() {
             profile.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
-            <Link href="/join?src=drinks-and-dinner" className="gl-btn gl-btn-red">
+            <a href="/join?src=drinks-and-dinner" className="gl-btn gl-btn-red">
               Join the community
-            </Link>
+            </a>
             <Link href="/how-i-build-with-ai" className="gl-btn gl-btn-line">
               See How I AI
             </Link>

@@ -199,9 +199,9 @@ export default async function Home() {
               </Link>
             </p>
             <div className="gl-hero-ctas">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=home-hero">
+              <a className="gl-btn gl-btn-paper" href="/join?src=home-hero">
                 Join the community
-              </Link>
+              </a>
               <a className="gl-link" href="#fixtures">
                 See upcoming events
               </a>
@@ -244,9 +244,9 @@ export default async function Home() {
             ) : (
               <>
                 <p>Every new event lands in the community chat first. Join to see it.</p>
-                <Link className="gl-link" href="/join?src=home-fixtures-empty">
+                <a className="gl-link" href="/join?src=home-fixtures-empty">
                   Join to hear first
-                </Link>
+                </a>
               </>
             )}
           </div>
@@ -316,13 +316,12 @@ export default async function Home() {
           <ul className="gl-meet-grid">
             {MEET_MEMBERS.map((m) => (
               <li key={m.slug}>
-                <a
-                  href={`https://remotebuilders.io/directory/${m.slug}/`}
-                  aria-label={`${m.name}, ${m.company}: public profile on Remote Builders`}
-                >
+                <a href={`https://remotebuilders.io/directory/${m.slug}/`}>
+                  {/* The link's name is its visible text plus the hidden note below, so a voice command that
+                      reads the card ("click Amanda Leon") finds it; the portrait sits beside the name, so it's silent. */}
                   <Image
                     src={`/images/members/${m.slug}.webp`}
-                    alt={`Portrait of ${m.name}`}
+                    alt=""
                     width={480}
                     height={480}
                     unoptimized
@@ -333,6 +332,7 @@ export default async function Home() {
                     <span className="gl-meet-line">{m.line}</span>
                     {m.city && <span className="gl-meet-city">{m.city}</span>}
                   </span>
+                  <span className="sr-only">: public profile on Remote Builders</span>
                 </a>
               </li>
             ))}
@@ -341,9 +341,9 @@ export default async function Home() {
             <a className="gl-btn gl-btn-line" href="https://remotebuilders.io/directory/">
               Meet more members in the directory
             </a>
-            <Link className="gl-link" href="/join?src=home-meet">
+            <a className="gl-link" href="/join?src=home-meet">
               Join and add your profile
-            </Link>
+            </a>
           </p>
         </div>
       </section>
@@ -575,9 +575,9 @@ export default async function Home() {
               <VisitorClock />
             </div>
             <div className="gl-spot-actions">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=home-members">
+              <a className="gl-btn gl-btn-paper" href="/join?src=home-members">
                 Join and get your page
-              </Link>
+              </a>
               <Link className="gl-link" href="/members">
                 Meet the Bali members
               </Link>
@@ -735,9 +735,9 @@ export default async function Home() {
             <Link className="gl-perk-all" href="/perks">
               See open programmes and member offers
             </Link>
-            <Link className="gl-btn gl-btn-red" href="/join?src=home-perks">
+            <a className="gl-btn gl-btn-red" href="/join?src=home-perks">
               Join to get member deals
-            </Link>
+            </a>
           </div>
         </div>
       </section>
@@ -912,9 +912,9 @@ export default async function Home() {
             building the future from Southeast Asia.
           </p>
           <div className="gl-final-ctas">
-            <Link className="gl-btn gl-btn-paper" href="/join?src=home-final">
+            <a className="gl-btn gl-btn-paper" href="/join?src=home-final">
               Join the community
-            </Link>
+            </a>
             <a className="gl-link" href={SITE.meetup} target="_blank" rel="noopener noreferrer">
               RSVP on Meetup
             </a>

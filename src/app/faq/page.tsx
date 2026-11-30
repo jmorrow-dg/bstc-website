@@ -295,9 +295,9 @@ export default function FAQPage() {
           </h1>
           <p className="text-brand-grey max-w-2xl text-lg">
             {VENUE_LEAD} {INVESTOR_LEAD} All BSTC events are free. Join at{" "}
-            <Link href="/join?src=faq" className="text-brand-red hover:underline">
+            <a href="/join?src=faq" className="text-brand-red hover:underline">
               balistartupandtech.com/join
-            </Link>
+            </a>
             .
           </p>
         </div>
@@ -387,12 +387,12 @@ export default function FAQPage() {
               Contact Us
               <ArrowRight size={16} />
             </Link>
-            <Link
+            <a
               href="/join?src=faq"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
             >
               Join the Community
-            </Link>
+            </a>
           </div>
         </div>
       </section>

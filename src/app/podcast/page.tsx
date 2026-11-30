@@ -92,12 +92,12 @@ export default function PodcastPage() {
               >
                 Join the Community
               </a>
-              <Link
+              <a
                 href="/join?src=podcast-secondary"
                 className="inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors text-sm"
               >
                 Join the Community
-              </Link>
+              </a>
             </div>
           </div>
         </div>

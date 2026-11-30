@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import {
   MIN_INDEXABLE_MEMBERS,
@@ -96,9 +95,9 @@ export default async function MembersPage() {
               member directory, which follows them wherever they build from next.
             </p>
             <div className="gl-head-ctas">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=members-head">
+              <a className="gl-btn gl-btn-paper" href="/join?src=members-head">
                 Join and get your profile
-              </Link>
+              </a>
               <a className="gl-link" href={RB_DIRECTORY_URL}>
                 See the full member directory
               </a>
@@ -143,9 +142,9 @@ export default async function MembersPage() {
               </p>
             </div>
             <div className="gl-spot-actions">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=members-spot">
+              <a className="gl-btn gl-btn-paper" href="/join?src=members-spot">
                 Join and get your page
-              </Link>
+              </a>
               <a className="gl-link" href={RB_DIRECTORY_URL}>
                 See the member directory
               </a>

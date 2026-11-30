@@ -91,5 +91,5 @@ test("on phones the hero's join button comes before the How I AI note", () => {
   assert.match(phone.slice(0, phone.indexOf("\n}\n")), /\.gl-hero-ai \{ order: 1; \}/, "the note moves after the buttons in the phone block");
   const ai = homeSource.indexOf('className="gl-hero-ai"'), ctas = homeSource.indexOf('className="gl-hero-ctas"');
   assert.ok(ai > 0 && ctas > ai, "the markup keeps the note before the buttons, so wide screens are unchanged");
-  assert.match(homeSource, /<Link className="gl-btn gl-btn-paper" href="\/join\?src=home-hero">\s*Join the community/);
+  assert.match(homeSource, /<a className="gl-btn gl-btn-paper" href="\/join\?src=home-hero">\s*Join the community/);
 });
