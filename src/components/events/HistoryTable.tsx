@@ -33,7 +33,7 @@ export default function HistoryTable({
       <div className="max-w-full overflow-x-auto rounded-lg border border-ink/10 bg-white/70">
         <table className="w-full text-sm text-left">
           <caption className="sr-only">
-            {title}. Registrations on each platform a night was listed on, with Meetup's checked {HISTORY_CHECKED}.
+            {title}. Registrations on every platform a night was listed on, with Meetup checked {HISTORY_CHECKED}.
           </caption>
           <thead className="text-xs uppercase tracking-wider text-brand-grey border-b border-ink/10">
             <tr>
