@@ -22,6 +22,7 @@ import { CITY_COMPARISONS } from "@/data/city-comparisons";
 import { FOUNDERS, initials } from "@/data/founders";
 import { MEET_CHECKED, MEET_MEMBERS, MEET_SOURCE } from "@/data/meet-members";
 import { getGrowth, growthDate } from "@/lib/rb-growth";
+import { HOME_BAND, PHOTO_CAPTION, photosByName } from "@/lib/event-photos";
 import {
   CREDIBILITY,
   FORMATS,
@@ -304,6 +305,46 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* Inside the nights: real photos, the biggest rooms first (30 Nov 2026) */}
+      <section className="gl-sec" id="nights" aria-labelledby="nights-title">
+        <div className="gl-wrap">
+          <div className="gl-sec-head">
+            <div>
+              <p className="gl-eyebrow">Inside the nights</p>
+              <h2 id="nights-title">See the room before you come</h2>
+            </div>
+            <p>
+              Talks, long tables and a garden full of founders and builders. These
+              are real photos from Bali Startup &amp; Tech nights.
+            </p>
+          </div>
+          <figure className="m-0">
+            <ul className="grid grid-cols-2 lg:grid-cols-4 gap-2 md:gap-3 list-none p-0 m-0">
+              {photosByName(HOME_BAND).map((photo) => (
+                <li
+                  key={photo.src}
+                  className="relative aspect-[4/3] min-w-0 overflow-hidden rounded-lg border border-ink/10 bg-ink/5"
+                >
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 50vw, 25vw"
+                  />
+                </li>
+              ))}
+            </ul>
+            <figcaption className="mt-3 text-xs text-brand-grey">
+              {PHOTO_CAPTION}{" "}
+              <Link className="gl-link" href="/community">
+                See more from the community
+              </Link>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
       {/* Members you'll meet: public Remote Builders profiles, with their photos */}
       <section className="gl-sec gl-meet" id="meet" aria-labelledby="meet-title">
         <div className="gl-wrap">
@@ -414,8 +455,8 @@ export default async function Home() {
             </figure>
             <figure className="gl-room gl-room-b">
               <Image
-                src="/images/photos/events/2024-10_bstc_speaker-presentation.jpg"
-                alt="A speaker with a microphone presenting a slide under string lights."
+                src="/images/photos/events/undated_bstc_long-table-dinner-group.jpg"
+                alt="A long-table dinner at a Bali Startup & Tech night, guests smiling at the camera"
                 fill
                 sizes="(max-width: 760px) 100vw, 33vw"
               />

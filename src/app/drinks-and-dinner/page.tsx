@@ -9,7 +9,7 @@ import { getAllEvents, getUpcomingEvents, formatEventDate } from "@/lib/content"
 import { getFAQSchema } from "@/lib/schema";
 import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
-import { getEventPhotos } from "@/lib/event-photos";
+import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
   findEventPageForNight,
@@ -18,7 +18,8 @@ import {
   shortDate,
 } from "@/lib/event-history";
 import { VENUES, formatVenueAddress, venueMapsUrl } from "@/lib/venues";
-import { withShareCard } from "@/lib/og";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 // The next dates come from the event files, judged on the Bali date: re-render hourly.
 export const revalidate = 3600;
@@ -32,6 +33,7 @@ export const metadata: Metadata = withShareCard({
   description: `Drinks & Dinner is Bali Startup & Tech's free monthly founder night at Yema Kitchen, Canggu: a couple of short founder talks, then open networking. ${STATS.nights} nights since ${shortDate(STATS.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
   alternates: { canonical: "/drinks-and-dinner" },
   openGraph: {
+    images: [roomShareImage()],
     title: "Drinks & Dinner: the monthly founder night in Canggu",
     description:
       "A free monthly networking dinner for founders, builders and remote workers at Yema Kitchen in Canggu, Bali.",
@@ -99,7 +101,7 @@ export default async function DrinksAndDinnerPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-20">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               Monthly founder night
@@ -131,6 +133,7 @@ export default async function DrinksAndDinnerPage() {
               </a>
             </div>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.drinksAndDinner} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 

@@ -143,16 +143,31 @@ test("a history row links this site's page only for the same series, date and nu
   assert.equal(link("2023-11-09", "drinks-and-dinner"), undefined);
 });
 
+// 30 Nov 2026: 24 of the organisers' own photos (20, then 4 more) joined the 31 from Canggu nights. Their venue
+// isn't recorded, so the shared caption no longer says Canggu. An alt may say "over drinks"; it
+// must never name the Drinks & Dinner series.
 test("photos exist at their stated size, and captions never name a night, series or venue", () => {
-  assert.equal(P.EVENT_PHOTOS.length, 31);
+  assert.equal(P.EVENT_PHOTOS.length, 55);
+  assert.equal(new Set(P.EVENT_PHOTOS.map((p) => p.src)).size, 55);
   for (const p of P.EVENT_PHOTOS) {
-    assert.ok(fs.existsSync(path.join(root, "public", p.src)), p.src);
+    const file = path.join(root, "public", p.src);
+    assert.ok(fs.existsSync(file), p.src);
     assert.ok(p.alt && p.width > 0 && p.height > 0, p.src);
-    assert.doesNotMatch(p.alt, /#\d|edition|how i ai|drinks|dinner #|yema|seoul soul|berawa|melbourne/i, p.src);
+    assert.doesNotMatch(p.alt, /#\d|edition|how i ai|drinks (&|and) dinner|dinner #|yema|seoul soul|berawa|melbourne/i, p.src);
+    assert.doesNotMatch(p.alt, /[\u2013\u2014]/, p.src);
   }
-  assert.match(P.PHOTO_CAPTION, /Bali Startup & Tech nights in Canggu/);
-  assert.doesNotMatch(P.PHOTO_CAPTION, /yema|seoul|how i ai|drinks & dinner|#\d/i);
-  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 31);
+  assert.match(P.PHOTO_CAPTION, /^Photos from Bali Startup & Tech nights\./);
+  assert.doesNotMatch(P.PHOTO_CAPTION, /canggu|yema|seoul|how i ai|drinks & dinner|#\d/i);
+  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 55);
+});
+
+test("the biggest rooms lead each photo mix, and the home band names real photos", () => {
+  const first = (mix) => P.getEventPhotos(mix)[0].src;
+  assert.equal(first("all"), "/images/photos/events/undated_bstc_packed-garden-under-trees.jpg");
+  assert.equal(first("dinner"), "/images/photos/events/undated_bstc_packed-room-standing.jpg");
+  assert.equal(first("talks"), "/images/photos/events/undated_bstc_crowd-listening-wide.jpg");
+  assert.equal(P.photosByName(P.HOME_BAND).length, P.HOME_BAND.length);
+  for (const p of P.photosByName(P.HOME_BAND)) assert.ok(p.width > p.height, `${p.src}: the home band is 4:3 tiles, landscape only`);
 });
 
 test("unknown event slugs are real 404s (dynamicParams = false on both event routes)", () => {

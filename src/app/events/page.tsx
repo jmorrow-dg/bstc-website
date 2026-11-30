@@ -16,9 +16,10 @@ import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
-import { getEventPhotos } from "@/lib/event-photos";
+import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import { HISTORY_CHECKED, getHistoryStats, shortDate } from "@/lib/event-history";
-import { withShareCard } from "@/lib/og";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 const HISTORY = getHistoryStats();
 
@@ -41,6 +42,7 @@ export const metadata: Metadata = withShareCard({
     "AI events Southeast Asia",
   ],
   openGraph: {
+    images: [roomShareImage()],
     title: "Startup and tech events in Bali | Bali Startup & Tech Community",
     description:
       "Free founder and builder nights in Canggu, Bali: the monthly Drinks & Dinner and How I AI every Wednesday.",
@@ -152,19 +154,22 @@ export default async function EventsPage() {
     <>
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
-          <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
-            Where Builders Gather
-          </p>
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
-            Startup and tech events in Bali
-          </h1>
-          <p className="text-brand-grey max-w-2xl text-lg">
-            Free nights for founders and builders in Canggu. Drinks &amp;
-            Dinner is the monthly founder dinner at Yema Kitchen, and How I AI
-            runs every Wednesday at Seoul Soul Project. Come to one, meet the
-            room, then join the community.
-          </p>
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
+          <div className="min-w-0">
+            <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
+              Where Builders Gather
+            </p>
+            <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
+              Startup and tech events in Bali
+            </h1>
+            <p className="text-brand-grey max-w-2xl text-lg">
+              Free nights for founders and builders in Canggu. Drinks &amp;
+              Dinner is the monthly founder dinner at Yema Kitchen, and How I AI
+              runs every Wednesday at Seoul Soul Project. Come to one, meet the
+              room, then join the community.
+            </p>
+          </div>
+          <HeroPhoto name={HERO_PHOTOS.events} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 

@@ -10,8 +10,8 @@ status: upcoming
 capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/u2og0vy2
-coverImage: /images/photos/events/undated_bstc_night-09.jpg
-coverImageAlt: "An audience watching a presentation at a past Bali Startup & Tech night, some taking photos"
+coverImage: /images/photos/events/undated_bstc_night-05.jpg
+coverImageAlt: "An audience facing the screen during a talk at a past Bali Startup & Tech night"
 cardImage: /images/events/how-i-ai/e31-2027-02-17-card.webp
 cardImageAlt: "How I AI Edition 31, Wed 17 Feb 2027, 6pm at Seoul Soul Project, Canggu"
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
