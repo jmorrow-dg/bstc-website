@@ -1,5 +1,5 @@
 import { pageTitle } from "@/lib/seo";
-import { withShareCard } from "@/lib/og";
+import { eventShareImage, withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -32,6 +32,7 @@ import {
   eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
+import { nightForEvent, registrationsLine } from "@/lib/event-history";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
@@ -62,8 +63,9 @@ export async function generateMetadata({
       title: e.seo?.title || e.title,
       description: e.seo?.description || e.description,
       type: "article",
+      // The cover cut to a light 1200x630 JPEG (scripts/og-cards/event-covers.mjs), not the full-size photo.
       images: [
-        {
+        eventShareImage(e.coverImage, e.coverImageAlt) ?? {
           url: e.coverImage || `/api/og?title=${encodeURIComponent(e.title)}&subtitle=${encodeURIComponent(e.description.slice(0, 100))}&type=event`,
           width: 1200,
           height: 630,
@@ -87,6 +89,8 @@ export default async function EventPage({
   const isUpcoming = eventState === "upcoming";
   const canRsvp = canRsvpToEvent(e, now);
   const hasRecap = e.status === "completed" && e.recap;
+  // A past night without a recap gives its registrations from the history.
+  const pastNight = eventState === "past" && !hasRecap ? nightForEvent(e) : undefined;
 
   const eventSchema = getEventSchema({
     title: e.title,
@@ -189,6 +193,12 @@ export default async function EventPage({
                   {hasRecap
                     ? `${e.recap!.attendees} attended`
                    : `${e.capacity} spots`}
+                </span>
+              )}
+              {pastNight && (
+                <span className="flex items-center gap-2">
+                  <Users size={16} className="text-brand-red" />
+                  {registrationsLine(pastNight)}
                 </span>
               )}
             </div>

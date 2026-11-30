@@ -9,7 +9,7 @@ type: networking
 status: upcoming
 capacity: 80
 announced: "2026-11-02T13:01:00+08:00"
-rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvykccbsb/
+rsvpUrl: https://luma.com/mc5q56fu?utm_source=website
 coverImage: /images/photos/events/2024-05_bstc_packed-venue-networking.jpg
 coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 41st community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
@@ -36,4 +36,4 @@ Our 41st Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 14 Januar
 
 Hosted at Yema Kitchen, Canggu · Moderated by Bali Start-Up & Tech Community.
 
-Free entry. [RSVP on Meetup](https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvykccbsb/), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry. [RSVP on Luma](https://luma.com/mc5q56fu?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
