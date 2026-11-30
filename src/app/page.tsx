@@ -33,6 +33,7 @@ import {
   VALUES,
 } from "@/data/home";
 import LiveClock, { TimeDiff, VisitorClock } from "@/components/season/LiveClock";
+import PerkMark from "@/components/perks/PerkMark";
 
 export const metadata: Metadata = {
   alternates: {
@@ -625,25 +626,10 @@ export default async function Home() {
               Most software perks work wherever you build from.{" "}
               {perks.open} startup programmes are open, each checked on the
               vendor&apos;s own page by {formatChecked(PERKS_CHECKED)}.{" "}
-              {perks.withTerms}{" "}
-              {perks.withTerms === 1 ? "offer has" : "offers have"} agreed
-              terms, and claiming is not open on this page yet.
-              {perks.activation > 0 && (
-                <>
-                  {" "}
-                  {perks.activation}{" "}
-                  {perks.activation === 1 ? "more is" : "more are"} agreed and
-                  waiting on activation.
-                </>
-              )}
-              {perks.terms > 0 && (
-                <>
-                  {" "}
-                  {perks.terms}{" "}
-                  {perks.terms === 1 ? "offer has" : "offers have"} been
-                  received, with terms still being confirmed.
-                </>
-              )}{" "}
+              {perks.availableNow} available now ({perks.availableCommunity} community
+              offers and {perks.availablePublic} public programmes),{" "}
+              {perks.comingSoon} coming soon and {perks.inDiscussion} in discussion.
+              Community offers cannot be claimed on the perks page yet.{" "}
               {perks.negotiating}{" "}
               {perks.negotiating === 1 ? "listing is an example" : "listings are examples"}{" "}
               of deals still being negotiated with founder tools and Bali partners,
@@ -668,9 +654,7 @@ export default async function Home() {
               <ul className="gl-perk-list">
                 {teaserOpen.map((perk) => (
                   <li className="gl-perk" key={perk.id}>
-                    <span className="gl-mark" aria-hidden="true">
-                      {perk.company.charAt(0)}
-                    </span>
+                    <PerkMark perk={perk} />
                     <div>
                       <p className="gl-perk-co">{perk.company}</p>
                       <p className="gl-perk-offer">{perk.headline || perk.offer}</p>
@@ -692,25 +676,10 @@ export default async function Home() {
             <div className="gl-ex-box">
               <h3>Member deals</h3>
               <p>
-                {perks.withTerms}{" "}
-                {perks.withTerms === 1 ? "offer has" : "offers have"} agreed
-                terms. Claiming is not open on the perks page yet.
-                {perks.activation > 0 && (
-                  <>
-                    {" "}
-                    {perks.activation}{" "}
-                    {perks.activation === 1 ? "is" : "are"} agreed and waiting
-                    on activation.
-                  </>
-                )}
-                {perks.terms > 0 && (
-                  <>
-                    {" "}
-                    {perks.terms}{" "}
-                    {perks.terms === 1 ? "offer has" : "offers have"} terms still
-                    being confirmed.
-                  </>
-                )}{" "}
+                {perks.availableNow} offers are available now ({perks.availableCommunity}{" "}
+                community offers and {perks.availablePublic} public programmes),{" "}
+                {perks.comingSoon} coming soon and {perks.inDiscussion} in discussion.
+                Community offers cannot be claimed on the perks page yet.{" "}
                 The {teaserExamples.length} below are examples still being
                 negotiated, labelled Example.
               </p>
