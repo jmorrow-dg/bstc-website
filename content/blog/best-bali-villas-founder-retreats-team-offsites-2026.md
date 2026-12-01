@@ -9,12 +9,14 @@ readTime: "9 min"
 tags: ["bali", "founder retreat", "team offsite", "villas", "remote team", "company retreat", "uluwatu", "canggu", "ubud"]
 excerpt: "Where BSTC members actually book their team offsites in Bali. Real villa names, real prices, capacity by team size, and the location and logistics decisions that make or break a week-long retreat."
 seo:
-  title: "Best Bali Villas for Founder Retreats and Team Offsites in 2026"
-  description: "The honest guide to picking a Bali villa for a founder retreat or team offsite. Locations compared, real villa recommendations by team size, pricing in 2026, and the logistics traps to avoid."
+  title: "Bali Villas for Team Offsites and Founder Retreats | BSTC"
+  description: "Where to base a week-long team offsite in Bali: Uluwatu, Canggu, Ubud and Nusa Dua compared, plus the wifi, transport and food plans that matter."
   keywords: ["bali villas team offsite", "founder retreat bali", "company offsite bali", "best bali villas for groups", "uluwatu villa retreat", "canggu villa team", "ubud villa offsite", "bali corporate retreat"]
 ---
 
 # Best Bali Villas for Founder Retreats and Team Offsites (2026)
+
+For a team of 6 to 30 in Bali for a week, choose the region first: Uluwatu for views and focus, Canggu for easy logistics, Ubud for deep work, Nusa Dua for full-service comfort. Then sort the wifi, transport and food plan before you pick the villa.
 
 A well-run founder retreat or team offsite in Bali costs about the same as a week-long offsite in Lisbon or Mexico City, and the team will remember it for years. A badly-run one is a logistical nightmare that drains the company budget and leaves half the team sick.
 
