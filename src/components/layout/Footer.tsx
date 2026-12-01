@@ -30,7 +30,7 @@ const CONNECT: FooterLink[] = [
   { label: "Join", href: `${SITE.joinForm}?src=footer`, plain: true },
   // The member portal is another site, so a plain <a> (no next/link
   // prefetch), like the footer's other links off this site. Named for where
-  // it goes, as in Remote Builders' footer.
+  // it goes.
   ...(SIGN_IN ? [{ label: PORTAL_LABEL, href: SIGN_IN.href, external: true }] : []),
   { label: "LinkedIn", href: SITE.linkedin, external: true },
   { label: "Instagram", href: SITE.instagram, external: true },
