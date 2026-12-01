@@ -20,6 +20,11 @@ export const MEMBERS_APP_URL = "https://members.remotebuilders.io/app/signin";
 
 export const SIGN_IN_LABEL = "Sign in";
 
+// The footer's Connect list names where the same link goes: the member
+// portal, the one name for the members' place on both sites (30 Nov 2026).
+// The header and /members keep "Sign in", a short link beside its context.
+export const PORTAL_LABEL = "Member portal";
+
 /**
  * The header's Sign in link, or null while no address is set. A value that
  * isn't a full https address throws, so a typo fails the build instead of

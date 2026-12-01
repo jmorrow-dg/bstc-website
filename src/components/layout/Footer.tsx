@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { SITE } from "@/lib/constants";
-import { MEMBERS_APP_URL, signInLink } from "@/lib/members-app.mjs";
+import { MEMBERS_APP_URL, PORTAL_LABEL, signInLink } from "@/lib/members-app.mjs";
 import NewsletterSignup from "./NewsletterSignup";
 
 // plain: a link on this site that mustn't go through next/link. /join is a rewrite
 // to the join app, and Next's prefetch of it gets a 404 (see tests/links-and-names).
 type FooterLink = { label: string; href: string; external?: boolean; plain?: boolean };
 
-// Sign in to the members' area, from the same switch as the header's
+// The member portal's sign-in page, from the same switch as the header's
 // (src/lib/members-app.mjs). Null, so nothing in the footer, while it's off.
 const SIGN_IN = signInLink(MEMBERS_APP_URL);
 
@@ -28,9 +28,10 @@ const COMMUNITY: FooterLink[] = [
 const CONNECT: FooterLink[] = [
   { label: "Meetup", href: SITE.meetup, external: true },
   { label: "Join", href: `${SITE.joinForm}?src=footer`, plain: true },
-  // The members' area is another site, so a plain <a> (no next/link
-  // prefetch), like the footer's other links off this site.
-  ...(SIGN_IN ? [{ label: SIGN_IN.label, href: SIGN_IN.href, external: true }] : []),
+  // The member portal is another site, so a plain <a> (no next/link
+  // prefetch), like the footer's other links off this site. Named for where
+  // it goes.
+  ...(SIGN_IN ? [{ label: PORTAL_LABEL, href: SIGN_IN.href, external: true }] : []),
   { label: "LinkedIn", href: SITE.linkedin, external: true },
   { label: "Instagram", href: SITE.instagram, external: true },
   { label: "Remote Builders", href: "https://remotebuilders.io", external: true },
