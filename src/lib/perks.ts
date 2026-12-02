@@ -11,16 +11,26 @@
 // An example marked unavailable is not currently available and must not be
 // described as in negotiation.
 //
-// Community offers in src/data/member-offers.json are separate. confirmed and
-// approved entries have terms we can state. activation_pending is agreed and
-// not active. terms_pending has an offer in, without confirmed terms. None of
-// them render a claim link. Counts below are derived from these entries.
+// Community offers in src/data/member-offers.json are separate, in three
+// groups. available_now: terms are stated. A card may link to a public
+// application page. Private codes and unique coupon links stay off the page,
+// and those offers are claimed by messaging us. coming_soon: a benefit is
+// agreed and is not claimable here yet. in_discussion: a live conversation
+// with no agreed benefit, so no figure is stated.
+//
+// An open programme can also carry member_status "available_now". It is then
+// shown in the Available now group instead of its category, and it keeps its
+// vendor link. Counts below are derived from these entries.
+//
+// withTerms, activation and terms stay on PerkFacts so the homepage can keep
+// reading them. They map to available now community offers, coming soon, and
+// in discussion. The homepage file itself is unchanged.
 import perksFile from "@/data/perks.json";
 import memberOffersFile from "@/data/member-offers.json";
 
 export type PerkType = "open" | "exclusive" | "local" | "member";
 
-export type MemberStatus = "confirmed" | "approved" | "activation_pending" | "terms_pending";
+export type MemberStatus = "available_now" | "coming_soon" | "in_discussion";
 
 export type Perk = {
   id: string;
@@ -88,6 +98,47 @@ export const OPEN_PERKS = ALL_PERKS.filter(isOpen);
 export const EXAMPLE_PERKS = ALL_PERKS.filter(isExample);
 export const LOCAL_EXAMPLES = ALL_PERKS.filter((p) => p.type === "local");
 export const MEMBER_PERKS = ALL_PERKS.filter(isMember);
+// Community offers first, then open programmes that carry a member status.
+export const STATUS_PERKS = [
+  ...MEMBER_PERKS,
+  ...OPEN_PERKS.filter((p) => p.member_status),
+];
+
+// Brief order for the three groups on /perks. Unknown ids stay at the end.
+const STATUS_ORDER = [
+  "zendesk-partner",
+  "apollo-community",
+  "circleback",
+  "carta-referral",
+  "beehiiv",
+  "amplitude",
+  "carta",
+  "fibery",
+  "close-crm",
+  "sendpulse",
+  "monday",
+  "granola-community",
+  "riverside",
+  "jepto",
+  "transferchain",
+  "pictory",
+  "clevertap",
+  "slack-community",
+  "fraudblocker",
+  "airwallex-community",
+  "algolia-community",
+  "worldfirst",
+  "jam-doughnut",
+  "gumlet",
+];
+
+function byBrief(perks: Perk[]): Perk[] {
+  const rank = (id: string) => {
+    const index = STATUS_ORDER.indexOf(id);
+    return index === -1 ? STATUS_ORDER.length : index;
+  };
+  return [...perks].sort((a, b) => rank(a.id) - rank(b.id));
+}
 
 export type PerkFacts = {
   open: number;
@@ -105,17 +156,23 @@ export type PerkFacts = {
   activation: number;
   terms: number;
   pending: number;
+  availableNow: number;
+  availableCommunity: number;
+  availablePublic: number;
+  comingSoon: number;
+  inDiscussion: number;
 };
 
 export function perkFacts(): PerkFacts {
   const partner = OPEN_PERKS.filter((p) => p.claim_route === "partner").length;
   const negotiating = EXAMPLE_PERKS.filter((p) => !isUnavailable(p));
   const unavailable = EXAMPLE_PERKS.filter(isUnavailable);
-  const confirmed = MEMBER_PERKS.filter((p) => p.member_status === "confirmed");
-  const approved = MEMBER_PERKS.filter((p) => p.member_status === "approved");
-  const activation = MEMBER_PERKS.filter((p) => p.member_status === "activation_pending");
-  const terms = MEMBER_PERKS.filter((p) => p.member_status === "terms_pending");
+  const withStatus = (status: MemberStatus, perks: Perk[] = STATUS_PERKS) =>
+    perks.filter((p) => p.member_status === status).length;
   const negotiatingLocal = negotiating.filter((p) => p.type === "local").length;
+  const availableCommunity = withStatus("available_now", MEMBER_PERKS);
+  const comingSoon = withStatus("coming_soon");
+  const inDiscussion = withStatus("in_discussion");
   return {
     open: OPEN_PERKS.length,
     direct: OPEN_PERKS.length - partner,
@@ -126,36 +183,28 @@ export function perkFacts(): PerkFacts {
     negotiatingTools: negotiating.length - negotiatingLocal,
     unavailable: unavailable.length,
     local: LOCAL_EXAMPLES.length,
-    confirmed: confirmed.length,
-    approved: approved.length,
-    withTerms: confirmed.length + approved.length,
-    activation: activation.length,
-    terms: terms.length,
-    pending: activation.length + terms.length,
+    confirmed: availableCommunity,
+    approved: 0,
+    withTerms: availableCommunity,
+    activation: comingSoon,
+    terms: inDiscussion,
+    pending: comingSoon + inDiscussion,
+    availableNow: withStatus("available_now"),
+    availableCommunity,
+    availablePublic: withStatus("available_now", OPEN_PERKS),
+    comingSoon,
+    inDiscussion,
   };
 }
 
 export function perksMetaDescription(checkedLabel: string): string {
   const f = perkFacts();
-  const offer = f.withTerms === 1 ? "offer has" : "offers have";
-  const claim = f.withTerms === 1 ? "is" : "are";
   const parts = [
     `${f.open} open startup programmes, each checked on the vendor's own page by ${checkedLabel}.`,
-    `${f.withTerms} ${offer} agreed terms and ${claim} not claimable on this page yet.`,
+    `${f.availableNow} available now (${f.availableCommunity} community offers and ${f.availablePublic} public programmes), ${f.comingSoon} coming soon and ${f.inDiscussion} in discussion.`,
+    "Private codes and unique coupon links stay off this page.",
+    `${f.negotiating} example ${f.negotiating === 1 ? "listing is" : "listings are"} still being negotiated.`,
   ];
-  if (f.activation) {
-    parts.push(
-      `${f.activation} ${f.activation === 1 ? "is" : "are"} agreed and waiting on activation.`
-    );
-  }
-  if (f.terms) {
-    parts.push(
-      `${f.terms} ${f.terms === 1 ? "offer has" : "offers have"} been received, with terms still being confirmed.`
-    );
-  }
-  parts.push(
-    `${f.negotiating} example ${f.negotiating === 1 ? "listing is" : "listings are"} still being negotiated.`
-  );
   if (f.unavailable) {
     parts.push(
       `${f.unavailable} example ${f.unavailable === 1 ? "is" : "are"} not currently available.`
@@ -171,70 +220,75 @@ export type MemberGroup = {
   perks: Perk[];
 };
 
-export function memberGroups(perks: Perk[] = MEMBER_PERKS): MemberGroup[] {
-  const confirmed = perks.filter((p) => p.member_status === "confirmed").length;
-  const approved = perks.filter((p) => p.member_status === "approved").length;
-  const agreed = perks.filter(
-    (p) => p.member_status === "confirmed" || p.member_status === "approved"
-  );
-  const activation = perks.filter((p) => p.member_status === "activation_pending");
-  const terms = perks.filter((p) => p.member_status === "terms_pending");
+export function memberGroups(perks: Perk[] = STATUS_PERKS): MemberGroup[] {
+  const pick = (status: MemberStatus) => byBrief(perks.filter((p) => p.member_status === status));
+  const now = pick("available_now");
+  const soon = pick("coming_soon");
+  const talks = pick("in_discussion");
   const groups: MemberGroup[] = [
     {
-      id: "agreed-terms",
-      title: "Agreed terms",
-      intro: [
-        confirmed
-          ? `${confirmed} ${confirmed === 1 ? "confirmed member offer" : "confirmed member offers"}`
-          : "",
-        approved
-          ? `${approved} ${approved === 1 ? "approved partner programme" : "approved partner programmes"}`
-          : "",
-      ]
-        .filter(Boolean)
-        .join(" and ") +
-        ". The terms are stated on each card. None of these can be claimed from this page. Codes stay private, and partner or application links are not published here.",
-      perks: agreed,
+      id: "available-now",
+      title: "Available now",
+      intro: availableIntro(now),
+      perks: now,
     },
     {
-      id: "activation-pending",
-      title: "Agreed, activation pending",
-      intro: `${activation.length} ${activation.length === 1 ? "offer is" : "offers are"} agreed and not active yet, so ${activation.length === 1 ? "it is" : "they are"} not claimable.`,
-      perks: activation,
+      id: "coming-soon",
+      title: "Coming soon",
+      intro: `${soon.length} ${soon.length === 1 ? "benefit is" : "benefits are"} agreed and ${soon.length === 1 ? "is" : "are"} not claimable from this page yet. Codes stay off this page.`,
+      perks: soon,
     },
     {
-      id: "terms-pending",
-      title: "Offer received, terms being confirmed",
-      intro: `${terms.length} ${terms.length === 1 ? "offer has" : "offers have"} been received and the terms are still being confirmed. ${terms.length === 1 ? "It is" : "They are"} not a confirmed discount and not claimable.`,
-      perks: terms,
+      id: "in-discussion",
+      title: "In discussion",
+      intro: `${talks.length} ${talks.length === 1 ? "conversation is" : "conversations are"} under way. No member benefit has been agreed, so these cards state no discount and there is nothing to claim.`,
+      perks: talks,
     },
   ];
   return groups.filter((group) => group.perks.length > 0);
 }
 
+function availableIntro(now: Perk[]): string {
+  const community = now.filter(isMember).length;
+  const open = now.filter(isOpen).length;
+  const linked = now.filter((p) => isMember(p) && p.claim_url).length;
+  const parts = [
+    `${community} community ${community === 1 ? "offer has" : "offers have"} agreed terms, stated on each card.`,
+  ];
+  if (linked) {
+    parts.push(
+      `${linked} ${linked === 1 ? "card links" : "cards link"} to a public application page.`
+    );
+  }
+  parts.push(
+    "Private codes and unique coupon links are not published here. Some offers are claimed by messaging us, and some are not open to claim on this page yet."
+  );
+  if (open) {
+    parts.push(
+      `${open} ${open === 1 ? "is a public programme" : "are public programmes"} you apply for on the vendor's own page.`
+    );
+  }
+  return parts.join(" ");
+}
+
 export function memberStamp(status: MemberStatus): string {
   switch (status) {
-    case "confirmed":
-      return "Confirmed";
-    case "approved":
-      return "Approved";
-    case "activation_pending":
-      return "Not active";
-    case "terms_pending":
-      return "Terms pending";
+    case "available_now":
+      return "Available now";
+    case "coming_soon":
+      return "Coming soon";
+    case "in_discussion":
+      return "In discussion";
   }
 }
 
 export function memberDateLabel(status: MemberStatus): string {
   switch (status) {
-    case "confirmed":
-      return "Confirmed";
-    case "approved":
-      return "Approved";
-    case "activation_pending":
+    case "available_now":
+    case "coming_soon":
       return "Agreed";
-    case "terms_pending":
-      return "Offer received";
+    case "in_discussion":
+      return "Noted";
   }
 }
 
@@ -292,7 +346,12 @@ export function groupPerks(perks: Perk[] = ALL_PERKS): PerkGroup[] {
   return PERK_CATEGORIES.map((category) => {
     const inCat = perks
       .map((perk, index) => ({ perk, index }))
-      .filter(({ perk }) => perk.category === category && (isOpen(perk) || isExample(perk)))
+      .filter(
+        ({ perk }) =>
+          perk.category === category &&
+          !perk.member_status &&
+          (isOpen(perk) || isExample(perk))
+      )
       .sort((a, b) => rank(a.perk) - rank(b.perk) || a.index - b.index)
       .map(({ perk }) => perk);
     const open = inCat.filter(isOpen).length;
@@ -318,7 +377,12 @@ export function catalogueCount(group: Pick<PerkGroup, "open" | "examples" | "una
 }
 
 export function memberCount(perks: Perk[]): string {
-  return `${perks.length} ${perks.length === 1 ? "member offer" : "member offers"}`;
+  const open = perks.filter(isOpen).length;
+  const member = perks.length - open;
+  const bits: string[] = [];
+  if (open) bits.push(`${open} ${open === 1 ? "programme" : "programmes"}`);
+  if (member) bits.push(`${member} ${member === 1 ? "member offer" : "member offers"}`);
+  return bits.join(", ");
 }
 
 /** The minimal index the client-side finder needs. */
