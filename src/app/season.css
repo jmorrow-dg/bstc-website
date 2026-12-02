@@ -90,6 +90,7 @@
 .gl-hero h1 { font-weight: 900; font-size: clamp(52px, 8.6vw, 148px); line-height: 0.86; max-width: 10ch; overflow-wrap: break-word; }
 .gl-hero-lede { font-size: clamp(17px, 1.5vw, 20px); max-width: 44ch; }
 .gl-hero-lede strong { font-weight: 600; }
+.gl-hero-lede .gl-link { color: var(--gl-white); }
 .gl-hero-ai { font-size: clamp(15px, 1.3vw, 17px); max-width: 44ch; border-left: 4px solid currentColor; padding-left: 14px; }
 .gl-hero-ai b { font-weight: 800; }
 .gl-hero-ai .gl-link { color: var(--gl-white); white-space: nowrap; }
@@ -326,6 +327,7 @@
 .gl-faq > div { padding: 22px 0; border-bottom: 2px solid var(--gl-chalk); }
 .gl-faq dt { font: 800 clamp(28px, 2.4vw, 36px)/1 var(--gl-display); margin-bottom: 10px; }
 .gl-faq dd { max-width: 60ch; }
+.gl-faq-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; }
 
 /* Partners band */
 .gl-partner { border-top: 6px solid var(--gl-navy); }

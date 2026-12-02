@@ -108,6 +108,13 @@ export function fixtureWhen(f: Fixture): string {
   return [f.shortDate, f.time, f.venue].filter(Boolean).join(", ") + ".";
 }
 
+/** "Wednesday 2 December 2026" from a Bali calendar date ("2026-12-02"). */
+export function formatBaliDate(date: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}/.test(date)) return date;
+  const { y, m, d, weekday } = dateParts(date.slice(0, 10));
+  return `${LONG_DAYS[weekday]} ${d} ${LONG_MONTHS[m - 1]} ${y}`;
+}
+
 /** "23 April 2026" for blog dates (ISO date strings). */
 export function formatLongDate(date: string): string {
   if (!/^\d{4}-\d{2}-\d{2}/.test(date)) return date;
