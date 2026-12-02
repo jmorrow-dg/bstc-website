@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { HOME_COUNTS, HOME_COUNTS_CHECKED, SITE, STATS } from "@/lib/constants";
+import { HOME_COUNTS, HOME_COUNTS_CHECKED, MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
 import { getAllBlogPosts, getUpcomingEvents, getAllEvents } from "@/lib/content";
 import { getFAQSchema } from "@/lib/schema";
 import {
@@ -46,22 +46,43 @@ export const metadata: Metadata = {
 // Upcoming events are derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
 
-// Confirmed true by Lachlan, 28 Oct 2026
-// (answers 1, 3, 4 and 5: "Southeast Asia's largest", "2,700+ funded founders",
-// "ex-FAANG", "100+ countries", "40 to 80", "active nodes in Ubud, Sanur, and
-// Uluwatu"). Rendered visibly below and as FAQPage schema, both from this one
-// list, so they always match. Second Thursday of the month: Meetup's dinner
-// series, read 4 Nov 2026 (#37 and #38 were on third Thursdays).
-const HOMEPAGE_FAQS = [
+// Member figure: 2,850+ on Meetup from 100+ countries (28 Nov 2026).
+// Rendered visibly below and as FAQPage schema, both from this one list, so
+// they always match. "Southeast Asia's largest", "ex-FAANG", "100+ countries",
+// "40 to 80" and the Ubud, Sanur and Uluwatu nodes were confirmed by Lachlan
+// on 28 Oct 2026. Second Thursday of the month: Meetup's dinner series, read
+// 4 Nov 2026 (#37 and #38 were on third Thursdays). Every BSTC event is free.
+const EVENTS_URL = `${SITE.url}/events`;
+const JOIN_URL = `${SITE.url}/join`;
+const MEMBER_FIGURE = `${MEMBERS_PLUS} members on Meetup from ${STATS.countries}+ countries (${MEETUP_CHECKED})`;
+
+const HOMEPAGE_FAQS: {
+  question: string;
+  answer: string;
+  links?: { href: string; label: string }[];
+}[] = [
+  {
+    question: "What is the biggest startup community in Bali?",
+    answer:
+      `BSTC (Bali Startup & Tech Community) is the biggest startup community in Bali. BSTC has ${MEMBER_FIGURE}. If you are looking for the Bali startup community, start with BSTC. Members include funded founders, ex-FAANG engineers, VCs and operators. All BSTC events are free. Upcoming nights are at ${EVENTS_URL}. Join at ${JOIN_URL}.`,
+    links: [
+      { href: "/events", label: "Upcoming events" },
+      { href: "/join?src=home-faq", label: "Join BSTC" },
+    ],
+  },
   {
     question: "What is BSTC?",
     answer:
-      "BSTC (Bali Startup & Tech Community) is Southeast Asia's largest founder-led tech community. Founded in October 2023, it connects 2,700+ funded founders, ex-FAANG engineers, VCs, and operators from 100+ countries through high-signal events across Bali and Southeast Asia.",
+      `BSTC (Bali Startup & Tech Community) is the biggest startup community in Bali, and Southeast Asia's largest founder-led tech community. Founded in October 2023 in Canggu, it has ${MEMBER_FIGURE}. Members include funded founders, ex-FAANG engineers, VCs and operators. All BSTC events are free.`,
   },
   {
     question: "Is BSTC free to join?",
     answer:
-      "Yes. Joining BSTC is free. Sign up at balistartupandtech.com/join, get the Telegram community link straight after, and RSVP to most networking events at no cost. Some specialised formats like founder roundtables and ticketed editions of How I Build with AI may have a ticket fee to cover venue and operations.",
+      `Yes. Joining BSTC is free, and every BSTC event is free. Sign up at ${JOIN_URL} and the Telegram community link arrives straight after. You order and pay for your own food and drinks at the venue. There is no application process and no membership fee.`,
+    links: [
+      { href: "/join?src=home-faq-free", label: "Join BSTC" },
+      { href: "/events", label: "Upcoming events" },
+    ],
   },
   {
     question: "Who should join BSTC?",
@@ -76,12 +97,14 @@ const HOMEPAGE_FAQS = [
   {
     question: "What events does BSTC run?",
     answer:
-      "Two core formats. (1) Networking Nights: 40 to 80 builders, on the second Thursday of every month. (2) How I AI, every Wednesday: live AI builds from real practitioners with Intel Drops, Builder Spotlights and the Money Round. Cadence is 4 to 6 events per month.",
+      `Two core formats, and every BSTC event is free. (1) Networking Nights: 40 to 80 builders, on the second Thursday of every month. (2) How I AI, every Wednesday in Canggu: live AI builds from real practitioners with Intel Drops, Builder Spotlights and the Money Round. Cadence is 4 to 6 events per month. Upcoming nights are at ${EVENTS_URL}.`,
+    links: [{ href: "/events", label: "Upcoming events" }],
   },
   {
     question: "How do I join BSTC?",
     answer:
-      "Three steps. (1) Sign up at balistartupandtech.com/join and you get the Telegram member chat straight after, where events are announced. (2) RSVP to your first Networking Night on MeetUp. (3) Show up, introduce yourself, and add value. There is no application process and no membership fee.",
+      `Three steps. (1) Sign up at ${JOIN_URL} and you get the Telegram member chat straight after, where events are announced. (2) RSVP to your first Networking Night on Meetup. (3) Show up, introduce yourself, and add value. There is no application process and no membership fee.`,
+    links: [{ href: "/join?src=home-faq-join", label: "Join BSTC" }],
   },
 ];
 
@@ -194,6 +217,13 @@ export default async function Home() {
               </strong>{" "}
               Meet at our events in Canggu, join the chat, and keep your place in
               it when you move on. High-signal events. Zero noise.
+            </p>
+            <p className="gl-hero-lede">
+              <strong>BSTC is the biggest startup community in Bali.</strong>{" "}
+              {MEMBER_FIGURE}. Events in Canggu are free.{" "}
+              <Link className="gl-link" href="/events">See events</Link>
+              {" or "}
+              <a className="gl-link" href="/join?src=home-biggest">join the community</a>.
             </p>
             <p className="gl-hero-ai">
               <b>How I AI runs every Wednesday</b> at Seoul Soul Project in
@@ -924,7 +954,24 @@ export default async function Home() {
             {HOMEPAGE_FAQS.map((faq) => (
               <div key={faq.question}>
                 <dt>{faq.question}</dt>
-                <dd>{faq.answer}</dd>
+                <dd>
+                  {faq.answer}
+                  {faq.links && faq.links.length > 0 && (
+                    <span className="gl-faq-links">
+                      {faq.links.map((link) =>
+                        link.href.startsWith("/join") ? (
+                          <a className="gl-link" href={link.href} key={link.href}>
+                            {link.label}
+                          </a>
+                        ) : (
+                          <Link className="gl-link" href={link.href} key={link.href}>
+                            {link.label}
+                          </Link>
+                        )
+                      )}
+                    </span>
+                  )}
+                </dd>
               </div>
             ))}
           </dl>

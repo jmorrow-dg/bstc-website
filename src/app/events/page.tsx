@@ -11,6 +11,9 @@ import {
   EventFrontmatter,
   ContentItem,
 } from "@/lib/content";
+import { getEventItemListSchema, schemaEventFromListing } from "@/lib/schema";
+import { formatBaliDate, formatTime } from "@/lib/fixtures";
+import { eventSchemaPhoto } from "@/components/events/EventPageExtras";
 import { getEventState } from "@/lib/event-status";
 import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
@@ -37,7 +40,6 @@ export const metadata: Metadata = withShareCard({
     "tech meetups Bali",
     "founder roundtable Bali",
     "How I Build with AI",
-    "Bali hackathons",
     "BSTC events",
     "AI events Southeast Asia",
   ],
@@ -149,9 +151,27 @@ export default async function EventsPage() {
   const now = new Date();
   const upcoming = getUpcomingEvents(allEvents, now);
   const past = getPastEvents(allEvents, now);
+  const next = upcoming[0]?.frontmatter;
+  const itemList = getEventItemListSchema(
+    {
+      name: "Upcoming BSTC events in Bali",
+      description:
+        "Free upcoming BSTC nights in Bali, soonest first. How I AI and Networking Drinks and Dinner.",
+      events: upcoming.map((event) =>
+        schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
+      ),
+    },
+    now
+  );
 
   return (
     <>
+      {itemList && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }}
+        />
+      )}
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
@@ -168,6 +188,15 @@ export default async function EventsPage() {
               runs every Wednesday at Seoul Soul Project. Come to one, meet the
               room, then join the community.
             </p>
+            {next && (
+              <p className="text-brand-grey max-w-2xl text-lg mt-4">
+                Next free night:{" "}
+                <Link href={`/events/${next.slug}`} className="gl-link">
+                  {next.title}
+                </Link>, {formatBaliDate(next.date)}
+                {formatTime(next.time) ? `, ${formatTime(next.time)}` : ""}, {next.venue}. Free entry.
+              </p>
+            )}
           </div>
           <HeroPhoto name={HERO_PHOTOS.events} className="max-w-xl lg:max-w-none" />
         </div>
