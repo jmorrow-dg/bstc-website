@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PerkFinder from "@/components/perks/PerkFinder";
+import PerkMark from "@/components/perks/PerkMark";
 import Stamp from "@/components/perks/Stamp";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import {
@@ -12,6 +13,7 @@ import {
   isOpen,
   isUnavailable,
   memberCount,
+  perkLogoSrc,
   memberDateLabel,
   memberGroups,
   memberStamp,
@@ -53,7 +55,6 @@ function MemberCard({ perk }: { perk: Perk }) {
   if (!status) return null;
   if (isOpen(perk)) return <PerkCard perk={perk} />;
   const headingId = `perk-${perk.id}-h`;
-  const letter = perk.company.trim().charAt(0).toUpperCase();
   const waiting = status !== "available_now";
 
   return (
@@ -65,9 +66,7 @@ function MemberCard({ perk }: { perk: Perk }) {
     >
       <Stamp label={memberStamp(status)} />
       <div className="gl-pk-top">
-        <span className="gl-mark" aria-hidden="true">
-          {letter}
-        </span>
+        <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
         <div>
           <h3 className="gl-pk-co" id={headingId}>
             {perk.company}
@@ -130,7 +129,6 @@ function MemberCard({ perk }: { perk: Perk }) {
 
 function PerkCard({ perk }: { perk: Perk }) {
   const headingId = `perk-${perk.id}-h`;
-  const letter = perk.company.trim().charAt(0).toUpperCase();
 
   if (isOpen(perk)) {
     return (
@@ -142,9 +140,7 @@ function PerkCard({ perk }: { perk: Perk }) {
       >
         {perk.member_status && <Stamp label={memberStamp(perk.member_status)} />}
         <div className="gl-pk-top">
-          <span className="gl-mark" aria-hidden="true">
-            {letter}
-          </span>
+          <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
           <div>
             <h3 className="gl-pk-co" id={headingId}>
               {perk.company}
@@ -218,9 +214,7 @@ function PerkCard({ perk }: { perk: Perk }) {
       >
         <span className="gl-stamp gl-stamp--long">Not available</span>
         <div className="gl-pk-top">
-          <span className="gl-mark" aria-hidden="true">
-            {letter}
-          </span>
+          <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
           <div>
             <h3 className="gl-pk-co" id={headingId}>
               {perk.company}
@@ -257,9 +251,7 @@ function PerkCard({ perk }: { perk: Perk }) {
     >
       <span className="gl-stamp">Example</span>
       <div className="gl-pk-top">
-        <span className="gl-mark" aria-hidden="true">
-          {letter}
-        </span>
+        <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
         <div>
           <h3 className="gl-pk-co" id={headingId}>
             {perk.company}

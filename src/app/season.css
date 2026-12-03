@@ -273,6 +273,8 @@
 .gl-perk-list { border-top: var(--gl-rule) solid var(--gl-navy); }
 .gl-perk { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 2px solid var(--gl-chalk); }
 .gl-mark { width: 44px; height: 44px; display: grid; place-items: center; background: var(--gl-navy); color: var(--gl-white); font: 900 24px/1 var(--gl-display); }
+.gl-mark.gl-mark--logo { background: var(--gl-white); padding: 3px; border: 2px solid var(--gl-navy); }
+.gl-mark.gl-mark--logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .gl-perk-co { font-weight: 600; font-size: 15px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
 .gl-perk-offer { font: 800 24px/1.05 var(--gl-display); }
 .gl-perk-cat { font-size: 13px; }

@@ -16,6 +16,7 @@ import {
   PERKS_CHECKED,
   formatChecked,
   perkFacts,
+  perkLogoSrc,
   pickPerks,
 } from "@/lib/perks";
 import { CITY_COMPARISONS } from "@/data/city-comparisons";
@@ -33,6 +34,7 @@ import {
   TESTIMONIALS,
   VALUES,
 } from "@/data/home";
+import PerkMark from "@/components/perks/PerkMark";
 import LiveClock, { TimeDiff, VisitorClock } from "@/components/season/LiveClock";
 import { GoingPill } from "@/components/events/Going";
 
@@ -743,9 +745,7 @@ export default async function Home() {
               <ul className="gl-perk-list">
                 {teaserOpen.map((perk) => (
                   <li className="gl-perk" key={perk.id}>
-                    <span className="gl-mark" aria-hidden="true">
-                      {perk.company.charAt(0)}
-                    </span>
+                    <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
                     <div>
                       <p className="gl-perk-co">{perk.company}</p>
                       <p className="gl-perk-offer">{perk.headline || perk.offer}</p>
@@ -792,9 +792,7 @@ export default async function Home() {
               <ul className="gl-perk-list">
                 {teaserExamples.map((perk) => (
                   <li className="gl-perk gl-perk--ex" key={perk.id}>
-                    <span className="gl-mark" aria-hidden="true">
-                      {perk.company.charAt(0)}
-                    </span>
+                    <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
                     <div>
                       <p className="gl-perk-co">
                         {perk.company} <span className="gl-ex">Example</span>
