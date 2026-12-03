@@ -31,6 +31,8 @@ import {
   eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
+import { PastNightRegistrations } from "@/components/events/PastNightRegistrations";
+import { tagEventHtml, withEventSource } from "@/lib/event-links";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
@@ -166,11 +168,12 @@ export default async function HIWAEpisodePage({
                   {eventTimeRange(e)}
                 </span>
                 <EventVenueLine venue={e.venue} iconSize={14} />
+                <PastNightRegistrations event={e} eventState={eventState} hasRecap={!!hasRecap} iconSize={14} />
               </div>
 
               {canRsvp && (
                 <a
-                  href={e.rsvpUrl}
+                  href={withEventSource(e.rsvpUrl)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors glow-red"
@@ -334,7 +337,7 @@ export default async function HIWAEpisodePage({
           )}
           <div
             className="max-w-3xl prose prose-sm prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red"
-            dangerouslySetInnerHTML={{ __html: htmlContent }}
+            dangerouslySetInnerHTML={{ __html: tagEventHtml(htmlContent) }}
           />
         </div>
       </section>
@@ -351,7 +354,7 @@ export default async function HIWAEpisodePage({
              : "Every edition features a different builder, different tools, different build."}
           </p>
           <Link
-            href={canRsvp ? e.rsvpUrl : "/how-i-build-with-ai"}
+            href={canRsvp ? withEventSource(e.rsvpUrl) : "/how-i-build-with-ai"}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             {canRsvp ? "RSVP Now": "See All Episodes"}

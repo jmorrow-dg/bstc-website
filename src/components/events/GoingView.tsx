@@ -2,6 +2,7 @@
 // the same on its own (the tests render it with react-dom/server).
 import { Fragment } from "react";
 import { initialsOf, type GoingView } from "@/lib/going";
+import { withEventSource } from "@/lib/event-links";
 
 const PILL_CLASSES = {
   board: "gl-going",
@@ -48,7 +49,7 @@ export function PanelView({ view }: { view: GoingView }) {
   view.platforms.forEach((p) => {
     parts.push(
       p.url ? (
-        <a key={p.key} href={p.url} target="_blank" rel="noopener noreferrer" className="gl-link">
+        <a key={p.key} href={withEventSource(p.url)} target="_blank" rel="noopener noreferrer" className="gl-link">
           {p.label} {p.count}
         </a>
       ) : (
