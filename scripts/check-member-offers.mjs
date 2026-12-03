@@ -42,6 +42,7 @@ const expected = {
 const publicClaimUrls = new Set([
   "https://sendpulse.com/startup",
   "https://monday.com/gp/startups-partners",
+  "https://go.granola.ai/josh-morrow",
 ]);
 
 const byStatus = Object.fromEntries(Object.keys(expected).map((status) => [status, []]));
@@ -59,7 +60,11 @@ for (const perk of members.perks) {
     fail(`${perk.id} publishes a private or partner application URL`);
   }
   if (/@/.test(blob)) fail(`${perk.id} contains an email address`);
-  if (/\bJosh\b|D&G|davidandgoliath|Areebi|FounderPass|David & Goliath/i.test(blob)) {
+  const blobForNames = [...publicClaimUrls].reduce(
+    (text, url) => text.replaceAll(url, ""),
+    blob
+  );
+  if (/\bJosh\b|D&G|davidandgoliath|Areebi|FounderPass|David & Goliath/i.test(blobForNames)) {
     fail(`${perk.id} contains a private name`);
   }
   if (/#B8860B/i.test(blob)) fail(`${perk.id} uses the gold colour`);
@@ -149,9 +154,12 @@ if (!/"bootstrapped_ok":false/.test(monday)) fail("Monday.com must not be marked
 
 const granola = text("granola-community");
 if (!/1 month free/.test(granola)) fail("Granola must say 1 month free");
-if (!/Message us to claim/.test(granola)) fail("Granola must be claimed by messaging us");
+if (/Message us to claim/.test(granola)) fail("Granola must not still say message us to claim");
+if (!/https:\/\/go\.granola\.ai\/josh-morrow/.test(granola)) {
+  fail("Granola must use the approved referral claim link");
+}
+if (!/"claim_route":"direct"/.test(granola)) fail("Granola claim route must be direct");
 if (/Granola Business|1 year free/.test(granola)) fail("Granola must not keep the example offer");
-if (/"claim_url"/.test(granola)) fail("Granola must not publish a claim URL");
 
 const jepto = text("jepto");
 if (!/Six months free/.test(jepto)) fail("Jepto must say six months free");
