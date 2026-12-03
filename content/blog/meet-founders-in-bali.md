@@ -7,12 +7,12 @@ category: guide
 excerpt: "A first-week plan for meeting founders and tech people in Bali: which weekly events to go to, where people actually work, how to behave in the room, and how to follow up. Dates checked 25 October 2026."
 seo:
   title: "How to Meet Founders and Tech People in Bali (2026 First-Week Plan)"
-  description: "Meet founders in Bali in your first week: the weekly How I AI night in Canggu, monthly founder dinners, coworking spaces confirmed open, local etiquette and a day-by-day plan. Checked 25 Oct 2026."
+  description: "Meet founders in Bali: How I AI Edition 22 is Wednesday 2 December 2026, 6pm, Seoul Soul Project, Canggu, free. Drinks and Dinner #40 is Thursday 10 December at Yema Kitchen, free."
 faq:
   - question: "What's the best way to meet other founders in Bali?"
-    answer: "Go to the same weekly event several times and follow up with the people you talked to. In Canggu in late 2026 that's BSTC's How I AI every Wednesday from 4 November, 6 to 9pm at Seoul Soul Project, free entry."
+    answer: "Go to the same weekly event several times and follow up with the people you talked to. The next free BSTC night is How I AI Edition 22 on Wednesday 2 December 2026, 6pm to 9pm at Seoul Soul Project, Canggu. Dates are at balistartupandtech.com/events. Join at balistartupandtech.com/join."
   - question: "Are there networking events for founders in Canggu?"
-    answer: "Yes. BSTC runs a free networking drinks and dinner roughly monthly; #39 is on Thursday 12 November 2026 at 6:30pm at Yema Kitchen, Canggu. BWork also lists community events on its own calendar."
+    answer: "Yes. BSTC's next free networking drinks and dinner is #40 on Thursday 10 December 2026, 6:30pm to 10pm, at Yema Kitchen, Canggu. How I AI Edition 22 is Wednesday 2 December 2026 at Seoul Soul Project, also free. Dates are at balistartupandtech.com/events. This page does not keep a coworking events calendar."
   - question: "Do I need to be a member to go to BSTC events?"
     answer: "No. The events are free and open, you just RSVP. Signing up at /join gets you into the Telegram chat, which is where follow-ups and smaller meetups happen."
   - question: "Where do tech people work in Canggu?"
@@ -25,24 +25,25 @@ faq:
 
 # How to meet founders and tech people in Bali
 
-The fastest way to meet founders in Bali is to go to the same weekly event two or three times in a row, then follow up in the community chat. In Canggu in November and December 2026 that's BSTC's free How I AI night every Wednesday at Seoul Soul Project, plus the monthly networking drinks and dinner (next one Thursday 12 November at Yema Kitchen). Add a coworking space where builders work and you'll know a useful group of people within two weeks.
+The fastest way to meet founders in Bali is to go to the same weekly event two or three times in a row, then follow up in the community chat. On 2 December 2026 the next free BSTC nights are How I AI Edition 22, Wednesday 2 December 2026, 6pm to 9pm at Seoul Soul Project, Canggu, and Networking Drinks and Dinner #40, Thursday 10 December 2026, 6:30pm to 10pm at Yema Kitchen, Canggu. See the [events page](/events) and [join](/join?src=blog-meet-founders-in-bali-inline) for the chat. Add a coworking space where builders work and you'll know a useful group of people within two weeks.
 
 Most people do it the other way round: they join five WhatsApp groups, lurk, go to one event, and leave Bali knowing nobody. Repetition beats volume. People here remember the face they've seen three Wednesdays running, not the one who turned up once.
 
-## The weekly rhythm (November and December 2026)
+## The weekly rhythm (December 2026)
 
-All dates checked against the event pages on 25 October 2026.
+BSTC dates below are from the event pages on 2 December 2026. The Ubud and GDG rows were last checked on 25 October 2026.
 
 | When | What | Where | Cost |
 |---|---|---|---|
-| Every Wednesday from 4 Nov 2026, 6 to 9pm | How I AI (BSTC) | Seoul Soul Project, Canggu | Free entry, order dinner or drinks |
-| Thursday 12 Nov 2026, 6:30pm | Networking Drinks & Dinner #39 (BSTC) | Yema Kitchen, Canggu | Free entry |
+| Wednesday 2 December 2026, 6pm to 9pm | How I AI Edition 22 (BSTC) | Seoul Soul Project, Canggu | Free entry, order dinner or drinks |
+| Wednesday 9 December 2026, 6pm to 9pm | How I AI Edition 23 (BSTC) | Seoul Soul Project, Canggu | Free entry, order dinner or drinks |
+| Thursday 10 December 2026, 6:30pm to 10pm | Networking Drinks and Dinner #40 (BSTC) | Yema Kitchen, Canggu | Free entry |
 | Last Tuesday of the month, 6:30pm | Ubud Tech Meetup | Last held at Outpost Ubud Penestanan | Check its calendar |
 | Roughly monthly, weekends | GDG Bali developer meetups | Denpasar | Check its chapter page |
 
-**How I AI** is BSTC's weekly builder night. The format is a one-minute "Money Round" where people share what they've built or shipped with AI that week, a short AI news rundown from Josh Morrow, then two builder spotlights of ten minutes each with Q&A, and open networking over dinner ([event page](/events/how-i-ai-season-2-edition-18); [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026). The first 17 editions ran at the same venue, and it now runs every Wednesday.
+**How I AI** is BSTC's weekly builder night. The current one is [Edition 22](/events/how-i-ai-edition-22) on Wednesday 2 December 2026, 6pm to 9pm at Seoul Soul Project, Canggu, and entry is free. The format is a one-minute Money Round where people share what they've built or shipped with AI that week, a short AI news rundown from Josh Morrow, then two builder spotlights of ten minutes each with Q&A, and open networking over dinner. The following Wednesday is [Edition 23](/events/how-i-ai-edition-23) on 9 December 2026.
 
-**The networking drinks and dinner** is the broader room: founders, indie hackers, agency owners, solo devs and a few investors. A short open mic, a couple of founder talks, then networking. #39 is on Thursday 12 November 2026 at 6:30pm ([event page](/events/networking-drinks-dinner-canggu-39)).
+**The networking drinks and dinner** is the broader room: founders, indie hackers, agency owners, solo devs and a few investors. A short open mic, a couple of founder talks, then networking. The next one is [#40](/events/networking-drinks-dinner-canggu-40) on Thursday 10 December 2026, 6:30pm to 10pm at Yema Kitchen, Canggu. Entry is free.
 
 **Outside Canggu:** the Ubud Tech Meetup says it meets on the last Tuesday of every month, but its most recent listed event was 30 June 2026 ([Luma](https://luma.com/bp7doqpy), checked 25 Oct 2026), so check before you ride up. GDG Bali's last listed meetup was 19 July 2026 in Denpasar and none was listed as upcoming ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026). For every other group and its last dated event, see [startup and tech communities in Bali](/blog/tech-communities-in-bali).
 
@@ -61,7 +62,7 @@ This assumes you land early in the week and base yourself in or near Canggu.
 4. **Thursday or Friday:** message the two or three people you had a real conversation with. Suggest a coffee or a coworking day, not a call.
 5. **Weekend:** if you're a developer, check GDG Bali for a weekend meetup in Denpasar.
 6. **Second Wednesday:** go back. This is the one most people skip, and it's the one that counts.
-7. **The monthly dinner:** go to the next one (12 November in 2026). By now you'll recognise faces, which makes a bigger room much easier.
+7. **The drinks and dinner:** go to the next one, [#40 on Thursday 10 December 2026](/events/networking-drinks-dinner-canggu-40) at Yema Kitchen. By now you'll recognise faces, which makes a bigger room much easier.
 
 ## Where people actually work
 
@@ -105,11 +106,11 @@ More detail in [how to network at tech events](/blog/how-to-network-at-tech-even
 
 ### What's the best way to meet other founders in Bali?
 
-Go to the same weekly event several times and follow up with the people you talked to. In Canggu in late 2026 that's BSTC's How I AI every Wednesday from 4 November, 6 to 9pm at Seoul Soul Project, free entry.
+Go to the same weekly event several times and follow up with the people you talked to. The next free BSTC night is [How I AI Edition 22](/events/how-i-ai-edition-22) on Wednesday 2 December 2026, 6pm to 9pm at Seoul Soul Project, Canggu. Dates are on the [events page](/events). [Join](/join?src=blog-meet-founders-in-bali-inline).
 
 ### Are there networking events for founders in Canggu?
 
-Yes. BSTC runs a free networking drinks and dinner roughly monthly; #39 is on Thursday 12 November 2026 at 6:30pm at Yema Kitchen, Canggu. BWork also lists community events on its own calendar.
+Yes. BSTC's next free networking drinks and dinner is [#40](/events/networking-drinks-dinner-canggu-40) on Thursday 10 December 2026, 6:30pm to 10pm, at Yema Kitchen, Canggu. [How I AI Edition 22](/events/how-i-ai-edition-22) is Wednesday 2 December 2026 at Seoul Soul Project, also free. This page does not keep a coworking events calendar. Coworking spaces named below are where people work, not a hosted events calendar.
 
 ### Do I need to be a member to go to BSTC events?
 
