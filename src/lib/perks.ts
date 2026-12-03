@@ -27,6 +27,7 @@
 // in discussion. The homepage file itself is unchanged.
 import perksFile from "@/data/perks.json";
 import memberOffersFile from "@/data/member-offers.json";
+import perkLogosFile from "@/data/perk-logos.json";
 
 export type PerkType = "open" | "exclusive" | "local" | "member";
 
@@ -84,6 +85,22 @@ export function isOpen(perk: Perk): boolean {
 
 export function isExample(perk: Perk): boolean {
   return perk.type === "exclusive" || perk.type === "local";
+}
+
+type PerkLogoFile = { logos: Record<string, string> };
+
+const PERK_LOGOS = (perkLogosFile as PerkLogoFile).logos;
+
+/**
+ * Public path for a saved company mark, or null when the card should use the
+ * monogram. Example listings and unnamed local partners never get a brand
+ * logo, even if a file is mapped for that id.
+ */
+export function perkLogoSrc(perk: Perk): string | null {
+  if (isExample(perk)) return null;
+  const file = PERK_LOGOS[perk.id];
+  if (!file || !/^[a-z0-9.-]+\.png$/.test(file)) return null;
+  return `/perks/logos/${file}`;
 }
 
 export function isMember(perk: Perk): boolean {

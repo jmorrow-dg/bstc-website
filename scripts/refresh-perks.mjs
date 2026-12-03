@@ -2,6 +2,10 @@
 // feed. Example listings already in this file are kept, including any marked
 // unavailable. Community offers live in src/data/member-offers.json and this
 // script does not read or write that file.
+// Company logos are not stored here. The id to file mapping lives in
+// src/data/perk-logos.json (files in public/perks/logos/), filled by
+// scripts/fetch-perk-logos.mjs. Leave that mapping alone so a refresh cannot
+// drop it.
 // Run: node scripts/refresh-perks.mjs, then update the perks line in public/llms.txt
 // so it matches the counts from both files. Do not describe agreed offers as
 // claimable while their claim route is still pending.
