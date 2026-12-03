@@ -161,8 +161,10 @@
       "category": "Productivity & collaboration",
       "headline": "1 month free",
       "one_line": "AI meeting notepad.",
-      "offer": "1 month free. Message us to claim it. No code is published on this page.",
-      "claim_status": "Message us to claim this. No code is published on this page.",
+      "offer": "1 month free. Claim it at the referral link on this card.",
+      "claim_url": "https://go.granola.ai/josh-morrow",
+      "claim_route": "direct",
+      "claim_status": "Claim 1 month free at the Granola referral link on this card.",
       "featured": false
     },
     {
