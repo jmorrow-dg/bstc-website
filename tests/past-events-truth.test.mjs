@@ -43,6 +43,7 @@ build("src/lib/event-history.ts", "event-history");
 build("src/lib/event-status.ts", "event-status");
 build("src/lib/going.ts", "going");
 build("src/lib/going-key.ts", "going-key");
+build("src/lib/event-links.ts", "event-links");
 build("src/components/events/GoingView.tsx", "GoingView", true);
 const H = require(path.join(tmp, "event-history.cjs"));
 const { getEventState } = require(path.join(tmp, "event-status.cjs"));
