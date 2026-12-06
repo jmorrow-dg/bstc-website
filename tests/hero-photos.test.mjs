@@ -36,12 +36,13 @@ const PAGES = {
   "src/app/community/page.tsx": "community",
   "src/app/sponsors/page.tsx": "sponsors",
 };
+// 6 Dec 2026: faces, most of them smiling, in a full room.
 const WANT = {
-  about: "shoulder-to-shoulder-crowd",
-  events: "crowd-at-the-screen",
+  about: "night-12",
+  events: "smiling-crowd-by-the-bar",
   drinksAndDinner: "long-table-dinner-group",
-  howIBuildWithAi: "crowd-listening-wide",
-  community: "packed-garden-under-trees",
+  howIBuildWithAi: "speaker-and-packed-garden",
+  community: "long-table-smiles",
   sponsors: "networking-busy-room",
 };
 
@@ -145,7 +146,7 @@ test("the room card is a 1200x630 JPEG under 300 KB, and the six pages use it", 
   const og = read("src/lib/og.ts");
   assert.match(og, /OG_ROOM_IMAGE_PATH = "\/og-room\.jpg"/);
   assert.match(og, /export function roomShareImage\(\)/);
-  assert.match(read("scripts/og-cards/card.html"), /undated_bstc_packed-garden-under-trees\.jpg/);
+  assert.match(read("scripts/og-cards/card.html"), /undated_bstc_smiling-crowd-by-the-bar\.jpg/);
   for (const file of Object.keys(PAGES)) {
     const src = read(file);
     assert.match(src, /withShareCard\(\{[\s\S]*?images: \[roomShareImage\(\)\][\s\S]*?\}\);/, file);
