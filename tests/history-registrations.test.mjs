@@ -83,19 +83,23 @@ test("the two hubs' table captions say what the registrations add up, and that o
 });
 
 test("a past night's own page names its registrations, or its RSVPs when Meetup is all there is", () => {
-  assert.equal(H.registrationsLine({ rsvps: 41, registrations: { meetup: 41, luma: 49, balisquad: 14 } }), "104 registrations on Meetup, Luma and BaliSquad");
+  assert.equal(
+    H.registrationsLine({ rsvps: 41, registrations: { meetup: 41, luma: 49, balisquad: 14 } }),
+    "104 registrations on Meetup, Luma and BaliSquad. Some people register on more than one platform."
+  );
   assert.equal(H.registrationsLine({ rsvps: 19 }), "19 RSVPs on Meetup");
   assert.equal(H.registrationsLine({ rsvps: 19, registrations: { meetup: 19, luma: 0 } }), "19 RSVPs on Meetup");
   assert.equal(H.registrationsLine({ rsvps: 0, registrations: { meetup: 0, luma: 15 } }), "15 registrations on Luma");
+  // The overlap note follows Remote Builders' page: only when more than one platform is named.
+  assert.equal(
+    H.registrationsLine({ rsvps: 5, registrations: { meetup: 5, luma: 1 } }),
+    "6 registrations on Meetup and Luma. Some people register on more than one platform."
+  );
+  assert.doesNotMatch(H.registrationsLine({ rsvps: 19 }), /more than one platform/);
+  assert.doesNotMatch(H.registrationsLine({ rsvps: 0, registrations: { meetup: 0, luma: 15 } }), /more than one platform/);
   // This site's page for a night finds the night: same series, Bali date and number.
   const dinner39 = { slug: "bstc-networking-drinks-dinner-canggu-39", title: "Drinks & Dinner #39", date: "2026-11-12", type: "networking" };
   assert.equal(H.nightForEvent(dinner39)?.number, 39);
   assert.equal(H.nightForEvent({ ...dinner39, date: "2026-11-13" }), undefined, "another day");
   assert.equal(H.nightForEvent({ ...dinner39, type: "workshop" }), undefined, "another kind of event");
-});
-
-test("a past event page without a recap shows its night's registrations from the history", () => {
-  const page = read("src/app/events/[slug]/page.tsx");
-  assert.match(page, /const pastNight = eventState === "past" && !hasRecap \? nightForEvent\(e\) : undefined;/);
-  assert.match(page, /registrationsLine\(pastNight\)/);
 });

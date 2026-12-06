@@ -6,6 +6,7 @@ import { getEventPhotos, landscape } from "@/lib/event-photos";
 import { seriesOfEventType } from "@/lib/event-history";
 import { formatVenueAddress, getVenue, venueMapsUrl } from "@/lib/venues";
 import { openPlatforms } from "@/lib/going";
+import { withEventSource } from "@/lib/event-links";
 
 /** "18:30 to 22:00 WITA", or "18:30 WITA" when the listing gives no finish time. */
 export function eventTimeRange(e: { time: string; endTime?: string }): string {
@@ -51,7 +52,7 @@ export function RegistrationsOpen({ urls }: { urls: string[] }) {
       {platforms.map((p, i) => (
         <span key={p.label}>
           {i > 0 && (i === platforms.length - 1 ? " and " : ", ")}
-          <a href={p.url} target="_blank" rel="noopener noreferrer" className="text-brand-red underline hover:text-brand-white">
+          <a href={withEventSource(p.url)} target="_blank" rel="noopener noreferrer" className="text-brand-red underline hover:text-brand-white">
             {p.label}
           </a>
         </span>

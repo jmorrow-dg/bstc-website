@@ -40,6 +40,7 @@ build("src/lib/going.ts", "going");
 build("src/lib/going-store.ts", "going-store");
 build("src/lib/event-history.ts", "event-history");
 build("src/lib/going-key.ts", "going-key");
+build("src/lib/event-links.ts", "event-links");
 build("src/components/events/GoingView.tsx", "GoingView", true);
 
 const going = require(path.join(tmp, "going.cjs"));
