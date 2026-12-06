@@ -24,9 +24,10 @@ export const PHOTO_CAPTION =
 const byName = (name: string) => EVENT_PHOTOS.find((p) => p.src.endsWith(`undated_bstc_${name}.jpg`));
 
 // Table and crowd shots first for the dinner, talk shots first for How I AI.
-// The biggest rooms lead each mix, so the first photos show the size of a night.
-const DINNER_FIRST = ["packed-room-standing", "full-house-wide", "long-table-dinner-group", "dinner-tables-to-the-bar", "full-room-by-the-bar", "networking-busy-room", "garden-tables-evening", "packed-garden-under-trees", "mingling-between-tables", "garden-tables-crowd", "long-table-conversation", "garden-bar-crowd", "table-under-branded-screen", "garden-crowd-standing", "founder-long-table", "canggu-packed-night", "night-12", "night-13", "night-06", "night-08", "night-11", "night-14", "long-table-smiles", "standing-by-dining-tables", "full-table-conversation", "group-photo-smiling"];
-const TALKS_FIRST = ["crowd-listening-wide", "crowd-at-the-screen", "shoulder-to-shoulder-crowd", "speaker-and-packed-garden", "speaker-at-projector", "crowd-watching-slides", "audience-facing-talk", "tables-facing-screen", "standing-crowd-listening", "presenter-and-tables", "speaker-slides", "audience-talk", "night-19", "night-05", "canggu-crowd-garden", "night-18", "speaker-time-to-scale", "night-09", "garden-talk-crowd", "watching-talk-wooden-roof"];
+// Since 6 Dec 2026 each mix leads with faces, most of them smiling, in a full room; crowds seen
+// from behind come later.
+const DINNER_FIRST = ["smiling-crowd-by-the-bar", "long-table-dinner-group", "night-12", "long-table-smiles", "long-table-laughing", "group-photo-smiling", "night-14", "packed-room-standing", "full-house-wide", "dinner-tables-to-the-bar", "full-room-by-the-bar", "networking-busy-room", "garden-tables-evening", "packed-garden-under-trees", "mingling-between-tables", "garden-tables-crowd", "long-table-conversation", "garden-bar-crowd", "table-under-branded-screen", "garden-crowd-standing", "founder-long-table", "canggu-packed-night", "night-13", "night-06", "night-08", "night-11", "standing-by-dining-tables", "full-table-conversation"];
+const TALKS_FIRST = ["speaker-and-packed-garden", "crowd-listening-wide", "audience-talk", "shoulder-to-shoulder-crowd", "crowd-watching-slides", "audience-facing-talk", "tables-facing-screen", "crowd-at-the-screen", "speaker-at-projector", "standing-crowd-listening", "presenter-and-tables", "speaker-slides", "night-19", "night-05", "canggu-crowd-garden", "night-18", "speaker-time-to-scale", "night-09", "garden-talk-crowd", "watching-talk-wooden-roof"];
 
 export type PhotoMix = "dinner" | "talks" | "all";
 
@@ -42,16 +43,16 @@ export function photosByName(names: readonly string[]): EventPhoto[] {
   return names.map(byName).filter((p): p is EventPhoto => Boolean(p));
 }
 
-// The home page photo band: the biggest rooms first, then talks and tables.
+// The home page photo band: smiling, full rooms first, then talks and tables (6 Dec 2026).
 export const HOME_BAND = [
+  "smiling-crowd-by-the-bar",
+  "night-12",
   "packed-garden-under-trees",
-  "full-house-wide",
-  "packed-room-standing",
+  "long-table-smiles",
+  "speaker-and-packed-garden",
+  "night-13",
   "crowd-listening-wide",
   "networking-busy-room",
-  "crowd-at-the-screen",
-  "garden-tables-evening",
-  "speaker-at-projector",
 ] as const;
 
 /** Landscape photos only, for strips where tall photos would crop badly. */
@@ -62,21 +63,22 @@ export function landscape(photos: EventPhoto[]): EventPhoto[] {
 // The crowd photo in each page's first screen (HeroPhoto). One per page, true colour, 4:3.
 // Leads avoid full-house-wide and packed-room-standing: their blurred table-tent QR codes show at hero size.
 // The home hero isn't here: its duotone photo is part of the home design.
+// 6 Dec 2026: each one shows faces, most of them smiling, where some showed a crowd from behind.
 export const HERO_PHOTOS = {
-  about: "shoulder-to-shoulder-crowd",
-  events: "crowd-at-the-screen",
+  about: "night-12",
+  events: "smiling-crowd-by-the-bar",
   drinksAndDinner: "long-table-dinner-group",
-  howIBuildWithAi: "crowd-listening-wide",
-  community: "packed-garden-under-trees",
+  howIBuildWithAi: "speaker-and-packed-garden",
+  community: "long-table-smiles",
   sponsors: "networking-busy-room",
 } as const;
 
 // The /sponsors strip beside the stat tiles: the room a sponsor reaches.
 export const SPONSOR_STRIP = [
-  "crowd-at-the-screen",
-  "packed-room-standing",
+  "smiling-crowd-by-the-bar",
+  "speaker-and-packed-garden",
   "crowd-listening-wide",
-  "garden-bar-crowd",
+  "night-12",
 ] as const;
 
 /** One named photo; throws so a typo fails the build instead of shipping an empty hero. */
