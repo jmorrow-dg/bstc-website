@@ -149,12 +149,11 @@ export default function AboutPage() {
               {
                 date: "2025",
                 event:
-                  '2,500+ members. 50+ events hosted. "How I Build with AI" series announced.',
+                  '50+ events hosted. "How I Build with AI" series announced.',
               },
               {
                 date: "2026",
-                event:
-                  "Website launch. Podcast launch. Sponsor partnerships active. Targeting $1M+ ARR.",
+                event: `${MEMBERS_PLUS} members on Meetup from ${STATS.countries}+ countries (${MEETUP_CHECKED}). Website launch. Podcast launch. Sponsor partnerships active. Targeting $1M+ ARR.`,
               },
             ].map((milestone) => (
               <div
