@@ -29,14 +29,11 @@ export interface EventFrontmatter {
   // When the event page first went live on main (ISO 8601 with offset). Used as
   // Event schema `offers.validFrom`. Required on upcoming events with an RSVP link.
   announced?: string;
+  // The event's picture everywhere it is shown: its card on /events, its own page and its link
+  // preview. Always a real photo from public/images/photos/, never artwork (6 Dec 2026).
   coverImage?: string;
   // Says what the cover shows when it isn't this night (a real photo of a past dinner, 29 Nov 2026).
   coverImageAlt?: string;
-  // An image for this night's card on /events only, so the list tells the nights
-  // apart (a How I AI edition's own image: its number, day and venue, 15 Nov 2026).
-  // The event page and the series page keep coverImage. Give cardImageAlt with it.
-  cardImage?: string;
-  cardImageAlt?: string;
   description: string;
   builder?: {
     name: string;
