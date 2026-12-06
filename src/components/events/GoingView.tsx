@@ -1,6 +1,6 @@
 // The markup for the registration numbers, with no data fetching, so it renders
 // the same on its own (the tests render it with react-dom/server).
-import { Fragment } from "react";
+import { Fragment, type ReactNode } from "react";
 import { initialsOf, type GoingView } from "@/lib/going";
 import { withEventSource } from "@/lib/event-links";
 
@@ -93,5 +93,19 @@ export function PanelView({ view }: { view: GoingView }) {
       )}
       {view.overlapNote && <p className="mt-1 text-xs">Some people register on more than one platform.</p>}
     </div>
+  );
+}
+
+/**
+ * An upcoming night's registration block: the "Registrations are open on ..." line
+ * until the live read gives a total, then the panel with the total in its place (as
+ * remotebuilders.io does). No read yet, a failed read or under 10 keeps the line.
+ */
+export function GoingBlockView({ view, openLine }: { view: GoingView | null; openLine?: ReactNode }) {
+  return (
+    <>
+      {(!view || view.total === null) && openLine}
+      {view && <PanelView view={view} />}
+    </>
   );
 }
