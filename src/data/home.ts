@@ -19,12 +19,13 @@ export const FORMATS = [
   {
     title: "How I AI",
     desc: "Live AI builds by real practitioners. Intel Drop. Builder Spotlights. The Money Round. Real tools, real revenue.",
-    image: "/images/events/how-i-ai-edition-1.png",
-    alt: "Illustrated poster for How I AI",
+    // A real photo of a talk at a past night (6 Dec 2026): an event's picture is a photo, never artwork.
+    image: "/images/photos/events/undated_bstc_speaker-and-packed-garden.jpg",
+    alt: "A speaker talking to a packed garden of founders at a Bali Startup & Tech night",
     href: "/how-i-build-with-ai",
     linkLabel: "About How I AI",
     badge: "Every Wednesday",
-    imagePosition: "50% 60%",
+    imagePosition: "50% 50%",
   },
 ] as const;
 
