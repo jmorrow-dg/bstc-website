@@ -5,19 +5,28 @@ import { ArrowRight, Wrench } from "lucide-react";
 import {
   getAllEvents,
   getHIWAEvents,
+  getUpcomingEvents,
   formatEventDate,
   ContentItem,
   EventFrontmatter,
 } from "@/lib/content";
-import { getFAQSchema } from "@/lib/schema";
+import {
+  getEventItemListSchema,
+  getEventSchema,
+  getEventSeriesSchema,
+  getFAQSchema,
+  schemaEventFromListing,
+} from "@/lib/schema";
+import { SITE } from "@/lib/constants";
+import { formatBaliDate, formatTime } from "@/lib/fixtures";
 import { getEventState } from "@/lib/event-status";
 import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
-import { EventVenueLine } from "@/components/events/EventPageExtras";
-import { getEventPhotos } from "@/lib/event-photos";
+import { EventVenueLine, eventSchemaPhoto } from "@/components/events/EventPageExtras";
+import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
   findEventPageForNight,
@@ -25,7 +34,8 @@ import {
   getNights,
   shortDate,
 } from "@/lib/event-history";
-import { withShareCard } from "@/lib/og";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
@@ -34,6 +44,7 @@ export const metadata: Metadata = withShareCard({
   title: "How I Build with AI",
   description:
     "Watch real builders share their actual AI workflows. Live demos, real tools, real products. BSTC's flagship practitioner-led event series.",
+  openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/how-i-build-with-ai" },
 });
 
@@ -135,22 +146,71 @@ export default async function HIWAPage() {
   const allEvents = await getAllEvents();
   const now = new Date();
   const hiwaEvents = getHIWAEvents(allEvents);
+  const upcomingHiwa = getUpcomingEvents(hiwaEvents, now);
+  const pastHiwa = hiwaEvents
+    .filter((event) => getEventState(event.frontmatter, now) === "past")
+    .sort((a, b) => b.frontmatter.date.localeCompare(a.frontmatter.date));
+  const orderedHiwa = [
+    ...upcomingHiwa,
+    ...pastHiwa,
+    ...hiwaEvents.filter((event) => {
+      const state = getEventState(event.frontmatter, now);
+      return state !== "upcoming" && state !== "past";
+    }),
+  ];
   const nights = getNights("how-i-ai");
   const stats = getHistoryStats("how-i-ai");
   const frontmatters = allEvents.map((e) => e.frontmatter);
+  const next = upcomingHiwa[0]?.frontmatter;
+  const schemaEvents = upcomingHiwa.map((event) =>
+    schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
+  );
+  const nextSchema = schemaEvents[0] ? getEventSchema(schemaEvents[0], now) : null;
+  const when = next
+    ? `${formatBaliDate(next.date)}${formatTime(next.time) ? `, ${formatTime(next.time)}` : ""}, at ${next.venue}`
+    : "";
+  const faqs = [
+    {
+      question: "What is How I AI in Canggu?",
+      answer: next
+        ? `How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. The next night is ${next.title} on ${when}. Free entry. You order and pay for your own food and drinks at the venue.`
+        : "How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. Free entry. You order and pay for your own food and drinks at the venue.",
+    },
+    ...HIWA_FAQS,
+  ];
+  const jsonLd = [
+    nextSchema &&
+      getEventSeriesSchema({
+        name: "How I AI",
+        description:
+          "BSTC's free weekly AI builder night at Seoul Soul Project, Canggu, every Wednesday. Free entry.",
+        url: `${SITE.url}/how-i-build-with-ai`,
+        next: nextSchema,
+      }),
+    nextSchema,
+    getEventItemListSchema(
+      {
+        name: "Upcoming How I AI nights in Canggu",
+        description: "Free How I AI nights at Seoul Soul Project, Canggu, soonest first.",
+        events: schemaEvents,
+      },
+      now
+    ),
+    getFAQSchema(faqs),
+  ].filter(Boolean);
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getFAQSchema(HIWA_FAQS)),
+          __html: JSON.stringify(jsonLd),
         }}
       />
 
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               Flagship Series
@@ -174,16 +234,25 @@ export default async function HIWAPage() {
                 Bali Startup & Tech Community
               </span>
             </p>
+            {next && (
+              <p className="text-brand-grey mt-4">
+                Next free night:{" "}
+                <Link href={`/events/${next.slug}`} className="text-brand-red font-medium">
+                  {next.title}
+                </Link>, {when}. Free entry.
+              </p>
+            )}
           </div>
+          <HeroPhoto name={HERO_PHOTOS.howIBuildWithAi} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
       {/* Episodes Grid */}
       <section className="pb-16 md:pb-24">
         <div className="max-w-site mx-auto px-6">
-          {hiwaEvents.length > 0 ? (
+          {orderedHiwa.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {hiwaEvents.map((event) => (
+              {orderedHiwa.map((event) => (
                 <EpisodeCard key={event.frontmatter.slug} event={event} now={now} />
               ))}
             </div>
@@ -274,7 +343,7 @@ export default async function HIWAPage() {
             Frequently Asked Questions
           </h2>
           <div className="max-w-2xl mx-auto space-y-6">
-            {HIWA_FAQS.map((faq) => (
+            {faqs.map((faq) => (
               <div
                 key={faq.question}
                 className="p-6 rounded-lg border border-ink/10 bg-white/70"

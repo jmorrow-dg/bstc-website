@@ -15,10 +15,6 @@
     "url": "/images/og/events/2024-08_bstc_garden-view.jpg",
     "alt": "A crowd in a garden venue at night, facing a speaker by a big screen"
   },
-  "/images/photos/events/2024-08_bstc_speaker-and-crowd.jpg": {
-    "url": "/images/og/events/2024-08_bstc_speaker-and-crowd.jpg",
-    "alt": "A crowd watching a speaker beside two screens under a wooden roof"
-  },
   "/images/photos/events/2024-08_bstc_tropical-atmosphere.jpg": {
     "url": "/images/og/events/2024-08_bstc_tropical-atmosphere.jpg",
     "alt": "People standing and sitting in a leafy garden venue, a speaker by the screen at the back"
@@ -27,25 +23,17 @@
     "url": "/images/og/events/2024-08_bstc_venue-crowd-wide.jpg",
     "alt": "People at tables in front and a standing crowd watching a speaker in a garden venue"
   },
-  "/images/photos/events/2024-10_bstc_audience-photographing.jpg": {
-    "url": "/images/og/events/2024-10_bstc_audience-photographing.jpg",
-    "alt": "A standing audience watching slides, one holding up a phone to film them"
-  },
   "/images/photos/events/2024-10_bstc_full-venue-panoramic.jpg": {
     "url": "/images/og/events/2024-10_bstc_full-venue-panoramic.jpg",
     "alt": "A busy garden venue: people seated at tables and a crowd standing near the screen"
   },
-  "/images/photos/events/2024-11_bstc_atmospheric-venue.jpg": {
-    "url": "/images/og/events/2024-11_bstc_atmospheric-venue.jpg",
-    "alt": "A crowd standing and seated in a garden venue lit by hanging lamps"
-  },
-  "/images/photos/events/2024-11_bstc_crowd-and-presenter.jpg": {
-    "url": "/images/og/events/2024-11_bstc_crowd-and-presenter.jpg",
-    "alt": "A crowd facing a presenter and a big screen under a wooden roof"
-  },
   "/images/photos/events/2024-11_bstc_packed-house.jpg": {
     "url": "/images/og/events/2024-11_bstc_packed-house.jpg",
     "alt": "A packed audience watching a talk on a big screen under a wooden roof"
+  },
+  "/images/photos/events/undated_bstc_audience-facing-talk.jpg": {
+    "url": "/images/og/events/undated_bstc_audience-facing-talk.jpg",
+    "alt": "The audience watching a talk at a Bali Startup & Tech night"
   },
   "/images/photos/events/undated_bstc_audience-talk.jpg": {
     "url": "/images/og/events/undated_bstc_audience-talk.jpg",
@@ -55,9 +43,37 @@
     "url": "/images/og/events/undated_bstc_canggu-crowd-garden.jpg",
     "alt": "A large crowd in a garden venue in Canggu, facing a big screen"
   },
+  "/images/photos/events/undated_bstc_crowd-at-the-screen.jpg": {
+    "url": "/images/og/events/undated_bstc_crowd-at-the-screen.jpg",
+    "alt": "A standing crowd watching the screen at a Bali Startup & Tech night"
+  },
+  "/images/photos/events/undated_bstc_crowd-listening-wide.jpg": {
+    "url": "/images/og/events/undated_bstc_crowd-listening-wide.jpg",
+    "alt": "Founders standing and listening to a speaker at a Bali Startup & Tech night"
+  },
+  "/images/photos/events/undated_bstc_crowd-watching-slides.jpg": {
+    "url": "/images/og/events/undated_bstc_crowd-watching-slides.jpg",
+    "alt": "A crowd watching slides at a Bali Startup & Tech night"
+  },
+  "/images/photos/events/undated_bstc_garden-bar-crowd.jpg": {
+    "url": "/images/og/events/undated_bstc_garden-bar-crowd.jpg",
+    "alt": "The garden and bar busy at a Bali Startup & Tech night"
+  },
+  "/images/photos/events/undated_bstc_garden-tables-crowd.jpg": {
+    "url": "/images/og/events/undated_bstc_garden-tables-crowd.jpg",
+    "alt": "Founders at garden tables at a Bali Startup & Tech night"
+  },
+  "/images/photos/events/undated_bstc_garden-tables-evening.jpg": {
+    "url": "/images/og/events/undated_bstc_garden-tables-evening.jpg",
+    "alt": "Founders talking over drinks in the garden at a Bali Startup & Tech night"
+  },
   "/images/photos/events/undated_bstc_garden-talk-crowd.jpg": {
     "url": "/images/og/events/undated_bstc_garden-talk-crowd.jpg",
     "alt": "A garden venue full of people with a talk under way at the far end"
+  },
+  "/images/photos/events/undated_bstc_networking-busy-room.jpg": {
+    "url": "/images/og/events/undated_bstc_networking-busy-room.jpg",
+    "alt": "A busy room of founders networking at a Bali Startup & Tech night"
   },
   "/images/photos/events/undated_bstc_night-05.jpg": {
     "url": "/images/og/events/undated_bstc_night-05.jpg",
@@ -78,6 +94,14 @@
   "/images/photos/events/undated_bstc_night-18.jpg": {
     "url": "/images/og/events/undated_bstc_night-18.jpg",
     "alt": "An audience listening to a speaker under the venue lights"
+  },
+  "/images/photos/events/undated_bstc_speaker-at-projector.jpg": {
+    "url": "/images/og/events/undated_bstc_speaker-at-projector.jpg",
+    "alt": "A speaker presenting to the room at a Bali Startup & Tech night"
+  },
+  "/images/photos/events/undated_bstc_tables-facing-screen.jpg": {
+    "url": "/images/og/events/undated_bstc_tables-facing-screen.jpg",
+    "alt": "Founders at tables watching a talk at a Bali Startup & Tech night"
   },
   "/images/photos/events/undated_bstc_watching-talk-wooden-roof.jpg": {
     "url": "/images/og/events/undated_bstc_watching-talk-wooden-roof.jpg",

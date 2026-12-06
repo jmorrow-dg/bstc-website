@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getBreadcrumbSchema } from "@/lib/schema";
+import { MEMBERS_APP_URL, signInLink } from "@/lib/members-app.mjs";
 import { withShareCard } from "@/lib/og";
 import {
   MIN_INDEXABLE_MEMBERS,
@@ -10,6 +11,11 @@ import {
 
 // The member list comes from the Remote Builders directory feed; refresh daily.
 export const revalidate = 86400;
+
+// Members coming back: "Members" in the menu opens this page, so it carries the
+// same Sign in as the header (src/lib/members-app.mjs), straight to the
+// members' area. Null, so no line, while that's off.
+const SIGN_IN = signInLink(MEMBERS_APP_URL);
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -103,6 +109,14 @@ export default async function MembersPage() {
                 See the full member directory
               </a>
             </div>
+            {SIGN_IN && (
+              <p className="gl-head-signin">
+                Already a member?{" "}
+                <a className="gl-link" href={SIGN_IN.href}>
+                  {SIGN_IN.label}
+                </a>
+              </p>
+            )}
           </div>
         </div>
       </section>

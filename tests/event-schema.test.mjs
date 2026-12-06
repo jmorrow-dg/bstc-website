@@ -24,8 +24,8 @@ for (const name of ["schema", "constants", "event-status", "venues", "og"]) {
   }).outputText;
   // "./venues" and "@/lib/constants" (og.ts) both name a module compiled into this folder.
   out = out.replace(/require\("(?:\.|@\/lib)\/([\w-]+)"\)/g, 'require("./$1.cjs")');
-  // og.ts reads "@/data/event-share-images.json" from src/data.
-  out = out.replace(/require\("@\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
+  // "@/data/x.json" (og.ts, since 30 Nov) names a file in src/data.
+  out = out.replace(/require\("(?:\.\.|@)\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }
 const { getEventSchema, getEventOrganizer, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
@@ -165,6 +165,35 @@ test("upcoming events with an RSVP link all have an announced date in frontmatte
   for (const e of events.filter((x) => x.status === "upcoming" && x.rsvpUrl)) {
     assert.ok(isIsoDateTimeWithZone(e.announced), `${e.slug}: frontmatter "announced" missing or invalid`);
   }
+});
+
+test("How I AI edition 22 schema is Wednesday 2 December 2026, free, at Seoul Soul Project", () => {
+  const e = events.find((x) => x.slug === "how-i-ai-edition-22");
+  assert.ok(e, "edition 22 markdown is missing");
+  const s = schemaFor(e, new Date("2026-12-01T08:00:00+08:00"));
+  assert.equal(s.startDate, "2026-12-02T18:00:00+08:00");
+  assert.equal(s.endDate, "2026-12-02T21:00:00+08:00");
+  assert.equal(s.location.name, "Seoul Soul Project");
+  assert.equal(s.isAccessibleForFree, true);
+  assert.equal(s.offers.price, "0");
+  assert.equal(s.offers.priceCurrency, "USD");
+  assert.equal(s.url, `${SITE.url}/events/how-i-ai-edition-22`);
+  assert.equal(s.organizer.name, "Seoul Soul Project");
+});
+
+test("on 1 Dec 2026 the next How I AI is edition 22 and the next dinner is Canggu #40", () => {
+  const today = "2026-12-01";
+  const upcoming = events
+    .filter((e) => e.status === "upcoming" && e.date >= today)
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const hiwa = upcoming.filter((e) => e.type === "how-i-build-with-ai");
+  const dinners = upcoming.filter((e) => e.type === "networking" && /drinks/i.test(e.title));
+  assert.equal(hiwa[0].slug, "how-i-ai-edition-22");
+  assert.equal(hiwa[0].date, "2026-12-02");
+  assert.match(String(hiwa[0].venue), /Seoul Soul Project/);
+  assert.equal(dinners[0].slug, "networking-drinks-dinner-canggu-40");
+  assert.equal(dinners[0].date, "2026-12-10");
+  assert.match(String(dinners[0].venue), /Yema Kitchen/);
 });
 
 test("validFrom is omitted, never invented, when no valid announced date is given", () => {

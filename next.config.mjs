@@ -68,6 +68,26 @@ const nextConfig = {
       destination: "https://remotebuilders.io/chapters/?src=bstc-chapters#host",
       permanent: false,
     },
+    // The addresses members type to sign in: the members' area's sign-in page,
+    // one sign-in for both communities (the header's Sign in link, set in
+    // src/lib/members-app.mjs). Temporary, so browsers don't keep them. With no
+    // trailing slash (this site drops it), each is one 307; the query string
+    // goes through.
+    {
+      source: "/login",
+      destination: "https://members.remotebuilders.io/app/signin",
+      permanent: false,
+    },
+    {
+      source: "/signin",
+      destination: "https://members.remotebuilders.io/app/signin",
+      permanent: false,
+    },
+    {
+      source: "/sign-in",
+      destination: "https://members.remotebuilders.io/app/signin",
+      permanent: false,
+    },
   ],
   headers: async () => [
     {
