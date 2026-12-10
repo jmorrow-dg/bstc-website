@@ -29,7 +29,7 @@ export const SITE = {
   tagline: "Southeast Asia's Largest Tech Community",
   description:
     // Confirmed true by Lachlan, 28 Oct 2026
-    `Southeast Asia's largest founder-led tech community. Built in Bali with ${MEMBERS_PLUS} members (Meetup, ${MEETUP_CHECKED}) from 100+ countries. Funded founders, ex-FAANG engineers, and investors. Signal over noise.`,
+    `Southeast Asia's largest founder-led tech community. Built in Bali with ${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}). Funded founders, ex-FAANG engineers, and investors. Signal over noise.`,
   // The host Vercel serves: the bare domain redirects to www, so canonicals,
   // the sitemap and schema use www. If the bare domain is ever made primary in
   // Vercel, change this back in the same release.

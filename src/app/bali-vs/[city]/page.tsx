@@ -5,8 +5,8 @@ import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { CITY_COMPARISONS, getCityComparisonFaqs } from "@/data/city-comparisons";
-import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
-import { getBreadcrumbSchema, getFAQSchema } from "@/lib/schema";
+import { SITE } from "@/lib/constants";
+import { getBreadcrumbSchema, getFAQSchema, getItemListSchema } from "@/lib/schema";
 
 const BALI = {
   monthlyCost: 3500,
@@ -29,7 +29,7 @@ export async function generateMetadata({
   const c = CITY_COMPARISONS.find((x) => x.slug === params.city);
   if (!c) return { title: "Comparison Not Found" };
 
-  const title = `Bali vs ${c.city} for Founders (2026): Honest Comparison`;
+  const title = `Bali vs ${c.city} for Founders (2026)`;
   return withShareCard({
     title,
     description: c.metaDescription,
@@ -84,19 +84,27 @@ export default async function BaliVsCityPage({
   const c = CITY_COMPARISONS.find((x) => x.slug === params.city);
   if (!c) notFound();
 
+  const related = CITY_COMPARISONS.filter((x) => x.slug !== c.slug);
   const faqSchema = getFAQSchema(getCityComparisonFaqs(c));
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Bali vs", url: "/blog" },
     { name: c.city, url: `/bali-vs/${c.slug}` },
   ]);
+  const relatedSchema = getItemListSchema({
+    name: "Compare Bali to other founder hubs",
+    items: related.map((other) => ({
+      name: `Bali vs ${other.city}`,
+      url: `/bali-vs/${other.slug}`,
+    })),
+  });
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([faqSchema, breadcrumbSchema]),
+          __html: JSON.stringify([faqSchema, breadcrumbSchema, relatedSchema]),
         }}
       />
 
@@ -292,7 +300,7 @@ export default async function BaliVsCityPage({
             Compare Bali to other founder hubs
           </h2>
           <div className="grid md:grid-cols-3 gap-4">
-            {CITY_COMPARISONS.filter((x) => x.slug !== c.slug).map((other) => (
+            {related.map((other) => (
               <Link
                 key={other.slug}
                 href={`/bali-vs/${other.slug}`}
@@ -317,8 +325,8 @@ export default async function BaliVsCityPage({
             Talk to founders who have chosen Bali
           </h2>
           <p className="text-brand-grey mb-6">
-            {MEMBERS_PLUS} builders in the BSTC community (Meetup, {MEETUP_CHECKED}) can tell you
-            what it&apos;s actually like.
+            BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026).
+            Meet founders who can tell you what building from Bali is like.
           </p>
           <Link
             href="/community"
