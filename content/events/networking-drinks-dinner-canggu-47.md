@@ -6,11 +6,17 @@ time: "18:30"
 endTime: "22:00" # from the Luma 8f77bndx listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
+registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 2026
+  meetup: https://www.meetup.com/bali-start-ups-tech-community/events/317336551/
+  luma: https://luma.com/8f77bndx
+  balisquad: https://balisquad.com/event/bali-startup-tech-community-pfjrLs
+  nomeo: https://nomeo.io/m/4tL2J
 status: upcoming
 capacity: 80
 announced: "2026-11-09T08:59:55+08:00"
 rsvpUrl: https://luma.com/8f77bndx?utm_source=website
-coverImage: /images/events/networking-night.png
+coverImage: /images/photos/events/undated_bstc_garden-tables-evening.jpg
+coverImageAlt: "Founders talking over drinks in the garden at a past Bali Startup & Tech night"
 description: "Our 47th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
 seo:
   title: "Bali Startup and Tech Networking Drinks & Dinner - Canggu #47 | Bali Tech Events"

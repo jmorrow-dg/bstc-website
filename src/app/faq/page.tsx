@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { MEETUP_CHECKED, WHATSAPP_CHECKED } from "@/lib/constants";
+import { ATTENDEES_LINE, MEETUP_CHECKED, MEMBERS_PLUS, STATS, WHATSAPP_CHECKED } from "@/lib/constants";
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { getFAQSchema } from "@/lib/schema";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "FAQ: Everything You Need to Know About BSTC",
   description:
     "Founder events in Canggu run at Seoul Soul Project (How I AI, Wednesdays) and Yema Kitchen (Networking Drinks & Dinner). Meet investors and VCs at BSTC events in Canggu. All events are free.",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     "investor events Bali",
   ],
   alternates: { canonical: "/faq" },
-};
+});
 
 // Direct answers for the two questions answer engines were missing.
 // Facts: operating rules section 5, and Josh 28 Oct 2026 (free events;
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
 const VENUE_LEAD =
   "Founder events from Bali Startup & Tech Community (BSTC) in Canggu run at Seoul Soul Project and Yema Kitchen: How I AI on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner at Yema Kitchen.";
 const VENUE_DETAIL =
-  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project and moderated by Bali Startup & Tech Community. Seoul Soul Project and Yema Kitchen are the event venues. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC is the largest tech and founder community in Bali, with 2,700+ members on Meetup, 3,900+ across Meetup and WhatsApp, and members from 100+ countries. The community has run 50+ events, rated 4.7 out of 5 from 155 Meetup ratings. The next dates are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
+  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project and moderated by Bali Startup & Tech Community. Seoul Soul Project and Yema Kitchen are the event venues. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC is the largest tech and founder community in Bali, with " + MEMBERS_PLUS + " members on Meetup (" + MEETUP_CHECKED + "), 1,200+ in its WhatsApp community (28 Oct 2026), and members from 100+ countries. The community has run " + STATS.events + "+ events, rated " + STATS.rating + " out of 5 from " + STATS.ratingCount + " Meetup ratings. " + ATTENDEES_LINE + " The next dates are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
 const INVESTOR_LEAD =
   "Meet investors and VCs in Bali at BSTC events in Canggu, with 100+ founders, operators, and VCs in the room every week.";
 const INVESTOR_DETAIL =
@@ -120,12 +121,12 @@ const FAQ_SECTIONS: FAQSection[] = [
         // Confirmed true by Lachlan, 28 Oct 2026
         question: "What is BSTC?",
         answer:
-          `BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. We reach 3,900+ founders, engineers, investors, and operators across Meetup (2,700+ on ${MEETUP_CHECKED}) and WhatsApp (1,200+ on ${WHATSAPP_CHECKED}) through high-signal events, a private Telegram member chat, and curated content.`,
+          `BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. Its ${MEMBERS_PLUS} Meetup members (${MEETUP_CHECKED}) and 1,200+ WhatsApp community members (${WHATSAPP_CHECKED}) are founders, engineers, investors, and operators, brought together through high-signal events, a private Telegram member chat, and curated content.`,
       },
       {
         question: "Who founded BSTC?",
         answer:
-          `BSTC was founded in October 2023 by Lachlan McRitchie, Josh Morrow, and Matthew Carr. It started with a 20-person networking night in Canggu and has grown to 2,700+ members on Meetup (${MEETUP_CHECKED}).`,
+          `BSTC was founded in October 2023 by Lachlan McRitchie, Josh Morrow, and Matthew Carr. It started with a 20-person networking night in Canggu and has grown to ${MEMBERS_PLUS} members on Meetup (${MEETUP_CHECKED}). ${ATTENDEES_LINE}`,
       },
       {
         // Confirmed true by Lachlan, 28 Oct 2026
@@ -295,9 +296,9 @@ export default function FAQPage() {
           </h1>
           <p className="text-brand-grey max-w-2xl text-lg">
             {VENUE_LEAD} {INVESTOR_LEAD} All BSTC events are free. Join at{" "}
-            <Link href="/join?src=faq" className="text-brand-red hover:underline">
+            <a href="/join?src=faq" className="text-brand-red hover:underline">
               balistartupandtech.com/join
-            </Link>
+            </a>
             .
           </p>
         </div>
@@ -387,12 +388,12 @@ export default function FAQPage() {
               Contact Us
               <ArrowRight size={16} />
             </Link>
-            <Link
+            <a
               href="/join?src=faq"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
             >
               Join the Community
-            </Link>
+            </a>
           </div>
         </div>
       </section>

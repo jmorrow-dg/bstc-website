@@ -3,12 +3,11 @@
 // says otherwise. Lachlan confirmed the carried-over claims true on 28 Oct 2026;
 // keep them.
 
-import { MEETUP_CHECKED, SITE, STATS, WHATSAPP_CHECKED } from "@/lib/constants";
+import { MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
 
-// Answer-first summary under the hero. Each member count carries the date it was
-// read, as everywhere else on the site. The 3,900+ total isn't in STATS on main yet.
+// Answer-first summary under the hero. Keep the approved member figure and its date together.
 export const ENTITY = {
-  text: `${SITE.fullName} (${SITE.name}) is Southeast Asia's largest tech community, built in Bali: ${STATS.members.toLocaleString("en-US")}+ members on Meetup (${MEETUP_CHECKED}) and 3,900+ across Meetup and WhatsApp (${WHATSAPP_CHECKED}). Every event is free. Join at`,
+  text: `${SITE.fullName} (${SITE.name}) is Southeast Asia's largest tech community, built in Bali, with ${MEMBERS_PLUS} members on Meetup from ${STATS.countries}+ countries (${MEETUP_CHECKED}). Every BSTC event and joining are free. Join at`,
   joinLabel: `${SITE.domain}/join`,
   joinHref: `${SITE.joinForm}?src=home-entity`,
 };
@@ -19,8 +18,8 @@ export const FORMATS = [
     // Confirmed true by Lachlan, 28 Oct 2026
     // ("40-80"). 2nd Thursday of the month: Meetup's dinner series, read 4 Nov 2026
     desc: "40-80 founders, engineers, and VCs. Open mic intros. Host-facilitated connections. 2nd Thursday of every month.",
-    image: "/images/events/networking-night.png",
-    alt: "Illustrated poster for a BSTC Networking Night",
+    image: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg",
+    alt: "A packed room at a Bali Startup & Tech night in Canggu",
     href: "/events",
     linkLabel: "See upcoming dinners",
     badge: "Monthly",
@@ -29,18 +28,19 @@ export const FORMATS = [
   {
     title: "How I AI",
     desc: "Live AI builds by real practitioners. Intel Drop. Builder Spotlights. The Money Round. Real tools, real revenue.",
-    image: "/images/events/how-i-ai-edition-1.png",
-    alt: "Illustrated poster for How I AI",
+    // A real photo of a talk at a past night (6 Dec 2026): an event's picture is a photo, never artwork.
+    image: "/images/photos/events/undated_bstc_speaker-and-packed-garden.jpg",
+    alt: "A speaker talking to a packed garden of founders at a Bali Startup & Tech night",
     href: "/how-i-build-with-ai",
     linkLabel: "About How I AI",
-    badge: "New series",
-    imagePosition: "50% 60%",
+    badge: "Every Wednesday",
+    imagePosition: "50% 50%",
   },
 ] as const;
 
 // Approved replacement for the retired audience percentages.
 export const ROOM_MIX =
-  "Funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders. 100+ founders, operators and VCs in the room every week.";
+  "Funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders.";
 
 export const VALUES = [
   {

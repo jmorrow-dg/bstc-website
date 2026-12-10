@@ -1,13 +1,16 @@
 import Link from "next/link";
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
-import { MEETUP_CHECKED, STATS } from "@/lib/constants";
+import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, MEMBERS_PLUS } from "@/lib/constants";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import { HERO_PHOTOS } from "@/lib/event-photos";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "About",
   description:
     // Confirmed true by Lachlan, 28 Oct 2026
-    `BSTC is the largest founder-led tech community in Bali and Southeast Asia. Founded in 2023. 2,700+ members (Meetup, ${MEETUP_CHECKED}) from 100+ countries. ${STATS.events}+ events. Signal over noise. Builders first.`,
+    `BSTC is the largest founder-led tech community in Bali and Southeast Asia. Founded in 2023. ${MEMBERS_PLUS} members (Meetup, ${MEETUP_CHECKED}) from 100+ countries. ${STATS.events}+ events. Signal over noise. Builders first.`,
   keywords: [
     "Bali Startup and Tech Community",
     "BSTC",
@@ -20,20 +23,21 @@ export const metadata: Metadata = {
     "about BSTC",
   ],
   openGraph: {
+    images: [roomShareImage()],
     title: "About Bali Startup & Tech Community",
     description:
-      `How BSTC grew from 20 founders in Canggu to 2,700+ builders (Meetup, ${MEETUP_CHECKED}) across Southeast Asia. Signal over noise.`,
+      `How BSTC grew from 20 founders in Canggu to ${MEMBERS_PLUS} builders (Meetup, ${MEETUP_CHECKED}) across Southeast Asia. Signal over noise.`,
     type: "website",
   },
   alternates: { canonical: "/about" },
-};
+});
 
 export default function AboutPage() {
   return (
     <>
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               About BSTC
@@ -44,11 +48,12 @@ export default function AboutPage() {
             </h1>
             <p className="text-brand-grey text-lg max-w-2xl">
               {/* Confirmed true by Lachlan, 28 Oct 2026 */}
-              It started with 20 founders in a Canggu restaurant. Now 2,700+
+              It started with 20 founders in a Canggu restaurant. Now {MEMBERS_PLUS}
               builders (Meetup, {MEETUP_CHECKED}) from 100+ countries. The goal hasn&apos;t changed: the
               highest-signal tech community in Southeast Asia.
             </p>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.about} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
@@ -87,7 +92,7 @@ export default function AboutPage() {
               <span className="text-brand-white font-medium">
                 {STATS.rating}/5.0 average rating
               </span>
-              . We run monthly networking nights, founder roundtables, builder
+              . {ATTENDEES_LINE} We run monthly networking nights, founder roundtables, builder
               sessions, and our flagship &ldquo;How I Build with AI&rdquo;
               series.
             </p>
@@ -177,13 +182,13 @@ export default function AboutPage() {
             if you&apos;re building something, you belong here.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
+            <a
               href="/join?src=about"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
             >
               Join the Community
               <ArrowRight size={16} />
-            </Link>
+            </a>
             <Link
               href="/leadership"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
