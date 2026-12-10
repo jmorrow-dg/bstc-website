@@ -116,6 +116,7 @@
 .gl-score > div:first-child { border-left: 0; padding-left: 0; }
 .gl-score dt { font-weight: 600; font-size: 15px; line-height: 1.3; }
 .gl-score dd { font: 900 clamp(40px, 3.8vw, 64px)/0.82 var(--gl-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gl-score dd.gl-score-figure { font: 800 clamp(20px, 2vw, 28px)/1.1 var(--gl-display); white-space: normal; }
 .gl-score dd.gl-red { color: var(--gl-red-deep); }
 .gl-score-note { margin-top: 12px; font-size: 14px; }
 .gl-growth b { font-weight: 800; }

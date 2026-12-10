@@ -15,9 +15,7 @@ export const ENTITY = {
 export const FORMATS = [
   {
     title: "Networking Night",
-    // Confirmed true by Lachlan, 28 Oct 2026
-    // ("40-80"). 2nd Thursday of the month: Meetup's dinner series, read 4 Nov 2026
-    desc: "40-80 founders, engineers, and VCs. Open mic intros. Host-facilitated connections. 2nd Thursday of every month.",
+    desc: "Founders, engineers and investors meet for introductions and conversations over drinks and dinner each month.",
     image: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg",
     alt: "A packed room at a Bali Startup & Tech night in Canggu",
     href: "/events",
