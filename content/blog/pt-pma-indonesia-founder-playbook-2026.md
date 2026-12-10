@@ -1,5 +1,5 @@
 ---
-title: "Setting Up a PT PMA in Indonesia: The Real Founder Playbook (2026)"
+title: "PT PMA Indonesia: Founder Setup Guide (2026)"
 slug: pt-pma-indonesia-founder-playbook-2026
 date: "2026-04-14"
 author: Josh Morrow
@@ -7,26 +7,40 @@ authorRole: Founder, BSTC
 category: guide
 readTime: "10 min"
 tags: ["PT PMA", "indonesia", "founders", "incorporation", "bali", "legal", "company setup"]
-excerpt: "The step-by-step playbook for foreign founders setting up an Indonesian PT PMA in 2026. Capital requirements, timelines, KBLI codes, the pitfalls that catch everyone, and when PT PMA is actually the right answer."
+excerpt: "A founder's guide to Indonesian PT PMA setup: official capital rule, questions for advisers, KBLI choices and clearly labelled planning estimates."
+keyTakeaways:
+  - "PT PMA is an Indonesian company structure for foreign investment; check the permitted business activity before applying."
+  - "Article 26(10) of Investment Ministry Regulation No. 5 of 2025 states a minimum paid-up capital of Rp2.5 billion for a PT PMA, unless another rule provides otherwise."
+  - "Article 27 allows the deposited capital to be used for business assets, construction or operations during the initial 12-month period; it is not an absolute spending freeze."
+  - "The earlier agent-fee and timeline estimates in this guide need current quotes and original receipts: source needed."
+faq:
+  - question: "What is a PT PMA in Indonesia?"
+    answer: "PT PMA is an Indonesian limited liability company used for foreign investment. The business activity, ownership position and permits need checking against current Indonesian rules before setup."
+  - question: "What is the difference between PT PMA and PT PMDN?"
+    answer: "PMA means foreign investment and PMDN means domestic investment. The Indonesian OSS portal has a guide for changing domestic-investment status to foreign-investment status. Ask a qualified Indonesian adviser which status fits your ownership and activity."
+  - question: "Where can I find a list of PT PMA companies?"
+    answer: "This guide does not verify a current public list. Check the Indonesian OSS system or ask a qualified adviser for the specific company and licence record you need."
+  - question: "Does every PT PMA need an audit?"
+    answer: "Audit duties depend on the company's circumstances and current rules. This guide does not establish a universal requirement. Ask an Indonesian accountant or corporate lawyer to assess your company."
 seo:
   title: "PT PMA Indonesia 2026: Founder Setup, Cost, Timeline"
   description: "How to set up a PT PMA in Indonesia in 2026: capital requirements, KBLI codes, the step-by-step process, real costs, timelines and when it's the right fit."
   keywords: ["PT PMA setup", "indonesia company registration", "PT PMA cost", "foreign company indonesia", "bali incorporation", "PT PMA timeline", "KBLI codes", "indonesia business license"]
 ---
 
-# Setting Up a PT PMA in Indonesia: The Real Founder Playbook (2026)
+# PT PMA Indonesia: Founder Setup Guide (2026)
 
-If you are seriously building a business in Indonesia, **PT PMA (Penanaman Modal Asing, foreign-owned limited liability company)** is the default legal structure. It lets you operate legally, hire Indonesian staff, open local bank accounts, sign contracts, and apply for work visas (KITAS).
+**What is a PT PMA in Indonesia?** It is an Indonesian limited liability company used for foreign investment. The [Investment Ministry's Regulation No. 5 of 2025](https://peraturan.go.id/filespengundangan/peraturan-bkpm-no-5-tahun-2025.pdf), Article 26(10), sets a Rp2.5 billion minimum paid-up capital for a PT PMA unless another rule provides otherwise. Article 27 permits its use for business assets, construction or operations during the initial 12-month period. Source checked 10 December 2026. These rules are separate from your own [Bali cost-of-living budget](/blog/cost-of-living-bali-founder-2026).
 
-It is also slower, more expensive, and more paperwork-heavy than most founders expect. This guide is the honest playbook, written with input from BSTC members who have been through the process in the last 18 months.
+The steps below show questions to take to an adviser. Earlier setup-cost, timing and member-experience claims in this guide need original receipts and current quotes: source needed.
 
 This is not legal advice. Hire an Indonesian corporate lawyer or a reputable setup agent before acting on any of this. But this will give you the full picture so you know what to ask and what to budget for.
 
 ## TL;DR
 
-- **Total cost to set up:** $1,500 to $4,500 depending on agent and complexity
-- **Total timeline:** 6 to 10 weeks from start to fully operational
-- **Minimum paid-up capital:** IDR 2.5 billion (~USD $150K to $160K) since 2 October 2025, held in the company account for at least 12 months; the total investment plan must still exceed IDR 10 billion (see Step 2)
+- **Earlier setup-cost estimate:** $1,500 to $4,500; original quotes and a current comparable scope are source needed
+- **Earlier timeline estimate:** 6 to 10 weeks; source needed for a current case
+- **Minimum paid-up capital:** Rp2.5 billion under Article 26(10) of Regulation No. 5 of 2025, unless another rule provides otherwise; Article 27 has permitted business-use exceptions during the initial 12 months. Confirm how the separate investment-plan threshold applies to your KBLI and location with an adviser.
 - **Corporate tax rate:** 22 percent on net profit
 - **When PT PMA makes sense:** You have local operations, local customers, local hires, or need KITAS for yourself. If you don't, consider offshore structures instead (see our [Bali founder tax guide](/blog/bali-founder-tax-guide-2026)).
 
@@ -77,19 +91,19 @@ You need:
 
 **Capital requirements in 2026:**
 
-*Updated 26 October 2026 with the sources below. Not legal advice.*
+*Official regulation checked 10 December 2026. The sector-specific application still needs professional review. Not legal advice.*
 
 The rules changed on **2 October 2025** under BKPM (Minister of Investment) Regulation No. 5 of 2025:
 
-- **Minimum paid-up capital: IDR 2.5 billion** (~USD $150K to $160K), down from IDR 10 billion (Article 26(10)).
-- **It stays in the company's bank account for at least 12 months** after it's deposited (Article 27(1)). You can still spend it on operating costs, assets and building, but you can't move it out.
+- **Minimum paid-up capital: Rp2.5 billion** for a PT PMA, unless another rule provides otherwise (Article 26(10)). The older USD conversion needs a current exchange rate: source needed.
+- **Initial 12-month bank-account rule:** Article 27 restricts transfers but explicitly excepts purchases of assets, construction and business operations. It is not a blanket spending freeze. Ask your adviser how to document a permitted use.
 - **Total investment plan: still more than IDR 10 billion** (~USD $640K) per KBLI code and location, generally excluding land and buildings. Property, rental and accommodation businesses can count land and buildings towards it.
 - **Enforcement:** non-compliance can bring warnings, licence suspension or withdrawal of incentives (ASEAN Briefing).
 - **Existing companies:** a PT PMA already set up with IDR 10 billion stays compliant, and can apply to amend its capital down to IDR 2.5 billion (Emerhub).
 
-Older advice, including earlier versions of this guide, described declaring paid-up capital on paper and wiring in only a small part. The 2025 rule ties the minimum to money held in the company account, so budget for depositing the full IDR 2.5 billion. Neither source states a deposit deadline, so confirm timing with your agent and lawyer.
+Older advice, including earlier versions of this guide, described declaring paid-up capital on paper and wiring in only a small part. The regulation sets a Rp2.5 billion paid-up minimum for a PT PMA unless another rule provides otherwise. Confirm the evidence, timing and permitted use with your agent and lawyer.
 
-Sources (read 26 October 2026): [Emerhub, updated 20 Jun 2026](https://emerhub.com/news/indonesia-lowers-minimum-paid-up-capital-for-foreign-owned-companies/), [ASEAN Briefing, 6 Oct 2025](https://www.aseanbriefing.com/news/indonesia-lowers-paid-up-capital-for-foreign-investors-to-idr-2-5-billion/), [Withers](https://www.withersworldwide.com/en-gb/insight/read/indonesia-eases-foreign-capital-rules-key-takeaways-from-bkpm-regulation-no-5-of-2025).
+Primary source: [Investment Ministry Regulation No. 5 of 2025, Articles 26 and 27](https://peraturan.go.id/filespengundangan/peraturan-bkpm-no-5-tahun-2025.pdf), checked 10 December 2026. Earlier commentary, read 26 October 2026: [Emerhub](https://emerhub.com/news/indonesia-lowers-minimum-paid-up-capital-for-foreign-owned-companies/), [ASEAN Briefing](https://www.aseanbriefing.com/news/indonesia-lowers-paid-up-capital-for-foreign-investors-to-idr-2-5-billion/) and [Withers](https://www.withersworldwide.com/en-gb/insight/read/indonesia-eases-foreign-capital-rules-key-takeaways-from-bkpm-regulation-no-5-of-2025). The regulation controls where commentary differs.
 
 ### Step 3: Notarial deed and company incorporation (week 2 to 3)
 
@@ -129,19 +143,19 @@ Timeline: 4 to 6 weeks from approval to hand on passport. Covered in detail in o
 
 ## Real costs in 2026
 
-From BSTC members who set up in the last 12 months:
+The following USD amounts are earlier planning estimates. The original BSTC member receipts and current comparable quotes are source needed; do not treat this table as a current market price list. Last checked 10 December 2026.
 
-| Line item | Cost (USD) |
-|-----------|-----------|
-| Setup agent / lawyer (end-to-end package) | $1,500 - $3,500 |
-| Notary fees | $200 - $400 |
-| Registered office (virtual, annual) | $300 - $800 |
-| Domicile letter and zoning | $100 - $200 |
-| Tax consultant retainer (first 6 months) | $600 - $1,500 |
-| Bank account opening | $0 (but multiple trips needed) |
-| KITAS investor (per director) | $1,500 - $2,500 |
-| BPJS setup | $0 (ongoing contributions once hiring) |
-| **Total to operational** | **$4,200 - $9,100** |
+| Line item | Earlier cost example (USD) | Evidence |
+|-----------|----------------------------|----------|
+| Setup agent / lawyer (end-to-end package) | $1,500 to $3,500 | source needed |
+| Notary fees | $200 to $400 | source needed |
+| Registered office (virtual, annual) | $300 to $800 | source needed |
+| Domicile letter and zoning | $100 to $200 | source needed |
+| Tax consultant retainer (first 6 months) | $600 to $1,500 | source needed |
+| Bank account opening | $0 (but multiple trips needed) | source needed |
+| KITAS investor (per director) | $1,500 to $2,500 | source needed |
+| BPJS setup | $0 (ongoing contributions once hiring) | source needed |
+| **Total to operational** | **$4,200 to $9,100** | **source needed; total inherits the gaps above** |
 
 Ongoing costs:
 
@@ -199,11 +213,27 @@ Many BSTC members run global businesses through Singapore Pte Ltd or Delaware st
 ## What to do next
 
 1. **Clarify your answer to "why PT PMA?"** If the answer is vague, talk to an advisor before committing. An offshore structure plus a long-stay visa may serve you better.
-2. **Get 3 quotes** from reputable setup agents. The [BSTC member chat](/community) has vetted referrals.
+2. **Compare agent quotes** against a written scope. You can [join the BSTC community](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-advisers) to meet founders who have handled setup, without treating peer experience as legal advice.
 3. **Budget realistically:** $5K to $10K for year one including setup, compliance, and accountant. Plan for 2 to 3 months before you're fully operational.
-4. **Read the companion guides:** the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide) and the [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) complete the picture.
+4. **Read the companion guides:** the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide), [Bali founder tax guide](/blog/bali-founder-tax-guide-2026), [banking in Bali](/blog/banking-in-bali-for-foreigners) and [cost of living in Bali](/blog/cost-of-living-bali-founder-2026) help separate company costs from personal costs.
 5. **Talk to 3 founders who have done it** before you sign anything. BSTC members who run PT PMAs are generally happy to share what they wish they'd known.
 
 Set up right, a PT PMA unlocks everything you need to build a real business in Indonesia: hiring, banking, visas, local credibility, and contracts. Set up wrong, it becomes a paperwork drag that distracts from the business itself.
 
 Do it once, do it properly, then forget about it and go build.
+
+## Frequently asked questions about PT PMA
+
+### What is a PT PMA in Indonesia?
+PT PMA is an Indonesian limited liability company used for foreign investment. The business activity, ownership position and permits need checking against current Indonesian rules before setup.
+
+### What is the difference between PT PMA and PT PMDN?
+PMA means foreign investment and PMDN means domestic investment. The Indonesian OSS portal has a guide for changing domestic-investment status to foreign-investment status. Ask a qualified Indonesian adviser which status fits your ownership and activity.
+
+### Where can I find a list of PT PMA companies?
+This guide does not verify a current public list. Check the Indonesian OSS system or ask a qualified adviser for the specific company and licence record you need.
+
+### Does every PT PMA need an audit?
+Audit duties depend on the company's circumstances and current rules. This guide does not establish a universal requirement. Ask an Indonesian accountant or corporate lawyer to assess your company.
+
+Last checked: 10 December 2026. [Join Bali Startup & Tech Community](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-foot) to meet other builders in Bali.
