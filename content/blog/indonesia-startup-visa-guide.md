@@ -1,11 +1,11 @@
 ---
-title: "Bali Digital Nomad & Founder Visa Guide (2026): C1 & C2 Visit Visas, Remote Worker Visa, KITAS & Golden Visa"
+title: "Bali Visa Guide for Founders and Remote Workers (2026)"
 slug: indonesia-startup-visa-guide
 date: "2026-03-25"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
-excerpt: "The practical 2026 guide to Bali visas for digital nomads and founders - the C1 and C2 visit visas (the ones older guides call the B211A), the Remote Worker (digital nomad) Visa, KITAS, Golden Visa, Second Home Visa and PT PMA setup, with real advice from Bali's tech community."
+excerpt: "Compare Indonesian visit, remote worker and investor visa categories using dated immigration sources, then check the current permit for your own activities."
 readTime: "8 min read"
 tags:
   - digital nomad visa
@@ -15,6 +15,10 @@ tags:
   - remote worker visa
   - PT PMA
   - Golden Visa Indonesia
+keyTakeaways:
+  - "Choose an Indonesian visa category for the activities you will actually do; visit, remote work and operating a local company are different questions."
+  - "An official immigration office's E33G guide describes a one-year remote worker permit for an employment contract with a company outside Indonesia, with a USD 60,000 annual salary requirement. Checked 10 December 2026."
+  - "Visa conditions and fees can change. Confirm the current eVisa page and seek qualified advice before relying on a category or the older price examples in this guide."
 faq:
   - question: "Is there a digital nomad visa for Bali?"
     answer: "Yes. Indonesia's Remote Worker Visa (E33G), often called the digital nomad visa, asks for an employment agreement with a company set up outside Indonesia and at least US$60,000 a year in salary or income, and costs IDR 7,000,000 for a year. Whether a company owner who signs their own contract qualifies is unconfirmed, so check with a licensed visa agent. Shorter stays use the C1 or C2 visit visa, which doesn't list remote work as a permitted activity. Checked on Indonesia's immigration site, 26 October 2026."
@@ -23,10 +27,14 @@ faq:
   - question: "How long can I stay in Bali on a C1 or C2 visit visa (formerly B211A)?"
     answer: "Both start at 60 days and can be extended up to 180 days in total. The government fee is IDR 1,000,000 for the C1 (tourism, visits, attending meetings) and IDR 2,000,000 for the C2 business visit visa (meetings, negotiations, buying goods, checking goods at a factory). Neither lists remote work as a permitted activity, both bar selling goods or services or taking pay from anyone in Indonesia, and C1 holders can't appear as a speaker at an event. Older guides call these the B211A. Checked on Indonesia's immigration site, 26 October 2026."
   - question: "Do I need a PT PMA to live and work in Bali?"
-    answer: "Only if you want to operate commercially in Indonesia, hire local staff or invoice Indonesian clients. Many founders run an offshore entity (Singapore, US, Australia) for 1-2 years and only set up a PT PMA when they have a specific local business need."
+    answer: "A PT PMA is a company structure, not a general permission to live in Bali. Whether you need one depends on your business activity, ownership and work. Check the current visa category and get Indonesian legal advice before deciding."
+  - question: "Is there a Bali startup visa?"
+    answer: "Choose the Indonesian visa category that fits your actual activity. The official visa list separates visit, remote worker and investor categories; the label startup visa alone does not establish permission to work or operate a company."
+  - question: "How do I check a 60-day Bali visa?"
+    answer: "Start with the current official C1 and C2 visit-visa pages and check the permitted activities, stay period, extension rules and fee for your application. Do not rely on an older B211A label or an agent quote alone."
 seo:
-  title: "Bali Nomad Visa Guide 2026: Remote Worker, C1, KITAS | BSTC"
-  description: "The 2026 guide to Bali visas for nomads and founders: Remote Worker Visa, C1 and C2 visit visas, KITAS, Golden Visa, Second Home Visa and PT PMA."
+  title: "Bali Founder Visa Guide (2026): C1, E33G, KITAS | BSTC"
+  description: "Compare Bali visit, remote worker and investor visa categories with dated official sources. Check the right permit before planning a founder move."
   keywords:
     - bali digital nomad visa
     - digital nomad visa bali
@@ -41,9 +49,9 @@ seo:
 
 # Bali Visa Guide for Digital Nomads & Founders (2026)
 
-One of the most common questions at BSTC events: "How do I actually set up legally here?" Whether you want a **Bali digital nomad visa**, a longer-term founder base, or simply to work remotely from Bali legally, Indonesia's visa and business landscape has improved dramatically but still requires careful navigation.
+**Which visa fits a founder moving to Bali?** It depends on what you will do while here. An [official immigration office's E33G guide](https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/) describes a one-year remote worker permit for a person employed by a company outside Indonesia, with a USD 60,000 annual salary requirement. The page points applicants to the official eVisa portal for current conditions (checked 10 December 2026). A visit, remote work and operating an Indonesian company are different decisions; compare the current [official visa categories](https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia).
 
-This guide covers the practical options for foreign founders building from Bali in 2026. It's not legal advice: always consult a local immigration lawyer for your specific situation: but it's the framework that most founders in our community use.
+This guide covers practical options for foreign founders building from Bali in 2026. It is not legal advice. Consult a qualified immigration lawyer for your situation. E33G was checked on 10 December 2026; other detailed sections retain their own earlier check dates and need reconfirmation before an application. Start a separate [cost-of-living plan](/blog/cost-of-living-bali-founder-2026) for rent, insurance and daily spending.
 
 ## Visa Options for Founders
 
@@ -202,9 +210,13 @@ Sources: [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1) and [C2](
 
 **We strongly recommend:** Engaging a local tax advisor before you reach the 183-day threshold. The BSTC community has several recommended advisors: ask at any event.
 
+## How visa choice fits a founder relocation budget
+
+Keep immigration, company setup and household spending as separate decisions. The [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) explains the company questions; the [founder tax guide](/blog/bali-founder-tax-guide-2026) explains why a visa label alone does not settle tax residency; the [banking guide](/blog/banking-in-bali-for-foreigners) covers payment and account questions. Use the [cost-of-living guide](/blog/cost-of-living-bali-founder-2026) for rent and recurring costs, and obtain current permit and adviser quotes before adding a visa line to that budget.
+
 ## Practical Tips from the Community
 
-Based on hundreds of conversations with founders at BSTC events:
+The earlier draft attributed these pointers to hundreds of founder conversations. A dated record for that count is source needed. Treat these as prompts to check with a qualified adviser, not as evidence of a typical outcome:
 
 1. **Start with a visit visa.** Don't over-commit before you know Bali is right for you. A C1 or C2 gives you up to 180 days with extensions to test the ecosystem, as long as no money comes from anyone in Indonesia.
 
@@ -216,7 +228,7 @@ Based on hundreds of conversations with founders at BSTC events:
 
 5. **Budget for professional advice.** Spend $500-1,000 upfront on a good immigration lawyer and tax advisor. It prevents $10,000+ problems later.
 
-6. **Join the community.** The fastest way to navigate Indonesia's legal landscape is to learn from founders who've already done it. The BSTC member chat on Telegram regularly shares updated visa information, agent recommendations, and legal advisor referrals.
+6. **Meet other founders.** Peer experience can help you form questions for an adviser. [Join Bali Startup & Tech Community](/join?src=blog-indonesia-startup-visa-guide-founders) to meet builders in Bali; verify permit conditions with official sources.
 
 ## Frequently asked questions
 
@@ -230,7 +242,13 @@ If you have an employment agreement with a non-Indonesian company and earn at le
 Both start at 60 days and can be extended up to 180 days in total. The government fee is IDR 1,000,000 for the C1 (tourism, visits, attending meetings) and IDR 2,000,000 for the C2 business visit visa (meetings, negotiations, buying goods, checking goods at a factory). Neither lists remote work as a permitted activity, both bar selling goods or services or taking pay from anyone in Indonesia, and C1 holders can't appear as a speaker at an event. Older guides call these the B211A. Checked on Indonesia's immigration site, 26 October 2026.
 
 ### Do I need a PT PMA to live and work in Bali?
-Only if you want to operate commercially in Indonesia, hire local staff or invoice Indonesian clients. Many founders run an offshore entity (Singapore, US, Australia) for 1-2 years and only set up a PT PMA when they have a specific local business need.
+A PT PMA is a company structure, not a general permission to live in Bali. Whether you need one depends on your business activity, ownership and work. Check the current visa category and get Indonesian legal advice before deciding.
+
+### Is there a Bali startup visa?
+Choose the Indonesian visa category that fits your actual activity. The official visa list separates visit, remote worker and investor categories; the label startup visa alone does not establish permission to work or operate a company.
+
+### How do I check a 60-day Bali visa?
+Start with the current official C1 and C2 visit-visa pages and check the permitted activities, stay period, extension rules and fee for your application. Do not rely on an older B211A label or an agent quote alone.
 
 ## Useful Resources
 
@@ -242,3 +260,5 @@ Only if you want to operate commercially in Indonesia, hire local staff or invoi
 ---
 
 *This guide is informational, not legal advice. Always consult a qualified immigration lawyer and tax advisor for your specific situation. [Join the BSTC community](/join?src=blog-indonesia-startup-visa-guide-inline) to connect with founders who've navigated the process.*
+
+Last checked for the E33G source and official category list: 10 December 2026. Other details retain the dates printed beside their sources and need a fresh check before use.
