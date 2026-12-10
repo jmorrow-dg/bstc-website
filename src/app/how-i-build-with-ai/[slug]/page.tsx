@@ -1,4 +1,5 @@
 import { pageTitle } from "@/lib/seo";
+import { eventShareImage, withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -20,13 +21,18 @@ import {
 } from "@/lib/content";
 import { getEventOrganizer, getEventSchema } from "@/lib/schema";
 import { SITE } from "@/lib/constants";
+import { goingKeyFor, eventRegistrationUrls } from "@/lib/going-key";
+import { GoingPanel } from "@/components/events/Going";
 import { canRsvpToEvent, getEventState, rsvpPlatform } from "@/lib/event-status";
 import {
   EventPageProof,
   EventVenueLine,
+  RegistrationsOpen,
   eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
+import { PastNightRegistrations } from "@/components/events/PastNightRegistrations";
+import { tagEventHtml, withEventSource } from "@/lib/event-links";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
@@ -50,7 +56,7 @@ export async function generateMetadata({
   if (!event) return { title: "Episode Not Found" };
 
   const { frontmatter: e } = event;
-  return {
+  return withShareCard({
     title: pageTitle(e.seo?.title || `${e.title} | How I Build with AI`),
     description: e.seo?.description || e.description,
     // Same content as /events/<slug>, which is the page we rank.
@@ -60,15 +66,16 @@ export async function generateMetadata({
       title: e.seo?.title || e.title,
       description: e.seo?.description || e.description,
       type: "article",
+      // The cover cut to a light 1200x630 JPEG (scripts/og-cards/event-covers.mjs), not the full-size photo.
       images: [
-        {
+        eventShareImage(e.coverImage, e.coverImageAlt) ?? {
           url: e.coverImage || `/api/og?title=${encodeURIComponent(e.title)}&subtitle=${encodeURIComponent(e.description.slice(0, 100))}&type=hiwa`,
           width: 1200,
           height: 630,
         },
       ],
     },
-  };
+  });
 }
 
 export default async function HIWAEpisodePage({
@@ -92,7 +99,7 @@ export default async function HIWAEpisodePage({
     time: e.time,
     series: e.series,
     venue: e.venue,
-    // Same Event node as the canonical /events/<slug> page.
+    // Same night as /events/<slug>, which is the canonical page we rank.
     url: `${SITE.url}/events/${e.slug}`,
     image: e.coverImage,
     status: e.status,
@@ -162,11 +169,12 @@ export default async function HIWAEpisodePage({
                   {eventTimeRange(e)}
                 </span>
                 <EventVenueLine venue={e.venue} iconSize={14} />
+                <PastNightRegistrations event={e} eventState={eventState} hasRecap={!!hasRecap} iconSize={14} />
               </div>
 
               {canRsvp && (
                 <a
-                  href={e.rsvpUrl}
+                  href={withEventSource(e.rsvpUrl)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors glow-red"
@@ -175,6 +183,8 @@ export default async function HIWAEpisodePage({
                   <ExternalLink size={16} />
                 </a>
               )}
+              {eventState === "upcoming" && <RegistrationsOpen urls={eventRegistrationUrls(e)} />}
+              {eventState === "upcoming" && <GoingPanel going={goingKeyFor(e)} />}
             </div>
 
             {/* Sidebar: Builder + Tools */}
@@ -328,7 +338,7 @@ export default async function HIWAEpisodePage({
           )}
           <div
             className="max-w-3xl prose prose-sm prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red"
-            dangerouslySetInnerHTML={{ __html: htmlContent }}
+            dangerouslySetInnerHTML={{ __html: tagEventHtml(htmlContent) }}
           />
         </div>
       </section>
@@ -345,7 +355,7 @@ export default async function HIWAEpisodePage({
              : "Every edition features a different builder, different tools, different build."}
           </p>
           <Link
-            href={canRsvp ? e.rsvpUrl : "/how-i-build-with-ai"}
+            href={canRsvp ? withEventSource(e.rsvpUrl) : "/how-i-build-with-ai"}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             {canRsvp ? "RSVP Now": "See All Episodes"}

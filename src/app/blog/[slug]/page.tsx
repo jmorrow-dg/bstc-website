@@ -1,4 +1,5 @@
 import { pageTitle } from "@/lib/seo";
+import { withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -6,7 +7,7 @@ import { ArrowLeft, Calendar, User, Clock, ArrowRight, Check } from "lucide-reac
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import NewsletterSignup from "@/components/layout/NewsletterSignup";
 import { getAllBlogPosts, getBlogPostBySlug, ContentItem, BlogFrontmatter } from "@/lib/content";
-import { MEETUP_CHECKED, SITE } from "@/lib/constants";
+import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
 import { getBreadcrumbSchema, getFAQSchema, personId } from "@/lib/schema";
 import { FOUNDERS } from "@/data/founders";
 
@@ -24,7 +25,7 @@ export async function generateMetadata({
   if (!post) return { title: "Post Not Found" };
 
   const { frontmatter: p } = post;
-  return {
+  return withShareCard({
     title: pageTitle(p.seo?.title || p.title),
     description: p.seo?.description || p.excerpt,
     keywords: p.seo?.keywords,
@@ -43,7 +44,7 @@ export async function generateMetadata({
         },
       ],
     },
-  };
+  });
 }
 
 function getArticleSchema(post: BlogFrontmatter) {
@@ -321,16 +322,16 @@ export default async function BlogPostPage({
             Join the Conversation
           </h2>
           <p className="text-brand-grey mb-6">
-            2,700+ builders (Meetup, {MEETUP_CHECKED}) discussing AI, startups, and
+            {MEMBERS_PLUS} builders (Meetup, {MEETUP_CHECKED}) discussing AI, startups, and
             technology in Southeast Asia.
           </p>
-          <Link
+          <a
             href={`/join?src=blog-${p.slug}`}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join BSTC
             <ArrowRight size={16} />
-          </Link>
+          </a>
         </div>
       </section>
     </>
