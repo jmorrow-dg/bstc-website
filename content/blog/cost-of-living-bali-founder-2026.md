@@ -58,6 +58,14 @@ The three USD plans below, lean ($1,800 a month), comfortable ($3,500) and senio
 
 All USD figures in this table were drafted in April 2026 using an approximate IDR/USD conversion of 16,000. The underlying quotes and exchange-rate record are source needed. Recalculate every line in rupiah at the rate available to you before making a decision. Last checked: 10 December 2026.
 
+## What to pay before the first monthly bill
+
+Monthly totals can miss the cash needed to move. Before signing a rental agreement, ask what rent is due in advance, whether there is a deposit, which utilities are included, and what the cancellation terms are. A [public Bali moving guide](https://bali.com/guide-to-moving-and-living-in-bali/cost-of-living-in-bali/) says long rental agreements may require substantial prepayment (read 10 December 2026); your actual terms must come from the contract. Also get separate quotes for flights, insurance and any permitted visa application. The April 2026 setup-cost estimate further down this page is source needed.
+
+## How to start a business in Bali: PT PMA, visa and tax costs
+
+The cost of living in Bali is different from the cost of operating a business from Bali. If you plan to hire locally or invoice Indonesian customers, start with the [PT PMA founder playbook](/blog/pt-pma-indonesia-founder-playbook-2026). For your stay, compare the [Indonesia visa guide](/blog/indonesia-startup-visa-guide) with the [official visa categories](https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia), checked 10 December 2026. Then review the [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) and the [banking guide](/blog/banking-in-bali-for-foreigners). The permit, company and tax questions require qualified advice; the example monthly visa line above does not answer them.
+
 ## The lean budget: $1,800/month
 
 This April 2026 example is for someone focused on building while controlling expenses. Its prices are planning inputs, not current quotes; source needed for the original receipts. The housing and work space choices involve tradeoffs.
@@ -180,13 +188,13 @@ Regular international travel for board meetings, conferences, customer visits. H
 
 A few line items the public "cost of living in Bali" articles always skip:
 
-- **International health insurance.** Add $80 to $300/month depending on age and coverage. SafetyWing, Cigna Global, or IMG. Not optional for founders.
-- **Emergency medical evacuation.** A few hundred dollars a year. Bali medical care is good for routine issues, but for anything serious you fly to Singapore or Jakarta.
-- **Tax compliance.** If you're earning income in Indonesia or have a PT PMA, budget for an accountant. $100 to $300/month.
-- **Annual setup amortisation.** Visas, scooter deposits, villa deposits, furniture: factor in roughly $2,000 to $5,000 in year-one setup costs that don't show up in monthly numbers.
-- **Currency risk.** Rent and visa fees are often quoted in USD or pegged to it. Local food and transport are in IDR. A 5 to 10 percent IDR move year over year is normal.
+- **International health insurance.** Get a current quote for cover that fits your stay and activities. The April 2026 estimate of $80 to $300 a month is source needed.
+- **Emergency medical evacuation.** Check whether a proposed policy includes it and what exclusions apply. The earlier annual cost estimate and blanket claims about care are source needed.
+- **Tax compliance.** Ask a qualified adviser what applies to your work, residence and company. The April 2026 accountant estimate of $100 to $300 a month is source needed.
+- **Annual setup amortisation.** Add your actual permit, rental deposit, transport and furnishing quotes. The earlier $2,000 to $5,000 first-year estimate is source needed.
+- **Currency risk.** Compare your costs in rupiah with the exchange rate available when you pay. The earlier 5 to 10 percent annual movement claim is source needed.
 
-## A crowd-sourced cross-check from Numbeo
+## A crowdsourced rent cross-check
 
 For a second opinion, [the crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) listed a one-bedroom apartment at Rp16,881,059 a month in the city centre and Rp10,448,477 outside it. The page was updated 8 December 2026 and said it drew on 507 entries in the previous 12 months from 18 contributors (checked 10 December 2026). These are apartment estimates, not villa quotes or a complete monthly budget. They do not validate the three USD plans above.
 
@@ -194,15 +202,15 @@ For a second opinion, [the crowdsourced Bali price page](https://www.numbeo.com/
 
 The table below is an April 2026 editorial comparison. Comparable underlying quotes and a consistent basket across cities are source needed. Do not use it as a current price ranking.
 
-| City | Monthly cost | Notes |
-|------|--------------|-------|
-| Bali (Canggu) | $3,500 | Best lifestyle-to-cost ratio |
-| Chiang Mai | $2,800 | Cheaper, fewer founders |
-| Lisbon | $4,500 | EU access, growing scene |
-| Mexico City | $3,800 | US time zones |
-| Singapore | $7,500 | Premium, infrastructure |
-| Dubai | $6,500 | Tax advantages, less community |
-| Austin | $6,000 | US tax burden on top |
+| City | Illustrative monthly cost | What to check before comparing |
+|------|---------------------------|--------------------------------|
+| Bali (Canggu) | $3,500 | source needed: housing and work space quotes |
+| Chiang Mai | $2,800 | source needed: like-for-like housing and work space |
+| Lisbon | $4,500 | source needed: like-for-like housing and work space |
+| Mexico City | $3,800 | source needed: like-for-like housing and work space |
+| Singapore | $7,500 | source needed: like-for-like housing and work space |
+| Dubai | $6,500 | source needed: like-for-like housing and work space |
+| Austin | $6,000 | source needed: like-for-like housing and work space |
 
 Location, housing and business needs can change the comparison. Check current quotes and your own travel needs before choosing a base.
 
