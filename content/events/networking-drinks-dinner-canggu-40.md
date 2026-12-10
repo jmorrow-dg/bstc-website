@@ -6,11 +6,17 @@ time: "18:30"
 endTime: "22:00" # from the Meetup 317309542 listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
+registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 2026
+  meetup: https://www.meetup.com/bali-start-ups-tech-community/events/317309542/
+  luma: https://luma.com/bqa10v0m
+  balisquad: https://balisquad.com/event/bali-startup-tech-community-OmyQoo
+  nomeo: https://nomeo.io/m/WFmEw
 status: upcoming
 capacity: 80
 announced: "2026-11-02T13:01:00+08:00"
-rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvyjcqbnb/
-coverImage: /images/events/networking-night.png
+rsvpUrl: https://luma.com/bqa10v0m?utm_source=website
+coverImage: /images/photos/events/2024-05_bstc_networking-and-mingling.jpg
+coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 40th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
 seo:
   title: "BSTC Networking Drinks & Dinner, Canggu #40"
@@ -35,4 +41,4 @@ Our 40th Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 10 Decemb
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-Free entry. [RSVP on Meetup](https://www.meetup.com/bali-start-ups-tech-community/events/clrtbvyjcqbnb/), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry. [RSVP on Luma](https://luma.com/bqa10v0m?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.

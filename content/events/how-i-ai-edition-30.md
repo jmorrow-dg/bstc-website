@@ -6,13 +6,17 @@ time: "18:00"
 endTime: "21:00" # from the Luma 0ynd72bo listing, read 13 Nov 2026
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
+registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 2026
+  meetup: https://www.meetup.com/bali-start-ups-tech-community/events/317409545/
+  luma: https://luma.com/0ynd72bo
+  balisquad: https://balisquad.com/event/bali-startup-tech-community-wrMfx2
+  nomeo: https://nomeo.io/m/gSYqE
 status: upcoming
 capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/0ynd72bo
-coverImage: /images/events/how-i-ai-season-2.jpg
-cardImage: /images/events/how-i-ai/e30-2027-02-10-card.webp
-cardImageAlt: "How I AI Edition 30, Wed 10 Feb 2027, 6pm at Seoul Soul Project, Canggu"
+coverImage: /images/photos/events/undated_bstc_garden-talk-crowd.jpg
+coverImageAlt: "A garden full of people with a talk under way at a past Bali Startup & Tech night"
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 30 | BSTC Bali"

@@ -1,6 +1,174 @@
 {
-  "_note": "Photos from Bali Startup & Tech nights in Canggu, copied from the Remote Builders site (content/gallery.json) on 11 Nov 2026. Which night, series or venue each photo shows is not recorded, so never caption one as a particular night, series or venue.",
+  "_note": "Photos from Bali Startup & Tech nights: some copied from the Remote Builders site (content/gallery.json) on 11 Nov 2026 and the Meetup event albums on 29 Nov 2026, from nights in Canggu; the rest from the organisers' own photos, added 30 Nov 2026, whose venue isn't recorded. Which night, series or venue each photo shows is not recorded, so never caption one as a particular night, series or venue.",
   "photos": [
+    {
+      "src": "/images/photos/events/undated_bstc_smiling-crowd-by-the-bar.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A packed, smiling crowd by the bar at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_long-table-dinner-group.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A long-table dinner at a Bali Startup & Tech night, guests smiling at the camera"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-12.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Attendees relaxing around a low table between talks"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_packed-garden-under-trees.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A packed garden crowd under the trees at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_long-table-smiles.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "Attendees smiling around a long wooden dinner table"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-14.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A group of attendees posing for a photo"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_group-photo-smiling.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "A group of attendees gathered and smiling for a photo"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_long-table-laughing.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "Founders laughing along a long dinner table at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-13.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "People mingling and talking in small groups"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-11.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A group around a long wooden table, smiling for the camera"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_full-house-wide.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A full house of founders and builders at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_packed-room-standing.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A packed room of founders standing and talking at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_speaker-and-packed-garden.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A speaker talking to a packed garden of founders at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_networking-busy-room.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A busy room of founders networking at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_crowd-listening-wide.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Founders standing and listening to a speaker at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_crowd-at-the-screen.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A standing crowd watching the screen at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_garden-tables-evening.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Founders talking over drinks in the garden at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_garden-bar-crowd.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The garden and bar busy at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_crowd-watching-slides.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A crowd watching slides at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_mingling-between-tables.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "Founders mingling between tables at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_audience-facing-talk.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "The audience watching a talk at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_garden-tables-crowd.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Founders at garden tables at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_tables-facing-screen.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Founders at tables watching a talk at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_long-table-conversation.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "Founders deep in conversation along a long dinner table at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_standing-crowd-listening.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A standing crowd listening to a talk at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_garden-crowd-standing.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Founders standing in the garden at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_presenter-and-tables.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A presenter and founders at tables at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_table-under-branded-screen.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A table of founders under the Bali Startup & Tech screen"
+    },
     {
       "src": "/images/photos/events/undated_bstc_canggu-crowd-garden.jpg",
       "width": 1200,
@@ -20,40 +188,16 @@
       "alt": "Founders talking along a long shared table"
     },
     {
-      "src": "/images/photos/events/undated_bstc_night-16.jpg",
-      "width": 1200,
-      "height": 900,
-      "alt": "A garden full of people watching a talk"
-    },
-    {
-      "src": "/images/photos/events/undated_bstc_night-11.jpg",
-      "width": 900,
-      "height": 1200,
-      "alt": "A group around a long wooden table, smiling for the camera"
-    },
-    {
       "src": "/images/photos/events/undated_bstc_canggu-packed-night.jpg",
       "width": 1200,
       "height": 900,
       "alt": "A packed evening crowd standing and sitting around tables"
     },
     {
-      "src": "/images/photos/events/undated_bstc_night-19.jpg",
-      "width": 900,
-      "height": 1200,
-      "alt": "A speaker presenting to the room with slides behind them"
-    },
-    {
       "src": "/images/photos/events/undated_bstc_night-05.jpg",
       "width": 1200,
       "height": 900,
       "alt": "An audience facing a screen during a talk"
-    },
-    {
-      "src": "/images/photos/events/undated_bstc_night-12.jpg",
-      "width": 1200,
-      "height": 900,
-      "alt": "Attendees relaxing around a low table between talks"
     },
     {
       "src": "/images/photos/events/undated_bstc_speaker-slides.jpg",
@@ -68,40 +212,16 @@
       "alt": "A big crowd standing in the garden venue at night"
     },
     {
-      "src": "/images/photos/events/undated_bstc_night-14.jpg",
-      "width": 900,
-      "height": 1200,
-      "alt": "A group of attendees posing for a photo"
-    },
-    {
       "src": "/images/photos/events/undated_bstc_audience-talk.jpg",
       "width": 1200,
       "height": 900,
       "alt": "An audience watching a talk"
     },
     {
-      "src": "/images/photos/events/undated_bstc_night-04.jpg",
-      "width": 675,
-      "height": 1200,
-      "alt": "A session at a long table with a presentation on screen"
-    },
-    {
-      "src": "/images/photos/events/undated_bstc_night-13.jpg",
-      "width": 1200,
-      "height": 900,
-      "alt": "People mingling and talking in small groups"
-    },
-    {
       "src": "/images/photos/events/undated_bstc_night-07.jpg",
       "width": 1000,
       "height": 750,
       "alt": "A garden venue at night with a talk on the big screen"
-    },
-    {
-      "src": "/images/photos/events/undated_bstc_night-02.jpg",
-      "width": 676,
-      "height": 1200,
-      "alt": "A crowd gathered under the roof of an open-air venue at night"
     },
     {
       "src": "/images/photos/events/undated_bstc_night-08.jpg",
@@ -120,12 +240,6 @@
       "width": 900,
       "height": 1200,
       "alt": "A lively crowd around the sound desk at a meetup"
-    },
-    {
-      "src": "/images/photos/events/undated_bstc_night-01.jpg",
-      "width": 675,
-      "height": 1200,
-      "alt": "Founders at tables under warm lights in a Canggu venue"
     },
     {
       "src": "/images/photos/events/undated_bstc_night-09.jpg",
@@ -150,6 +264,84 @@
       "width": 1200,
       "height": 900,
       "alt": "A busy room of founders talking in groups"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_standing-by-dining-tables.jpg",
+      "width": 1600,
+      "height": 900,
+      "alt": "Attendees standing and talking beside dining tables"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_full-table-conversation.jpg",
+      "width": 1083,
+      "height": 609,
+      "alt": "A full table of people in conversation"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_garden-talk-crowd.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "A garden venue full of people with a talk under way at the far end"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_watching-talk-wooden-roof.jpg",
+      "width": 1000,
+      "height": 750,
+      "alt": "Attendees watching from behind as a talk gets under way under a wooden roof"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_shoulder-to-shoulder-crowd.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A shoulder to shoulder crowd facing the screen at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_dinner-tables-to-the-bar.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Founders at dinner tables filling the room at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_full-room-by-the-bar.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A full room of founders standing by the bar at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_speaker-at-projector.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A speaker presenting to the room at a Bali Startup & Tech night"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-19.jpg",
+      "width": 900,
+      "height": 1200,
+      "alt": "A speaker presenting to the room with slides behind them"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-04.jpg",
+      "width": 675,
+      "height": 1200,
+      "alt": "A session at a long table with a presentation on screen"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-01.jpg",
+      "width": 675,
+      "height": 1200,
+      "alt": "Founders at tables under warm lights in a Canggu venue"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-16.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "A garden full of people watching a talk"
+    },
+    {
+      "src": "/images/photos/events/undated_bstc_night-02.jpg",
+      "width": 676,
+      "height": 1200,
+      "alt": "A crowd gathered under the roof of an open-air venue at night"
     }
   ]
 }

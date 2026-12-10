@@ -1,11 +1,12 @@
 import { Metadata } from "next";
+import { withShareCard } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
-import { CITY_COMPARISONS, getCityComparisonFaqs } from "@/data/city-comparisons";
-import { MEETUP_CHECKED, SITE } from "@/lib/constants";
-import { getBreadcrumbSchema, getFAQSchema } from "@/lib/schema";
+import { CITY_COMPARISONS, type CityComparison } from "@/data/city-comparisons";
+import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
+import { getBreadcrumbSchema } from "@/lib/schema";
 
 const BALI = {
   monthlyCost: 3500,
@@ -28,9 +29,9 @@ export async function generateMetadata({
   const c = CITY_COMPARISONS.find((x) => x.slug === params.city);
   if (!c) return { title: "Comparison Not Found" };
 
-  const title = `Bali vs ${c.city}: Honest Founder Comparison (2026)`;
-  return {
-    title: { absolute: title },
+  const title = `Bali vs ${c.city} for Founders (2026): Honest Comparison`;
+  return withShareCard({
+    title,
     description: c.metaDescription,
     keywords: [
       `bali vs ${c.city.toLowerCase()}`,
@@ -54,6 +55,47 @@ export async function generateMetadata({
         },
       ],
     },
+  });
+}
+
+function getFaqSchema(c: CityComparison) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: `Is Bali or ${c.city} better for founders in 2026?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `Neither is universally better. Bali wins on founder community density, lifestyle leverage, and cost-to-quality ratio. ${c.city} wins on ${c.whyChooseCity[0].toLowerCase()}. The right choice depends on what you're optimising for.`,
+        },
+      },
+      {
+        "@type": "Question",
+        name: `How much does it cost to live in Bali vs ${c.city} as a founder?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `A comfortable founder lifestyle in Bali in 2026 costs around $3,500/month. In ${c.city} it's around $${c.monthlyCost.toLocaleString()}/month. These figures include accommodation, coworking, food, transport, and a buffer for social and travel.`,
+        },
+      },
+      {
+        "@type": "Question",
+        name: `Who should choose Bali over ${c.city}?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: c.whoShouldChooseBali,
+        },
+      },
+      {
+        "@type": "Question",
+        name: `Who should choose ${c.city} over Bali?`,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: c.whoShouldChooseCity,
+        },
+      },
+    ],
   };
 }
 
@@ -83,7 +125,7 @@ export default async function BaliVsCityPage({
   const c = CITY_COMPARISONS.find((x) => x.slug === params.city);
   if (!c) notFound();
 
-  const faqSchema = getFAQSchema(getCityComparisonFaqs(c));
+  const faqSchema = getFaqSchema(c);
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Bali vs", url: "/blog" },
@@ -101,7 +143,6 @@ export default async function BaliVsCityPage({
 
       <div className="max-w-site mx-auto px-6 pt-8">
         <Breadcrumbs
-          schema={false}
           items={[
             { label: "Home", href: "/" },
             { label: "Bali vs", href: "/blog" },
@@ -218,7 +259,7 @@ export default async function BaliVsCityPage({
               For the full picture on Bali tax structures, read our{" "}
               <Link
                 href="/blog/bali-founder-tax-guide-2026"
-                className="text-brand-red underline hover:text-brand-white"
+                className="text-brand-red hover:text-brand-white"
               >
                 Bali Founder Tax Guide (2026)
               </Link>
@@ -316,7 +357,7 @@ export default async function BaliVsCityPage({
             Talk to founders who have chosen Bali
           </h2>
           <p className="text-brand-grey mb-6">
-            2,700+ builders in the BSTC community (Meetup, {MEETUP_CHECKED}) can tell you
+            {MEMBERS_PLUS} builders in the BSTC community (Meetup, {MEETUP_CHECKED}) can tell you
             what it&apos;s actually like.
           </p>
           <Link

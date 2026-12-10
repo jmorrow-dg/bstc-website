@@ -11,19 +11,25 @@ import {
   EventFrontmatter,
   ContentItem,
 } from "@/lib/content";
+import { getEventItemListSchema, schemaEventFromListing } from "@/lib/schema";
+import { formatBaliDate, formatTime } from "@/lib/fixtures";
+import { eventSchemaPhoto } from "@/components/events/EventPageExtras";
 import { getEventState } from "@/lib/event-status";
-import { getItemListSchema } from "@/lib/schema";
+import { goingKeyFor } from "@/lib/going-key";
+import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
-import { getEventPhotos } from "@/lib/event-photos";
+import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import { HISTORY_CHECKED, getHistoryStats, shortDate } from "@/lib/event-history";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 const HISTORY = getHistoryStats();
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Startup and Tech Events in Bali",
   description: `Free startup and tech events in Canggu, Bali: Drinks & Dinner, the monthly founder dinner at Yema Kitchen, and How I AI every Wednesday at Seoul Soul Project. ${HISTORY.nights} nights since ${shortDate(HISTORY.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
   keywords: [
@@ -34,18 +40,18 @@ export const metadata: Metadata = {
     "tech meetups Bali",
     "founder roundtable Bali",
     "How I Build with AI",
-    "Bali hackathons",
     "BSTC events",
     "AI events Southeast Asia",
   ],
   openGraph: {
+    images: [roomShareImage()],
     title: "Startup and tech events in Bali | Bali Startup & Tech Community",
     description:
       "Free founder and builder nights in Canggu, Bali: the monthly Drinks & Dinner and How I AI every Wednesday.",
     type: "website",
   },
   alternates: { canonical: "/events" },
-};
+});
 
 function EventCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: Date }) {
   const { frontmatter: e } = event;
@@ -57,11 +63,11 @@ function EventCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: 
       className="group block rounded-lg border border-ink/10 bg-white/70 hover:bg-white hover:border-brand-red/20 transition-all overflow-hidden"
     >
       {/* Cover image */}
-      {e.cardImage || e.coverImage ? (
+      {e.coverImage ? (
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
-            src={(e.cardImage || e.coverImage)!}
-            alt={e.cardImage ? e.cardImageAlt || e.title : e.title}
+            src={e.coverImage}
+            alt={e.coverImageAlt || e.title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -77,14 +83,17 @@ function EventCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: 
 
       <div className="p-6">
       <div className="flex items-start justify-between gap-4 mb-4">
-        <span
-          className={`text-xs font-medium uppercase tracking-wider px-2 py-1 rounded ${
-            isUpcoming
-              ? "bg-brand-red/10 text-brand-red"
-              : "bg-ink/5 text-brand-grey"
-          }`}
-        >
-          {isUpcoming ? "Upcoming": "Past Event"}
+        <span className="flex flex-wrap items-center gap-2 min-w-0">
+          <span
+            className={`text-xs font-medium uppercase tracking-wider px-2 py-1 rounded ${
+              isUpcoming
+                ? "bg-brand-red/10 text-brand-red"
+                : "bg-ink/5 text-brand-grey"
+            }`}
+          >
+            {isUpcoming ? "Upcoming": "Past Event"}
+          </span>
+          {isUpcoming && <GoingPill going={goingKeyFor(e)} />}
         </span>
         <span className="text-xs font-medium uppercase tracking-wider text-brand-grey">
           {formatEventType(e.type)}
@@ -142,37 +151,54 @@ export default async function EventsPage() {
   const now = new Date();
   const upcoming = getUpcomingEvents(allEvents, now);
   const past = getPastEvents(allEvents, now);
-  const upcomingSchema = upcoming.length > 0 && getItemListSchema({
-    name: "Upcoming BSTC events",
-    items: upcoming.map((event) => ({
-      name: event.frontmatter.title,
-      url: `/events/${event.frontmatter.slug}`,
-    })),
-  });
+  const next = upcoming[0]?.frontmatter;
+  const itemList = getEventItemListSchema(
+    {
+      name: "Upcoming BSTC events in Bali",
+      description:
+        "Free upcoming BSTC nights in Bali, soonest first. How I AI and Networking Drinks and Dinner.",
+      events: upcoming.map((event) =>
+        schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
+      ),
+    },
+    now
+  );
 
   return (
     <>
-      {upcomingSchema && (
+      {itemList && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(upcomingSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }}
         />
       )}
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
-          <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
-            Where Builders Gather
-          </p>
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
-            Startup and tech events in Bali
-          </h1>
-          <p className="text-brand-grey max-w-2xl text-lg">
-            Free nights for founders and builders in Canggu. Drinks &amp;
-            Dinner is the monthly founder dinner at Yema Kitchen, and How I AI
-            runs every Wednesday at Seoul Soul Project. Come to one, meet the
-            room, then join the community.
-          </p>
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
+          <div className="min-w-0">
+            <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
+              Where Builders Gather
+            </p>
+            <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
+              Startup and tech events in Bali
+            </h1>
+            <p className="text-brand-grey max-w-2xl text-lg">
+              Free nights for founders and builders in Canggu. Drinks &amp;
+              Dinner is the monthly founder dinner at Yema Kitchen, and How I AI
+              runs every Wednesday at Seoul Soul Project. Come to one, meet the
+              room, then join the community.
+            </p>
+            {next && (
+              <p className="text-brand-grey max-w-2xl text-lg mt-4">
+                Next free night:{" "}
+                <Link href={`/events/${next.slug}`} className="gl-link">
+                  {next.title}
+                </Link>, {formatBaliDate(next.date)}
+                {formatTime(next.time) ? `, ${formatTime(next.time)}` : ""}, {next.venue}. Free entry.
+              </p>
+            )}
+          </div>
+          <HeroPhoto name={HERO_PHOTOS.events} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
@@ -268,26 +294,17 @@ export default async function EventsPage() {
             Never Miss an Event
           </h2>
           <p className="text-brand-grey mb-8">
-            Join the community for free, or join our MeetUp group to get
-            notified when new events are posted.
+            Join our MeetUp group to get notified when new events are posted.
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link
-              href="/join?src=events-cta"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
-            >
-              Join the Community
-              <ArrowRight size={16} />
-            </Link>
-            <a
-              href="https://www.meetup.com/bali-start-ups-tech-community/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
-            >
-              Join on MeetUp
-            </a>
-          </div>
+          <a
+            href="https://www.meetup.com/bali-start-ups-tech-community/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
+          >
+            Join on MeetUp
+            <ArrowRight size={16} />
+          </a>
         </div>
       </section>
     </>

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PerkFinder from "@/components/perks/PerkFinder";
+import PerkMark from "@/components/perks/PerkMark";
+import Stamp from "@/components/perks/Stamp";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import {
   catalogueCount,
@@ -11,6 +13,7 @@ import {
   isOpen,
   isUnavailable,
   memberCount,
+  perkLogoSrc,
   memberDateLabel,
   memberGroups,
   memberStamp,
@@ -22,6 +25,7 @@ import {
   tidy,
   type Perk,
 } from "@/lib/perks";
+import { ogImage } from "@/lib/og";
 
 const FACTS = perkFacts();
 const CHECKED = formatChecked(PERKS_CHECKED);
@@ -36,16 +40,22 @@ export const metadata: Metadata = {
     title: "Member perks for founders and remote builders | BSTC",
     description: DESCRIPTION,
     url: "/perks",
+    images: [ogImage()],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Member perks for founders and remote builders | BSTC",
+    description: DESCRIPTION,
+    images: [ogImage()],
   },
 };
 
 function MemberCard({ perk }: { perk: Perk }) {
   const status = perk.member_status;
   if (!status) return null;
+  if (isOpen(perk)) return <PerkCard perk={perk} />;
   const headingId = `perk-${perk.id}-h`;
-  const letter = perk.company.trim().charAt(0).toUpperCase();
-  const stamp = memberStamp(status);
-  const waiting = status === "activation_pending" || status === "terms_pending";
+  const waiting = status !== "available_now";
 
   return (
     <article
@@ -54,11 +64,9 @@ function MemberCard({ perk }: { perk: Perk }) {
       data-perk-id={perk.id}
       aria-labelledby={headingId}
     >
-      <span className={`gl-stamp${stamp.length > 10 ? " gl-stamp--long" : ""}`}>{stamp}</span>
+      <Stamp label={memberStamp(status)} />
       <div className="gl-pk-top">
-        <span className="gl-mark" aria-hidden="true">
-          {letter}
-        </span>
+        <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
         <div>
           <h3 className="gl-pk-co" id={headingId}>
             {perk.company}
@@ -94,33 +102,45 @@ function MemberCard({ perk }: { perk: Perk }) {
       </dl>
       <p className="gl-pk-tags">
         {perk.bootstrapped_ok && <span className="gl-boot">Bootstrapped OK</span>}
-        {perk.agreed_on && (
+        {perk.agreed_on && status !== "in_discussion" && (
           <span className="gl-checked">
             {memberDateLabel(status)}{" "}
             <time dateTime={perk.agreed_on}>{formatChecked(perk.agreed_on)}</time>
           </span>
         )}
       </p>
+      {perk.claim_url && (
+        <a
+          className="gl-btn gl-btn-sm gl-pk-go"
+          href={perk.claim_url}
+          target="_blank"
+          rel="noopener"
+        >
+          Apply on {claimDomain(perk.claim_url)}
+          <span className="gl-vh">
+            {" "}
+            for {perk.programme || perk.company} (opens in a new tab)
+          </span>
+        </a>
+      )}
     </article>
   );
 }
 
 function PerkCard({ perk }: { perk: Perk }) {
   const headingId = `perk-${perk.id}-h`;
-  const letter = perk.company.trim().charAt(0).toUpperCase();
 
   if (isOpen(perk)) {
     return (
       <article
-        className="gl-pk gl-pk--open"
+        className={`gl-pk gl-pk--open${perk.member_status ? " gl-pk--status" : ""}`}
         id={`perk-${perk.id}`}
         data-perk-id={perk.id}
         aria-labelledby={headingId}
       >
+        {perk.member_status && <Stamp label={memberStamp(perk.member_status)} />}
         <div className="gl-pk-top">
-          <span className="gl-mark" aria-hidden="true">
-            {letter}
-          </span>
+          <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
           <div>
             <h3 className="gl-pk-co" id={headingId}>
               {perk.company}
@@ -194,9 +214,7 @@ function PerkCard({ perk }: { perk: Perk }) {
       >
         <span className="gl-stamp gl-stamp--long">Not available</span>
         <div className="gl-pk-top">
-          <span className="gl-mark" aria-hidden="true">
-            {letter}
-          </span>
+          <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
           <div>
             <h3 className="gl-pk-co" id={headingId}>
               {perk.company}
@@ -233,9 +251,7 @@ function PerkCard({ perk }: { perk: Perk }) {
     >
       <span className="gl-stamp">Example</span>
       <div className="gl-pk-top">
-        <span className="gl-mark" aria-hidden="true">
-          {letter}
-        </span>
+        <PerkMark company={perk.company} src={perkLogoSrc(perk)} />
         <div>
           <h3 className="gl-pk-co" id={headingId}>
             {perk.company}
@@ -285,14 +301,13 @@ export default function PerksPage() {
               Bali Startup &amp; Tech is the community for founders, entrepreneurs
               and remote builders in Bali, and wherever you build from next.
               Public startup programmes are listed with a link to each vendor.
-              Member offers with agreed terms are listed separately, and they are
-              not claimable from this page while a code or partner link is still
-              being set up.
+              Community offers are grouped as Available now, Coming soon or In
+              discussion. Private codes and unique coupon links stay off this page.
             </p>
             <div className="gl-head-ctas">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=perks-head">
+              <a className="gl-btn gl-btn-paper" href="/join?src=perks-head">
                 Join the community
-              </Link>
+              </a>
               <a className="gl-link" href="#member-offers">
                 Member offers
               </a>
@@ -310,42 +325,31 @@ export default function PerksPage() {
               </p>
             </div>
             <div className="gl-kind-tile gl-kind-terms">
-              <b>{FACTS.withTerms}</b>
-              <h2>Agreed terms</h2>
+              <b>{FACTS.availableNow}</b>
+              <h2>Available now</h2>
               <p className="gl-k-sub">
-                {FACTS.confirmed} confirmed, {FACTS.approved} approved
+                {FACTS.availableCommunity} community offers, {FACTS.availablePublic} public
+                programmes
               </p>
               <p>
-                Terms are stated on each card. Claiming is not open on this page.
-                Codes stay private, and partner or application links are not
-                published here.
+                Terms are stated on each card. Public programmes, and any public
+                application page, link out. Private codes and unique coupon links
+                are not published here.
               </p>
             </div>
-            {FACTS.pending > 0 && (
+            {FACTS.comingSoon + FACTS.inDiscussion > 0 && (
               <div className="gl-kind-tile gl-kind-wait">
-                <b>{FACTS.pending}</b>
-                <h2>Not claimable yet</h2>
+                <b>{FACTS.comingSoon + FACTS.inDiscussion}</b>
+                <h2>Coming soon and in discussion</h2>
                 <p className="gl-k-sub">
-                  {[
-                    FACTS.activation ? `${FACTS.activation} activation pending` : "",
-                    FACTS.terms ? `${FACTS.terms} terms pending` : "",
-                  ]
-                    .filter(Boolean)
-                    .join(", ")}
+                  {FACTS.comingSoon} coming soon, {FACTS.inDiscussion} in discussion
                 </p>
                 <p>
-                  {FACTS.activation > 0 && (
-                    <>
-                      {FACTS.activation} {FACTS.activation === 1 ? "is" : "are"} agreed
-                      and waiting on activation.{" "}
-                    </>
-                  )}
-                  {FACTS.terms > 0 && (
-                    <>
-                      {FACTS.terms} {FACTS.terms === 1 ? "has" : "have"} an offer in,
-                      with terms still being confirmed.
-                    </>
-                  )}
+                  {FACTS.comingSoon}{" "}
+                  {FACTS.comingSoon === 1 ? "benefit is" : "benefits are"} agreed and
+                  still being set up. {FACTS.inDiscussion}{" "}
+                  {FACTS.inDiscussion === 1 ? "is a conversation" : "are conversations"}{" "}
+                  with no agreed benefit yet, so no discount is stated.
                 </p>
               </div>
             )}
@@ -383,10 +387,11 @@ export default function PerksPage() {
           <div className="gl-finder-head">
             <h2 id="find-title">Find a perk</h2>
             <p>
-              Member offers sit in their own sections. Public programmes and example
-              listings follow, grouped by category. Values on open programmes are in
-              US dollars, as each vendor states them. Member offers do not link out
-              to a claim page.
+              Member offers sit in their own sections: Available now, Coming soon
+              and In discussion. Public programmes and example listings follow,
+              grouped by category. Values on open programmes are in US dollars, as
+              each vendor states them. Private codes and unique coupon links are
+              not on this page.
             </p>
           </div>
 
@@ -507,13 +512,13 @@ export default function PerksPage() {
           <span className="gl-crest" aria-hidden="true" />
           <h2 id="perks-final-title">Perks come with membership</h2>
           <p>
-            Join free. You get the chat and every event. Member offers are listed
-            once the terms are agreed, and claiming opens when the code or partner
-            link is ready.
+            Join free. You get the chat and every event. Available now offers are
+            listed with their terms. Private codes and unique coupon links stay off
+            this page.
           </p>
-          <Link className="gl-btn gl-btn-paper" href="/join?src=perks-foot">
+          <a className="gl-btn gl-btn-paper" href="/join?src=perks-foot">
             Join the community
-          </Link>
+          </a>
         </div>
       </section>
     </div>

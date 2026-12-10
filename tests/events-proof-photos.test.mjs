@@ -17,13 +17,15 @@ const require = createRequire(import.meta.url);
 
 // Transpile the lib modules to CommonJS in a temp dir (no build needed).
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "bstc-events-test-"));
-for (const name of ["schema", "constants", "event-status", "venues", "event-history", "event-photos"]) {
+for (const name of ["schema", "constants", "event-status", "venues", "event-history", "event-photos", "og"]) {
   const src = fs.readFileSync(path.join(root, "src/lib", `${name}.ts`), "utf8");
   let out = ts.transpileModule(src, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, esModuleInterop: true, resolveJsonModule: true },
   }).outputText;
-  out = out.replace(/require\("\.\/([\w-]+)"\)/g, 'require("./$1.cjs")');
-  out = out.replace(/require\("\.\.\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
+  // "./venues" and "@/lib/constants" (og.ts) both name a module compiled into this folder.
+  out = out.replace(/require\("(?:\.|@\/lib)\/([\w-]+)"\)/g, 'require("./$1.cjs")');
+  // "../data/x.json" and "@/data/x.json" (og.ts, since 30 Nov) both name a file in src/data.
+  out = out.replace(/require\("(?:\.\.|@)\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }
 const { getEventSchema, getEventOrganizer } = require(path.join(tmp, "schema.cjs"));
@@ -108,15 +110,15 @@ test("past pages that match a Meetup night use that night's end time", () => {
   }
 });
 
-test("the dated record matches the Meetup group check of 11 Nov 2026", () => {
+test("the dated record matches the Meetup group check of 28 Nov 2026", () => {
   const all = H.getHistoryStats();
-  assert.equal(H.HISTORY_CHECKED, "11 Nov 2026");
-  assert.equal(all.nights, 53);
-  assert.equal(all.dinners, 37);
-  assert.equal(all.howIAi, 16);
-  assert.equal(all.rsvps, 2620);
+  assert.equal(H.HISTORY_CHECKED, "28 Nov 2026");
+  assert.equal(all.nights, 56);
+  assert.equal(all.dinners, 38);
+  assert.equal(all.howIAi, 18);
+  assert.equal(all.rsvps, 2702);
   assert.equal(all.firstDate, "2023-11-09");
-  assert.deepEqual(H.EVENT_HISTORY.group, { members: 2788, ratingAverage: 4.65, ratingCount: 155 });
+  assert.deepEqual(H.EVENT_HISTORY.group, { members: 2858, ratingAverage: 4.66, ratingCount: 158 });
 });
 
 test("history labels are consistent and newest first", () => {
@@ -126,7 +128,7 @@ test("history labels are consistent and newest first", () => {
   assert.equal(label("2026-06-18"), "Drinks & Dinner #37");
   assert.equal(label("2026-04-30"), "Drinks & Dinner #36");
   assert.equal(label("2026-03-24"), "Melbourne Drinks & Dinner #1");
-  assert.equal(H.nightLabel(H.getNights("how-i-ai")[0]), "How I AI Edition 18");
+  assert.equal(H.nightLabel(H.getNights("how-i-ai")[0]), "How I AI Edition 21");
 });
 
 test("a history row links this site's page only for the same series, date and number", () => {
@@ -142,16 +144,32 @@ test("a history row links this site's page only for the same series, date and nu
   assert.equal(link("2023-11-09", "drinks-and-dinner"), undefined);
 });
 
+// 30 Nov 2026: 24 of the organisers' own photos (20, then 4 more) joined the 31 from Canggu nights. Their venue
+// isn't recorded, so the shared caption no longer says Canggu. An alt may say "over drinks"; it
+// must never name the Drinks & Dinner series. 6 Dec 2026: 2 more of the organisers' photos, both smiling rooms.
 test("photos exist at their stated size, and captions never name a night, series or venue", () => {
-  assert.equal(P.EVENT_PHOTOS.length, 25);
+  assert.equal(P.EVENT_PHOTOS.length, 57);
+  assert.equal(new Set(P.EVENT_PHOTOS.map((p) => p.src)).size, 57);
   for (const p of P.EVENT_PHOTOS) {
-    assert.ok(fs.existsSync(path.join(root, "public", p.src)), p.src);
+    const file = path.join(root, "public", p.src);
+    assert.ok(fs.existsSync(file), p.src);
     assert.ok(p.alt && p.width > 0 && p.height > 0, p.src);
-    assert.doesNotMatch(p.alt, /#\d|edition|how i ai|drinks|dinner #|yema|seoul soul|berawa|melbourne/i, p.src);
+    assert.doesNotMatch(p.alt, /#\d|edition|how i ai|drinks (&|and) dinner|dinner #|yema|seoul soul|berawa|melbourne/i, p.src);
+    assert.doesNotMatch(p.alt, /[\u2013\u2014]/, p.src);
   }
-  assert.match(P.PHOTO_CAPTION, /Bali Startup & Tech nights in Canggu/);
-  assert.doesNotMatch(P.PHOTO_CAPTION, /yema|seoul|how i ai|drinks & dinner|#\d/i);
-  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 25);
+  assert.match(P.PHOTO_CAPTION, /^Photos from Bali Startup & Tech nights\./);
+  assert.doesNotMatch(P.PHOTO_CAPTION, /canggu|yema|seoul|how i ai|drinks & dinner|#\d/i);
+  for (const mix of ["dinner", "talks", "all"]) assert.equal(new Set(P.getEventPhotos(mix).map((p) => p.src)).size, 57);
+});
+
+// 6 Dec 2026: smiling faces in full rooms lead each mix, where crowds seen from behind used to.
+test("happy, full rooms lead each photo mix, and the home band names real photos", () => {
+  const first = (mix) => P.getEventPhotos(mix)[0].src;
+  assert.equal(first("all"), "/images/photos/events/undated_bstc_smiling-crowd-by-the-bar.jpg");
+  assert.equal(first("dinner"), "/images/photos/events/undated_bstc_smiling-crowd-by-the-bar.jpg");
+  assert.equal(first("talks"), "/images/photos/events/undated_bstc_speaker-and-packed-garden.jpg");
+  assert.equal(P.photosByName(P.HOME_BAND).length, P.HOME_BAND.length);
+  for (const p of P.photosByName(P.HOME_BAND)) assert.ok(p.width > p.height, `${p.src}: the home band is 4:3 tiles, landscape only`);
 });
 
 test("unknown event slugs are real 404s (dynamicParams = false on both event routes)", () => {
