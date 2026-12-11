@@ -136,4 +136,4 @@ And many of them are doing it from Bali.
 
 ---
 
-*BSTC connects 2,700+ founders and builders (Meetup, 25 Oct 2026) across Southeast Asia. [Join the community](/join?src=blog-state-of-ai-southeast-asia-2026-inline) to be part of the conversation shaping AI in the region.*
+*BSTC connects 2,850+ members on Meetup from 100+ countries (28 Nov 2026) across Southeast Asia. [Join the community](/join?src=blog-state-of-ai-southeast-asia-2026-inline) to be part of the conversation shaping AI in the region.*

@@ -132,7 +132,7 @@ Most clients will be overseas, but Bali is good for collaborators, subcontractor
 - **Networking drinks and dinner, the second Thursday of every month,** 6:30pm at Yema Kitchen, Canggu. A broader room of founders, operators and agency owners. Every date is on the [Drinks & Dinner page](/drinks-and-dinner).
 - **Read the playbooks.** [The rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) covers the models people run here, and Remote Builders' [AI automation agency guide](https://remotebuilders.io/guides/ai-automation-agency/?src=bstc-running-an-agency-from-bali) covers packaging, pricing and contracts.
 
-BSTC's Meetup group has 2,700+ members (25 Oct 2026). Don't pitch at the table. Ask what people are building and go back the next week; referrals come from people who've seen you more than once. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline).
+BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and go back the next week; referrals come from people who've seen you more than once. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline).
 
 ## Tax
 
