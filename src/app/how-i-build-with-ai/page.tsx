@@ -67,7 +67,7 @@ const HIWA_FAQS = [
   {
     question: "Are 'How I Build with AI' sessions recorded?",
     answer:
-      "Yes. Every session is recorded and published as a podcast episode and video. Transcripts and key takeaways are published on our website.",
+      "No podcast episodes are published yet. Details of past sessions are on each event page.",
   },
 ];
 
@@ -78,7 +78,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
 
   return (
     <Link
-      href={`/how-i-build-with-ai/${e.slug}`}
+      href={`/events/${e.slug}`}
       className="group block rounded-lg border border-ink/10 bg-white/70 hover:bg-white hover:border-brand-red/20 transition-all overflow-hidden"
     >
       {/* Cover image */}
@@ -207,7 +207,6 @@ export default async function HIWAPage() {
           __html: JSON.stringify(jsonLd),
         }}
       />
-
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
@@ -289,7 +288,7 @@ export default async function HIWAPage() {
               {
                 time: "0:00",
                 title: "Welcome",
-                desc: "Host frames the session. Sponsor mention.",
+                desc: "Host frames the session and welcomes the room.",
               },
               {
                 time: "0:05",

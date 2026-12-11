@@ -3,16 +3,22 @@ import { canRsvpToEvent, isValidEventDate } from "./event-status";
 import { getVenue, organizerWebsite } from "./venues";
 import { OG_IMAGE_PATH } from "./og";
 
+export const personId = (name: string) =>
+  `${SITE.url}/leadership#${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+
+const HOW_I_AI_SERIES_ID = `${SITE.url}/how-i-build-with-ai#how-i-ai`;
+
 export function getOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${SITE.url}#organization`,
     name: SITE.fullName,
-    alternateName: [SITE.name, "Bali Tech Community", "BSTC Community"],
+    alternateName: [SITE.name, "Bali Tech Community", "BSTC Community", "Bali Startup & Tech"],
     url: SITE.url,
     logo: {
       "@type": "ImageObject",
+      "@id": `${SITE.url}#logo`,
       url: `${SITE.url}/images/logo.svg`,
       width: 512,
       height: 512,
@@ -20,11 +26,10 @@ export function getOrganizationSchema() {
     image: `${SITE.url}${OG_IMAGE_PATH}`,
     description: SITE.description,
     slogan: "Signal over noise. Builders first.",
-    foundingDate: SITE.founded,
     founders: [
-      { "@type": "Person", name: "Lachlan McRitchie", jobTitle: "Co-founder & Primary Organiser" },
-      { "@type": "Person", name: "Josh Morrow", jobTitle: "Co-founder & Growth Lead" },
-      { "@type": "Person", name: "Matthew Carr", jobTitle: "Co-founder & Community Lead" },
+      { "@type": "Person", "@id": personId("Lachlan McRitchie"), name: "Lachlan McRitchie", jobTitle: "Co-founder & Primary Organiser" },
+      { "@type": "Person", "@id": personId("Josh Morrow"), name: "Josh Morrow", jobTitle: "Co-founder & Growth Lead" },
+      { "@type": "Person", "@id": personId("Matthew Carr"), name: "Matthew Carr", jobTitle: "Co-founder & Community Lead" },
     ],
     email: CONTACT_EMAIL,
     address: {
@@ -73,11 +78,6 @@ export function getOrganizationSchema() {
         "@type": "InteractionCounter",
         interactionType: "https://schema.org/JoinAction",
         userInteractionCount: STATS.members,
-      },
-      {
-        "@type": "InteractionCounter",
-        interactionType: "https://schema.org/AttendEvent",
-        userInteractionCount: STATS.events,
       },
     ],
   };
@@ -165,6 +165,8 @@ export function getEventSchema(event: {
   endTime?: string;
   // A real photo from a BSTC night, listed in `image` before the cover graphic.
   photo?: string;
+  // "how-i-ai" links the edition to the How I AI EventSeries.
+  series?: string;
 }, now: Date = new Date()) {
   if (!isValidEventDate(event.date)) return null;
 
@@ -190,6 +192,7 @@ export function getEventSchema(event: {
   return {
     "@context": "https://schema.org",
     "@type": "Event",
+    "@id": `${event.url}#event`,
     name: event.title,
     description: event.description,
     startDate: hasStart ? `${event.date}T${event.time}:00+08:00` : event.date,
@@ -233,6 +236,9 @@ export function getEventSchema(event: {
       },
     }),
     ...getEventModeratorContributor(),
+    ...(event.series === "how-i-ai" && {
+      superEvent: { "@id": HOW_I_AI_SERIES_ID },
+    }),
     image: images.length ? images : undefined,
     url: event.url,
     // Only open, future events advertise an available (free) ticket.
@@ -382,6 +388,7 @@ export function getPersonSchema(person: {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": personId(person.name),
     name: person.name,
     jobTitle: person.role,
     ...(person.bio && { description: person.bio }),
@@ -389,6 +396,7 @@ export function getPersonSchema(person: {
     ...(person.email && { email: person.email }),
     worksFor: {
       "@type": "Organization",
+      "@id": `${SITE.url}#organization`,
       name: SITE.fullName,
       url: SITE.url,
     },

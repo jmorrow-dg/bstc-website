@@ -97,6 +97,7 @@ export default async function HIWAEpisodePage({
     description: e.description,
     date: e.date,
     time: e.time,
+    series: e.series,
     venue: e.venue,
     // Same night as /events/<slug>, which is the canonical page we rank.
     url: `${SITE.url}/events/${e.slug}`,

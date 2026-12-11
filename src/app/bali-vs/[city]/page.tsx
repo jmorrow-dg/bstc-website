@@ -4,9 +4,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
-import { CITY_COMPARISONS, type CityComparison } from "@/data/city-comparisons";
-import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
-import { getBreadcrumbSchema } from "@/lib/schema";
+import { CITY_COMPARISONS, getCityComparisonFaqs } from "@/data/city-comparisons";
+import { SITE } from "@/lib/constants";
+import { getBreadcrumbSchema, getFAQSchema, getItemListSchema } from "@/lib/schema";
 
 const BALI = {
   monthlyCost: 3500,
@@ -29,7 +29,7 @@ export async function generateMetadata({
   const c = CITY_COMPARISONS.find((x) => x.slug === params.city);
   if (!c) return { title: "Comparison Not Found" };
 
-  const title = `Bali vs ${c.city} for Founders (2026): Honest Comparison`;
+  const title = `Bali vs ${c.city} for Founders (2026)`;
   return withShareCard({
     title,
     description: c.metaDescription,
@@ -58,47 +58,6 @@ export async function generateMetadata({
   });
 }
 
-function getFaqSchema(c: CityComparison) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: `Is Bali or ${c.city} better for founders in 2026?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `Neither is universally better. Bali wins on founder community density, lifestyle leverage, and cost-to-quality ratio. ${c.city} wins on ${c.whyChooseCity[0].toLowerCase()}. The right choice depends on what you're optimising for.`,
-        },
-      },
-      {
-        "@type": "Question",
-        name: `How much does it cost to live in Bali vs ${c.city} as a founder?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `A comfortable founder lifestyle in Bali in 2026 costs around $3,500/month. In ${c.city} it's around $${c.monthlyCost.toLocaleString()}/month. These figures include accommodation, coworking, food, transport, and a buffer for social and travel.`,
-        },
-      },
-      {
-        "@type": "Question",
-        name: `Who should choose Bali over ${c.city}?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: c.whoShouldChooseBali,
-        },
-      },
-      {
-        "@type": "Question",
-        name: `Who should choose ${c.city} over Bali?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: c.whoShouldChooseCity,
-        },
-      },
-    ],
-  };
-}
-
 function Row({
   label,
   bali,
@@ -125,24 +84,33 @@ export default async function BaliVsCityPage({
   const c = CITY_COMPARISONS.find((x) => x.slug === params.city);
   if (!c) notFound();
 
-  const faqSchema = getFaqSchema(c);
+  const related = CITY_COMPARISONS.filter((x) => x.slug !== c.slug);
+  const faqSchema = getFAQSchema(getCityComparisonFaqs(c));
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Bali vs", url: "/blog" },
     { name: c.city, url: `/bali-vs/${c.slug}` },
   ]);
+  const relatedSchema = getItemListSchema({
+    name: "Compare Bali to other founder hubs",
+    items: related.map((other) => ({
+      name: `Bali vs ${other.city}`,
+      url: `/bali-vs/${other.slug}`,
+    })),
+  });
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([faqSchema, breadcrumbSchema]),
+          __html: JSON.stringify([faqSchema, breadcrumbSchema, relatedSchema]),
         }}
       />
 
       <div className="max-w-site mx-auto px-6 pt-8">
         <Breadcrumbs
+          schema={false}
           items={[
             { label: "Home", href: "/" },
             { label: "Bali vs", href: "/blog" },
@@ -259,7 +227,7 @@ export default async function BaliVsCityPage({
               For the full picture on Bali tax structures, read our{" "}
               <Link
                 href="/blog/bali-founder-tax-guide-2026"
-                className="text-brand-red hover:text-brand-white"
+                className="text-brand-red underline hover:text-brand-white"
               >
                 Bali Founder Tax Guide (2026)
               </Link>
@@ -332,7 +300,7 @@ export default async function BaliVsCityPage({
             Compare Bali to other founder hubs
           </h2>
           <div className="grid md:grid-cols-3 gap-4">
-            {CITY_COMPARISONS.filter((x) => x.slug !== c.slug).map((other) => (
+            {related.map((other) => (
               <Link
                 key={other.slug}
                 href={`/bali-vs/${other.slug}`}
@@ -357,16 +325,16 @@ export default async function BaliVsCityPage({
             Talk to founders who have chosen Bali
           </h2>
           <p className="text-brand-grey mb-6">
-            {MEMBERS_PLUS} builders in the BSTC community (Meetup, {MEETUP_CHECKED}) can tell you
-            what it&apos;s actually like.
+            BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026).
+            Meet founders who can tell you what building from Bali is like.
           </p>
-          <Link
-            href="/community"
+          <a
+            href={`/join?src=bali-vs-${c.slug}-foot`}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join BSTC
             <ArrowRight size={16} />
-          </Link>
+          </a>
         </div>
       </section>
     </>

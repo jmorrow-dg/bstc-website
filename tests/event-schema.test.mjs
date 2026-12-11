@@ -28,7 +28,7 @@ for (const name of ["schema", "constants", "event-status", "venues", "og"]) {
   out = out.replace(/require\("(?:\.\.|@)\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }
-const { getEventSchema, getEventOrganizer, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
+const { getEventSchema, getEventOrganizer, getEventSeriesSchema, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
 const { SITE } = require(path.join(tmp, "constants.cjs"));
 const { organizerWebsite } = require(path.join(tmp, "venues.cjs"));
 
@@ -202,6 +202,22 @@ test("validFrom is omitted, never invented, when no valid announced date is give
   assert.equal(s.offers.validFrom, undefined);
   const s2 = schemaFor({ ...e, announced: "2026-11-02" });
   assert.equal(s2.offers.validFrom, undefined);
+});
+
+test("the How I AI EventSeries organiser is the venue with its url, so the built-page check passes", async () => {
+  const { organizerProblems } = await import("../scripts/check-event-jsonld.mjs");
+  const edition = events.find((event) => event.slug === "how-i-ai-edition-22");
+  const next = schemaFor(edition, new Date("2026-12-01T08:00:00+08:00"));
+  const series = getEventSeriesSchema({
+    name: "How I AI",
+    description: "BSTC builder night",
+    url: `${SITE.url}/how-i-build-with-ai`,
+    next,
+  });
+  assert.ok(series);
+  assert.equal(series.organizer.name, "Seoul Soul Project");
+  assert.equal(series.organizer.url, ORGANIZER_URLS["Seoul Soul Project"]);
+  assert.deepEqual(organizerProblems(series, { requireName: true }), []);
 });
 
 test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));

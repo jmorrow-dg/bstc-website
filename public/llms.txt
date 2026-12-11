@@ -1,6 +1,6 @@
 # Bali Startup & Tech Community (BSTC)
 
-> BSTC is the largest tech and founder community in Bali, building across Southeast Asia. 2,850+ members from 100+ countries: funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders. 2,850+ on Meetup (2,858 on 28 Nov 2026). About 4,500 people at our nights since October 2023 (organisers' count, 28 Nov 2026). Founded October 2023. 55+ events, 4.7 average rating on Meetup (158 ratings), operational across Canggu, Ubud, Sanur, and Uluwatu.
+> BSTC is the largest tech and founder community in Bali. 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Every BSTC event is free, and joining is free. You order and pay for your own food and drinks at the venue.
 
 ## About this site
 
@@ -8,7 +8,7 @@ BSTC publishes original, first-party research and operator-written guides on wha
 
 - Bali and Indonesia founder infrastructure (PT PMA, KITAS, Golden Visa, taxation, banking, hiring)
 - Southeast Asia tech ecosystem dynamics (AI, fintech, B2B SaaS, marketplaces)
-- Founder community operations (running events, hackathons, retreats)
+- Founder community operations (running events and retreats; hackathons coming soon, date TBA)
 - Hub comparisons (Bali vs Singapore, HCMC, Bangkok, Chiang Mai, Lisbon, Dubai, Tbilisi, Medellin, Mexico City)
 
 All guides are written by Josh Morrow (Co-founder, BSTC) or named community leaders. Figures are sourced from BSTC member surveys, recorded event data, and verified 2026 operator experience.
@@ -26,7 +26,7 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [Events](https://www.balistartupandtech.com/events): Startup and tech events in Bali: upcoming dates, past events, photos and the dated record.
 - [Drinks & Dinner](https://www.balistartupandtech.com/drinks-and-dinner): The free monthly founder dinner at Yema Kitchen, Jl. Tanah Barak No.31, Canggu, usually on a Thursday from 6:30pm. Next dates, how the night runs, FAQ and every past night since 9 Nov 2023.
 - [How I AI](https://www.balistartupandtech.com/how-i-build-with-ai): The free weekly AI builder night at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu, every Wednesday. Editions, FAQ and every past edition since 15 Apr 2026.
-- [Join](https://www.balistartupandtech.com/join): Join the community. Sign up on this page and the community chat link (Telegram) arrives after signup; events are on Meetup and Luma.
+- [Join](https://www.balistartupandtech.com/join?src=llms-core): Join the community. Sign up on this page and the community chat link (Telegram) arrives after signup; events are on Meetup and Luma.
 - [Member perks](https://www.balistartupandtech.com/perks): 146 open startup programmes (each checked on the vendor's own page by 28 Oct 2026; 128 you apply for direct, 18 through a partner referral). 12 available now (9 community offers and 3 public programmes), 4 coming soon and 8 in discussion. Private codes and unique coupon links stay off this page. 57 example listings are still being negotiated, each labelled Example, and 1 example is not currently available.
 - [Bali members](https://www.balistartupandtech.com/members): members based in Bali, each linking to their profile in the Remote Builders member directory (https://remotebuilders.io/directory/). Refreshed daily.
 - [Community](https://www.balistartupandtech.com/community): values, how membership works, the member directory and FAQs.
@@ -99,13 +99,24 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 
 ## Key facts, safe to cite
 
-- Founded: October 2023 in Canggu, Bali, Indonesia.
+- Location: Canggu, Bali, Indonesia.
 - Weekly: "How I Build with AI" builder night in Canggu. Monthly: founder networking dinners.
-- Event record (BSTC Meetup group, checked 28 Nov 2026): 56 nights since 9 Nov 2023 (38 Drinks & Dinner nights, including Melbourne #1 and Berawa #36, and 18 How I AI editions), 2,702 RSVPs on Meetup alone, 4.66 out of 5 from 158 Meetup ratings, 2,858 Meetup group members.
-- Members: 2,850+ on Meetup (2,858 on 28 Nov 2026), from 100+ countries, plus 1,200+ in the WhatsApp community (28 Oct 2026). The two groups overlap, so they are not added together. It is the biggest tech community in Bali.
-- Events: 55+ hosted, 4.7 average rating from 158 ratings on Meetup (28 Nov 2026).
-- Attendance: about 4,500 people at BSTC nights since October 2023 (organisers' count, 28 Nov 2026).
-- Locations: Canggu (primary), with nodes in Ubud, Sanur, and Uluwatu; expansion across Southeast Asia underway.
-- Flagship series: "How I Build with AI" — live builder demos, intel drops, founder spotlights.
-- Co-founders: Lachlan McRitchie (Primary Organiser), Josh Morrow (Growth Lead, also runs David & Goliath), Matthew Carr (Community Lead).
+- Members: 2,850+ members on Meetup from 100+ countries (28 Nov 2026).
+- Events: every BSTC event is free. You order and pay for your own food and drinks at the venue.
+- Flagship series: "How I Build with AI": live builder demos, intel drops, founder spotlights.
+- Co-founders: Lachlan McRitchie (Primary Organiser), Josh Morrow (Growth Lead), Matthew Carr (Community Lead).
 - Contact: hello@remotebuilders.io.
+- Every BSTC event is free, and joining is free. You order and pay for your own food and drinks at the venue.
+- Event credit: Locally hosted by <Venue> · Moderated by Bali Startup & Tech Community.
+- Hackathons: coming soon, date TBA.
+
+## Upcoming events
+
+How I AI at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu. Dates below come from the event pages, checked 11 Dec 2026.
+- [How I AI, Edition 24](https://www.balistartupandtech.com/events/how-i-ai-edition-24): Wednesday 16 December 2026.
+- [How I AI, Edition 25](https://www.balistartupandtech.com/events/how-i-ai-edition-25): Wednesday 6 January 2027.
+
+Networking Drinks & Dinner at Yema Kitchen, Jl. Tanah Barak No.31, Canggu, 6:30 PM to 10:00 PM.
+- [Networking Drinks & Dinner #41](https://www.balistartupandtech.com/events/networking-drinks-dinner-canggu-41): Thursday 14 January 2027.
+
+Join: https://www.balistartupandtech.com/join?src=llms-events
