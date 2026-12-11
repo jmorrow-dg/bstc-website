@@ -3,12 +3,19 @@
 // says otherwise. Lachlan confirmed the carried-over claims true on 28 Oct 2026;
 // keep them.
 
+import { MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
+
+// Answer-first summary under the hero. Keep the approved member figure and its date together.
+export const ENTITY = {
+  text: `${SITE.fullName} (${SITE.name}) is Southeast Asia's largest tech community, built in Bali, with ${MEMBERS_PLUS} members on Meetup from ${STATS.countries}+ countries (${MEETUP_CHECKED}). Every BSTC event and joining are free. Join at`,
+  joinLabel: `${SITE.domain}/join`,
+  joinHref: `${SITE.joinForm}?src=home-entity`,
+};
+
 export const FORMATS = [
   {
     title: "Networking Night",
-    // Confirmed true by Lachlan, 28 Oct 2026
-    // ("40-80"). 2nd Thursday of the month: Meetup's dinner series, read 4 Nov 2026
-    desc: "40-80 founders, engineers, and VCs. Open mic intros. Host-facilitated connections. 2nd Thursday of every month.",
+    desc: "Founders, engineers and investors meet for introductions and conversations over drinks and dinner each month.",
     image: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg",
     alt: "A packed room at a Bali Startup & Tech night in Canggu",
     href: "/events",
@@ -29,14 +36,9 @@ export const FORMATS = [
   },
 ] as const;
 
-// Confirmed true by Lachlan, 28 Oct 2026
-// (the whole "Who's in the room" breakdown: 40 / 25 / 10 / 25)
-export const ROOM_MIX = [
-  { label: "Startup founders", pct: 40, className: "gl-c-founders" },
-  { label: "Engineers & devs", pct: 25, className: "gl-c-engineers" },
-  { label: "Investors & VCs", pct: 10, className: "gl-c-investors" },
-  { label: "Operators", pct: 25, className: "gl-c-operators" },
-] as const;
+// Approved replacement for the retired audience percentages.
+export const ROOM_MIX =
+  "Funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders.";
 
 export const VALUES = [
   {
