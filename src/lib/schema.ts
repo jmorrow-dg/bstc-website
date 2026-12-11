@@ -26,7 +26,6 @@ export function getOrganizationSchema() {
     image: `${SITE.url}${OG_IMAGE_PATH}`,
     description: SITE.description,
     slogan: "Signal over noise. Builders first.",
-    foundingDate: "2023-10",
     founders: [
       { "@type": "Person", "@id": personId("Lachlan McRitchie"), name: "Lachlan McRitchie", jobTitle: "Co-founder & Primary Organiser" },
       { "@type": "Person", "@id": personId("Josh Morrow"), name: "Josh Morrow", jobTitle: "Co-founder & Growth Lead" },
@@ -71,13 +70,9 @@ export function getOrganizationSchema() {
       "AI founders Bali",
       "tech events Bali",
     ].join(", "),
-    sameAs: [
-      SITE.meetup,
-      SITE.linkedin,
-      SITE.instagram,
-      "https://luma.com/balistartuptech",
-      "https://t.me/balistartuptech",
-    ].filter((url) => url !== "#"),
+    sameAs: [SITE.meetup, SITE.linkedin, SITE.instagram].filter(
+      (url) => url !== "#"
+    ),
     interactionStatistic: [
       {
         "@type": "InteractionCounter",
