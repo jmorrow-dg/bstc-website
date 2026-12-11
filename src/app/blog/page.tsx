@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import { Calendar, ArrowRight, Clock } from "lucide-react";
 import { getAllBlogPosts, ContentItem, BlogFrontmatter } from "@/lib/content";
 import { withShareCard } from "@/lib/og";
+import { getItemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = withShareCard({
   title: "Blog: Insights on Bali's Tech Scene, AI, and Startup Culture",
@@ -121,9 +122,20 @@ export default async function BlogPage() {
   const posts = await getAllBlogPosts();
   const featured = posts[0];
   const rest = posts.slice(1);
+  const postListSchema = getItemListSchema({
+    name: "BSTC founder guides and articles",
+    items: posts.map(({ frontmatter }) => ({
+      name: frontmatter.title,
+      url: `/blog/${frontmatter.slug}`,
+    })),
+  });
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(postListSchema) }}
+      />
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6">
