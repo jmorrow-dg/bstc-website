@@ -1,5 +1,5 @@
 ---
-title: "Bali Startup and Tech Networking Drinks & Dinner - Canggu #41"
+title: "Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #41"
 slug: networking-drinks-dinner-canggu-41
 date: "2027-01-14"
 time: "18:30"
@@ -19,8 +19,8 @@ coverImage: /images/photos/events/2024-05_bstc_packed-venue-networking.jpg
 coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 41st community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
 seo:
-  title: "Bali Startup and Tech Networking Drinks & Dinner - Canggu #41 | Bali Tech Events"
-  description: "Thursday 14 January, 6:30pm at Yema Kitchen, Canggu. Join Bali's founders, engineers and operators at BSTC's 41st networking drinks & dinner. Free entry, zero pitching."
+  title: "BSTC Networking Drinks & Dinner, Canggu #41"
+  description: "Thu 14 Jan, 6:30pm, Yema Kitchen, Canggu. Bali's founders, engineers and operators at BSTC's 41st networking drinks and dinner. Free entry, zero pitching."
   keywords:
     - Bali networking event
     - tech meetup Bali
@@ -39,6 +39,6 @@ Our 41st Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 14 Januar
 - 60-second intros max
 - Signal > Noise
 
-Hosted at Yema Kitchen, Canggu · Moderated by Bali Start-Up & Tech Community.
+Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
 Free entry. [RSVP on Luma](https://luma.com/mc5q56fu?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.

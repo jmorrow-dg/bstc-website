@@ -1,5 +1,5 @@
 ---
-title: "The Bali Founder's Tax Guide: Residency, Structures, and Staying Compliant (2026)"
+title: "Bali Founder Tax Guide: Residency Questions (2026)"
 slug: bali-founder-tax-guide-2026
 date: "2026-04-09"
 author: Josh Morrow
@@ -7,20 +7,35 @@ authorRole: Founder, BSTC
 category: guide
 readTime: "11 min"
 tags: ["bali", "tax", "founders", "indonesia", "residency", "PT PMA", "compliance"]
-excerpt: "The honest, founder-written guide to tax in Bali in 2026. Indonesian tax residency rules, the structures BSTC members actually use, the NHR-replacement options, and the mistakes that get expensive."
+excerpt: "Questions for a founder tax adviser, with a dated Indonesian tax-authority source on residency and links to visa, company and living-cost guides."
+keyTakeaways:
+  - "Indonesia's tax authority says domestic tax-subject tests include residence, more than 183 days in a 12-month period, or an intention to reside during a tax year."
+  - "A visa label alone does not settle tax residence; record your days and ask a qualified adviser to assess the applicable rules and treaty."
+  - "The example structures, fees and founder profiles below are older editorial scenarios. Their original member evidence and current cross-border advice are source needed."
+faq:
+  - question: "Does a Bali visa decide my Indonesian tax residency?"
+    answer: "No. Indonesia's tax authority describes residence, physical presence and intention tests for domestic tax-subject status. Ask a qualified Indonesian tax adviser to assess your facts and any applicable treaty."
+  - question: "How does the 183-day test work in Indonesia?"
+    answer: "Indonesia's tax authority says presence for more than 183 days in a 12-month period is one domestic tax-subject test. Residence or intention to reside can matter too, so counting days alone is not a complete assessment."
+  - question: "Does setting up a PT PMA settle a founder's personal tax position?"
+    answer: "No. Company tax, personal tax residency and immigration permission are separate questions. Obtain advice on the company and your individual position before choosing a structure."
 seo:
-  title: "Bali Founder Tax Guide 2026: Indonesian Residency, PT PMA, Compliance"
-  description: "How founders living in Bali handle tax in 2026. Indonesian tax residency, PT PMA, offshore structures, US/UK/EU founder considerations, and what to actually do."
+  title: "Bali Founder Tax Guide 2026: Residency, PT PMA, Rules"
+  description: "How founders in Bali handle tax in 2026: Indonesian tax residency, PT PMA, offshore structures, US, UK and EU founder points, and what to actually do."
   keywords: ["bali tax founder", "indonesia tax residency", "PT PMA tax", "expat tax bali", "indonesia 183 day rule", "founder tax indonesia", "bali tax 2026", "offshore structure bali"]
 ---
 
-# The Bali Founder's Tax Guide: Residency, Structures, and Staying Compliant (2026)
+# Bali Founder Tax Guide: Residency Questions (2026)
 
-This is the question every founder asks within their first month in Bali: **how does tax actually work here, and what do I need to do?**
+**How does Indonesian tax residency work for a founder living in Bali?** Indonesia's [tax authority explains](https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) that domestic tax-subject tests include living in Indonesia, being there for more than 183 days in a 12-month period, or intending to live there during a tax year. The tax-authority explainer was published 26 November 2026 and checked 11 December 2026. Your visa label alone does not decide the outcome; get advice on your facts and any applicable treaty.
 
 The honest answer is that it depends on five things: where you're a citizen, where you're earning income, how long you spend in Indonesia each year, what entities you operate through, and how clean you want your structure to be in five years when you sell or raise. Get any of those wrong and you create a future problem you don't need.
 
-This guide is written from the perspective of founders in the BSTC community who have actually navigated this. It is not legal or tax advice. Hire a real advisor in your home jurisdiction and a real Indonesian tax professional before making decisions. But this will give you the lay of the land so you know what to ask.
+This guide offers questions to take to advisers. Its older structure and cost examples need current country-specific review, and original evidence for claims about what BSTC members use is source needed. It is not legal or tax advice. Consult an adviser in your home jurisdiction and an Indonesian tax professional before making decisions. Keep your [living-cost budget](/blog/cost-of-living-bali-founder-2026) separate from tax and company costs.
+
+## Last checked and source limits
+
+The Indonesian residency summary above was checked against the tax authority on 11 December 2026. The cross-border structures, profile outcomes, adviser fees and community-wide claims further down this page were drafted earlier; source needed for current, comparable evidence. They are examples to discuss with qualified advisers, not a recommendation to adopt a particular structure.
 
 ## TL;DR
 
@@ -177,8 +192,21 @@ Real BSTC examples (anonymised). These are not legal recommendations. They're de
 
 ## Where to get real help
 
-- Talk to other founders in the BSTC community who have already navigated this. The [Telegram member chat](/community) is the fastest way to get warm referrals to trusted Indonesian tax advisors and international tax specialists.
-- Read our companion guides on the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide) and the [hiring developers in Indonesia playbook](/blog/hiring-developers-indonesia-founders-guide-2026).
+- Talk to other founders in Bali, then verify any suggestion with a qualified adviser. [Join Bali Startup & Tech Community](/join?src=blog-bali-founder-tax-guide-2026-advisers) to meet builders who have asked similar questions.
+- Read the companion guides on [Indonesia startup visas](/blog/indonesia-startup-visa-guide), [PT PMA setup](/blog/pt-pma-indonesia-founder-playbook-2026), [banking in Bali](/blog/banking-in-bali-for-foreigners) and [cost of living in Bali](/blog/cost-of-living-bali-founder-2026).
 - Come to the next [Builder Session](/events) where founder tax structuring is a topic that comes up regularly.
 
 This is the area where most founders look back and wish they'd spent two days and a few thousand dollars early on. Don't be one of them. Get the structure right, then forget about it and go build.
+
+## Frequently asked questions about founder tax in Bali
+
+### Does a Bali visa decide my Indonesian tax residency?
+No. Indonesia's tax authority describes residence, physical presence and intention tests for domestic tax-subject status. Ask a qualified Indonesian tax adviser to assess your facts and any applicable treaty.
+
+### How does the 183-day test work in Indonesia?
+Indonesia's tax authority says presence for more than 183 days in a 12-month period is one domestic tax-subject test. Residence or intention to reside can matter too, so counting days alone is not a complete assessment.
+
+### Does setting up a PT PMA settle a founder's personal tax position?
+No. Company tax, personal tax residency and immigration permission are separate questions. Obtain advice on the company and your individual position before choosing a structure.
+
+Last checked: 11 December 2026 for the Indonesian tax-authority residency summary. [Join Bali Startup & Tech Community](/join?src=blog-bali-founder-tax-guide-2026-foot) to meet other builders in Bali.
