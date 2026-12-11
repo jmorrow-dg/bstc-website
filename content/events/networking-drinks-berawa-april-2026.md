@@ -41,6 +41,6 @@ Free entry. RSVP on MeetUp to secure your spot. Join the WhatsApp community to s
 
 Previous edition: [BSTC Networking Night: April 2026](/events/networking-night-april-2026).
 
-Next edition: [BSTC Flagship Networking Night: May 2026](/events/flagship-networking-night-may-2026).
+Later events: [browse the verified event record](/events). The earlier May page was unpublished; its event record is source needed.
 
 [Join BSTC for free](/join?src=event-series) for community and event updates.

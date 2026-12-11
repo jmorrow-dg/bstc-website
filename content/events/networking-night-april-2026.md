@@ -33,7 +33,7 @@ Free entry. RSVP to secure your spot.
 
 ## More in this series
 
-Previous edition: [BSTC Networking Night: March 2026](/events/networking-night-march-2026).
+Previous events: [browse the verified event record](/events). The earlier March page was unpublished; its event record is source needed.
 
 Next edition: [Bali Startup & Tech Networking Drinks & Dinner: Berawa #36](/events/networking-drinks-berawa-april-2026).
 

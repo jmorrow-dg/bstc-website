@@ -48,4 +48,4 @@ Free entry. Please order dinner and/or drinks to support the venue that supports
 
 Previous edition: [How I AI: Edition #11](/events/how-i-ai-edition-11).
 
-Next edition: [How I AI | Edition 19](/events/how-i-ai-edition-19).
+Next confirmed edition: [browse the How I AI event record](/how-i-build-with-ai). Edition 19 was cancelled, so no event was held for it.

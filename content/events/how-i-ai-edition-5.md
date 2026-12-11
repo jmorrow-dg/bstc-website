@@ -42,6 +42,6 @@ Free entry. You order and pay for your own food and drinks at the venue, which s
 
 Previous edition: [How I AI: Edition #4](/events/how-i-ai-edition-4).
 
-Next edition: [How I AI: Edition #6](/events/how-i-ai-edition-6).
+Next confirmed edition: [browse the How I AI event record](/how-i-build-with-ai). Edition 6 needs a verified event record.
 
 [Join BSTC for free](/join?src=event-series) for community and event updates.

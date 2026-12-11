@@ -53,7 +53,7 @@ On any given night you're rubbing shoulders with ex-Facebook and Amazon engineer
 
 ## More in this series
 
-Previous edition: [BSTC Flagship Networking Night: May 2026](/events/flagship-networking-night-may-2026).
+Previous events: [browse the verified event record](/events). The earlier May page was unpublished; its event record is source needed.
 
 Next edition: [Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39](/events/networking-drinks-dinner-canggu-39).
 

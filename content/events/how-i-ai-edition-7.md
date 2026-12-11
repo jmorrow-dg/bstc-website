@@ -39,7 +39,7 @@ Free entry. You order and pay for your own food and drinks at the venue, which s
 
 ## More in this series
 
-Previous edition: [How I AI: Edition #6](/events/how-i-ai-edition-6).
+Previous confirmed editions: [browse the How I AI event record](/how-i-build-with-ai). Edition 6 needs a verified event record.
 
 Next edition: [How I AI: Edition #8](/events/how-i-ai-edition-8).
 
