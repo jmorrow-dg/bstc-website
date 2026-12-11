@@ -11,13 +11,22 @@ import path from "node:path";
 import { registerHooks } from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-// fixtures.ts imports "./event-status" without an extension; resolve it to the .ts file.
+// fixtures.ts imports extensionless TypeScript helpers. Its Going helper also
+// reaches event-history.json, which Node 24 requires an import attribute for.
+// Serve that local fixture as an ES module so this test can load the same code
+// without changing production imports.
 registerHooks({
   resolve(specifier, context, next) {
     if (specifier.startsWith(".") && !path.extname(specifier) && context.parentURL?.endsWith(".ts")) {
       return next(`${specifier}.ts`, context);
     }
     return next(specifier, context);
+  },
+  load(url, context, next) {
+    if (url.endsWith("/src/data/event-history.json")) {
+      return { format: "module", shortCircuit: true, source: `export default ${fs.readFileSync(fileURLToPath(url), "utf8")};` };
+    }
+    return next(url, context);
   },
 });
 
