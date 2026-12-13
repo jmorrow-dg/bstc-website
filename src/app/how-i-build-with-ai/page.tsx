@@ -6,7 +6,6 @@ import {
   getAllEvents,
   getHIWAEvents,
   getUpcomingEvents,
-  formatEventDate,
   ContentItem,
   EventFrontmatter,
 } from "@/lib/content";
@@ -71,7 +70,7 @@ const HIWA_FAQS = [
   },
 ];
 
-function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: Date }) {
+function EpisodeCard({ event, now, priority = false }: { event: ContentItem<EventFrontmatter>; now: Date; priority?: boolean }) {
   const { frontmatter: e } = event;
   const isUpcoming = getEventState(e, now) === "upcoming";
   const hasRecording = e.status === "completed" && Boolean(e.recap?.videoUrl);
@@ -88,6 +87,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
             src={e.coverImage}
             alt={e.title}
             fill
+            priority={priority}
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, 33vw"
           />
@@ -116,7 +116,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
           </span>
           {isUpcoming && <GoingPill going={goingKeyFor(e)} />}
           <span className="text-xs text-brand-grey">
-            {formatEventDate(e.date)}
+            {formatBaliDate(e.date)}
           </span>
         </div>
 
@@ -249,10 +249,11 @@ export default async function HIWAPage() {
       {/* Episodes Grid */}
       <section className="pb-16 md:pb-24">
         <div className="max-w-site mx-auto px-6">
+          <h2 className="sr-only">How I AI editions</h2>
           {orderedHiwa.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {orderedHiwa.map((event) => (
-                <EpisodeCard key={event.frontmatter.slug} event={event} now={now} />
+              {orderedHiwa.map((event, index) => (
+                <EpisodeCard key={event.frontmatter.slug} event={event} now={now} priority={index === 0} />
               ))}
             </div>
           ): (
