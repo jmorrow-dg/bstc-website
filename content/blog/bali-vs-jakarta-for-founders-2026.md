@@ -117,7 +117,7 @@ The practical pattern for Indonesia-based startups in 2026: hire engineering tal
 This is where Bali wins, and it is not a close call in 2026.
 
 **Bali (Canggu, Ubud, Sanur, Uluwatu):**
-- BSTC Networking Nights on the second Thursday of every month (40 to 80 builders).
+- BSTC Networking Drinks & Dinner in Canggu; check the [events calendar](/events) for the next date. Source needed for the old attendance estimate.
 - How I Build with AI series (monthly, live AI builds).
 - How I AI, BSTC's free weekly builder night, every Wednesday at Seoul Soul Project, Canggu.
 - Hackathons (coming soon, date TBA), founder roundtables, retreats, builder dinners.
