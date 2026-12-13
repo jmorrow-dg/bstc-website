@@ -315,7 +315,7 @@ export default function CommunityPage() {
             </p>
             <a
               href="/chapters"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-brand-white font-medium rounded transition-all glow-red"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-all glow-red"
             >
               <Globe size={18} />
               Lead or register your city
