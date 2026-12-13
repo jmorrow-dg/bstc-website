@@ -20,7 +20,7 @@ coverImageAlt: "A standing crowd watching the screen at a past Bali Startup & Te
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 23 | BSTC Bali"
-  description: "Wednesday 9 December, 6pm at Seoul Soul Project, Canggu. Edition 23 of BSTC's weekly builder night about making money with AI. Free entry, dinner & drinks at the venue."
+  description: "How I AI #23, 9 December 2026 at Seoul Soul Project, Canggu. Free BSTC builder night; guests pay for their own food and drinks."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -30,7 +30,7 @@ seo:
 
 **How I AI, Edition 23.** BSTC's weekly builder series at Seoul Soul Project, every Wednesday.
 
-Locally hosted by Seoul Soul Project · Moderated by Bali Start-Up & Tech Community.
+Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
@@ -48,4 +48,4 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-Free entry. Please order dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/irlzzq3t), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry. Please order and pay for your own dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/irlzzq3t), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
