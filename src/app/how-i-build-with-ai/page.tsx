@@ -85,7 +85,7 @@ function EpisodeCard({ event, now, priority = false }: { event: ContentItem<Even
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
             src={e.coverImage}
-            alt={e.title}
+            alt={e.coverImageAlt || e.title}
             fill
             priority={priority}
             className="object-cover group-hover:scale-105 transition-transform duration-500"
