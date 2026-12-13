@@ -8,6 +8,8 @@ import { CITY_COMPARISONS, getCityComparisonFaqs } from "@/data/city-comparisons
 import { SITE } from "@/lib/constants";
 import { getBreadcrumbSchema, getFAQSchema, getItemListSchema } from "@/lib/schema";
 
+export const dynamicParams = false;
+
 const BALI = {
   monthlyCost: 3500,
   founderDensity: "Very high",

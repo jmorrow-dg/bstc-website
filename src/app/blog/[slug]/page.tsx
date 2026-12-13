@@ -11,6 +11,8 @@ import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
 import { getBreadcrumbSchema, getFAQSchema, personId } from "@/lib/schema";
 import { FOUNDERS } from "@/data/founders";
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const posts = await getAllBlogPosts();
   return posts.map((post) => ({ slug: post.frontmatter.slug }));
