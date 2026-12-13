@@ -20,7 +20,7 @@ coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 40th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
 seo:
   title: "BSTC Networking Drinks & Dinner, Canggu #40"
-  description: "Thu 10 Dec, 6:30pm, Yema Kitchen, Canggu. Bali's founders, engineers and operators at BSTC's 40th networking drinks and dinner. Free entry, zero pitching."
+  description: "BSTC Networking Drinks & Dinner #40 at Yema Kitchen, Canggu. Free entry; guests order and pay for their own food and drinks. No hard selling."
   keywords:
     - Bali networking event
     - tech meetup Bali
@@ -41,4 +41,4 @@ Our 40th Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 10 Decemb
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-Free entry. [RSVP on Luma](https://luma.com/bqa10v0m?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry; order and pay for your own food and drinks. [RSVP on Luma](https://luma.com/bqa10v0m?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
