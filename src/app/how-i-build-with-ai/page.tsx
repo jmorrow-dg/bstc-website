@@ -70,7 +70,7 @@ const HIWA_FAQS = [
   },
 ];
 
-function EpisodeCard({ event, now, priority = false }: { event: ContentItem<EventFrontmatter>; now: Date; priority?: boolean }) {
+function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now: Date }) {
   const { frontmatter: e } = event;
   const isUpcoming = getEventState(e, now) === "upcoming";
   const hasRecording = e.status === "completed" && Boolean(e.recap?.videoUrl);
@@ -87,7 +87,6 @@ function EpisodeCard({ event, now, priority = false }: { event: ContentItem<Even
             src={e.coverImage}
             alt={e.coverImageAlt || e.title}
             fill
-            priority={priority}
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, 33vw"
           />
@@ -255,8 +254,8 @@ export default async function HIWAPage() {
           <h2 className="sr-only">How I AI editions</h2>
           {orderedHiwa.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {orderedHiwa.map((event, index) => (
-                <EpisodeCard key={event.frontmatter.slug} event={event} now={now} priority={index === 0} />
+              {orderedHiwa.map((event) => (
+                <EpisodeCard key={event.frontmatter.slug} event={event} now={now} />
               ))}
             </div>
           ): (
