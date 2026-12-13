@@ -310,7 +310,7 @@ export default async function Home() {
               <article key={item.question}>
                 <h3>{item.question}</h3>
                 <p>{item.answer}</p>
-                {"href" in item && (
+                {item.href && item.linkLabel && (
                   <a className="gl-link" href={item.href}>{item.linkLabel}</a>
                 )}
               </article>

@@ -13,7 +13,12 @@ export const ENTITY = {
 };
 
 // Short answers for the community head terms. These use approved facts only.
-export const HOME_ANSWERS = [
+export const HOME_ANSWERS: {
+  question: string;
+  answer: string;
+  href?: string;
+  linkLabel?: string;
+}[] = [
   {
     question: "Who is BSTC for?",
     answer:
@@ -33,16 +38,16 @@ export const HOME_ANSWERS = [
     href: "/join?src=home-answers",
     linkLabel: "Join BSTC for free",
   },
-] as const;
+];
 
 // Live routes checked on 14 Dec 2026. Keep this row focused on the cluster hubs.
-export const HOME_GUIDE_LINKS = [
+export const HOME_GUIDE_LINKS: { href: string; label: string }[] = [
   { href: "/events", label: "Upcoming tech events in Bali" },
   { href: "/blog/cost-of-living-bali-founder-2026", label: "Cost of living in Bali for founders" },
   { href: "/blog/best-coworking-spaces-bali-founders-2026", label: "Coworking spaces in Bali for founders" },
   { href: "/blog/bali-angel-investors-2026", label: "Meeting angel investors in Bali" },
   { href: "/bali-vs/chiang-mai", label: "Compare Bali with Chiang Mai" },
-] as const;
+];
 
 export const FORMATS = [
   {
