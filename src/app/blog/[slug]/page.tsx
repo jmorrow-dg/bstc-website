@@ -149,7 +149,11 @@ export default async function BlogPostPage({
   if (!post) notFound();
 
   const allPosts = await getAllBlogPosts();
-  const { frontmatter: p, htmlContent } = post;
+  const { frontmatter: p } = post;
+  // Give each wide table its own horizontal scroll area on narrow screens.
+  const htmlContent = post.htmlContent
+    .replace(/<table>/g, '<div class="my-7 overflow-x-auto"><table>')
+    .replace(/<\/table>/g, "</table></div>");
   const articleSchema = getArticleSchema(p);
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
@@ -266,7 +270,7 @@ export default async function BlogPostPage({
 
             {/* Content */}
             <div
-              className="prose prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-p:leading-relaxed prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red prose-a:no-underline hover:prose-a:text-brand-white prose-h1:text-2xl prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-lg prose-blockquote:border-brand-red prose-blockquote:text-brand-grey"
+              className="prose prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-p:leading-relaxed prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red prose-a:no-underline hover:prose-a:text-brand-white prose-h1:text-2xl prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-lg prose-table:my-0 prose-blockquote:border-brand-red prose-blockquote:text-brand-grey"
               dangerouslySetInnerHTML={{ __html: htmlContent }}
             />
 
