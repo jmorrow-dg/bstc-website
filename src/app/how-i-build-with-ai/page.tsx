@@ -241,6 +241,9 @@ export default async function HIWAPage() {
                 </Link>, {when}. Free entry.
               </p>
             )}
+            <a href="/join?src=how-i-ai-hero" className="inline-flex items-center gap-2 text-brand-red font-medium mt-6">
+              Join the community <ArrowRight size={16} aria-hidden="true" />
+            </a>
           </div>
           <HeroPhoto name={HERO_PHOTOS.howIBuildWithAi} className="max-w-xl lg:max-w-none" />
         </div>
