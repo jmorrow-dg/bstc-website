@@ -107,6 +107,20 @@
 .gl-next-strip p { font-size: 16px; margin-right: auto; }
 .gl-next-strip strong { font-weight: 600; }
 
+/* Short community answers and cluster paths */
+.gl-home-answers { padding-block: clamp(36px, 5vw, 64px); background: var(--gl-white); }
+.gl-page .gl-home-answers h2 { font-size: clamp(38px, 4vw, 60px); max-width: 18ch; margin-bottom: 24px; }
+.gl-answer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.gl-answer-grid article { border-top: 4px solid var(--gl-navy); padding-top: 16px; display: grid; gap: 12px; align-content: start; }
+.gl-page .gl-answer-grid h3 { font-size: clamp(26px, 2.4vw, 34px); }
+.gl-answer-grid p { max-width: 42ch; }
+.gl-answer-grid .gl-link { justify-self: start; }
+.gl-guide-row { border-top: 2px solid var(--gl-chalk); margin-top: 32px; padding-top: 20px; }
+.gl-page .gl-guide-row h3 { font-size: clamp(26px, 2.4vw, 34px); margin-bottom: 12px; }
+.gl-guide-row ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.gl-guide-row a { display: block; border: 2px solid var(--gl-navy); padding: 8px 12px; font-weight: 600; text-decoration: none; }
+.gl-guide-row a:hover { background: var(--gl-navy); color: var(--gl-white); }
+
 /* Scoreboard */
 .gl-score-sec { padding-block: clamp(40px, 5vw, 64px) 0; }
 .gl-entity { font-size: clamp(19px, 1.9vw, 26px); font-weight: 600; line-height: 1.35; max-width: 62ch; margin-bottom: clamp(24px, 3vw, 36px); }
@@ -489,6 +503,7 @@
 }
 /* Phone */
 @media (max-width: 760px) {
+  .gl-answer-grid { grid-template-columns: 1fr; }
   .gl-meet-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .gl-meet-text { padding: 10px 10px 14px; }
   .gl-meet-line { font-size: 14px; }

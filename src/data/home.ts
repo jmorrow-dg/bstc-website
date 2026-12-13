@@ -12,6 +12,38 @@ export const ENTITY = {
   joinHref: `${SITE.joinForm}?src=home-entity`,
 };
 
+// Short answers for the community head terms. These use approved facts only.
+export const HOME_ANSWERS = [
+  {
+    question: "Who is BSTC for?",
+    answer:
+      "Bali Startup & Tech Community (BSTC) brings founders, entrepreneurs, engineers, operators, investors and remote builders together around tech in Bali.",
+  },
+  {
+    question: "Where do founders meet in Bali?",
+    answer:
+      "BSTC meets in Canggu, Bali, at builder nights and networking drinks and dinner. See the next gathering on the events page.",
+    href: "/events",
+    linkLabel: "See upcoming BSTC events",
+  },
+  {
+    question: "What does it cost?",
+    answer:
+      "Joining BSTC and attending every BSTC event are free. You order and pay for your own food and drinks at the venue.",
+    href: "/join?src=home-answers",
+    linkLabel: "Join BSTC for free",
+  },
+] as const;
+
+// Live routes checked on 14 Dec 2026. Keep this row focused on the cluster hubs.
+export const HOME_GUIDE_LINKS = [
+  { href: "/events", label: "Upcoming tech events in Bali" },
+  { href: "/blog/cost-of-living-bali-founder-2026", label: "Cost of living in Bali for founders" },
+  { href: "/blog/best-coworking-spaces-bali-founders-2026", label: "Coworking spaces in Bali for founders" },
+  { href: "/blog/bali-angel-investors-2026", label: "Meeting angel investors in Bali" },
+  { href: "/bali-vs/chiang-mai", label: "Compare Bali with Chiang Mai" },
+] as const;
+
 export const FORMATS = [
   {
     title: "Networking Night",

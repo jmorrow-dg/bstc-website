@@ -27,6 +27,8 @@ import {
   CREDIBILITY,
   ENTITY,
   FORMATS,
+  HOME_ANSWERS,
+  HOME_GUIDE_LINKS,
   GUIDE_TOPICS,
   ROOM_MIX,
   TEASER_EXAMPLE_PERKS,
@@ -296,6 +298,32 @@ export default async function Home() {
               </>
             )}
           </div>
+        </div>
+      </section>
+
+      {/* Short answers and paths for the Bali community head terms. */}
+      <section className="gl-home-answers" aria-labelledby="home-answers-title">
+        <div className="gl-wrap">
+          <h2 id="home-answers-title">Bali startup and tech community, in brief</h2>
+          <div className="gl-answer-grid">
+            {HOME_ANSWERS.map((item) => (
+              <article key={item.question}>
+                <h3>{item.question}</h3>
+                <p>{item.answer}</p>
+                {"href" in item && (
+                  <a className="gl-link" href={item.href}>{item.linkLabel}</a>
+                )}
+              </article>
+            ))}
+          </div>
+          <nav className="gl-guide-row" aria-label="Guides and events">
+            <h3>Guides and events</h3>
+            <ul>
+              {HOME_GUIDE_LINKS.map((item) => (
+                <li key={item.href}><Link href={item.href}>{item.label}</Link></li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </section>
 
