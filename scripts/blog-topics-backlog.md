@@ -44,7 +44,7 @@ How this works: two queues.
 - [x] Pre-seed to Series A in Southeast Asia: a 2026 founder's playbook
 - [x] Cross-border team setup in Southeast Asia: PT PMA vs Singapore Pte Ltd vs EOR
 - [x] The state of crypto and Web3 in Bali (2026)
-- [ ] How to raise a pre-seed round from Southeast Asia
+- [x] How to raise a pre-seed round from Southeast Asia (covered in the pre-seed to Series A owner guide)
 - [ ] Building an AI agency in Bali: the BSTC operator playbook
 - [ ] Why Singapore founders are relocating to Bali in 2026
 - [ ] Best cafes in Canggu for founder deep work
