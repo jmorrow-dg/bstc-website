@@ -27,6 +27,8 @@ faq:
     answer: "This guide does not verify a current public list. Check the Indonesian OSS system or ask a qualified adviser for the specific company and licence record you need."
   - question: "Does every PT PMA need an audit?"
     answer: "Audit duties depend on the company's circumstances and current rules. This guide does not establish a universal requirement. Ask an Indonesian accountant or corporate lawyer to assess your company."
+  - question: "What should an overseas founder check before using a Bali company address?"
+    answer: "Ask an Indonesian adviser to verify the address against the company deed, tax and OSS records, the actual KBLI activity, local zoning, correspondence access and the provider's term and renewal rights. Keep evidence of the right to use the premises and ask how a later address change is filed. A coworking desk or mail service is not automatically a valid registered office."
 seo:
   title: "PT PMA Indonesia 2026: Capital and Setup Guide"
   description: "PT PMA setup in Indonesia: current capital and investment rules, OSS and KBLI checks, a quote worksheet and questions for a qualified adviser."
@@ -68,6 +70,12 @@ The order, documents and time required depend on the actual activity and licence
 For each step, ask who is responsible, what official record will show completion and which later step depends on it. Keep a copy of the current regulation, the chosen KBLI description and the advice that connects them to the activity you will actually perform. If an agent suggests a code that does not describe the product or service, ask for a written explanation before filing.
 
 The plan should also state who will maintain OSS details after incorporation. A company can change its products, address, owners or hiring plan after launch. Ask the adviser which changes require an update and what records to retain. An incorporation package answers only the opening step; it does not operate the business for you.
+
+### Check the proposed Bali address before paying
+
+Ask the provider for the exact legal address, term, permitted activity, zoning evidence, mail and government-notice handling, renewal terms and the document showing the company's right to use it. Have an Indonesian adviser compare that address with the planned deed, tax registration, KBLI activity and OSS filing. A desk pass, virtual mailbox or attractive lease is not by itself proof that the address works for the specific licence and company.
+
+The [OSS guide to changing business data](https://s3.oss.go.id/oss/cms/Panduan-New-Feature-Menu-perubahan-Data-Usaha-78ac2b90413fbc432fc581192d008464.pdf) describes address-change documentation in the portal, including a letter from a relevant authority or building owner for some changes. That is a reason to keep the address evidence and an owner for updates, not a universal list for first registration. Ask which local and sector requirements apply to the actual property before signing a long commitment. If an agent supplies an address, ask who receives official correspondence and how quickly the founder will see it.
 
 If the product will use a new name or logo, check the separate [Indonesian trademark search and filing route](/blog/indonesia-trademark-search-filing-startup-guide-2026). Company formation, a domain and a mark application are different records; a filing receipt is not a registration decision.
 
@@ -122,3 +130,7 @@ This guide does not verify a current public list. Check the [Indonesian OSS syst
 ### Does every PT PMA need an audit?
 
 Audit duties depend on the company's circumstances and current rules. This guide does not establish a universal requirement. Ask an Indonesian accountant or corporate lawyer to assess your company.
+
+### What should an overseas founder check before using a Bali company address?
+
+Ask an Indonesian adviser to verify the address against the company deed, tax and OSS records, the actual KBLI activity, local zoning, correspondence access and the provider's term and renewal rights. Keep evidence of the right to use the premises and ask how a later address change is filed. A coworking desk or mail service is not automatically a valid registered office.
