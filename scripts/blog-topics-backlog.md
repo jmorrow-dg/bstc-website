@@ -144,9 +144,9 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [ ] How should a founder verify an event that appears differently on two organiser platforms? Check both live listings and the organiser's confirmed status before suggesting travel or RSVP.
 - [ ] What can an event recap say when no attendee count or photo permission has been recorded? Check the event archive owner and use only verified programme facts.
 - [ ] How can a founder test whether a coworking room's advertised WiFi supports a real call? Use a permitted on-site test and a mobile-data fallback, without publishing an unmeasured speed ranking.
-- [ ] What should a founder check before putting a public investor name in a fundraising guide? Verify the person's current role, mandate, application route and permission to imply any relationship.
+- [x] What should a founder check before putting a public investor name in a fundraising guide? The existing angel-investor owner requires current identity, mandate and application-route evidence, keeps unverified Bali angels out, and says a community encounter cannot imply BSTC endorsement (14 Dec 2026).
 - [ ] How should a product team set a multilingual support handoff for an urgent account issue? Check the support and onboarding owners and test a real escalation path.
-- [ ] How should a startup record which legal entity issued each cross-border SaaS invoice? Check the contract, company-structure and payment owners before making a tax claim.
+- [x] How should a startup record which legal entity issued each cross-border SaaS invoice? The existing contract and pricing owners distinguish legal seller, invoice issuer, buyer, payment and settlement currencies, and require market-specific tax review; no duplicate page was needed (14 Dec 2026).
 
 ## Evidence needed or owned by another PR
 
