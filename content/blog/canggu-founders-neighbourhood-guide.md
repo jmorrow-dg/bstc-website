@@ -127,10 +127,12 @@ The dated BSTC listings show places to meet builders in Canggu. Check the curren
 
 Meeting people is more reliable when you choose a dated event and arrive ready to talk. Source needed for the older founder-density and city-comparison claims.
 
+If you are working remotely while building a company, the [Bali digital-nomad community guide](/blog/digital-nomad-community-bali) compares a workspace with a founder gathering. Check its event links against the current calendar before travelling.
+
 ## Practical checks before a longer stay
 
 1. **Test a mobile data backup.** Coverage varies by address; source needed for the old operator ranking.
-2. **Set up a local bank account** if staying long-term. BCA or Mandiri for daily expenses. Both banks ask foreigners for a KITAS or KITAP, so on a visit visa use a multi-currency card instead (see [money and banking in Bali](/blog/banking-in-bali-for-foreigners), checked 26 October 2026).
+2. **Check banking requirements** before a longer stay. Ask a bank which identity and residency documents it requires for your circumstances, and compare its current fees and access rules. The [money and banking in Bali guide](/blog/banking-in-bali-for-foreigners) lists questions to take to a provider; it cannot establish your eligibility from a visa label alone.
 3. **Join BSTC** on day one at [/join](/join?src=blog-canggu-founders-neighbourhood-guide-inline). The Telegram member chat is how the community communicates.
 4. **Explore beyond Canggu.** Check actual travel times and current housing quotes for Ubud or Sanur; source needed for the old fixed times and relative-price claim.
 5. **Plan around weather.** Check the current forecast and your route before a site visit; do not assume a particular time of day will stay dry.
