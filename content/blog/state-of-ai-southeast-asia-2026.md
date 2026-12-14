@@ -70,6 +70,8 @@ When citing the report in a pitch, keep three labels beside any number: the year
 
 These are test questions, not claims that a given product or country has already produced a profitable AI business. Pick a task you can observe and a customer who can evaluate the result.
 
+PwC's [2026 AI Performance Study](https://www.pwc.com/gx/en/issues/c-suite-insights/the-leadership-agenda/roi-from-ai.html), checked 14 December, surveyed 1,217 organisations across regions and 25 sectors. In its analysis, the top 20% captured 74% of the surveyed AI-driven returns, measured as revenue and efficiency gains relative to sector medians. That is a global enterprise finding, not a Southeast Asia startup success rate. For a small team, the useful question is whether a particular pilot can show a measured revenue or efficiency result after its full delivery cost, rather than how many AI experiments the team runs.
+
 ## Country fit needs local evidence
 
 A regional average hides differences in language, buying process, payment methods, data access and law. Read the relevant [country report](https://economysea.withgoogle.com/) and interview customers in the country you intend to serve. If the product crosses borders, test each target market separately before claiming a single regional market.
