@@ -67,6 +67,8 @@ For search content, answer the buyer's actual question with first-hand examples,
 
 For partnerships, identify the partner's reason to make an introduction and the potential conflict. Provide a short explanation they can pass on, and agree who will handle questions and data. For community participation, answer a real question before asking for a call. Being in a Bali founder community does not grant access to its member contact list or US customers.
 
+The [Southeast Asian partner-channel pilot](/blog/partner-channel-pilot-southeast-asia-2026) offers a more detailed referral handoff and measurement worksheet that a founder can adapt to the target buyer's country.
+
 ## Design around the US clock
 
 Bali uses WITA, UTC+8. US daylight saving normally runs from the second Sunday in March to the first Sunday in November under the current [NIST rule](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst). The following conversions use a 9am local US meeting and should be checked against the specific calendar date, including places that do not observe daylight saving.

@@ -80,7 +80,7 @@ How this works: two queues.
 - [x] Multilingual onboarding for a Southeast Asian SaaS product: research and test plan
 - [x] Accessibility checks for a Southeast Asian startup website: practical launch checklist
 - [x] Cross-border B2B contract questions for a Southeast Asian founder: scope, data and payment
-- [ ] Building a partner channel in Southeast Asia from Bali: a measured pilot
+- [x] Building a partner channel in Southeast Asia from Bali: a measured pilot
 - [ ] Email versus messaging support for Southeast Asian SaaS customers: channel test
 - [ ] Launching a new product in Southeast Asia: a source-led market-entry experiment
 - [ ] Customer interview synthesis for AI founders: evidence, consent and decision log
