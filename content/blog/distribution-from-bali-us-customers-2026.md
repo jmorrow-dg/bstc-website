@@ -49,7 +49,7 @@ This is a channel-design guide, not a claim that BSTC has measured a winning US 
 
 Start with conversations where the person can describe the work without being led. Ask what happened the last time the problem occurred, what it cost in time or money, what they tried, who approved a purchase and what would make the current solution fail. Record the buyer's words and distinguish a polite compliment from an agreed next step. Do not present these conversations as BSTC survey findings.
 
-Write a concise offer for the first segment: “We help [buyer] achieve [specific outcome] when [trigger], using [method], with [credible proof or test].” If there is no proof yet, offer a bounded pilot or demonstration and say what it does and does not show. One clear segment makes the later channel test interpretable.
+Write a concise offer for the first segment: “We help [buyer] achieve [specific outcome] when [trigger], using [method], with [credible proof or test].” If there is no proof yet, offer a bounded pilot or demonstration and say what it does and does not show. One clear segment makes the later channel test interpretable. For a subscription product, use the [B2B SaaS pricing worksheet](/blog/b2b-saas-pricing-emerging-markets-founder-guide-2026) to make the offer's metric, term and currency explicit.
 
 ## Pick a channel that matches the buying moment
 

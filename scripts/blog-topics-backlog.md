@@ -50,7 +50,7 @@ How this works: two queues.
 - [x] Best cafes in Canggu for founder deep work (expanded the existing Canggu owner guide with sourced cafe conditions)
 - [x] How to hire your first 5 employees as a solo founder in Bali (source-led first-five guide and role worksheet, 14 Dec 2026)
 - [x] How to build distribution from Bali when your customers are in the US (buyer and channel experiment guide, 14 Dec 2026)
-- [ ] B2B SaaS pricing strategies for founders in emerging markets
+- [x] B2B SaaS pricing strategies for founders in emerging markets (buyer-led metric, packaging and cross-border payment guide, 14 Dec 2026)
 - [ ] How BSTC vetted 12 dev shops in Indonesia: who actually delivers
 - [ ] The founder's guide to Indonesian banking: Wise, Jenius, BCA, and what to actually use
 - [ ] Visa runs are dead: the new reality of staying in Bali long-term
