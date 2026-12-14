@@ -73,6 +73,8 @@ WhatsApp's [privacy help](https://faq.whatsapp.com/3307102709559968/) says group
 
 Discord users have usernames and [profile privacy settings](https://support.discord.com/hc/en-us/articles/38859942749463-Profile-Privacy-Setting-on-Discord), but a server can expose posts to different audiences depending on permissions and discoverability. Audit which roles can read or post in each channel. Avoid asking a member to post customer data, private fundraising material or health details in a shared room.
 
+Discord's [Server Discovery guidance](https://support.discord.com/hc/en-us/articles/360030843331-Enabling-Server-Discovery), updated 27 October 2026 and checked 14 December, says a Discoverable Server has a web page that search engines can find. Summaries of public channels may appear from 16 November 2026 and messages may appear from mid-December 2026; both are on by default, with channel choices in Web Presence settings. Check those settings and explain the potential public audience before asking members to post in a discoverable room.
+
 Keep an owned signup and clear privacy notice so the member understands the community's purpose before entering a third-party platform. Offer a route to leave, report conduct and ask a data question. Use the minimum contact information needed for the community. Do not scrape a member directory or transfer an RSVP list into a new platform.
 
 ## Budget for moderation, not just setup
