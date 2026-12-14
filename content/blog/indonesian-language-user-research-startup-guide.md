@@ -27,6 +27,8 @@ faq:
     answer: "No fixed count proves a product is usable or wanted. Define the decision and participant groups, test the important tasks, record recurring and contradictory findings, and continue where uncertainty remains."
   - question: "Can I record a usability test in Indonesia?"
     answer: "Explain the purpose, data collected, recording, access and retention before the test, and check the lawful basis and other applicable duties with qualified advice. Offer a note-only option if recording is unnecessary."
+  - question: "What should a research team do with recordings after synthesis?"
+    answer: "Compare each recording with its stated purpose and reviewed retention schedule. Keep only material still needed, restrict access, record the deletion owner and date, and check copies and backups. Route participant requests through the organisation's reviewed privacy process. Indonesian PDP Law duties and other record-keeping requirements need qualified review for the actual study."
   - question: "What should I measure in a language usability test?"
     answer: "Observe whether a participant can complete the real task, where wording causes hesitation or error, what they expected and how much help they needed. Record the product version and language used so a later change can be retested."
 ---
@@ -83,6 +85,10 @@ Before recruiting, decide what personal data you need, who can see it, how long 
 
 Store contact details separately from observations when practical. Avoid pasting raw recordings or identifiable interview notes into a general AI tool. If a quote may be published, ask for specific permission and check its translation with the speaker. An internal product decision rarely needs a participant's public name.
 
+### Review recordings after synthesis
+
+Once the findings are written, inventory the audio, video, transcript and working copies. Compare each with the purpose explained to participants and the retention schedule reviewed for the study. Keep only what is still needed, limit access, record an owner and date for deletion, and check copies and backups. The [Indonesian PDP Law, Articles 42 to 45](https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%2022.pdf#page=18) addresses ending processing, deletion, destruction and notice. Ask qualified Indonesian privacy counsel how those duties, participant requests and any other record-keeping requirement apply to the actual research. A useful synthesis does not justify keeping identifiable recordings indefinitely.
+
 If the test involves children, health, finance or other sensitive matters, pause and seek the appropriate specialist review before recruitment. Product urgency does not remove the duty to handle a person's data carefully.
 
 ## Turn findings into a product decision
@@ -112,6 +118,10 @@ No fixed count proves a product is usable or wanted. Define the decision and par
 ### Can I record a usability test in Indonesia?
 
 Explain the purpose, data collected, recording, access and retention before the test, and check the lawful basis and other applicable duties with qualified advice. Offer a note-only option if recording is unnecessary.
+
+### What should a research team do with recordings after synthesis?
+
+Compare each recording with its stated purpose and reviewed retention schedule. Keep only material still needed, restrict access, record the deletion owner and date, and check copies and backups. Route participant requests through the organisation's reviewed privacy process. Indonesian PDP Law duties and other record-keeping requirements need qualified review for the actual study.
 
 ### What should I measure in a language usability test?
 
