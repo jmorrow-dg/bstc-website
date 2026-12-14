@@ -36,6 +36,8 @@ faq:
     answer: "There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. The older revenue bands in this guide were unsourced and should not be used as universal benchmarks."
   - question: "Can I pitch investors at a BSTC event?"
     answer: "BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review."
+  - question: "What belongs in a two-minute investor introduction?"
+    answer: "If an investor has invited an introduction, name the specific customer and problem, what the product does, the evidence you actually have, why this team can deliver, what you are seeking and why the investor's published mandate fits. Label projections as projections. Use the investor's own application instructions for the formal materials."
 ---
 
 To understand what investors look for in Southeast Asian startups, begin with the criteria they publish themselves. On 14 December 2026, [BANSEA's investment page](https://www.bansea.org/invest) listed stage, geography, business model, governance and team requirements; [AngelCentral's review committee](https://www.angelcentral.co/investors/arc) described geography, sector, stage and a review process. Those are examples of published screening criteria, not evidence that every investor uses the same bar.
@@ -102,6 +104,8 @@ Regional network examples with public processes are [BANSEA](https://www.bansea.
 
 ## A preparation sequence
 
+For an invited investor conversation, draft a two-minute introduction that covers one specific customer and problem, the product's current response, the evidence you actually have, the team's relevant work, the financing request and why the investor's published mandate fits. Keep customer numbers tied to a date and source; label projections as projections. Practise saying it without a deck, then ask what evidence the investor needs next. This is a preparation exercise, not a licence to pitch strangers at a community night or a substitute for a network's formal application instructions.
+
 - Choose an investor whose published stage, geography and sector match your company.
 - Write a short, evidence-led description of the customer, product, traction and use of funds.
 - Confirm the current application route, any deadlines and the materials requested.
@@ -118,5 +122,8 @@ There is no single revenue threshold for every investor. Read the investor's sta
 
 ### Can I pitch investors at a BSTC event?
 BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review.
+
+### What belongs in a two-minute investor introduction?
+If an investor has invited an introduction, name the specific customer and problem, what the product does, the evidence you actually have, why this team can deliver, what you are seeking and why the investor's published mandate fits. Label projections as projections. Use the investor's own application instructions for the formal materials.
 
 [Join Bali Startup & Tech Community](/join?src=blog-what-investors-look-for-southeast-asia-inline) to meet founders and builders at free Canggu events. The [event calendar](/events) has the next dates.
