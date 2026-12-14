@@ -107,9 +107,7 @@ The AI output should also avoid exposing internal policies or another customer's
 
 ## Cost the manual workflow before adding drafts
 
-Choose one issue category and a dated sample of resolved tickets. For each case, record the agent's handling minutes, specialist escalation, rework after a wrong answer and any later reopen. Multiply the total staff time by the team's own loaded hourly cost; keep the rate and source in the private operating worksheet. Divide by correctly resolved cases, with unresolved cases shown separately. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) explains why issue mix, staffed hours and resolution quality belong beside response speed.
-
-Run the same calculation for reviewed AI drafts. Add tool charges, setup, approved-source upkeep, reviewer time, corrections and escalations. Compare the same issue types and service window. A draft that saves typing but adds checking or reopens may raise the cost of a correct resolution. Do not publish a savings percentage from a small or mixed sample; use the team's actual ticket and payroll data to decide whether the bounded test merits another round.
+Sample resolved tickets from one issue type. Add handling, correction, reopen and escalation minutes, multiply by the team's loaded hourly cost, then divide by correct resolutions. For reviewed AI drafts, add tool charges, setup, approved-source upkeep and human review. Compare the same issue mix and service window, with unresolved cases shown separately. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) explains why resolution and staff effort matter beside response speed. Use actual records; do not claim savings from a small or mixed sample.
 
 ## A two-week evaluation plan
 

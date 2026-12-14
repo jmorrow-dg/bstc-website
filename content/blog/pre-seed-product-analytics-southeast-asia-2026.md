@@ -115,7 +115,7 @@ Choose one decision: improve a setup step, change a customer segment, test a new
 
 ### Preserve the cohort break when activation changes
 
-If a team discovers mid-test that its first-value event fires on a click instead of a completed outcome, freeze the old definition in the event dictionary. Record the corrected trigger, release time, affected cohorts, exclusions and owner. Keep raw counts under each definition separate. Only recalculate both periods with one common rule when retained raw events support the same test for every cohort; label the reconstruction and its limits. Otherwise begin a new baseline. Tell the pilot buyer and product team which chart segments cannot be compared, rather than describing the definition change as a product improvement. The [analytics implementation guidance](https://support.google.com/analytics/answer/9267735) is a reminder to verify what actually fires before interpreting a report.
+When the first-value event changes mid-test, freeze the old definition. Record the new trigger, release time, affected cohorts, exclusions and owner. Recalculate both periods only if retained raw events support one common rule; otherwise start a new baseline. Mark the break in charts and tell the buyer what cannot be compared. The [analytics implementation guidance](https://support.google.com/analytics/answer/9267735) is a reminder to verify what fires before interpreting a report.
 
 When a B2B account reaches first value, connect that evidence to the [pilot end-decision worksheet](/blog/first-enterprise-pilot-southeast-asia-founder-guide). Activation is useful only if the buyer's real outcome and commercial decision also move. A small team can manage this in a shared document before investing in a heavier analytics stack.
 
