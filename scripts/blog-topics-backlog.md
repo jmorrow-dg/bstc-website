@@ -43,7 +43,7 @@ How this works: two queues.
 - [x] The state of Southeast Asia VC: who's deploying, what stage, what thesis
 - [x] Pre-seed to Series A in Southeast Asia: a 2026 founder's playbook
 - [x] Cross-border team setup in Southeast Asia: PT PMA vs Singapore Pte Ltd vs EOR
-- [ ] The state of crypto and Web3 in Bali (2026)
+- [x] The state of crypto and Web3 in Bali (2026)
 - [ ] How to raise a pre-seed round from Southeast Asia
 - [ ] Building an AI agency in Bali: the BSTC operator playbook
 - [ ] Why Singapore founders are relocating to Bali in 2026

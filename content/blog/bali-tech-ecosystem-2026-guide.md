@@ -41,6 +41,8 @@ seo:
 
 This guide maps routes into the ecosystem for a founder considering Bali. Use the [Bali relocation guide](/blog/living-in-bali) for housing, visa and safety checks, and the [cost guide](/blog/cost-of-living-bali-founder-2026) to build an actual budget.
 
+If your product involves digital assets, the [Bali Web3 guide](/blog/crypto-web3-bali-2026-founder-guide) separates dated local event listings from national regulation and market data.
+
 ## Start with dated founder events
 
 BSTC lists How I AI sessions and networking dinners with dates, venues and RSVP routes on the [events calendar](/events). Joining BSTC and attending its events are free; guests pay for the food and drinks they order. Read the individual listing before travelling because schedules and venues can change. A past event page is an invitation record unless a verified recap says what happened.
