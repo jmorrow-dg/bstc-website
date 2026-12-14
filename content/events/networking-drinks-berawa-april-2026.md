@@ -38,4 +38,4 @@ Previous edition: [BSTC Networking Night: April 2026](/events/networking-night-a
 
 Later events: [browse the verified event record](/events). The earlier May page was unpublished; its event record is source needed.
 
-[Join BSTC for free](/join?src=event-series) for community and event updates.
+[Join BSTC for free](/join?src=event-networking-drinks-berawa-april-2026-archive) for community and event updates.

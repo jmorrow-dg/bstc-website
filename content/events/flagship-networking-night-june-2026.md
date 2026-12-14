@@ -46,4 +46,4 @@ Previous events: [browse the verified event record](/events). The earlier May pa
 
 Next edition: [Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39](/events/networking-drinks-dinner-canggu-39).
 
-[Join BSTC for free](/join?src=event-series) for community and event updates.
+[Join BSTC for free](/join?src=event-flagship-networking-night-june-2026-archive) for community and event updates.

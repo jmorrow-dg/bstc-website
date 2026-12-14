@@ -45,4 +45,4 @@ The published invitation offered free entry and asked guests to order and pay fo
 
 Next edition: [How I AI: Edition #4](/events/how-i-ai-edition-4).
 
-[Join BSTC for free](/join?src=event-series) for community and event updates.
+[Join BSTC for free](/join?src=event-how-i-ai-edition-3-archive) for community and event updates.

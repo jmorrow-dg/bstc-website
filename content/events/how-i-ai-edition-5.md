@@ -49,4 +49,4 @@ Previous edition: [How I AI: Edition #4](/events/how-i-ai-edition-4).
 
 Next listed night: [27 May 2026, called Edition 6 on Meetup](/events/how-i-ai-edition-7).
 
-[Join BSTC for free](/join?src=event-series) for community and event updates.
+[Join BSTC for free](/join?src=event-how-i-ai-edition-5-archive) for community and event updates.

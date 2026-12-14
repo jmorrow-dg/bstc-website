@@ -46,4 +46,4 @@ Previous listed edition: [How I AI Edition 5](/events/how-i-ai-edition-5).
 
 Next listed edition: [How I AI Edition 8](/events/how-i-ai-edition-8).
 
-[Join BSTC for free](/join?src=event-series) for community and event updates.
+[Join BSTC for free](/join?src=event-how-i-ai-edition-7-archive) for community and event updates.

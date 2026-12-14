@@ -49,4 +49,4 @@ Previous edition: [How I AI: Edition #8](/events/how-i-ai-edition-8).
 
 Next edition: [How I AI: Edition #10](/events/how-i-ai-edition-10).
 
-[Join BSTC for free](/join?src=event-series) for community and event updates.
+[Join BSTC for free](/join?src=event-how-i-ai-edition-9-archive) for community and event updates.

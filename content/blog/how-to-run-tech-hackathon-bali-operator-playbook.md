@@ -102,7 +102,7 @@ Keep a change log once the invitation is public. If a speaker, prize, venue or t
 
 Ask participants what worked, share projects only with their consent, thank the venue and sponsors, and publish a factual recap if you have verified details and photo permissions. A recap should distinguish registrations from attendance and should not invent project outcomes. Bring interested builders to a current [BSTC event](/events) or the [community](/community) for follow-up.
 
-To test interest in a future hackathon, [join BSTC](/join?src=blog-hackathon-playbook-inline) and check the [events calendar](/events). A planned event should appear there with a date and venue before anyone treats it as scheduled.
+To test interest in a future hackathon, [join BSTC](/join?src=blog-how-to-run-tech-hackathon-bali-operator-playbook-inline) and check the [events calendar](/events). A planned event should appear there with a date and venue before anyone treats it as scheduled.
 
 ## Frequently asked questions
 

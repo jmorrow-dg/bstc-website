@@ -90,7 +90,7 @@ Visit a candidate workspace and neighbourhood during normal working hours. Time 
 
 Score each city against your non-negotiable needs first: lawful activity, workable customer hours, suitable care and a budget you can support. Then compare preferences such as proximity to peers or climate. Keep the sources and quote dates with the score. A single missing immigration or healthcare answer is a reason to investigate before committing, not a low score to average away.
 
-If Bali is on your shortlist, [join BSTC](/join?src=blog-bali-vs-chiang-mai-vs-lisbon-inline) and check the [event calendar](/events) for a dated gathering during your trial stay.
+If Bali is on your shortlist, [join BSTC](/join?src=blog-bali-vs-chiang-mai-vs-lisbon-founders-2026-inline) and check the [event calendar](/events) for a dated gathering during your trial stay.
 
 ## Frequently asked questions
 

@@ -91,4 +91,4 @@ The [original Meetup record](https://www.meetup.com/bali-start-ups-tech-communit
 
 No. Edition 19 on 11 November 2026 was cancelled and is not counted as a past night in this index.
 
-[Join BSTC for free](/join?src=blog-how-i-ai-editions-history) for the community chat and event updates.
+[Join BSTC for free](/join?src=blog-how-i-ai-editions-history-footer) for the community chat and event updates.
