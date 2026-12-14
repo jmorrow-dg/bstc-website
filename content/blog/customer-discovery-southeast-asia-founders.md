@@ -64,6 +64,8 @@ Recruit across more than one source when possible. A list built only from your e
 
 This is a planning table, not a country ranking or a claim that one market is easier. If your first buyers are elsewhere, use the same method for those countries. A local reviewer can help test recruitment and interview wording; ask them to flag ambiguous terms rather than assuming a literal translation is enough.
 
+For an Indonesian-language product, the [user-research guide](/blog/indonesian-language-user-research-startup-guide) goes deeper on recruitment, moderation, task wording and interpreting the results.
+
 ## Run the interview around a real event
 
 Open with the participant's role and a recent example of the task. Ask: What triggered it? What steps followed? Which tools and people were involved? Where did it stall? What happened when it went wrong? What did the team do instead? If the participant cannot recall a recent example, note that rather than filling the gap with a hypothetical answer.
