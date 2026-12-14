@@ -53,7 +53,7 @@ How this works: two queues.
 - [x] B2B SaaS pricing strategies for founders in emerging markets (buyer-led metric, packaging and cross-border payment guide, 14 Dec 2026)
 - [ ] How BSTC vetted 12 dev shops in Indonesia: who actually delivers
 - [ ] The founder's guide to Indonesian banking: Wise, Jenius, BCA, and what to actually use
-- [ ] Visa runs are dead: the new reality of staying in Bali long-term
+- [x] Visa runs are dead: the new reality of staying in Bali long-term (absolute claim unsupported; current visa-run decision section added to existing visa owner guide)
 - [ ] How to get Indonesian press coverage for your startup
 - [ ] The community-led growth playbook: lessons from BSTC's first 2,500 members
 - [ ] How to host a tech event in Bali: venues, sponsors, logistics

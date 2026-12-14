@@ -4,10 +4,10 @@ slug: indonesia-startup-visa-guide
 updated: "2026-12-14"
 date: "2026-03-25"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
+authorRole: Founder, BSTC
 category: guide
 excerpt: "Compare Indonesian visit, remote worker and investor routes with dated official sources, then check the permit against the work you plan to do."
-readTime: "6 min read"
+readTime: "8 min"
 tags:
   - digital nomad visa
   - Indonesia visa
@@ -30,6 +30,8 @@ faq:
     answer: "Article 26(11) of BKPM Regulation 7/2026 sets at least Rp2.5 billion in issued and paid-up capital per PT PMA unless another rule provides otherwise. Article 26 also has a separate investment-plan requirement and exceptions. Ask an Indonesian company lawyer to apply the current rules to your business code and location."
   - question: "Is there a single Bali startup visa?"
     answer: "The official visa list separates visit, remote worker and investor categories. A startup label alone does not establish permission to work or operate an Indonesian company. Compare the permitted activities of the current category with your plan."
+  - question: "Can I stay in Bali long-term by making visa runs?"
+    answer: "Do not rely on a short exit and re-entry as a long-term residence or work plan. Each visa has its own entry, stay, extension and permitted-activity conditions; a new entry does not turn a visit permission into work permission. Check your current permit and lawful longer-stay options with immigration before it expires."
 seo:
   title: "Bali Founder Visa Guide (2026): C1, E33G, PT PMA | BSTC"
   description: "Compare Bali visit, remote worker and investor routes with official sources. Check the current visa and PT PMA rules before a founder move."
@@ -44,6 +46,14 @@ seo:
 ---
 
 **Which visa fits a founder moving to Bali?** Start with the work you intend to do. Visiting for meetings, working remotely for an overseas employer and operating an Indonesian company have different permit questions. Indonesia's [official visa list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) is the starting point; this guide was checked on 14 December 2026. Obtain current advice for your application because visa pages and fees can change.
+
+## TL;DR
+
+- Match the visa category to what you will actually do, who pays you and how long you will stay.
+- Check the permitted stay and extension route before booking a short trip or committing to a lease.
+- A visit permission is not a general work permission, even if it allows meetings.
+- Check company, work and personal tax questions separately from immigration status.
+- Use current official instructions and qualified Indonesian advice for the application.
 
 ## Compare the activity before the visa label
 
@@ -72,6 +82,14 @@ The official pages cited here do not resolve whether an owner-director's contrac
 The [B1 visa-on-arrival eVisa page](https://evisa.imigrasi.go.id/front/faq/4eb7326f-ddfb-4e61-a24a-fb02adceb67f), checked 29 November 2026, described up to 30 days and one 30-day extension for listed visit activities. The [D1 multiple-entry visitor page](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/D1?lang=en-US), checked on the same date, described repeat visits with a stay limit per entry. Neither visitor label alone grants general work permission.
 
 For an Indonesian company role or longer-term investment, start with the [current immigration category list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) and a qualified adviser. Investor, work, second-home and Golden Visa categories have different eligibility and activity limits. We do not treat an older agent price or a category nickname as an application quote.
+
+## Why a quick exit is not a long-term plan
+
+“Visa runs are dead” is too broad to state as a current rule. Indonesia still publishes multiple-entry visitor categories and visit extensions. What a short exit cannot do is make an unsuitable activity lawful or guarantee a new admission. The [Jakarta Pusat immigration office's C1 guidance](https://jakartapusat.imigrasi.go.id/layanan/warga-negara-asing-wna/visa-republik-indonesia/c1-visa-wisata), checked 14 December 2026, identifies C1 as single-entry, with an initial stay of up to 60 days and a stated extension route up to 180 days. Its activity restrictions remain relevant throughout that stay. The [Bandung immigration category list](https://bandung.imigrasi.go.id/en/daftar-visa-republik-indonesia) distinguishes single-entry C visas from multiple-entry D visas; a multiple-entry label has its own stay conditions.
+
+Before the permitted stay ends, check the expiry date in your actual immigration record, the extension or status-change option for that category, required documents and realistic processing time. If the activity has changed from visiting to remote employment or operating a local business, compare the appropriate category rather than repeating a visitor pattern. A trip out and back may introduce travel cost and admission uncertainty while leaving the underlying work-permission question unresolved. Do not promise a founder or employee that a new entry will be granted.
+
+Keep a record of travel dates and permitted activities, and ask immigration or a qualified adviser about a lawful longer-stay route early enough to act. Physical presence also matters for [personal tax residence](/blog/bali-founder-tax-guide-2026); leaving briefly does not by itself answer that separate test.
 
 ## A PT PMA is a separate company decision
 
@@ -103,5 +121,8 @@ Article 26(11) of BKPM Regulation 7/2026 sets at least Rp2.5 billion in issued a
 
 ### Is there a single Bali startup visa?
 The official visa list separates visit, remote worker and investor categories. A startup label alone does not establish permission to work or operate an Indonesian company. Compare the permitted activities of the current category with your plan.
+
+### Can I stay in Bali long-term by making visa runs?
+Do not rely on a short exit and re-entry as a long-term residence or work plan. Each visa has its own entry, stay, extension and permitted-activity conditions; a new entry does not turn a visit permission into work permission. Check your current permit and lawful longer-stay options with immigration before it expires.
 
 *Information checked 14 December 2026 from the dated sources above. It is not legal or tax advice. Confirm current conditions with Indonesian immigration and qualified advisers before acting.*
