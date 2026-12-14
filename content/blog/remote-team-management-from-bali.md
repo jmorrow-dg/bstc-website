@@ -1,6 +1,7 @@
 ---
 title: "Managing a Remote Team from Bali: A Practical System"
 slug: remote-team-management-from-bali
+updated: "2026-12-14"
 date: "2026-03-22"
 author: Josh Morrow
 authorRole: Co-founder, BSTC

@@ -1,6 +1,7 @@
 ---
 title: "AI Tools for Founders in 2026: Choose a Working Stack"
 slug: ai-tools-founders-2026
+updated: "2026-12-14"
 date: "2026-04-03"
 author: Josh Morrow
 authorRole: Co-founder, BSTC

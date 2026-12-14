@@ -1,6 +1,7 @@
 ---
 title: "Claude Code's 2026 Pro Test: A Pricing Check for Founders"
 slug: end-of-subsidised-ai-claude-code-pricing-sea-founders-2026
+updated: "2026-12-14"
 date: "2026-04-23"
 author: Josh Morrow
 authorRole: Co-founder, BSTC

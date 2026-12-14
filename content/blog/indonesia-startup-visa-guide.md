@@ -1,6 +1,7 @@
 ---
 title: "Bali Visa Guide for Founders and Remote Workers (2026)"
 slug: indonesia-startup-visa-guide
+updated: "2026-12-14"
 date: "2026-03-25"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
