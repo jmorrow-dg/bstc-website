@@ -93,7 +93,7 @@ For a remote worker outside Indonesia, repeat the legal-employer and payroll rev
 
 ## When to pause the next hire
 
-Pause if there is no distinct output, nobody can manage the person, the full cost is unknown, or the entity and contract position remains unresolved. Fix the bottleneck with a narrower experiment, better documentation or qualified advice first. If a role is needed only for a specific deliverable, ask whether a lawful project engagement fits better than permanent employment. Do not ask an unpaid candidate to build the product as a substitute for a hire.
+Pause if there is no distinct output, nobody can manage the person, the full cost is unknown, or the entity and contract position remains unresolved. Fix the bottleneck with a narrower experiment, better documentation or qualified advice first. If a role is needed only for a specific deliverable, ask whether a lawful project engagement fits better than permanent employment. Do not ask an unpaid candidate to build the product as a substitute for a hire. When the founder's own workload or health is the trigger, the [burnout work-and-support plan](/blog/bali-founder-burnout-mental-health-work-plan-2026) can help separate a role decision from a need for care.
 
 [Check BSTC's free builder events](/events) if founder conversations would help you test a role brief, then [join Bali Startup & Tech Community for free](/join?src=blog-first-five-hires-bali-solo-founder-2026-inline). Events are free; guests order and pay for their own food and drinks. Joining does not create a recruiting list or guarantee a candidate.
 
