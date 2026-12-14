@@ -69,7 +69,7 @@ How this works: two queues.
 - [x] Vietnam founder visa and company setup: official routes and adviser questions (current e-visa and March 2026 investment-law distinction, 14 Dec 2026)
 - [x] Philippine company options for overseas founders: official registration and adviser questions (SEC and BOI source-led guide, 14 Dec 2026)
 - [x] Singapore startup grants and programmes: current eligibility and application routes (Startup SG and September 2026 EDGE transition, 14 Dec 2026)
-- [ ] Indonesian startup grants and programmes: current official routes and limits
+- [x] Indonesian startup grants and programmes: current official routes and limits (BRIN, P2MW and Komdigi route/status checks, 14 Dec 2026)
 - [ ] Philippine startup support programmes: current official routes and limits
 - [ ] Thailand startup support programmes: current official routes and limits
 - [ ] Vietnam startup support programmes: current official routes and limits

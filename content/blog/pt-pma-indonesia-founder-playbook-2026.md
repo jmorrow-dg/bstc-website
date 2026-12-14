@@ -37,6 +37,8 @@ seo:
 
 These are company rules, not a personal [Bali living-cost budget](/blog/cost-of-living-bali-founder-2026) or a promise that a particular founder qualifies. Take the activity and ownership facts to a qualified Indonesian corporate adviser before paying an agent or filing through [OSS, Indonesia's business-licensing portal](https://oss.go.id/id).
 
+If the business is seeking public support, the [Indonesian startup-programmes guide](/blog/indonesia-startup-grants-programmes-2026) separates research funding, student-enterprise support and ecosystem programmes, with their current call status.
+
 ## TL;DR
 
 - Confirm the current KBLI, ownership position and project location before choosing a company route.
