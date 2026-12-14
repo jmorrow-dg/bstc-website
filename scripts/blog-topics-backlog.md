@@ -60,7 +60,7 @@ How this works: two queues.
 - [x] Indonesia's e-commerce founder boom: who's winning in 2026 (bounded 2026 market map; no unsupported all-platform winner ranking)
 - [x] The Bali founder's guide to mental health and avoiding burnout (WHO and health-authority sourced work-and-support guide, 14 Dec 2026)
 - [x] How to find a co-working space that matches your work style (decision sheet added to existing coworking owner guide, 14 Dec 2026)
-- [ ] Building a Discord vs WhatsApp community in Southeast Asia
+- [x] Building a Discord vs WhatsApp community in Southeast Asia (current platform-source comparison and opt-in pilot guide, 14 Dec 2026)
 - [ ] The honest cost of running monthly tech events (BSTC's open books)
 - [ ] How to write a technical job post that actually attracts senior engineers
 - [ ] Bali's solo founder economy: 2026 trends report

@@ -98,6 +98,8 @@ Thank the venue and contributors and check invoices against the written terms. A
 
 A recurring event improves when the organiser reviews the same few things each time: whether the right audience came, whether participants could take part, what it cost to run and what the venue would change. Keep private participant feedback private. The [networking-at-tech-events guide](/blog/how-to-network-at-tech-events) can help a first-time guest prepare, but the host remains responsible for the event's clear format and welcome.
 
+If guests want an online follow-up, the [Discord and WhatsApp community comparison](/blog/discord-vs-whatsapp-founder-community-southeast-asia-2026) covers consent, privacy and moderation before you choose a platform. Do not add people from the RSVP list automatically.
+
 To experience a current BSTC format, [browse the free events](/events) and [join Bali Startup & Tech Community for free](/join?src=blog-host-tech-event-bali-founder-checklist-2026-inline). Guests order and pay for their own food and drinks at BSTC's published free nights. Attendance is a chance to meet builders, not a promised customer or investor introduction.
 
 ## Frequently asked questions
