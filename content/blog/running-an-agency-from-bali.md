@@ -158,4 +158,4 @@ Check the current [BSTC events calendar](/events) for a dated AI session or netw
 
 ## Meet other builders at BSTC events
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-running-an-agency-from-bali-inline) to find the current community route. Our [events](/events) are free.
+Sign up at [balistartupandtech.com/join](/join?src=blog-running-an-agency-from-bali-footer) to find the current community route. Our [events](/events) are free.

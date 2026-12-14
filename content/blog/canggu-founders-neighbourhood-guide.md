@@ -148,4 +148,4 @@ Roasted Canggu says laptops are welcome all day with WiFi and power at its long 
 
 ---
 
-*[Join the BSTC community](/join?src=blog-canggu-founders-neighbourhood-guide-inline) to plug into Canggu's tech scene from day one.*
+*[Join the BSTC community](/join?src=blog-canggu-founders-neighbourhood-guide-footer) to plug into Canggu's tech scene from day one.*
