@@ -95,6 +95,8 @@ Pilot pricing should reflect the deliverable, integration, support and review ef
 
 The agreement should identify the parties, task, term, fees, access, confidentiality, intellectual property, support, responsibilities and end-of-pilot handling. These are topics to review, not boilerplate clauses for every country. Get legal, tax and accounting advice where needed, particularly if the selling entity and buyer are in different jurisdictions. Confirm invoicing and payment details before celebrating a signed scope.
 
+For a deal that crosses borders, use the [B2B contract question worksheet](/blog/cross-border-b2b-contract-questions-sea-2026) to review the parties, data path, payment mechanics and dispute process with qualified advisers.
+
 Keep a simple opportunity record with separate dates for first conversation, sponsor agreement, security review, signed pilot, invoice, payment and result. An interested user is not a purchase order; a purchase order is not cash received. This separation makes the next sales forecast more credible.
 
 ## Review the result and decide what follows
