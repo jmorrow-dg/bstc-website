@@ -12,7 +12,7 @@ tags:
   - Southeast Asia founders
   - AI unit economics
 excerpt: "An April 2026 Pro-plan test was not a permanent removal. Check current plan access, usage limits and full workflow cost before making a founder decision."
-readTime: "5 min read"
+readTime: "8 min read"
 keyTakeaways:
   - "April 2026 reporting described a limited test affecting some new Pro signups, not a confirmed permanent removal for all users."
   - "As checked on 14 December 2026, the provider's help page lists Claude Code with Pro, Max and Ultra subscriptions."
@@ -76,6 +76,30 @@ Before changing plans, ask what problem the upgrade would solve. If the issue is
 The [provider's plan-login instructions](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) say to authenticate with plan credentials to use plan allocation and avoid being prompted to use API credits when limits are reached. Check the active login and billing settings before running a workflow. Do not treat an advertised subscription as an allowance for API calls or other products.
 
 For a broader selection method, use the [BSTC AI tools guide](/blog/ai-tools-founders-2026). To compare how other builders test workflows, see [How I Build with AI sessions](/how-i-build-with-ai) or [join BSTC](/join?src=blog-end-of-subsidised-ai-claude-code-pricing-sea-founders-2026-inline). Events are free to attend; people pay for their own food and drinks.
+
+## A five-step margin and continuity stress test
+
+The original article proposed a fixed price shock and a token-cost calculation without a source for either. A founder can still test exposure using their own invoices, work logs and provider terms.
+
+1. **Inventory the work that depends on each tool.** Name the repository or customer workflow, the person using the tool, the active subscription, the renewal date and any separately billed product. A tool used for occasional experiments needs a different fallback from one on the release path.
+2. **Measure the cost of accepted work.** For a representative task, record the subscription charge, any usage charge, the time spent reviewing output, rework after tests and any interruption at a plan limit. Keep the original invoice and the accepted change as evidence. Do not infer a provider's internal cost from your bill.
+3. **Choose a stress case from a real offer.** Compare today's terms with another published plan or a written quote that could actually serve the same team. State the number of seats and your own billing currency, then calculate the effect on your budget. A made-up multiplier can be useful for private planning, but it is not a forecast of a provider's next price.
+4. **Test a fallback before the deadline.** Pick a small task and complete it without the usual assistant, or with a second tool whose access and data rules you have checked. Record the setup time, review burden and any missing repository context. A fallback written only in a document has not been exercised.
+5. **Set a decision date and owner.** Review the evidence before renewal and when limits or terms change. Decide whether to keep, change or remove the tool for each workflow. The same choice need not apply to every engineer or every task.
+
+For a product sold to customers, run a separate calculation: revenue per customer, the product's actual model and human-review costs, support and the effect of a higher usage case. The [B2B SaaS pricing guide](/blog/b2b-saas-pricing-emerging-markets-founder-guide-2026) has a buyer-led packaging worksheet. A coding-assistant subscription for your team and model usage inside your product are different cost lines; neither tells you the other one's margin.
+
+## What changes for a Southeast Asia team
+
+The old edition used an unverified salary comparison to argue that every team in the region would switch tools faster than a US team. Use your own payroll and cash budget instead. A team billing customers in one currency and paying for software in another should record both invoice amounts and the exchange rate used for its internal budget. If a customer-facing workflow depends on a specific model or service, test the same task in the languages and markets the product serves. A generic English benchmark cannot establish whether an Indonesian-language support or sales workflow is acceptable.
+
+Decide which work must stay under a human reviewer and what happens when a tool is unavailable during a customer deadline. The alternative may be a manual process rather than another provider. Document the handoff, access permissions and data-handling terms before putting customer material into a new tool. These questions matter whether or not the April plan test leads to any later change.
+
+## Tell customers what their plan includes
+
+If your own product changes a usage allowance or price, write the effective date, who is affected, what existing customers can still use and where they can ask a billing question. Keep the old and new terms together so a customer can compare them. The April reporting shows why a changed pricing page can create confusion even when an experiment covers only a subset of accounts; it does not prove how any particular subscriber was billed.
+
+For a founder's positioning, describe the customer task and the result you can verify. Access to a model is an input to that work. A product remains useful when the team can measure whether it solves the task, handle exceptions and explain the price. Recheck those observations with customers before claiming a durable advantage from a model or a subscription tier.
 
 ## Frequently asked questions
 
