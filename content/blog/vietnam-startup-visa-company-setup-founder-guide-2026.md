@@ -29,6 +29,8 @@ faq:
     answer: "There is no safe universal amount in this guide. The activity, ownership, location, licence conditions and funding plan matter. Ask a qualified Vietnamese corporate adviser to identify the current requirements for the actual business before transferring funds."
   - question: "Does a founder's company registration give them work permission?"
     answer: "Company registration and an individual's immigration or work-authorisation status are separate. Vietnam has current rules for foreign workers and possible exemptions, which need a person-specific assessment before the founder or a foreign hire starts work."
+  - question: "What is the difference between a Vietnam IRC and ERC?"
+    answer: "An investment registration certificate concerns an investment project; an enterprise registration certificate records the enterprise and its registration details. The 2026 Investment Law can change their order for a qualifying foreign investor, but it does not make the two certificates interchangeable or remove every project requirement."
 ---
 
 **A Vietnam founder should separate permission to enter, permission to work and permission for a company to operate.** The [official e-visa portal](https://evisa.gov.vn/) lists a maximum validity of 90 days for single or multiple entry, checked 14 December 2026. That describes an entry document; it does not by itself settle whether the founder may direct local work, employ staff or keep an operating company. The [2025 Investment Law](https://vanban.chinhphu.vn/?docid=216524&orggroupid=1&pageid=27160) took effect 1 March 2026 and changed the company-formation sequence for some foreign investors. Check both questions against the actual activity with qualified Vietnamese advisers before paying an agent.
@@ -58,6 +60,12 @@ Before booking a long stay, ask immigration or a qualified adviser which categor
 Vietnam's [Investment Law No. 143/2025/QH15](https://vanban.chinhphu.vn/?docid=216524&orggroupid=1&pageid=27160) took effect on 1 March 2026. The government's [investment promotion explanation](https://investvietnam.gov.vn/en/news--events.nd/starting-from-march-1-2026-the-2025-investment-law-officially-comes-into-effect.html) says a foreign investor may establish an economic organisation before the investment-registration-certificate procedure when market-access conditions are met. That is a change from the older rule requiring an investment project and certificate before establishing the entity.
 
 Some older pages on the same government investment portal still show the former sequence of certificate first, company second. Their order should not be copied into a 2026 application plan without checking the current law and implementing rules. The new option is not a blanket exemption from project approval, sector restrictions or later registration. Ask a qualified adviser which sequence applies to the activity and location, and what must be completed before trading or hiring.
+
+### IRC and ERC answer different questions
+
+The government's [enterprise registration explanation](https://www.investvietnam.gov.vn/en/incorporation.nd/enterprise-registration-certificate.html) describes an enterprise registration certificate, or ERC, as the document recording enterprise registration information from the business registration agency. Its [investment-capital explanation](https://investvietnam.gov.vn/en/incorporation.nd/investment-capital.html) distinguishes project investment capital on an investment registration certificate, or IRC, from charter capital recorded on the ERC. The IRC is about an investment project; the ERC is about the entity. Neither by itself proves that every regulated activity has been licensed or that a foreign founder may work locally.
+
+For a 2026 foreign-investor plan, ask whether the project needs an IRC, whether investment policy approval is also needed, and when the entity's ERC may be issued under the current law. [The government investment portal's March 2026 update](https://investvietnam.gov.vn/en/news--events.nd/starting-from-march-1-2026-the-2025-investment-law-officially-comes-into-effect.html) says an entity may be established before the IRC procedure in qualifying cases. Its older [foreign-company setup page](https://investvietnam.gov.vn/en/establishment-of-company.nd/procedures-of-establishment-of-foreign-invested-company.html) still describes the former IRC-first order. Use the current statute and a dated, activity-specific adviser plan to resolve that conflict, rather than copying the older sequence or assuming every investor can skip an IRC.
 
 | Question for the adviser | Why the answer matters |
 | --- | --- |
@@ -118,3 +126,7 @@ There is no safe universal amount in this guide. The activity, ownership, locati
 ### Does a founder's company registration give them work permission?
 
 Company registration and an individual's immigration or work-authorisation status are separate. Vietnam has current rules for foreign workers and possible exemptions, which need a person-specific assessment before the founder or a foreign hire starts work.
+
+### What is the difference between a Vietnam IRC and ERC?
+
+An investment registration certificate concerns an investment project; an enterprise registration certificate records the enterprise and its registration details. The 2026 Investment Law can change their order for a qualifying foreign investor, but it does not make the two certificates interchangeable or remove every project requirement.
