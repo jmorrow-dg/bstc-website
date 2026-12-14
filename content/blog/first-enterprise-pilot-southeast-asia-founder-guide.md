@@ -29,6 +29,8 @@ faq:
     answer: "No universal list applies to every buyer. Ask for the buyer's current requirements, then answer with dated evidence for the product and data involved. Do not claim a certification or control that has not been verified."
   - question: "When should a pilot become a full contract?"
     answer: "Review the agreed outcome, actual usage, support load, payment and buyer decision at the end date. Expand only when the next scope and commercial terms are agreed. A successful demo alone is not a full contract."
+  - question: "How can a startup request a customer reference after a pilot?"
+    answer: "Ask the authorised buyer what, if anything, may be shared. Separate a private reference call from a named public quote or case study, and obtain specific approval for each claim, name, logo and data point. Check confidentiality, privacy and contract terms; record the approved wording and withdrawal contact before publishing."
 ---
 
 **A first enterprise pilot in Southeast Asia should be a small, paid test with a named buyer, a defined workflow and an agreed end decision.** Ask the buyer how its organisation approves vendors before promising a start date. [NIST's supplier-risk quick-start guide](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-cybersecurity-supply-chain-risk) describes due diligence and supplier requirements as part of technology purchasing; the exact process belongs to the buyer. A founder should prepare evidence for the real product and data, not assume every company in a country follows one checklist.
@@ -105,6 +107,12 @@ At the agreed end date, compare the pilot with the baseline. Did the task comple
 
 Ask the sponsor and reviewers for a decision: stop, run a narrower second test, expand scope or negotiate a full contract. A favourable demo does not establish production readiness or recurring revenue. If the next phase adds users, systems or data, review the security and commercial terms again. Use the evidence to update the product rather than treating a pilot as a testimonial by default.
 
+### Ask for a reference without exposing the buyer
+
+After the outcome review, ask whether the buyer is willing to be a reference and who can authorise that use. A private call with a prospective customer, an anonymous result, a named quote, a logo and a detailed case study are different requests. Show the exact audience, channel, wording, metric and duration for the one you want. A project sponsor's enthusiasm does not necessarily grant permission to publish the organisation's name or confidential data.
+
+Check the pilot agreement's publicity and confidentiality terms, plus the [cross-border contract data questions](/blog/cross-border-b2b-contract-questions-sea-2026), before drafting. Remove personal data and commercially sensitive details unless the appropriate people approve their use. Give the buyer a short, reviewable draft with every outcome claim tied to the agreed pilot record, and keep its written approval and a contact for later corrections. If the buyer declines, keep the learning in a private, anonymised product decision log. Never turn a screenshot or informal message into a public endorsement.
+
 For a founder working from Bali, [BSTC's current events](/events) are a place to meet other builders and compare how they ask buyer questions. [Join BSTC](/join?src=blog-first-enterprise-pilot-southeast-asia-founder-guide-inline) for the community route. Joining and events are free; guests pay for food and drinks. A community introduction does not establish a buyer's procurement authority.
 
 ## Frequently asked questions
@@ -128,3 +136,7 @@ No universal list applies to every buyer. Ask for the buyer's current requiremen
 ### When should a pilot become a full contract?
 
 Review the agreed outcome, actual usage, support load, payment and buyer decision at the end date. Expand only when the next scope and commercial terms are agreed. A successful demo alone is not a full contract.
+
+### How can a startup request a customer reference after a pilot?
+
+Ask the authorised buyer what, if anything, may be shared. Separate a private reference call from a named public quote or case study, and obtain specific approval for each claim, name, logo and data point. Check confidentiality, privacy and contract terms; record the approved wording and withdrawal contact before publishing.

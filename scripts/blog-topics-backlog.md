@@ -104,7 +104,7 @@ How this works: two queues.
 - [x] How should an early SaaS team compare cards and local payment methods in one Southeast Asian market? Check current payment-provider and central-bank terms for that country (Indonesia card-versus-QRIS buyer test added to QRIS owner, 14 Dec 2026).
 - [x] What should a founder test before launching a low-bandwidth mobile product in Southeast Asia? Use official performance and accessibility guidance plus a real user test (mobile task protocol added to multilingual-onboarding owner, 14 Dec 2026).
 - [x] What should a founder ask counsel before agreeing to equity vesting across borders? Explain the diligence questions without asserting one jurisdiction's default terms (cross-border vesting brief added to co-founder owner, 14 Dec 2026).
-- [ ] How can a startup request a customer reference without exposing confidential data? Check contract and consent boundaries and the first-enterprise-pilot owner.
+- [x] How can a startup request a customer reference without exposing confidential data? Check contract and consent boundaries and the first-enterprise-pilot owner (reference approval workflow added to pilot owner, 14 Dec 2026).
 - [ ] How should a multilingual SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese? Expand the existing multilingual-onboarding owner if it already covers the task.
 - [ ] What evidence should a small vendor keep for a first enterprise security questionnaire? Check the first-pilot and remote-team-security owners before drafting.
 - [ ] How should a SaaS founder set support hours and an escalation promise across time zones? Check the email-versus-messaging support owner first.
