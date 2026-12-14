@@ -16,7 +16,7 @@ keyTakeaways:
 seo:
   title: "Manila vs Cebu for Founders in 2026 | BSTC"
   description: "Compare Manila and Cebu for founders using dated rent entries, official visa and startup sources, customer hours and a practical city-testing checklist."
-  keywords: ["manila vs cebu founders", "cebu startup ecosystem", "manila startup ecosystem", "philippines digital nomad visa founders", "where to build philippines"]
+  keywords: ["manila vs cebu founders", "cebu startup ecosystem", "manila startup ecosystem", "philippines digital nomad visa founders", "where to build philippines", "cebu vs manila startups"]
 faq:
   - question: "Is Cebu cheaper than Manila for a founder?"
     answer: "A city-wide answer is not supported by one price page. In December 2026, Numbeo's crowdsourced one-bedroom outside-centre entries were PHP 18,883.33 for Manila and PHP 24,123.08 for Cebu, from different contributor sets and update dates. Get comparable rental offers for the exact areas and terms you would use."
