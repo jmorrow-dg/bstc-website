@@ -97,7 +97,7 @@ If the founder plans to live and work in Singapore, write down the actual duties
 6. Confirm whether the project may start or a supplier may be paid before application or approval.
 7. Save the official terms, application acknowledgement, milestones and claim records with their dates.
 
-If Singapore is one candidate among several Southeast Asian bases, [join BSTC for free](/join?src=blog-singapore-startup-grants-programmes-2026-inline) to compare founder questions and check our current [events](/events). Guests order and pay for their own food and drinks. Peer experience can help prepare a better official enquiry; it cannot establish programme eligibility.
+If Singapore is one candidate among several Southeast Asian bases, [join BSTC for free](/join?src=blog-singapore-startup-grants-programmes-2026-inline) to compare founder questions and check our current [BSTC events](/events). Guests order and pay for their own food and drinks. Peer experience can help prepare a better official enquiry; it cannot establish programme eligibility.
 
 ## Frequently asked questions
 

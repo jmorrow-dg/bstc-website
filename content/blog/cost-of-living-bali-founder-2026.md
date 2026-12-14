@@ -100,7 +100,7 @@ For comparison with other bases, use the same basket of expenses in each place. 
 
 ## Meet people while you test the budget
 
-Joining [BSTC](/join?src=blog-cost-of-living-bali-founder-2026-budget) and attending its [events](/events) are free. Guests pay for their own food and drinks. A current event is a way to ask other builders how they price a workspace or plan a move, then check any suggestions against live quotes.
+Joining [BSTC](/join?src=blog-cost-of-living-bali-founder-2026-budget) and attending its [founder events](/events) are free. Guests pay for their own food and drinks. A current event is a way to ask other builders how they price a workspace or plan a move, then check any suggestions against live quotes.
 
 ## Frequently asked questions
 
