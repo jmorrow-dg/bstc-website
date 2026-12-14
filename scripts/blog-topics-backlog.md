@@ -64,7 +64,7 @@ How this works: two queues.
 - [x] Selling a first B2B pilot to a Southeast Asian enterprise: procurement and evidence checklist (buyer map, vendor evidence and paid end decision, 14 Dec 2026)
 - [x] Indonesian-language user research for a startup product: recruitment, consent and testing (task and language research plan, 14 Dec 2026)
 - [x] Hiring software engineers in Thailand: role, pay-source and employer checks (current Jobsdb and ministry sources, 14 Dec 2026)
-- [ ] Hiring software engineers in Malaysia: role, pay-source and employer checks
+- [x] Hiring software engineers in Malaysia: role, pay-source and employer checks (Jobstreet, EPF, PERKESO and 2026 pass distinction, 14 Dec 2026)
 - [ ] Hiring software engineers in Singapore: role, pay-source and employer checks
 - [ ] Vietnam founder visa and company setup: official routes and adviser questions
 - [ ] Philippine company options for overseas founders: official registration and adviser questions
