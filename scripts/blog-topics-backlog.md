@@ -128,7 +128,7 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [ ] How should a founder plan a rainy-season backup for a Bali team offsite? Use current venue terms and weather authority data; check the retreat owner.
 - [x] What should an overseas founder ask before using a Bali registered address for a company? Check current official registration rules and the PT PMA owner (OSS address-change source and adviser checklist added to PT PMA owner, 14 Dec 2026).
 - [x] How should an Indonesian startup prepare a trademark class list before filing? Check current DGIP class guidance and the trademark owner (DJKI classification-system worksheet added to trademark owner, 14 Dec 2026).
-- [ ] What should a startup retain as evidence of original software authorship? Check DGIP copyright guidance and the software-recordal owner.
+- [x] What should a startup retain as evidence of original software authorship? Check DGIP copyright guidance and the software-recordal owner (existing recordal owner already lists repository/release, creators, assignments, third-party licences, receipt and exact submitted version; no duplicate copy, 14 Dec 2026).
 - [ ] How should a small Indonesian SaaS team reconcile QRIS payments with invoices? Check current provider reports and the QRIS owner.
 - [ ] How can a first enterprise pilot define a support boundary before procurement? Check the pilot, support and contract owners; avoid unsupported service-level promises.
 - [ ] What should a founder ask a buyer before proposing usage-based SaaS pricing? Check the pricing owner and test a real invoice scenario.
