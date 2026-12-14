@@ -40,6 +40,8 @@ Ask what must happen in person. A founder selling to Thai customers or building 
 
 If the team plan includes a Thai-based engineer, use the [Thailand engineering-hiring guide](/blog/how-to-hire-engineers-thailand-2026) to define the role, read pay-source limits and check the actual employer arrangement.
 
+For a funding or programme search, the [Thailand startup-support guide](/blog/thailand-startup-grants-programmes-2026) checks current NIA and depa calls, deadlines and Thai ownership conditions.
+
 Bangkok uses [Thailand's standard UTC+7 time](https://thailand.go.th/useful-information-detail/009_132?hl=en), one hour behind Bali's [WITA UTC+8](https://stageof-balikpapan.bmkg.go.id/geofisika/tanda-waktu). That difference may matter less than your customers' own working hours. Test a real week of sales calls and handovers rather than choosing from a time-zone label alone.
 
 ## What does living and working in Bangkok cost?
