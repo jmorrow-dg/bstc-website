@@ -29,6 +29,8 @@ faq:
     answer: "Check what the participant agreed to, how the material will be used and the applicable privacy and contract duties. Get specific permission before publishing identifiable quotes or customer names, and offer a non-identifiable summary where appropriate."
   - question: "What should the decision log contain after synthesis?"
     answer: "Record the finding, evidence references, counterevidence, confidence limits, decision, owner, next test and review date. Keep raw interview records in a restricted location rather than copying personal data into a broad team document."
+  - question: "What should a Vietnam startup check before collecting user-research data?"
+    answer: "Map the personal data, purpose, notice and permission route, access, retention, deletion and any transcription or overseas vendor. Vietnam's Personal Data Protection Law and implementing decree took effect in 2026; obtain current local advice for the actual research design before recording or transferring participant information."
 ---
 
 **Customer interview synthesis should connect a product decision back to what people actually did and said, while preserving the limits of the sample.** The [UK Government Service Manual's research analysis guidance](https://www.gov.uk/service-manual/user-research/analyse-a-research-session), checked 14 December 2026, moves from observations to themes, findings and actions. Its [recording guidance](https://www.gov.uk/service-manual/user-research/taking-notes-and-recording-user-research-sessions) treats notes and recordings as personal data that need appropriate consent and secure handling. AI founders can use those principles without letting an automated summary become the evidence itself.
@@ -77,6 +79,14 @@ Look actively for counterexamples. A participant who completed the task may reve
 
 Counts can help describe the sample, but they are not a population estimate. Say how many eligible sessions included the observation and how participants were recruited. Do not turn “four of six interviewees” into a market share. The [GOV.UK guidance on sharing findings](https://www.gov.uk/service-manual/user-research/sharing-user-research-findings) aims to make research useful for design and roadmap decisions; traceability matters more than a polished slide with an unsupported percentage.
 
+## If the research is run in Vietnam
+
+Vietnam's [Personal Data Protection Law No. 91/2025/QH15](https://vanban.chinhphu.vn/?classid=1&docid=214590&orggroupid=1&pageid=27160) took effect on 1 January 2026. The government's [Decree 356/2025/ND-CP](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/356-nd.signed.pdf) details parts of its implementation and replaced the earlier Decree 13/2023 regime from the same date. A founder should check the current law and decree rather than copying a 2024 consent template into a 2026 study.
+
+Before inviting a participant, identify the data to be collected, the research purpose, who decides its use, who can access it, how long it is kept, and how requests or withdrawal will be handled. Ask whether audio, video, screen captures, identifiable product logs or a recruiting spreadsheet are really needed. If a transcription or AI vendor is involved, map its location, access, reuse and deletion terms and ask qualified Vietnamese counsel whether a cross-border assessment or other documentation is required. A small product test can still expose personal information; sample size alone does not settle the obligation.
+
+Keep the invitation, notice, participant choice, vendor terms and deletion record tied to the actual study. Separate permission to take research notes from permission to publish a name or quote. The [Vietnam founder setup guide](/blog/vietnam-startup-visa-company-setup-founder-guide-2026) covers the distinct entity and work-permission questions. This section is a preparation checklist, not a finding that a particular research process is compliant.
+
 ## Use AI as a reviewed assistant, if permitted
 
 An AI tool may help sort de-identified notes, propose labels or draft a summary. Before sending any interview material to one, check the consent, customer agreement, applicable privacy rules, vendor terms, access and retention. Redaction must remove more than obvious names if rare roles, dates or company details can identify someone. Keep the raw record and the decision outside the tool so a model output cannot silently replace the source.
@@ -122,3 +132,7 @@ Check what the participant agreed to, how the material will be used and the appl
 ### What should the decision log contain after synthesis?
 
 Record the finding, evidence references, counterevidence, confidence limits, decision, owner, next test and review date. Keep raw interview records in a restricted location rather than copying personal data into a broad team document.
+
+### What should a Vietnam startup check before collecting user-research data?
+
+Map the personal data, purpose, notice and permission route, access, retention, deletion and any transcription or overseas vendor. Vietnam's Personal Data Protection Law and implementing decree took effect in 2026; obtain current local advice for the actual research design before recording or transferring participant information.
