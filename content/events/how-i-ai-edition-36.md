@@ -28,7 +28,7 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI, Edition 36.** BSTC's weekly builder series at Seoul Soul Project, every Wednesday.
+**How I AI, Edition 36.** BSTC's builder series at Seoul Soul Project. Check the [current BSTC event calendar](/events) for the next confirmed date.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
