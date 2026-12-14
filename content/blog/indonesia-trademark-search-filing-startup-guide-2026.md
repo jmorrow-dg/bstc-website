@@ -26,6 +26,8 @@ faq:
     answer: "No. Payment and the application receipt are filing steps. Check the application status through the official PDKI database or the applicant account and wait for the registration decision before describing the mark as registered."
   - question: "What is the Indonesian trademark application fee in December 2026?"
     answer: "DJKI's published tariff under Government Regulation 30 of 2026 lists Rp2,800,000 per class for a general applicant and Rp500,000 per class for an eligible micro or small enterprise. Confirm the current tariff and eligibility documents on the official site before paying."
+  - question: "How should a startup prepare a trademark class list before filing?"
+    answer: "Write what the product actually supplies, then search DJKI's official goods-and-services classification system for those terms. Save the proposed class and exact descriptions beside each product line, compare similar marks, and ask a qualified practitioner to check gaps and overlap. Class numbers alone do not decide registrability, and the filing fee is charged per class."
   - question: "How long does an Indonesian registered trademark last?"
     answer: "DJKI says a registered mark is protected for ten years from the application receipt date and may be renewed. That duration applies to a registered mark; an application alone is not a registration or a promise of protection."
 ---
@@ -69,6 +71,8 @@ For example, a founder might sell downloadable software, provide a hosted servic
 
 Keep the draft goods and services wording with the product record. This makes later review easier when the team changes its offer or considers filing a separate mark. Do not copy a competitor's description without checking whether it describes your own business.
 
+Before filing, make a two-column list: the product or service the buyer receives, and the proposed official wording. Search each item in DJKI's [goods-and-services classification system](https://skm.dgip.go.id/), which the [trademark FAQ](https://dgip.go.id/faq/daftar-faq/merek/merek) names as its class-check route. Record the class, description and date checked; a broad label such as “software” may hide different delivered services. Then compare nearby pending and registered marks in PDKI and ask a practitioner whether the wording covers the actual offer without claiming more than the startup provides. DJKI's filing FAQ says class data is entered during the application, and the published fee is per class. Do not use the class number as a substitute for a similarity review.
+
 ## Confirm applicant, documents and current tariff
 
 DJKI's [online procedure](https://www.dgip.go.id/menu-utama/merek/syarat-prosedur) starts with an account and asks for the application type, applicant and mark information, class data and supporting uploads. Decide who owns the mark before entering the applicant: an individual founder, an Indonesian company and another group company are different holders. The right holder should be a deliberate legal decision, especially if investors, cofounders or multiple operating entities are involved.
@@ -106,6 +110,9 @@ No. Payment and the application receipt are filing steps. Check the application 
 
 ### What is the Indonesian trademark application fee in December 2026?
 DJKI's published tariff under Government Regulation 30 of 2026 lists Rp2,800,000 per class for a general applicant and Rp500,000 per class for an eligible micro or small enterprise. Confirm the current tariff and eligibility documents on the official site before paying.
+
+### How should a startup prepare a trademark class list before filing?
+Write what the product actually supplies, then search DJKI's official goods-and-services classification system for those terms. Save the proposed class and exact descriptions beside each product line, compare similar marks, and ask a qualified practitioner to check gaps and overlap. Class numbers alone do not decide registrability, and the filing fee is charged per class.
 
 ### How long does an Indonesian registered trademark last?
 DJKI says a registered mark is protected for ten years from the application receipt date and may be renewed. That duration applies to a registered mark; an application alone is not a registration or a promise of protection.
