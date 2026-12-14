@@ -98,6 +98,8 @@ For a paid pilot, write down the agreed deliverable and what the customer will a
 
 Use an internal worksheet for each pilot:
 
+For a cloud-hosted product, the [cloud cost controls worksheet](/blog/cloud-cost-controls-ai-startup-2026) shows how to connect usage, shared infrastructure and rework to each accepted customer outcome.
+
 | Line | What to record |
 | --- | --- |
 | Customer payment | Amount invoiced, amount received and timing |
