@@ -29,6 +29,8 @@ faq:
     answer: "No single company certificate answers an individual's immigration and work-authorisation questions. Describe the founder's planned activities and ask a qualified Philippine immigration adviser about the current category and permissions."
   - question: "Is there one minimum capital figure for every foreign-owned startup?"
     answer: "No. The Board of Investments describes different capital conditions for domestic-market activity and certain exceptions, while restricted sectors have separate ownership rules. Obtain a current written assessment for the exact activity and structure before transferring funds."
+  - question: "Is SEC registration the same as BIR tax registration for a Philippine startup?"
+    answer: "No. The SEC establishes or licenses the company, while the BIR registers the taxpayer and its applicable tax and invoicing obligations. Check whether the Philippine Business Hub or an existing TIN already covers part of the route before submitting a BIR application."
 ---
 
 **Start with what the Philippine operation will actually do, then compare the entity options.** A founder interviewing buyers for an overseas product has a different question from a company signing Philippine customer contracts, employing a local team or opening a liaison office. The [SEC eSPARC registration portal](https://esparc.sec.gov.ph/application/selection) lists domestic corporations, one-person corporations, branches and representative offices, but being listed in the portal does not mean every foreign founder or activity qualifies. The [Board of Investments' 2026 business guide](https://boi.gov.ph/wp-content/uploads/2026/02/Doing-Business-in-the-Philippines-2026.pdf) distinguishes the legal roles and foreign-investment restrictions.
@@ -84,6 +86,14 @@ The circular describes standard registration for domestic stock corporations wit
 
 After SEC registration, plan tax and employer setup separately. The [BIR NewBizReg portal](https://web-services.bir.gov.ph/newbizreg/) provides a business-tax registration route. The SEC portal points applicants to the Philippine Business Hub for company TIN and employer numbers after successful registration. Confirm which route applies, avoid duplicate applications and record the resulting identifiers. Ask about local permits, invoicing, books and recurring returns for the actual operating address and activity. The SEC's [reportorial-requirements page](https://www.sec.gov.ph/reportorial-requirements/corporations-with-primary-licenses/) shows that registration creates ongoing filings, including specific OPC and foreign-office requirements.
 
+## Check the separate BIR registration record
+
+The BIR's [2026 Citizen's Charter](https://bir-cdn.bir.gov.ph/BIR/pdf/BIR%20Citizen%27s%20Charter%20%282026%20Edition%29%20final.pdf#page=34) describes tax registration for a non-individual head office and lists the SEC certificate or foreign-corporation licence among the evidence for applicable cases. Its current [Form 1903](https://bir-cdn.bir.gov.ph/BIR/pdf/1903%20October%202025%20ENCS%20-%20Final.pdf) is the application form for corporations, partnerships and other non-individual taxpayers. The form asks for the registered name, taxpayer type, office and activity; it is not a substitute for the SEC incorporation decision.
+
+Before sending a form, ask which BIR record already exists from the SEC and Philippine Business Hub workflow. The [BIR NewBizReg portal](https://web-services.bir.gov.ph/newbizreg/) is an alternative channel for a head office or branch application through the relevant Revenue District Office. The BIR also describes [ORUS](https://www.bir.gov.ph/eServices) for online registration and updates. The route and required documents depend on entity type and existing taxpayer ID, so use the current official checklist and RDO instructions rather than filing the same business twice.
+
+Assign an owner to confirm the taxpayer ID, registered tax types, certificate, authority to issue invoices, books and first filing dates. The BIR charter ties registration timing to commencement of business and other triggers; ask a Philippine accountant to determine the deadline for the actual incorporation and first-sale dates. A digital product may have different tax questions from a local service business. Record those as separate advice items, not as an automatic consequence of choosing an OPC or branch. The [Philippines hiring guide](/blog/how-to-hire-engineers-philippines-2026) covers the distinct employer and payroll questions.
+
 If staff will work in the Philippines, get advice on employment contracts, payroll, statutory contributions and data handling before making an offer. For a role plan and dated pay-source method, see the [Philippines engineering hiring guide](/blog/how-to-hire-engineers-philippines-2026). A company certificate also does not determine a foreign founder's own stay or work permission. Have an immigration adviser assess the activities the founder will perform, not just the title printed on a business card.
 
 ## Questions to put in a written adviser brief
@@ -121,3 +131,7 @@ No single company certificate answers an individual's immigration and work-autho
 ### Is there one minimum capital figure for every foreign-owned startup?
 
 No. The Board of Investments describes different capital conditions for domestic-market activity and certain exceptions, while restricted sectors have separate ownership rules. Obtain a current written assessment for the exact activity and structure before transferring funds.
+
+### Is SEC registration the same as BIR tax registration for a Philippine startup?
+
+No. The SEC establishes or licenses the company, while the BIR registers the taxpayer and its applicable tax and invoicing obligations. Check whether the Philippine Business Hub or an existing TIN already covers part of the route before submitting a BIR application.
