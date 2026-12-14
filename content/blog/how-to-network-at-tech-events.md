@@ -147,7 +147,7 @@ Leave a conversation when it has run its course, thank the person and give other
 
 ## After a coworking day in Canggu
 
-If you spent the day at a desk, use the [Canggu coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for workspace terms and the [BSTC event calendar](/events) for a dated gathering. A desk and an event are separate choices. Joining BSTC is free; attendees order and pay for their own food and drinks.
+If you spent the day at a desk, use the [Canggu coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for workspace terms and the [BSTC event calendar](/events) for a dated gathering. The [Bali digital-nomad community guide](/blog/digital-nomad-community-bali) compares working space with founder events for someone new to the island. A desk and an event are separate choices. Joining BSTC is free; attendees order and pay for their own food and drinks.
 
 ## Frequently asked questions
 
