@@ -23,7 +23,7 @@ seo:
     - Bali tech event June 2026
 ---
 
-The 37th BSTC networking drinks and dinner was listed for **18 June 2026, 6:30–8:30 PM**, at Yema Kitchen, Canggu. Entry was free; guests paid for their own food and drinks. The published listing describes the planned format, not a verified account of attendance or proceedings.
+The 37th BSTC networking drinks and dinner was listed for **18 June 2026, 6:30 to 8:30 PM**, at Yema Kitchen, Canggu. Entry was free; guests paid for their own food and drinks. The published listing describes the planned format, not a verified account of attendance or proceedings.
 
 ## Advertised format
 
