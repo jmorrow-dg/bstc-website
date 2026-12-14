@@ -16,6 +16,12 @@ keyTakeaways:
 seo:
   title: "Run an Agency from Bali: Visas, Clients, Hiring"
   description: "Run an agency from Bali: check E33G and local work rules, compare hiring routes and time zones, and find dated BSTC events. Updated December 2026."
+  keywords:
+    - running an agency from Bali
+    - Bali agency founder visa
+    - E33G agency owner Indonesia
+    - hire Indonesian agency staff
+    - Bali client time zones
 faq:
   - question: "Can I run my agency from Bali on the E33G remote worker visa?"
     answer: "The E33G is for working in Indonesia for a company established outside Indonesia, with an employment agreement and income of at least US$60,000 a year. Imigrasi's page doesn't say how that applies to an owner contracting with their own overseas agency, so confirm your case with an immigration lawyer."
