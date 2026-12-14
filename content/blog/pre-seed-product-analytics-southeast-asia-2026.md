@@ -29,6 +29,8 @@ faq:
     answer: "Not by default. A small team can begin with a reliable event log and a reviewed weekly table. Add a tool when the questions, data volume and permissions justify the operational cost and the team can verify its event definitions."
   - question: "Can I send customer names and interview notes to analytics tools?"
     answer: "Treat identifiable data and interview notes separately from routine event measurement. Check the applicable privacy rules, notice, consent or other lawful basis, access, retention and vendor terms for each country before sending personal data to a tool."
+  - question: "How should a Singapore SaaS team document consent and notice under the PDPA?"
+    answer: "Map each personal-data field to a specific purpose and show the relevant notice before collection. Record which consent route or exception the team relies on, the notice version, when it was shown, any consent or withdrawal event, and downstream vendors. Check the PDPC guidance and obtain advice for the actual product flow."
 ---
 
 **At pre-seed, product analytics should answer whether a defined customer reached a defined value, then what the team should change.** A dashboard full of page views cannot answer that by itself. The [analytics event guidance](https://support.google.com/analytics/answer/9267735), checked 14 December 2026, distinguishes a `sign_up` from later actions such as `generate_lead` or `purchase`, and says recommended events require implementation rather than appearing automatically. Those names are examples, not a universal product metric. The founder must decide which action proves the product's promise was delivered.
@@ -97,6 +99,12 @@ Collect the minimum data needed to answer the product question. Separate product
 
 Do not place names, email addresses, raw interview transcripts or confidential customer content into an event property merely because a tool accepts a string. Use an access list, remove staff and test traffic from business metrics, and document which provider receives each field. If a founder needs an account-level sales view, link a restricted operational record to aggregate product measures through a deliberate process rather than exposing every note in a dashboard.
 
+### Document Singapore consent and notice by purpose
+
+For a Singapore SaaS flow that collects personal data, list each field, the purpose for collecting it, who receives it and when the person sees the explanation. The [PDPC's key-concepts guidance](https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Advisory-Guidelines/AG-on-Key-Concepts/Advisory-Guidelines-on-Key-Concepts-in-the-PDPA-17-May-2022.pdf) describes consent, purpose limitation and notification as separate obligations. Its [notification guide](https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-to-Notification-260919.pdf) gives examples of presenting purposes clearly. Check the current guidance and the exact PDPA exception or deemed-consent route before deciding that an opt-in is unnecessary. A privacy policy link alone does not show when a person encountered a specific purpose.
+
+Keep a small record for each signup, invite, analytics or marketing purpose: notice text and version, screen and timestamp, consent action or documented legal route, withdrawal path, retention owner and vendor destination. Test it in the [multilingual onboarding flow](/blog/multilingual-saas-onboarding-southeast-asia-2026) and align the vendor and customer promises with the [cross-border B2B contract checklist](/blog/cross-border-b2b-contract-questions-sea-2026). If the team adds a new purpose, review whether the original notice and consent still cover it before reusing the data. Get qualified review of the real flow; this checklist does not decide the lawful route for a specific business.
+
 ## A 30-minute weekly review
 
 Set one short review meeting. Bring the event-QA status, a table of new eligible accounts, first-value actions, return actions and the key segments, plus three recent customer observations. Write down what is known, what is ambiguous and which event may be wrong. Avoid comparing a partial week with a full week or a campaign cohort with an organic one without labelling it.
@@ -128,3 +136,7 @@ Not by default. A small team can begin with a reliable event log and a reviewed 
 ### Can I send customer names and interview notes to analytics tools?
 
 Treat identifiable data and interview notes separately from routine event measurement. Check the applicable privacy rules, notice, consent or other lawful basis, access, retention and vendor terms for each country before sending personal data to a tool.
+
+### How should a Singapore SaaS team document consent and notice under the PDPA?
+
+Map each personal-data field to a specific purpose and show the relevant notice before collection. Record which consent route or exception the team relies on, the notice version, when it was shown, any consent or withdrawal event, and downstream vendors. Check the PDPC guidance and obtain advice for the actual product flow.
