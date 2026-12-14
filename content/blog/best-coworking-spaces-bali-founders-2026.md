@@ -99,6 +99,8 @@ Older editions ranked this space first for quiet work and founder conversations.
 
 The [Canggu membership page](https://bwork.id/membership/canggu/), checked 14 December 2026, publishes a day pass, non-peak plans and an unlimited month marked for Canggu and Uluwatu. The page lists focus-room time for each plan. This supports a terms comparison, not the older guide's comparative wifi or crowd claims.
 
+Its [membership FAQ](https://bwork.id/membership/canggu/), checked 14 December, says day passes are for walk-ins, cannot be reserved ahead and have limited daily availability. If a desk is essential for a customer call, confirm availability directly and have a second option before travelling across the island.
+
 - **Wifi:** test your own call; source needed for the earlier comparison.
 - **Founder density and mix:** source needed for the older claims.
 - **Noise:** check at the time you would work; source needed for the old afternoon observation.
