@@ -113,6 +113,35 @@ How this works: two queues.
 - [x] How should a Bali event organiser plan accessibility and photo consent before publishing a listing? Check the event-hosting owner and current venue conditions first (venue-verification and photo-choice protocol added; no unverified venue claim, 14 Dec 2026).
 - [x] What is a source-backed way to compare founder coworking day passes in Canggu? Refresh the existing coworking owner with dated first-party prices and access terms (existing coworking owner already has BWork and PUCO first-party pass prices, access terms and 14 Dec 2026 source dates; owner retained).
 
+## Next evergreen questions to research
+
+Each item needs a current owner-page and primary-source check before drafting. Upgrade an existing owner when it can answer the question; do not create a duplicate page or imply that an event, price, grant, investor or venue is confirmed without a dated source.
+
+- [ ] How can a Bali founder compare a coworking day pass with a café work session for calls? Check live first-party access and minimum-spend terms, then expand the coworking owner.
+- [ ] What should a Canggu founder verify before booking a coworking meeting room for a buyer call? Check the venue's current booking, cancellation and privacy terms.
+- [ ] How should a founder plan a first visit to a BSTC event from a coworking space? Use only current event listings and actual travel details; check the event and coworking owners.
+- [ ] What evidence should a founder record after a community introduction before calling it a lead? Use the owned-signup definition and the networking owner; do not infer conversion from attendance.
+- [ ] How can a founder compare a Bali founder meetup and an investor event without promising access to capital? Check current listings and the investor guide.
+- [ ] What should a Bali founder put in a two-minute investor introduction? Check the investor-readiness owner and source any claims about the audience or outcome.
+- [ ] How should a first-time guest ask permission before sharing an event photo or contact? Check the event-hosting and networking owners and applicable privacy guidance.
+- [ ] What should a founder verify before taking a remote-work call from a Bali villa? Check actual property and connectivity evidence; avoid ranking unnamed properties.
+- [ ] How should a founder plan a rainy-season backup for a Bali team offsite? Use current venue terms and weather authority data; check the retreat owner.
+- [ ] What should an overseas founder ask before using a Bali registered address for a company? Check current official registration rules and the PT PMA owner.
+- [ ] How should an Indonesian startup prepare a trademark class list before filing? Check current DGIP class guidance and the trademark owner.
+- [ ] What should a startup retain as evidence of original software authorship? Check DGIP copyright guidance and the software-recordal owner.
+- [ ] How should a small Indonesian SaaS team reconcile QRIS payments with invoices? Check current provider reports and the QRIS owner.
+- [ ] How can a first enterprise pilot define a support boundary before procurement? Check the pilot, support and contract owners; avoid unsupported service-level promises.
+- [ ] What should a founder ask a buyer before proposing usage-based SaaS pricing? Check the pricing owner and test a real invoice scenario.
+- [ ] How should a startup calculate the staff cost of manual support before adding AI drafts? Check the AI-support and support-channel owners.
+- [ ] What should a pre-seed founder do when an activation event changes definition mid-test? Check the product-analytics owner and document the cohort break.
+- [ ] How can a team ask users about a translated error message without leading them? Check the multilingual onboarding owner and W3C guidance.
+- [ ] What should an Indonesian-language research plan do with participant recordings after synthesis? Check the research owner and current privacy rules.
+- [ ] What should a remote founder team test in a backup-restore drill? Check current cyber-authority guidance and the security owner.
+- [ ] How should a founder separate partner introductions from paid referrals in a channel pilot? Check the partner-channel and contract owners.
+- [ ] What should a Southeast Asian startup verify before citing a public grant as available? Check the issuing agency's live window and applicant criteria for that market.
+- [ ] How should a founder record the date and source of a market-size claim in an investor deck? Check official data and the investor-readiness owner.
+- [ ] What should a startup ask a customer before publishing an anonymised pilot result? Check the signed contract, privacy terms and first-pilot owner.
+
 ## Evidence needed or owned by another PR
 
 These remain editorial candidates, but the scheduled agent must not treat the claims as verified or pick them without the missing records or overlap clearance.
