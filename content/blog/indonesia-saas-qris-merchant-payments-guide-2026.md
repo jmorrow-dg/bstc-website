@@ -28,6 +28,8 @@ faq:
     answer: "Bank Indonesia's October 2026 merchant discount rate policy varies by merchant category and transaction amount. Check the current official rate table and the provider's separate terms for the startup's classification and expected ticket sizes before setting a price."
   - question: "Can an Indonesian QRIS merchant receive a foreign visitor's payment?"
     answer: "Bank Indonesia says an existing QRIS code may receive payments from tourists using participating partner-country apps, with the merchant paid in rupiah. Confirm that the selected provider supports the relevant cross-border route; this does not by itself solve overseas SaaS invoicing or recurring billing."
+  - question: "Should an Indonesian SaaS team launch cards or QRIS first?"
+    answer: "Test both against one buyer segment and billing job. Compare actual buyer preference, merchant eligibility, checkout completion, fees, settlement, refunds, disputes and repeat-payment support under the provider's current terms. A QRIS scan and a stored-card subscription are different flows; neither is universally first."
 ---
 
 **An Indonesian SaaS founder should treat QRIS as a payment channel to test with a licensed provider, not as an automatic subscription system.** Bank Indonesia's [merchant setup guide](https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/cara-membuat-QRIS.aspx), checked 14 December 2026, says the merchant chooses a licensed payment service provider, supplies that provider's requested business documents, waits for verification and receives a Merchant ID and QR code. It also warns that registration costs and requirements may differ by provider.
@@ -50,6 +52,12 @@ Write the payment event in plain language: "The customer pays [amount] for [prod
 For a B2B sale, ask who in the buyer organisation can approve the spend and what procurement evidence is required. A customer may need an invoice, tax details, a purchase order or a bank transfer rather than a QR checkout. For a consumer app, ask how a user expects to pay on a mobile screen and how they will see confirmation. Do a small, consent-based buyer test instead of assuming the channel from general QRIS adoption figures.
 
 Keep the customer promise modest until the full flow works. "QRIS accepted" should mean the correct merchant can receive and reconcile a test payment. "Automatic monthly subscription" requires a tested repeat-payment and cancellation mechanism under the provider's current terms. Do not infer one from the other.
+
+### Compare cards and QRIS for one Indonesian buyer segment
+
+Bank Indonesia defines [QRIS](https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx) as a QR payment standard used through licensed payment providers. A provider may also offer cards, but the product flows differ. For example, [Xendit's current method matrix](https://docs.xendit.co/docs/available-payment-methods) lists QRIS as a customer-presented IDR payment without a saved credential or merchant-initiated charge, while its [card recurring documentation](https://docs.xendit.co/docs/cards-recurring-and-merchant-initiated-transactions) describes a token-based repeat charge. These are examples of one provider's documented capabilities, not a promise that a particular merchant will be enabled.
+
+Run a small buyer test for one invoice amount and one renewal scenario. Record who can pay, where the checkout fails, the written provider fee and settlement term, refund and dispute process, invoice matching and customer support effort. Compare total completed and reconciled purchases, not only the displayed transaction fee. If procurement requires a bank transfer or purchase order, include that route too. Confirm current merchant eligibility and terms with the provider before publishing a payment promise.
 
 ## Apply through a licensed provider
 
@@ -103,3 +111,6 @@ Bank Indonesia's October 2026 merchant discount rate policy varies by merchant c
 
 ### Can an Indonesian QRIS merchant receive a foreign visitor's payment?
 Bank Indonesia says an existing QRIS code may receive payments from tourists using participating partner-country apps, with the merchant paid in rupiah. Confirm that the selected provider supports the relevant cross-border route; this does not by itself solve overseas SaaS invoicing or recurring billing.
+
+### Should an Indonesian SaaS team launch cards or QRIS first?
+Test both against one buyer segment and billing job. Compare actual buyer preference, merchant eligibility, checkout completion, fees, settlement, refunds, disputes and repeat-payment support under the provider's current terms. A QRIS scan and a stored-card subscription are different flows; neither is universally first.
