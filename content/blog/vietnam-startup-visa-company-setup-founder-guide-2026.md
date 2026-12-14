@@ -35,6 +35,8 @@ faq:
 
 This is a source-led question list, not a visa application or incorporation instruction for a particular person. The [Ho Chi Minh City versus Hanoi guide](/blog/ho-chi-minh-city-vs-hanoi-founders-2026) helps choose a work base; the [Vietnam engineering-hiring guide](/blog/how-to-hire-engineers-vietnam-2026) covers a separate employee decision.
 
+For public programme research, the [Vietnam startup-support guide](/blog/vietnam-startup-support-programmes-2026) separates the 2026 strategy and investment framework from dated accelerator calls.
+
 ## TL;DR
 
 - Write down what you will do in Vietnam, for whom, where and for how long.
