@@ -29,6 +29,8 @@ faq:
     answer: "Write the invoice entity, currency, price basis, milestone or billing period, due date, tax handling, bank charges, exchange-rate rule if relevant and process for a disputed invoice. Verify the practical payment path before work starts."
   - question: "Does choosing a governing law also choose where disputes are heard?"
     answer: "Do not assume so. Applicable law and the forum or dispute process are separate questions. Ask counsel to check whether the chosen clauses work together and can be enforced for the parties and countries involved."
+  - question: "Which tax questions arise when a SaaS startup sells subscriptions across Southeast Asian borders?"
+    answer: "Identify the seller, buyer and place of use; check whether the supply is a taxable digital service, which party registers or accounts for VAT or GST, whether withholding applies, and what evidence supports the invoice. Check each destination's tax authority and get local advice. There is no single regional VAT or GST treatment."
 ---
 
 **A cross-border B2B contract should answer who is responsible for what work, where customer data goes and how payment actually arrives.** The [UNCITRAL notes on cloud computing contracts](https://uncitral.un.org/en/cloud/drafting%20a%20contract), checked 14 December 2026, identify service description, performance, data, confidentiality and dispute questions that matter in a SaaS arrangement. The [ASEAN model data clauses guide](https://asean.org/book/joint-guide-to-asean-model-contractual-clauses-and-eu-standard-contractual-clauses/) treats cross-border personal-data safeguards as a specific contractual topic. Neither source turns a generic template into advice for every company.
@@ -85,6 +87,18 @@ Separate a fixed subscription from implementation work, variable usage and out-o
 
 Tax and withholding questions are fact-specific. Ask advisers where the seller and buyer are established, what is being supplied, whether local registration or withholding applies, and which invoices or certificates are needed. Do not put an unsupported tax rate in a proposal. Record the advised treatment and revisit it if the entity, country, service or contracting route changes.
 
+### Check subscription tax market by market
+
+For each destination, map the legal seller, buyer's business and tax-registration status, where the subscription is used, invoice entity and payment flow. Then ask a local adviser whether the service is in scope, whether the seller or buyer accounts for tax, whether registration or withholding applies, and which location and tax-status evidence to retain. The contract's tax clause should follow that reviewed map, including who handles a tax change or disputed withholding.
+
+| Buyer market | Current authority route to check | Question for the transaction |
+| --- | --- | --- |
+| Singapore | [IRAS overseas business and imported-service guidance](https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/gst-and-digital-economy/overseas-businesses) | Does overseas vendor registration, reverse charge or another GST treatment apply to this buyer and supply? |
+| Indonesia | [DJP cross-border digital-transaction VAT system](https://pajak.go.id/id/tentang-pajak/spp-tdln) and [digital-tax guidance](https://www.pajak.go.id/en/about-tax/digital) | Is the provider appointed or otherwise covered by the current digital VAT collection route, and what buyer-location evidence is needed? |
+| Philippines | [BIR's nonresident digital-provider circular](https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%2078-2025.pdf) and [2026 clarification](https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%2059-2026.pdf) | Does the supply meet the digital-service definition, and what registration, filing and buyer-status checks apply? |
+
+These sources were checked 14 December 2026. They describe distinct regimes, not a regional rate or a conclusion for a particular subscription. A SaaS seller should also ask advisers about its own home-country tax position and any treaty or withholding documentation before promising the customer a net amount.
+
 ## Decide how disagreements and exits are handled
 
 Ask which law governs the contract and separately where and how disputes would be heard. The [UNCITRAL guide on applicable law](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/20-04607_guide_commercial_contr_ebook.pdf) explains that a choice of forum is not necessarily the same as a choice of governing law. The [UNCITRAL cloud contract notes](https://uncitral.un.org/en/cloud/drafting%20a%20contract) list negotiation, mediation, arbitration and court proceedings as possible dispute routes. Which route is suitable depends on parties, value, enforcement and local advice.
@@ -122,3 +136,7 @@ Write the invoice entity, currency, price basis, milestone or billing period, du
 ### Does choosing a governing law also choose where disputes are heard?
 
 Do not assume so. Applicable law and the forum or dispute process are separate questions. Ask counsel to check whether the chosen clauses work together and can be enforced for the parties and countries involved.
+
+### Which tax questions arise when a SaaS startup sells subscriptions across Southeast Asian borders?
+
+Identify the seller, buyer and place of use; check whether the supply is a taxable digital service, which party registers or accounts for VAT or GST, whether withholding applies, and what evidence supports the invoice. Check each destination's tax authority and get local advice. There is no single regional VAT or GST treatment.

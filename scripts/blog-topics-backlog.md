@@ -100,7 +100,7 @@ How this works: two queues.
 - [x] How do Thailand BOI digital incentives differ from startup grants? Compare the current BOI and NIA/depa routes without adding programme ceilings together.
 - [x] What are the Singapore ACRA annual-return and company-secretary checks for a new founder company? Use current ACRA guidance and check the cross-border structure owner.
 - [x] How should a Singapore SaaS startup document consent and notice under the PDPA? Use PDPC guidance and check the existing contract and onboarding owners (purpose-by-purpose record added to product-analytics owner, 14 Dec 2026).
-- [ ] Which tax questions arise when a Southeast Asian SaaS startup sells cross-border subscriptions? Use each relevant tax authority; do not imply one regional VAT or GST rule.
+- [x] Which tax questions arise when a Southeast Asian SaaS startup sells cross-border subscriptions? Use each relevant tax authority; do not imply one regional VAT or GST rule (country-source questions added to contract owner, 14 Dec 2026).
 - [ ] How should an early SaaS team compare cards and local payment methods in one Southeast Asian market? Check current payment-provider and central-bank terms for that country.
 - [ ] What should a founder test before launching a low-bandwidth mobile product in Southeast Asia? Use official performance and accessibility guidance plus a real user test.
 - [ ] What should a founder ask counsel before agreeing to equity vesting across borders? Explain the diligence questions without asserting one jurisdiction's default terms.
