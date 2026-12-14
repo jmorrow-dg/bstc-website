@@ -31,6 +31,13 @@ seo:
 
 This comparison is a decision framework for founders considering an Indonesian base. Work from your own customer, team and cost evidence before choosing.
 
+## TL;DR
+
+- Put customer, team and regulatory meetings on a map before choosing a base.
+- Compare dated costs for the same working routine, including intercity travel.
+- Test an ordinary working week in each city and record the time spent reaching people.
+- Check investors by their published fit and process; city alone does not determine access.
+
 ## Compare the decisions that affect your company
 
 | Question | If you are considering Bali | If you are considering Jakarta |
@@ -43,11 +50,15 @@ This comparison is a decision framework for founders considering an Indonesian b
 
 The answer can change as customers and team locations change. A short working stay in each city gives you better evidence than a generic ranking.
 
+Mark each row as a requirement, preference or unknown. A required customer meeting is different from a preference for a certain neighbourhood. Research unknowns before signing a lease. A founder can also choose a base in one city and make planned visits to the other; price those visits and the lost working time rather than treating them as free.
+
 ## Cost of living: build two comparable budgets
 
 For an actual decision, collect quotes for the same period and similar accommodation, work conditions and insurance. Include flights between cities, local transport, deposits and any space needed for calls or team meetings. Use our [Bali cost checklist](/blog/cost-of-living-bali-founder-2026) to make sure categories are not omitted, then obtain current quotes for both locations.
 
 A lower rent quote may not reduce the total if you make frequent intercity trips. A more expensive central location may save travel time. Price the routine you will actually keep.
+
+Keep one worksheet with the quote date, currency, what is included and the length of commitment. Separate one-off deposits from monthly costs. If a quote cannot be verified, leave a blank and ask the provider; using a guessed average would make the comparison look more precise than it is.
 
 ## Customers and regulatory meetings
 
@@ -83,6 +94,8 @@ A move between Bali and Jakarta is still a move within Indonesia, but your visa 
 2. Get dated quotes for housing, workspace, insurance, local transport and intercity travel in each city.
 3. Spend working days in each proposed area, using your real calls and meeting schedule.
 4. Compare the actual cost, travel time and work quality. Revisit the choice when customers or team locations change.
+
+Write down the decision and what would change it: a new customer concentration, a local hire, a recurring government meeting or a cost increase. That makes a later move a response to evidence rather than a verdict on which city is “better” for every startup.
 
 If Bali is on your shortlist, [join BSTC](/join?src=blog-bali-vs-jakarta-for-founders-2026-inline) and choose a current [event](/events) during your test stay. For other comparisons, see [Bali vs Singapore](/bali-vs/singapore), [Bali vs Ho Chi Minh City](/bali-vs/ho-chi-minh-city) and [Bali vs Bangkok](/bali-vs/bangkok).
 
