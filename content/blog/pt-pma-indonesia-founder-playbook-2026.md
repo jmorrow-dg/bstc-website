@@ -37,6 +37,13 @@ seo:
 
 These are company rules, not a personal [Bali living-cost budget](/blog/cost-of-living-bali-founder-2026) or a promise that a particular founder qualifies. Take the activity and ownership facts to a qualified Indonesian corporate adviser before paying an agent or filing through [OSS, Indonesia's business-licensing portal](https://oss.go.id/id).
 
+## TL;DR
+
+- Confirm the current KBLI, ownership position and project location before choosing a company route.
+- Distinguish issued and paid-up capital from the separate minimum investment-value rule.
+- Ask an adviser to check any proposed use of the capital against amended Article 27.
+- Get a written, itemised setup and ongoing-compliance plan before paying a provider.
+
 ## Capital: distinguish two requirements
 
 **Issued and paid-up capital.** Amended Article 26(11) sets the Rp2.5 billion company-level minimum, subject to a different rule in other legislation. The amended Article 27 says the amount cannot be moved from the company account for at least 12 months after placement or deposit **except** for purchasing assets, constructing buildings and procuring machinery, facilities or equipment. The earlier 2025 wording also referred to business operations; the [November 2026 amendment](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf) does not include ordinary operations in that exception. Ask an adviser what documentation is needed for an allowed use.
@@ -56,6 +63,10 @@ The regulation includes an OSS declaration and administrative consequences for b
 
 The order, documents and time required depend on the actual activity and licence path. Get a dated written plan from the adviser or agent handling the application.
 
+For each step, ask who is responsible, what official record will show completion and which later step depends on it. Keep a copy of the current regulation, the chosen KBLI description and the advice that connects them to the activity you will actually perform. If an agent suggests a code that does not describe the product or service, ask for a written explanation before filing.
+
+The plan should also state who will maintain OSS details after incorporation. A company can change its products, address, owners or hiring plan after launch. Ask the adviser which changes require an update and what records to retain. An incorporation package answers only the opening step; it does not operate the business for you.
+
 ## Quote the full cost, not a headline package
 
 The regulation's capital requirement is different from a service provider's fee. Request comparable written quotes with scope, currency, tax and exclusions for:
@@ -71,6 +82,8 @@ The regulation's capital requirement is different from a service provider's fee.
 | Changes and delays | Extra fees if ownership, activity or location changes |
 
 Do not treat an agent quote as the capital itself. Ask the provider which tasks need professional legal or accounting sign-off, and obtain references for similar actual work. No universal setup dollar price or completion time follows from the regulation.
+
+If two quotes differ sharply, compare their scope line by line. One may omit sector permits, reporting or immigration work. Ask how the provider handles a rejected application or a change of activity, and whether third-party fees are included. Record all assumptions in the quote so a low headline fee does not hide the work that determines the total cost.
 
 ## When to investigate PT PMA
 
