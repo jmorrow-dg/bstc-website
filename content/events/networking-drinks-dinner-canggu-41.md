@@ -30,7 +30,7 @@ seo:
 
 Our 41st Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 14 January 2027 at Yema Kitchen, Canggu. Free to attend. New faces welcome.
 
-**Who's in the room:** real founders, builders and operators in Bali. Indie hackers, agency owners, solo devs, digital nomads and a few investors, all genuinely shipping something. No suits, no hard pitches.
+**Who it's for:** founders, builders and operators in Bali, including indie hackers, agency owners, solo developers and digital nomads. Investors are welcome, but their attendance is not guaranteed. No hard pitches.
 
 **How the night runs:** relaxed by design. A quick open mic session with a couple of short founder talks (the real story and learnings behind what they're building), then the rest of the night is yours for easy, no-pressure networking.
 
