@@ -83,7 +83,7 @@ Compare the total price for the hours you will use, including any call-room char
 
 ## Canggu
 
-Canggu is BSTC's event base. Use a desk here if the location and pass terms fit your workday, and use [the current BSTC event calendar](/events) if your goal is to meet other builders. Source needed for the earlier claim that Canggu has the highest founder density.
+Canggu is BSTC's event base. Use a desk here if the location and pass terms fit your workday. If your goal is to meet other builders, compare the next [How I Build with AI session](/how-i-build-with-ai) and [Drinks & Dinner gathering](/drinks-and-dinner) on their dated series pages, then check [the current BSTC event calendar](/events) for the latest listing. Source needed for the earlier claim that Canggu has the highest founder density.
 
 ### Tropical Nomad: check availability directly
 
