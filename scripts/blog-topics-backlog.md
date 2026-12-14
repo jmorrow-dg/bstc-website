@@ -106,7 +106,7 @@ How this works: two queues.
 - [x] What should a founder ask counsel before agreeing to equity vesting across borders? Explain the diligence questions without asserting one jurisdiction's default terms (cross-border vesting brief added to co-founder owner, 14 Dec 2026).
 - [x] How can a startup request a customer reference without exposing confidential data? Check contract and consent boundaries and the first-enterprise-pilot owner (reference approval workflow added to pilot owner, 14 Dec 2026).
 - [x] How should a multilingual SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese? Expand the existing multilingual-onboarding owner if it already covers the task (three-locale comprehension protocol added, 14 Dec 2026).
-- [ ] What evidence should a small vendor keep for a first enterprise security questionnaire? Check the first-pilot and remote-team-security owners before drafting.
+- [x] What evidence should a small vendor keep for a first enterprise security questionnaire? Check the first-pilot and remote-team-security owners before drafting (dated evidence register added to pilot owner, 14 Dec 2026).
 - [ ] How should a SaaS founder set support hours and an escalation promise across time zones? Check the email-versus-messaging support owner first.
 - [ ] How should an AI support team record consent and retention for an evaluation set? Check the existing Indonesian-language AI-support owner first.
 - [ ] Which payment, FX and renewal clauses deserve a founder's review in a cross-border B2B contract? Expand the contract owner if it already answers the question.

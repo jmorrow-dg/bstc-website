@@ -31,6 +31,8 @@ faq:
     answer: "Review the agreed outcome, actual usage, support load, payment and buyer decision at the end date. Expand only when the next scope and commercial terms are agreed. A successful demo alone is not a full contract."
   - question: "How can a startup request a customer reference after a pilot?"
     answer: "Ask the authorised buyer what, if anything, may be shared. Separate a private reference call from a named public quote or case study, and obtain specific approval for each claim, name, logo and data point. Check confidentiality, privacy and contract terms; record the approved wording and withdrawal contact before publishing."
+  - question: "What evidence should a small vendor keep for a first enterprise security questionnaire?"
+    answer: "Keep a dated control inventory with owners and proof of what actually operates: access reviews, MFA coverage, backup and restore tests, incident contacts, vendor/data map and any real audit report. Match each buyer question to evidence or a labelled gap. Do not claim a certification, uptime or control that has not been verified."
 ---
 
 **A first enterprise pilot in Southeast Asia should be a small, paid test with a named buyer, a defined workflow and an agreed end decision.** Ask the buyer how its organisation approves vendors before promising a start date. [NIST's supplier-risk quick-start guide](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-cybersecurity-supply-chain-risk) describes due diligence and supplier requirements as part of technology purchasing; the exact process belongs to the buyer. A founder should prepare evidence for the real product and data, not assume every company in a country follows one checklist.
@@ -82,6 +84,8 @@ Ask for the buyer's current security and procurement questionnaire before prepar
 The [Singapore Personal Data Protection Commission's data-protection-by-design guide](https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-to-Data-Protection-by-Design-for-ICT-Systems-%28310519%29.pdf?la=en) tells buyers to document vendor data protection and security requirements. That is useful context for a supplier, but it does not make a particular certificate mandatory for every deal. [NIST's supply-chain guide](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-cybersecurity-supply-chain-risk) likewise encourages requirements proportionate to supplier criticality.
 
 Answer only what the product actually does. If a control is planned but not operating, label it planned and give a date only if the team can own it. Do not paste another company's security policy into a questionnaire. An honest gap can be scoped out of a pilot or made a requirement before production use; a false claim can damage trust and create contract risk.
+
+Keep a small evidence register for the first questionnaire: question, control owner, current state, dated proof and review date. Useful proof can include a recent access review and MFA coverage record, a backup restore test, incident contact and exercise, vendor and data-flow map, and an actual audit report if one exists. The [remote founder security checklist](/blog/remote-founder-team-cybersecurity-basics-2026) shows how to assemble access, backup and recovery evidence. Send the buyer only material authorised for that review; a private security diagram or employee record should not be attached by default. If a claim cannot be supported, state the gap and the next decision instead of marking the box complete.
 
 ## Limit data and production access
 
@@ -140,3 +144,7 @@ Review the agreed outcome, actual usage, support load, payment and buyer decisio
 ### How can a startup request a customer reference after a pilot?
 
 Ask the authorised buyer what, if anything, may be shared. Separate a private reference call from a named public quote or case study, and obtain specific approval for each claim, name, logo and data point. Check confidentiality, privacy and contract terms; record the approved wording and withdrawal contact before publishing.
+
+### What evidence should a small vendor keep for a first enterprise security questionnaire?
+
+Keep a dated control inventory with owners and proof of what actually operates: access reviews, MFA coverage, backup and restore tests, incident contacts, vendor/data map and any real audit report. Match each buyer question to evidence or a labelled gap. Do not claim a certification, uptime or control that has not been verified.
