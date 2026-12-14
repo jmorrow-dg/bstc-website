@@ -137,7 +137,7 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [x] How can a team ask users about a translated error message without leading them? The multilingual onboarding owner now uses neutral prompts after a triggered error, with W3C form-check guidance and locale-by-locale retest (14 Dec 2026).
 - [ ] What should an Indonesian-language research plan do with participant recordings after synthesis? Check the research owner and current privacy rules.
 - [x] What should a remote founder team test in a backup-restore drill? The security owner now includes a coordinated data, application and settings restore, task check and runbook test, citing current ACSC guidance (14 Dec 2026).
-- [ ] How should a founder separate partner introductions from paid referrals in a channel pilot? Check the partner-channel and contract owners.
+- [x] How should a founder separate partner introductions from paid referrals in a channel pilot? The existing partner-channel owner already separates permitted introductions, fee triggers, lead registration and buyer consent, and links the contract owner; no duplicate page or copy was needed (14 Dec 2026).
 - [ ] What should a Southeast Asian startup verify before citing a public grant as available? Check the issuing agency's live window and applicant criteria for that market.
 - [ ] How should a founder record the date and source of a market-size claim in an investor deck? Check official data and the investor-readiness owner.
 - [ ] What should a startup ask a customer before publishing an anonymised pilot result? Check the signed contract, privacy terms and first-pilot owner.
