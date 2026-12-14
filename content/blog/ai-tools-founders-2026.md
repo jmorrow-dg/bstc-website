@@ -37,6 +37,13 @@ seo:
 
 **The useful AI stack is the smallest set of tools that improves a real founder workflow.** Pick a task, define what a good result looks like, run a controlled trial and record the total cost. The earlier version of this article described a survey of more than 50 BSTC founders and attributed quotes and productivity gains to members. We have no dated survey or consent record for those claims, so they are not evidence for choosing a tool.
 
+## TL;DR
+
+- Choose one recurring task and measure its current time, errors and approval work.
+- Give candidate tools equivalent inputs and assess the finished result, including human review.
+- Limit access to customer data and accounts, then document who can approve an output.
+- Recheck provider features, limits and prices before a decision; retire a workflow that no longer earns its cost.
+
 ## Start with a job, not a brand
 
 Choose one task that recurs every week: reviewing a small code change, summarising customer interviews, drafting a first response to a support question, or moving structured data between systems. Write down the input, the expected output, the person who approves it and what happens when the tool is wrong.
@@ -50,11 +57,29 @@ Choose one task that recurs every week: reviewing a small code change, summarisi
 
 This is a test plan, not a claim that BSTC members use or endorse a particular product.
 
+The categories can overlap. A general assistant may draft a research note, while a coding tool may also explain a repository. Choose based on the job and the controls available to your team. Start with a workflow you can inspect end to end. If you cannot tell whether the output is correct, add a review method before adding automation.
+
 ## Coding and analysis
 
 A coding assistant can propose changes, but the founder still owns the acceptance criteria, code review and deployment decision. Run the same small, real issue through any candidates you are considering. Record whether the result passes the repository's tests, what you had to repair and how long review took. The [Claude Code documentation](https://code.claude.com/docs/en/overview) describes one current coding workflow; check the live plan and privacy terms before adopting any tool. For non-code analysis, [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) can keep task context together, subject to the account's available features.
 
-Avoid treating old tool features as permanent. For example, [OpenAI's current custom GPT guidance](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts), checked 14 December 2026, describes retirement of standard custom GPTs on 11 December 2026 and a migration route. A workflow built on a feature needs a maintenance owner and an exit path.
+Avoid treating old tool features as permanent. For example, [OpenAI's current retirement guidance](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), checked 14 December 2026, states the standard retirement time for custom GPTs was 11 December 2026 and describes account-dependent migration routes. A workflow built on a feature needs a maintenance owner and an exit path.
+
+## Give the trial a real acceptance test
+
+Use an ordinary task from your business, with sensitive details removed unless the provider's terms and your permissions allow them. For a support draft, an acceptance test might require the correct product policy, a cited source, a helpful tone and an explicit human approval before sending. For a code change, require the relevant tests, a reviewable diff and no unrequested file access. For a research note, check every source against the claim it supposedly supports.
+
+Record failures as well as successes. If a tool produces a plausible answer with a wrong citation, the time spent finding and fixing it belongs in the trial cost. If a coding assistant finishes quickly but needs a long security review, count the review. A sample of one easy task is enough to learn how the interface works, not enough to justify a permanent process change.
+
+Separate the tool's output from the business result. Faster drafts do not prove more sales. A successful prototype does not prove maintainability. The [NIST generative AI profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) describes evaluation, oversight and risk management as ongoing activities; use the same discipline at a smaller scale for a founder workflow.
+
+## Decide what data and authority the tool receives
+
+Before connecting a repository, inbox or customer database, list the information the task actually needs. Use the narrowest access available, identify who can approve a change and decide how to revoke access. Check the provider's current data retention and training terms for the plan you will use. Do not copy customer secrets into a trial simply to see whether the assistant can summarise them.
+
+Automation raises a second question: what can the system do without review? A draft that a person reads is different from a tool that can send messages or modify production data. [OWASP's 2026 LLM risks](https://genai.owasp.org/top-10-for-llm-applications-2026/) includes prompt injection and sensitive information disclosure. Treat documents, websites and incoming messages as untrusted inputs, and test how your workflow behaves when they contain instructions aimed at the assistant.
+
+Keep a short record of the tool, connected accounts, owner, approval step and rollback route. Revisit that record when a feature changes, a teammate leaves or the task volume rises. This gives a small team a way to stop a broken workflow without relying on the person who first assembled it.
 
 ## Automation and sales workflows
 
