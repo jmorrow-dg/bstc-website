@@ -46,4 +46,4 @@ Relaxed by design. A quick open mic session with a couple of short founder talks
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-Free entry; order and pay for your own food and drinks. [RSVP on Luma](https://luma.com/mc5q56fu?utm_source=website), then [join the BSTC community](/join?src=event-networking-drinks-dinner-canggu-41-inline) for the community chat and a free member profile.
+Free entry; order and pay for your own food and drinks. [RSVP on Luma](https://luma.com/mc5q56fu?utm_source=website), then [join the BSTC community](/join?src=event-networking-drinks-dinner-canggu-41-inline) for the community chat and a free member profile. The [previous Canggu dinner, #40](/events/networking-drinks-dinner-canggu-40), is an archive of the published plan, not a verified recap.

@@ -75,7 +75,7 @@ A short location test can cover four questions:
 | Can I maintain existing relationships? | Meetings at the times your customers or colleagues actually use | Whether the location helps or strains delivery |
 | Can I afford and legally sustain the setup? | Your own budget, visa conditions and qualified advice | Whether a longer stay is feasible |
 
-Record what happened rather than counting every introduction as a lead. A useful note might be “met two people working on the same customer problem and agreed to compare research next week.” The number of RSVPs or members is not a substitute for that outcome. The [co-founder guide](/blog/find-technical-cofounder-bali) explains how to turn a promising introduction into a small working trial.
+Record what happened rather than counting every introduction as a lead. A useful note might be “met two people working on the same customer problem and agreed to compare research next week.” The number of RSVPs or members is not a substitute for that outcome. The [co-founder guide](/blog/find-technical-cofounder-bali) explains how to turn a promising introduction into a small working trial. If you plan to publish a founder's account, use the [Bali founder interview guide](/blog/founder-spotlight-building-from-bali) to check evidence and permission first.
 
 If the test reveals no useful connections, change one variable at a time: event format, workspace, neighbourhood or the type of person you are asking to meet. A founder dinner is not a hiring fair, and a coworking pass is not an investor introduction. This approach helps you decide whether Bali serves the business without making the location itself the strategy.
 

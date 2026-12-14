@@ -41,4 +41,4 @@ The published plan called for a relaxed format: a quick open mic, a couple of sh
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-The [archived Luma listing](https://luma.com/43kdn9aw) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The open mic and talks above describe the planned format, not a verified recap. See [upcoming BSTC events](/events) and [join the community](/join?src=event-networking-drinks-dinner-canggu-39-archive) for current dates.
+The [archived Luma listing](https://luma.com/43kdn9aw) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The open mic and talks above describe the planned format, not a verified recap. The [next listed Canggu dinner, #40](/events/networking-drinks-dinner-canggu-40), is also archived. See [upcoming BSTC events](/events) and [join the community](/join?src=event-networking-drinks-dinner-canggu-39-archive) for current dates.

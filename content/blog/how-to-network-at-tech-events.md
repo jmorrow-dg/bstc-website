@@ -136,7 +136,7 @@ Adding everyone you met to your newsletter, CRM, or sales sequence. This is the 
 
 ## The BSTC Advantage
 
-BSTC's current event pages give a date, venue and format, so a guest can choose a night that fits. The conversation still depends on who attends and what each person wants to discuss:
+BSTC's current event pages give a date, venue and format, so a guest can choose a night that fits. For past dates and the source check behind them, browse the [How I AI edition history](/blog/how-i-ai-editions-history). The conversation still depends on who attends and what each person wants to discuss:
 
 - **Ask the host for orientation.** If you are new, ask where to start or whether there is a conversation open to another guest. Do not expect a particular introduction.
 - **Respect no hard selling.** Ask about someone's work before discussing a product or service.

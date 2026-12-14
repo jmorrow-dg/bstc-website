@@ -95,7 +95,7 @@ For sales work, define the audience and lawful data source before automating enr
 4. **Price the full path.** Include subscriptions, usage, integration work, review and failures using current provider quotes.
 5. **Decide or remove.** Keep a tool only if the observed benefit justifies the cost and risk. Document who owns the workflow.
 
-If you want to compare real building methods with other founders, see upcoming [How I Build with AI sessions](/how-i-build-with-ai) and [join BSTC](/join?src=blog-ai-tools-founders-2026-inline). BSTC events are free to attend; participants pay for their own food and drinks.
+If you want to compare real building methods with other founders, see upcoming [How I Build with AI sessions](/how-i-build-with-ai) and [join BSTC](/join?src=blog-ai-tools-founders-2026-inline). For a dated example of why a tool's plan needs a review owner, read the [AI pricing and plan-change guide](/blog/end-of-subsidised-ai-claude-code-pricing-sea-founders-2026). BSTC events are free to attend; participants pay for their own food and drinks.
 
 ## Frequently asked questions
 
