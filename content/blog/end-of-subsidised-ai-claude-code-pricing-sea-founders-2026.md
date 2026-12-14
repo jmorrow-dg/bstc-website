@@ -36,6 +36,13 @@ seo:
 
 **Claude Code was not confirmed as permanently removed from the Pro plan in April 2026.** [Contemporaneous reporting](https://arstechnica.com/ai/2026/04/anthropic-tested-removing-claude-code-from-the-pro-plan/) described a limited test for a small share of new signups after the pricing page briefly showed a different entitlement. The provider's [current Claude Code plan guide](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan), checked 14 December 2026, lists Pro, Max and Ultra plan access. The earlier version of this article treated the test as a global, permanent removal and drew unsourced conclusions about internal costs. Those conclusions were not established.
 
+## TL;DR
+
+- The April test affected a limited share of new signups; current official guidance still lists plan access.
+- Check the entitlement shown for your account and the renewal terms before buying.
+- Evaluate a real coding task by accepted output and review effort, not a speculative provider cost.
+- Keep a fallback for changes to access, limits or authentication.
+
 ## What the April test does and does not show
 
 The April 2026 report describes a plan-page change, user confusion and the company's statement that the test applied to roughly 2% of new prosumer signups. It does not establish that every Pro customer lost access, that a permanent change shipped, or why the test was run. The [current plan guide](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) is the better source for a purchase decision today. Check it again when you subscribe because entitlements can change.
@@ -55,6 +62,14 @@ For a coding assistant or any recurring AI tool, compare the whole workflow:
 | What happens if access changes? | A documented manual or alternative workflow and an owner for migration |
 
 Run a representative task before paying for a larger team rollout. Record the cost of the subscription, any separately billed usage, time spent reviewing, and rework caused by mistakes. Revisit those numbers after a month. A plan that looks inexpensive per seat may still be costly if review or interruptions dominate; a higher plan may be worthwhile if the measured work justifies it. The result depends on your team, not a generic market claim.
+
+Use the same small issue, repository context and acceptance checks when comparing tools. Record whether the final change passes tests, what the reviewer changed, and whether a limit interrupted the task. A tool that generates more code is not necessarily more useful if the team spends longer making it safe to merge. Include the time to restore the manual workflow when a plan limit or service outage blocks a deadline.
+
+## Keep a plan-change record
+
+For any tool used in delivery, note the provider page and check date, your account's active plan, the team member who owns renewal, and the tasks that depend on it. Revisit the record when the provider changes limits or the team adds users. The April test is a reminder that a pricing-page screenshot and an individual account can differ during an experiment.
+
+Before changing plans, ask what problem the upgrade would solve. If the issue is poor output quality, more usage may not help. If the issue is a clear limit on a workflow that already passes review, a different plan may be worth testing. Keep the decision tied to observed work and current terms, with a way to switch back.
 
 ## Keep subscription and API billing separate
 
