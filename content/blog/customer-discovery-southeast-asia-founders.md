@@ -104,6 +104,8 @@ Do not turn an interview count into a market-size statistic. Document recruitmen
 
 When a recurring problem and a plausible buyer emerge, offer a small pilot with a defined deliverable, timeframe, quality check and price. Ask who can approve it and what would count as success. Record actual payment separately from a promise, a letter of interest or a projected pipeline. The [AI revenue guide](/blog/making-money-with-ai-2026) provides a full-cost worksheet if the solution uses AI.
 
+The [market-entry experiment guide](/blog/sea-product-market-entry-experiment-2026) adds a dated source sheet and checks whether the team can deliver, invoice and support that pilot in the chosen country.
+
 Compare the pilot result with the original workflow: time, error correction, user acceptance and total delivery cost. If a pilot fails, ask whether the problem, buyer, implementation or price was wrong before generalising about a country. Repeat the process for each new market; translating the product does not automatically transfer the purchasing decision.
 
 If Bali is your working base, [join BSTC](/join?src=blog-customer-discovery-southeast-asia-founders-inline) and check a current [builder event](/events) for consent-based conversations with peers. BSTC joining and events are free; guests pay for the food and drinks they order. An event introduction is a starting point, not a substitute for recruiting your actual buyers.

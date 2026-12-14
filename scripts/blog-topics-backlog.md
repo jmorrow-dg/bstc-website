@@ -82,7 +82,7 @@ How this works: two queues.
 - [x] Cross-border B2B contract questions for a Southeast Asian founder: scope, data and payment
 - [x] Building a partner channel in Southeast Asia from Bali: a measured pilot
 - [x] Email versus messaging support for Southeast Asian SaaS customers: channel test
-- [ ] Launching a new product in Southeast Asia: a source-led market-entry experiment
+- [x] Launching a new product in Southeast Asia: a source-led market-entry experiment
 - [ ] Customer interview synthesis for AI founders: evidence, consent and decision log
 
 ## Evidence needed or owned by another PR
