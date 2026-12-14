@@ -130,7 +130,7 @@ An in-person event can help you meet collaborators and other agency owners. Chec
 - **Networking drinks and dinner:** the [Drinks & Dinner page](/drinks-and-dinner) has the next listed date and venue. Entry is free; guests pay for their own orders.
 - **Read the local guide.** [The rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) examines service models and client questions; use your own costs and a qualified adviser to check packaging, pricing and contracts.
 
-BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and return for another conversation; that gives someone more context before deciding whether an introduction would be useful. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline).
+BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and return for another conversation; that gives someone more context before deciding whether an introduction would be useful. [Join BSTC through the owned signup](/join?src=blog-running-an-agency-from-bali-inline) and check the [current event calendar](/events) before you plan a visit.
 
 ## Separate personal and company tax questions
 

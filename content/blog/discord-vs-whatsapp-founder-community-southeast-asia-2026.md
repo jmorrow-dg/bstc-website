@@ -32,7 +32,7 @@ faq:
 
 **Choose Discord or WhatsApp for a founder community by the conversations members need, the privacy they expect and the moderation capacity available.** WhatsApp [Communities](https://faq.whatsapp.com/495856382464992) organise announcements and topic groups. Discord [Community Servers](https://support.discord.com/hc/en-us/articles/33023827550359-Discord-Server-Setup-Guide) offer channels, roles, onboarding and moderation tools. Neither feature list proves a better outcome for a particular community in Southeast Asia. Test the member job first.
 
-This is a product and governance comparison, not an announcement that BSTC is moving platforms. BSTC's owned signup remains [/join](/join?src=blog-discord-vs-whatsapp-founder-community-southeast-asia-2026-intro); the current community route appears after signup. Never treat an event RSVP or a chat invite as a replacement for consent or an owned signup.
+This is a product and governance comparison, not an announcement that BSTC is moving platforms. BSTC's owned signup remains [/join](/join?src=blog-discord-vs-whatsapp-founder-community-southeast-asia-2026-intro). Never treat an event RSVP or a chat invite as a replacement for consent or an owned signup.
 
 ## TL;DR
 
