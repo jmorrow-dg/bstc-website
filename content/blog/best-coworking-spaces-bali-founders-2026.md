@@ -85,6 +85,8 @@ Compare the total price for the hours you will use, including any call-room char
 
 Canggu is BSTC's event base. Use a desk here if the location and pass terms fit your workday. If your goal is to meet other builders, compare the next [How I Build with AI session](/how-i-build-with-ai) and [Drinks & Dinner gathering](/drinks-and-dinner) on their dated series pages, then check [the current BSTC event calendar](/events) for the latest listing. Source needed for the earlier claim that Canggu has the highest founder density.
 
+If you are new to a founder gathering, the [guide to networking at a Bali tech event](/blog/how-to-network-at-tech-events) covers a first conversation and a permission-based follow-up. A coworking pass is not required to attend a BSTC event.
+
 ### Tropical Nomad: check availability directly
 
 Older editions ranked this space first for quiet work and founder conversations. That ranking had no visit record. The [current official site](https://tropicalnomad.id/), checked 14 December 2026, lists the Canggu location, 24-hour access, meeting rooms and dated upcoming events. It does not prove that a desk or room will be available when you visit.
