@@ -77,6 +77,8 @@ Always show the numerator, denominator, period and exclusions. “40% activation
 
 Separate channels and markets when doing so changes the product decision. An Indonesian-language onboarding journey may need different copy or payment instructions from an English-language journey. A Philippine enterprise lead may be an account with several users, while a consumer product counts people. Do not mix people and accounts in one denominator. If the product changed during the week, note the version beside the cohort.
 
+For a multilingual product, the [Southeast Asian SaaS onboarding test plan](/blog/multilingual-saas-onboarding-southeast-asia-2026) shows how to test language choice and task comprehension alongside this first-value measure.
+
 Signups are a start event, not proof of value. The provider's [recommended-event list](https://support.google.com/analytics/answer/9267735) names sign-up and purchase separately for a reason: they describe different behaviours. Your own value event may be neither of those. Test the proposed event against interviews and actual customer outcomes before reporting it as “activation”.
 
 ## Look for a return action, not any return visit
