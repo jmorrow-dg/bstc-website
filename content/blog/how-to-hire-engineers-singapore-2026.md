@@ -35,6 +35,8 @@ faq:
 
 This guide covers a Singapore-based engineer, including one hired by a founder based in Bali. It does not assume a Singapore company is automatically the right group structure. The [cross-border team guide](/blog/cross-border-team-setup-southeast-asia-2026) separates the company, employer and founder's own tax position. The [Malaysia](/blog/how-to-hire-engineers-malaysia-2026), [Thailand](/blog/how-to-hire-engineers-thailand-2026), [Vietnam](/blog/how-to-hire-engineers-vietnam-2026) and [Philippines](/blog/how-to-hire-engineers-philippines-2026) hiring guides use their own local sources.
 
+If hiring depends on public support, the [Singapore startup-programmes guide](/blog/singapore-startup-grants-programmes-2026) distinguishes current Startup SG routes from the EDGE grant and their eligibility checks.
+
 ## TL;DR
 
 - Define the product outcome, level, working location and employer before setting pay.
