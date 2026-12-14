@@ -40,7 +40,7 @@ faq:
 
 To understand what investors look for in Southeast Asian startups, begin with the criteria they publish themselves. On 14 December 2026, [BANSEA's investment page](https://www.bansea.org/invest) listed stage, geography, business model, governance and team requirements; [AngelCentral's review committee](https://www.angelcentral.co/investors/arc) described geography, sector, stage and a review process. Those are examples of published screening criteria, not evidence that every investor uses the same bar.
 
-This guide turns the source checks into preparation questions. The earlier edition described dozens of investor conversations at BSTC and set fixed revenue bands, response rates and other benchmarks without a dated record. **Source needed** for those claims, so they are not used as benchmarks here. For Bali-specific application routes, see [the angel-investor guide](/blog/bali-angel-investors-2026).
+This guide turns the source checks into preparation questions. The earlier edition described dozens of investor conversations at BSTC and set fixed revenue bands, response rates and other benchmarks without a dated record. **Source needed** for those claims, so they are not used as benchmarks here. For the stage-by-stage process, see the [pre-seed to Series A playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026); for Bali-specific application routes, see [the angel-investor guide](/blog/bali-angel-investors-2026).
 
 ## What makes a startup ready for an investor conversation?
 
