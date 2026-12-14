@@ -19,6 +19,7 @@ How this works: two queues.
 - British/international English (organisation, optimise, behaviour).
 - Filename: `<slug>.md` in `content/blog/`.
 - Slug is kebab-case, lowercase, no year unless the topic is dated.
+- Before creating a page, check the current blog, event and city owners plus open PRs for the same search intent. Upgrade an existing owner in place when it already answers the question. Use dated primary sources for legal, tax, grant, price and programme facts; leave unsupported claims out and record `source needed`.
 
 ## Queue (top of list runs next)
 
@@ -84,6 +85,33 @@ How this works: two queues.
 - [x] Email versus messaging support for Southeast Asian SaaS customers: channel test
 - [x] Launching a new product in Southeast Asia: a source-led market-entry experiment
 - [x] Customer interview synthesis for AI founders: evidence, consent and decision log
+
+## Next evergreen questions (source check and owner-page check required)
+
+- [ ] How does an Indonesian startup search and file a trademark? Use the current DGIP route and separate search, filing and approval.
+- [ ] When should a founder register software copyright in Indonesia? Check DGIP's current process and distinguish registration from ownership.
+- [ ] What should an Indonesian SaaS founder verify before accepting QRIS payments? Check Bank Indonesia rules and provider terms, without promising eligibility.
+- [ ] How should a Bali-based SaaS team collect payments from overseas business customers? Compare actual provider terms, currency and tax questions with the existing pricing and contract owners.
+- [ ] What data-transfer questions should an Indonesian startup ask before using an overseas cloud service? Check current PDP rules and the security owner before a new page.
+- [ ] What BIR registration steps apply to a new Philippine digital startup? Use current BIR guidance and separate company formation from tax registration.
+- [ ] How does a Philippine startup verify a benefit under the Innovative Startup Act? Use the current implementing agencies and live application notices, not the act alone.
+- [ ] What is the difference between Vietnam's investment registration and enterprise registration certificates? Use current official investment and business-registration sources.
+- [ ] What personal-data obligations should a Vietnam startup check before collecting user research? Use current official rules and the existing user-research owner.
+- [ ] How do Thailand BOI digital incentives differ from startup grants? Compare the current BOI and NIA/depa routes without adding programme ceilings together.
+- [ ] What are the Singapore ACRA annual-return and company-secretary checks for a new founder company? Use current ACRA guidance and check the cross-border structure owner.
+- [ ] How should a Singapore SaaS startup document consent and notice under the PDPA? Use PDPC guidance and check the existing contract and onboarding owners.
+- [ ] Which tax questions arise when a Southeast Asian SaaS startup sells cross-border subscriptions? Use each relevant tax authority; do not imply one regional VAT or GST rule.
+- [ ] How should an early SaaS team compare cards and local payment methods in one Southeast Asian market? Check current payment-provider and central-bank terms for that country.
+- [ ] What should a founder test before launching a low-bandwidth mobile product in Southeast Asia? Use official performance and accessibility guidance plus a real user test.
+- [ ] What should a founder ask counsel before agreeing to equity vesting across borders? Explain the diligence questions without asserting one jurisdiction's default terms.
+- [ ] How can a startup request a customer reference without exposing confidential data? Check contract and consent boundaries and the first-enterprise-pilot owner.
+- [ ] How should a multilingual SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese? Expand the existing multilingual-onboarding owner if it already covers the task.
+- [ ] What evidence should a small vendor keep for a first enterprise security questionnaire? Check the first-pilot and remote-team-security owners before drafting.
+- [ ] How should a SaaS founder set support hours and an escalation promise across time zones? Check the email-versus-messaging support owner first.
+- [ ] How should an AI support team record consent and retention for an evaluation set? Check the existing Indonesian-language AI-support owner first.
+- [ ] Which payment, FX and renewal clauses deserve a founder's review in a cross-border B2B contract? Expand the contract owner if it already answers the question.
+- [ ] How should a Bali event organiser plan accessibility and photo consent before publishing a listing? Check the event-hosting owner and current venue conditions first.
+- [ ] What is a source-backed way to compare founder coworking day passes in Canggu? Refresh the existing coworking owner with dated first-party prices and access terms.
 
 ## Evidence needed or owned by another PR
 
