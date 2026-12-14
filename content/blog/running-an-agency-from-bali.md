@@ -58,7 +58,7 @@ Compare the proposed entity with the work you will actually do. Ask where client
 
 ## Time zones: what a Bali workday overlaps
 
-Bali runs on WITA (Waktu Indonesia Tengah), which a 1987 presidential decree set at GMT+8 for Bali ([Keppres 41/1987](https://www.peraturan.go.id/files/kp41-1987.pdf), checked 26 Oct 2026). Indonesia doesn't use daylight saving, so your clients' clocks move and yours doesn't.
+Bali runs on WITA (Waktu Indonesia Tengah), UTC+8. The [1987 presidential decree listed by Indonesia's BPK](https://peraturan.bpk.go.id/Details/64496/keppres-no-41-tahun-1987-pembagian-wilayah-republik-indonesia-menjadi-3-tiga-wil) established the three time zones; [BMKG's national time reference](https://stageof-balikpapan.bmkg.go.id/geofisika/tanda-waktu) identifies WITA as UTC+8. Both were checked 14 December 2026. Indonesia doesn't use daylight saving, so your clients' clocks move and yours doesn't.
 
 The table shows each city's 9am to 5pm in Bali time. Clock change dates are from the [NSW Government](https://www.nsw.gov.au/about-nsw/daylight-saving), [GOV.UK](https://www.gov.uk/when-do-the-clocks-change) and [NIST](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst) (US rule), checked 26 Oct 2026; Melbourne changes on Sydney's dates, and we worked the offsets out with the IANA time zone database.
 
