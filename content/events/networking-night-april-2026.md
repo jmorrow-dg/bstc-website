@@ -29,7 +29,7 @@ Our flagship monthly gathering. Come as you are, meet who you need to meet.
 - Host floats and makes introductions
 - Signal > Noise
 
-Free entry. RSVP to secure your spot.
+Entry was free; attendees paid for their own food and drinks. The listing directed people to RSVP on Meetup.
 
 ## More in this series
 

@@ -12,7 +12,7 @@ rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313501887/
 description: "The 36th edition of our relaxed networking event. Founders, engineers, and VCs over drinks and dinner. Open mic and short presentations, no rigid agenda."
 seo:
   title: "Networking Drinks & Dinner: Berawa #36 | BSTC Bali"
-  description: "Thursday April 30 at Mata Berawa. Relaxed networking among Bali's tech and startup community. Free entry, optional open mic, real connections."
+  description: "Thursday April 30 at Mata Berawa. Free entry for Bali tech networking and an optional open mic; guests paid for their own food and drinks."
   keywords:
     - Bali networking event
     - Berawa tech meetup
@@ -20,22 +20,17 @@ seo:
     - BSTC networking
 ---
 
-The 36th edition of our relaxed networking gathering: and one of the longest-running tech meetups in Bali.
+The [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/313501887/), checked 14 December 2026, advertised the 36th BSTC networking drinks and dinner for 30 April 2026, 6:30–9:30 PM, at Mata Berawa.
 
-This isn't a structured event. It's the brightest minds in Bali tech and entrepreneurship, in the same room, over drinks and dinner.
+It described a relaxed event with a quick open mic, short presentations and time for informal conversations. This page records the invitation; it does not claim what happened or how many people attended.
 
-**Format:**
-- 6:30 PM: Doors open at Mata Berawa
-- 7:00 PM: Quick open mic & short presentations from founders
-- 7:30 PM: Open networking, dinner, and drinks
+**Advertised format:**
+- A quick open mic and short presentations
+- Informal networking over dinner and drinks
 
-**Who shows up:**
-- Former engineers from major tech companies
-- Startup founders and CTOs
-- Developers building real products
-- Entrepreneurs and investors
+**Who it was for:** founders, builders, developers and investors interested in Bali's tech community.
 
-Free entry. RSVP on MeetUp to secure your spot. Join the WhatsApp community to stay in the loop between events.
+Entry was free; guests paid for their own food and drinks. The listing directed people to RSVP on Meetup.
 
 ## More in this series
 
