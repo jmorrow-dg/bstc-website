@@ -107,6 +107,8 @@ The billing entity matters. [Stripe's global availability page](https://stripe.c
 
 For each market, confirm who contracts with the buyer, who issues the invoice, what currency the buyer sees, what currency is charged and where funds settle. [Stripe's currency guide](https://docs.stripe.com/currencies) notes that currency conversion can occur between charging and settlement. Get current fee schedules and an example settlement calculation. Ask qualified tax and legal advisers about sales tax, VAT or GST, withholding, invoicing and data obligations in the jurisdictions involved. Avoid presenting a payment processor as a substitute for those decisions.
 
+For an Indonesian checkout, the [QRIS merchant-payment guide](/blog/indonesia-saas-qris-merchant-payments-guide-2026) asks whether a licensed provider can support the actual invoice, settlement and renewal flow. A local QR payment option and a recurring SaaS billing agreement are different capabilities to verify.
+
 If your founder base is Bali, the [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) describes company setup questions and the [tax residency guide](/blog/tax-residency-indonesia-singapore-thailand-founders-2026) separates personal residence from company issues. Price changes can also affect contracted customers and displayed taxes; review the change before announcing it.
 
 ## Learn with other operators, keep the buyer evidence separate
