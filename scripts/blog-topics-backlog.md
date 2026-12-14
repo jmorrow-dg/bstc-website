@@ -66,7 +66,7 @@ How this works: two queues.
 - [x] Hiring software engineers in Thailand: role, pay-source and employer checks (current Jobsdb and ministry sources, 14 Dec 2026)
 - [x] Hiring software engineers in Malaysia: role, pay-source and employer checks (Jobstreet, EPF, PERKESO and 2026 pass distinction, 14 Dec 2026)
 - [x] Hiring software engineers in Singapore: role, pay-source and employer checks (Jobstreet, CPF and MOM pass distinction, 14 Dec 2026)
-- [ ] Vietnam founder visa and company setup: official routes and adviser questions
+- [x] Vietnam founder visa and company setup: official routes and adviser questions (current e-visa and March 2026 investment-law distinction, 14 Dec 2026)
 - [ ] Philippine company options for overseas founders: official registration and adviser questions
 - [ ] Singapore startup grants and programmes: current eligibility and application routes
 - [ ] Indonesian startup grants and programmes: current official routes and limits

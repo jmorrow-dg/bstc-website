@@ -86,6 +86,8 @@ The [Vietnamese government's e-visa guidance says it can be valid for up to 90 d
 
 Keep tax and company decisions separate from the choice of apartment. Ask where your company will contract with customers, where people will perform work, where you will be tax resident and what documents are needed for payroll or invoicing. Avoid treating a short visit as proof of an entity or tax outcome. If you are also weighing Indonesia, our [Indonesia startup visa guide](/blog/indonesia-startup-visa-guide) and [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) describe a different legal system and should not be mapped directly onto Vietnam.
 
+The [Vietnam visa and company setup guide](/blog/vietnam-startup-visa-company-setup-founder-guide-2026) follows the March 2026 investment-law change and separates entry, company registration and the founder's work permission.
+
 If hiring engineers is part of the decision, the [Vietnam engineering hiring guide](/blog/how-to-hire-engineers-vietnam-2026) separates dated salary references from the legal-employer and candidate-assessment questions.
 
 ## A two-city test that produces a decision
