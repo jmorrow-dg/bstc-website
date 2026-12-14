@@ -38,6 +38,8 @@ faq:
     answer: "BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review."
   - question: "What belongs in a two-minute investor introduction?"
     answer: "If an investor has invited an introduction, name the specific customer and problem, what the product does, the evidence you actually have, why this team can deliver, what you are seeking and why the investor's published mandate fits. Label projections as projections. Use the investor's own application instructions for the formal materials."
+  - question: "How should a founder cite a market-size claim in a pitch deck?"
+    answer: "Record the source URL, publisher, indicator or survey question, geography, population, unit, data period, retrieval date and calculation beside the slide. Separate an official total from the buyer segment the product can serve. Label projections and assumptions, and update the slide when the source or market definition changes."
 ---
 
 To understand what investors look for in Southeast Asian startups, begin with the criteria they publish themselves. On 14 December 2026, [BANSEA's investment page](https://www.bansea.org/invest) listed stage, geography, business model, governance and team requirements; [AngelCentral's review committee](https://www.angelcentral.co/investors/arc) described geography, sector, stage and a review process. Those are examples of published screening criteria, not evidence that every investor uses the same bar.
@@ -56,6 +58,8 @@ What customer problem are you solving, where is that customer, and what evidence
 - Show how customers currently solve the problem.
 - Explain any market-specific payment, distribution or compliance issue with a source relevant to your business.
 - Separate what you have verified from assumptions still being tested.
+
+For a market-size slide, keep a source row in the deck notes: publisher and URL, indicator or survey question, geography, population, unit, data period, retrieval date, exclusions and calculation. [World Bank DataBank](https://databank.worldbank.org/source/world-development-indicators/Type/TABLE) exposes the data year and indicator metadata; an official population or GDP total still is not a count of the product's reachable buyers. Show the steps from a source population to the defined customer segment, mark assumptions and projections, and recheck the vintage before sending the deck. If the buyer subset has no defensible source, label it an estimate to test rather than an official market fact.
 
 ### 2. Commercial evidence at your stage
 
@@ -125,5 +129,8 @@ BSTC events are free community gatherings with a no-hard-selling rule, not forma
 
 ### What belongs in a two-minute investor introduction?
 If an investor has invited an introduction, name the specific customer and problem, what the product does, the evidence you actually have, why this team can deliver, what you are seeking and why the investor's published mandate fits. Label projections as projections. Use the investor's own application instructions for the formal materials.
+
+### How should a founder cite a market-size claim in a pitch deck?
+Record the source URL, publisher, indicator or survey question, geography, population, unit, data period, retrieval date and calculation beside the slide. Separate an official total from the buyer segment the product can serve. Label projections and assumptions, and update the slide when the source or market definition changes.
 
 [Join Bali Startup & Tech Community](/join?src=blog-what-investors-look-for-southeast-asia-inline) to meet founders and builders at free Canggu events. The [event calendar](/events) has the next dates.
