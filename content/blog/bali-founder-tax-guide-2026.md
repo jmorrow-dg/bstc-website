@@ -33,17 +33,36 @@ seo:
 
 This guide helps you prepare facts and questions for qualified Indonesian and home-country tax advisers. It cannot calculate what you owe or recommend an entity for your circumstances. Keep the [living-cost budget](/blog/cost-of-living-bali-founder-2026) separate from business and tax decisions. For a three-country comparison, read the [Indonesia, Singapore and Thailand residency playbook](/blog/tax-residency-indonesia-singapore-thailand-founders-2026).
 
+## TL;DR
+
+- Log all travel dates across the relevant 12-month periods and keep supporting records.
+- Ask about residence and intention as well as physical presence; a visa label is a separate matter.
+- Map where company decisions, contracts and work actually happen before relying on an overseas registration.
+- Seek written advice in each relevant country before estimating tax or using a treaty.
+
 ## The official residency tests to discuss
 
 The [tax-authority explainer](https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) describes residence, presence and intention as separate ways an individual may be treated as a domestic tax subject. It says a part-day counts as a full day when assessing the presence test. Record your dates accurately, but do not treat a day count below the threshold as an automatic exemption.
 
 Ask an adviser when the relevant period begins for your facts, how residence and intention are assessed, what income or assets must be reported, and whether a tax treaty affects the result. If you have ties to another country, get advice there as well. Keep the written advice with your travel and company records.
 
+## Keep a useful presence record
+
+The official guidance counts more than 183 days in a 12-month period and says a part-day counts as a full day for this test. A calendar-year total alone may therefore miss the relevant window. Keep a dated travel log with arrivals, departures and the documents that support them, such as passport stamps, tickets and accommodation records. Ask your adviser how to treat a disputed or incomplete record; do not guess a date to make the total fit a preferred outcome.
+
+Add a note about facts that may bear on residence or intention, such as a long lease, family move or the location of normal work. The [tax authority's explanatory material](https://www.pajak.go.id/sites/default/files/2026-11/Penentuan%20Subjek%20Pajak%20Dalam%20Negeri%20%28SPDN%29%20dan%20Subjek%20Pajak%20Luar%20Negeri%20%28SPLN%29%20%28PER%2023%20Tahun%202025%29.pdf) gives examples of presence and intention evidence. Those examples help frame questions for an adviser; they do not resolve a founder's case by themselves.
+
+Review the log before a long stay, a company change or a return trip. If another country may also claim you as a resident, ask advisers to examine both systems and any treaty in the right order. The number of days is evidence, not a universal “tax-free Bali” rule.
+
 ## A company has its own question
 
 The same tax-authority guidance discusses bodies established or domiciled in Indonesia and refers to the place of management and control, where strategic investment or operating decisions are made. Registering a company elsewhere does not, by itself, answer where it is managed or taxed. A founder who directs an overseas company while living in Bali should ask advisers in both jurisdictions about management, permanent establishment, payroll, transfer pricing and reporting as relevant.
 
 The [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) explains questions for an Indonesian company. It does not decide whether one is needed for a particular founder. The [visa guide](/blog/indonesia-startup-visa-guide) addresses permission to stay and work, which is a separate assessment.
+
+For a company discussion, draw a simple map of who signs client agreements, where strategic decisions are recorded, where staff perform work and where payments flow. An overseas bank account or registration certificate answers only part of that picture. Bring the map to both Indonesian and other relevant advisers before acting on a claim that the business is “offshore.” If the actual arrangement changes, ask whether the earlier advice still applies.
+
+Keep advice tied to its assumptions. A written opinion about a solo founder working for foreign clients may no longer cover local employees, an Indonesian customer contract or a new director. Note the date and facts used so the next review is a real update, not a fresh guess.
 
 ## Facts to bring to an adviser
 
