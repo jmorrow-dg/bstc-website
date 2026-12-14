@@ -37,7 +37,7 @@ How this works: two queues.
 - [x] Kuala Lumpur for founders: the underrated SEA hub (MDEC, tax, visas) (existing `/bali-vs/kuala-lumpur` owns this; lane 2 source review requested)
 - [x] Ho Chi Minh City vs Hanoi: two founder hubs, two very different plays
 - [x] Da Nang for founders: Vietnam's quiet builder city (existing `/bali-vs/da-nang` owns this; lane 2 source review requested)
-- [ ] How to hire engineers in Vietnam in 2026 (salaries, channels, EOR vs entity)
+- [x] How to hire engineers in Vietnam in 2026 (salaries, channels, EOR vs entity)
 - [ ] How to hire engineers in the Philippines in 2026 (Cebu, Manila, remote)
 - [ ] Tax residency playbook for SEA founders: Indonesia, Singapore, Thailand compared
 - [ ] The state of Southeast Asia VC: who's deploying, what stage, what thesis
