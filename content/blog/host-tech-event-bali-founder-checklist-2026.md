@@ -28,6 +28,8 @@ faq:
     answer: "Do not promise a guest list or contact export. Describe any partner benefit precisely and obtain the attendee's clear permission before sharing personal information. A logo, speaking slot or introduction also needs written agreement."
   - question: "What should a Bali tech event recap say?"
     answer: "State the date, venue, format and only outcomes you can verify. Distinguish registrations from people who attended, obtain permission for named quotes and photos, and link to a current event rather than turning an archive into a future RSVP."
+  - question: "How should a Bali event organiser plan accessibility and photo consent?"
+    answer: "Ask the venue to verify entry, seating, toilets, sound and an access contact; publish confirmed details and a way to request help. State where photos may appear, give guests a practical no-photo route, and obtain specific permission before posting identifiable close-ups or named quotes. Review the applicable privacy rules with qualified advice."
 ---
 
 **To host a useful tech event in Bali, define the participant outcome, confirm a room and its terms, and publish only what is actually arranged.** A simple discussion that helps builders meet the right people can outperform an elaborate programme with no clear audience, but there is no universal format or attendance target. The organiser's job is to make the invitation accurate and the experience safe, accessible and easy to follow.
@@ -90,6 +92,12 @@ A useful event page answers: who is invited, what will happen, date and local ti
 
 Send a confirmation that repeats the essential details and any expected preparation. Keep attendee information to what the event needs. If you want to take photos, tell guests how photos may be used and how to raise a concern. A visible contact and host introduction help someone new to the room know where to go.
 
+### Verify access and photo choices before listing
+
+Use the [W3C accessible-events checklist](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) to ask the venue about the entrance, route to the room, seating, toilets, sound and any assistance it can actually provide. Walk the route or request current evidence; write unknowns as questions, not accessibility claims. Put the confirmed access details and organiser contact in the listing, then ask guests privately what adjustment would help them participate. Give speakers an accessible-material and microphone brief before the night.
+
+Decide whether photographs are needed, who takes them, where they will be stored and how they may be published. Explain that plan before the event and offer a practical no-photo choice, such as a marked seating area and a host contact. The photographer and editor need a way to identify that choice. Seek specific permission for identifiable close-ups and named quotes; do not assume a registration or room notice grants every future promotional use. Indonesia's [personal-data protection law record](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022) is a starting point for qualified review of actual collection and publication. Keep the photo-permission record separate from the RSVP list and honour removal requests through a named owner.
+
 Prepare a run sheet with arrival, setup, sound check, welcome, programme blocks, breaks, closing, venue handover and contingency owners. The host should know how to handle a late speaker, a crowded room or a technical failure without inventing a new promise on the spot. Give the venue one organiser contact and know who can approve a cost change.
 
 ## Close the loop after the event
@@ -118,3 +126,6 @@ Do not promise a guest list or contact export. Describe any partner benefit prec
 
 ### What should a Bali tech event recap say?
 State the date, venue, format and only outcomes you can verify. Distinguish registrations from people who attended, obtain permission for named quotes and photos, and link to a current event rather than turning an archive into a future RSVP.
+
+### How should a Bali event organiser plan accessibility and photo consent?
+Ask the venue to verify entry, seating, toilets, sound and an access contact; publish confirmed details and a way to request help. State where photos may appear, give guests a practical no-photo route, and obtain specific permission before posting identifiable close-ups or named quotes. Review the applicable privacy rules with qualified advice.
