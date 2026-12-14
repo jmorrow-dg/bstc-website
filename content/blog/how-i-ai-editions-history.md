@@ -24,6 +24,8 @@ keyTakeaways:
   - "The 27 May 2026 Meetup listing calls that night Edition 6, although the older site URL ends in edition-7."
   - "Edition 19 on 11 November 2026 was cancelled and is not counted as a past night."
 faq:
+  - question: "What is How I AI in Canggu?"
+    answer: "How I AI is BSTC's free builder event series in Canggu about using AI in real work. Individual event pages list the planned format, date and venue; guests order and pay for their own food and drinks. Check the current calendar before attending."
   - question: "Where can I find the next How I AI event?"
     answer: "Use the current BSTC events calendar for the next listed date because event details can change after this 14 December 2026 source check."
   - question: "Why does the 27 May 2026 URL say Edition 7?"
@@ -87,6 +89,12 @@ The dated listings below are for Wednesdays, 6:00 to 9:00 PM WITA at Seoul Soul 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community
 
 ## Questions about the edition history
+
+### What is How I AI in Canggu?
+
+How I AI is BSTC's free builder event series in Canggu about using AI in real work. Individual event pages list the planned format, date and venue; guests order and pay for their own food and drinks. Check the current calendar before attending.
+
+The [Edition 24 listing](/events/how-i-ai-edition-24) describes one dated format; use the [current events calendar](/events) for the next confirmed night.
 
 ### Where can I find the next How I AI event?
 
