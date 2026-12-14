@@ -68,16 +68,18 @@ Prices are as each space publishes them, in IDR. Check before you go: they chang
 - **Karya Coworking (Berawa):** paused, with no reopening date on its own site.
 - **Kinship Studio (Berawa):** listed as permanently closed on Wanderlog, which mirrors Google Maps data. We couldn't confirm on its own site.
 
-## What actually matters when picking a coworking space
+## Match the space to your work style
 
-Use these four checks before paying for a longer pass. They are a decision framework, not measurements of any venue:
+Use this decision sheet before buying a longer pass. It is a trial protocol, not a venue rating; the older comparative wifi and founder-density claims still need source records.
 
-1. **Connection and backup.** Ask the venue how it handles an outage, and test your own calls during a short pass. Source needed for the older guide's comparative wifi measurements.
-2. **People and events.** Check a dated event calendar. A venue's marketing description is not proof of a founder gathering on your visit date.
-3. **Call space.** Check whether focus rooms are included, bookable or charged separately. The [BWork plan page](https://bwork.id/membership/canggu/) and [PUCO plan page](https://pucorooftop.com/coworking-space/) publish different allowances (14 Dec 2026).
-4. **Pass terms.** Compare the hours and dates as well as the headline price. A non-peak month is not the same product as an unlimited month.
+| Your workday | Check on the venue page | Test during a short pass |
+|---|---|---|
+| Deep work | Opening hours and any stated quiet area | Noise at the hour you need to focus |
+| Customer calls | Focus-room allowance and booking rules | A real call, privacy and connection backup |
+| Flexible or late hours | Exact pass window, including weekends | Access and staff support at that hour |
+| Meeting founders | A dated event calendar | Whether the event fits your audience, separately from the desk |
 
-Extras may matter to you, but they do not answer the work and community questions above.
+Compare the total price for the hours you will use, including any call-room charge. BWork's [Canggu plans](https://bwork.id/membership/canggu/) and [PUCO's passes](https://pucorooftop.com/coworking-space/) show different access and room terms (14 Dec 2026). A month pass is worth considering only after the location, connection and working conditions pass your own short trial.
 
 ## Canggu
 
@@ -115,23 +117,13 @@ A Canggu space in Tibubeneng with an eatery on site. It's open 24 hours Monday t
 
 ### Genesis (coworking discontinued)
 
-*Coworking appears discontinued: its coworking page returns "not found" and its booking portal is suspended (checked 25 October 2026). Kept here for the record.*
-
-This paragraph in the older edition described Genesis as a budget desk option. Because its coworking page was unavailable in the 25 October 2026 check, it is retained as a historical note rather than an active option.
-
-- **Wifi:** source needed for the old quality rating.
-- **Founder density:** source needed for the old estimate.
-- **Current use:** verify directly before considering it as a workspace.
+*Coworking appears discontinued: its coworking page returned "not found" and its booking portal was suspended on 25 October 2026. It remains here as a historical note. The old wifi and founder-density ratings lack source records; verify any current use directly.*
 
 ### Dojo Bali (closed)
 
 *Closed in December 2022, per the "officially closed Dec '22" banner on its own site (checked 25 October 2026). Kept here for the record.*
 
-Dojo's [own site](https://dojobali.org/), checked 14 December 2026, says it closed in December 2022. Older event and coworking descriptions remain on that site, but they are archival and should not be read as an active programme.
-
-- **Wifi:** historical description only; no current service to test.
-- **Founder density:** historical description only; no current venue crowd to count.
-- **Events:** old event links are not evidence of an upcoming programme.
+Dojo's [own site](https://dojobali.org/), checked 14 December 2026, says it closed in December 2022. Its older event and coworking descriptions are archival, not a current service or event programme.
 
 ## Ubud
 
@@ -158,27 +150,13 @@ This area may suit a different commute from Canggu or Ubud. Check each location 
 - **Founder density:** source needed for the old estimate.
 - **Call space:** the venue's site lists phone booths; ask about access before booking.
 
-## Spaces we tried and would not recommend
+## Before you commit
 
-The older guide described bad experiences without a dated testing log. Treat these as questions to ask, not as claims about unnamed venues:
-
-- What is the backup connection and power plan when a call matters?
-- Are there booked functions or construction works during your work hours?
-- Is a quiet call area included in your pass?
-- Which hours does the advertised price actually cover?
-
-## How to actually choose
-
-Here is a decision path based on the published options above:
-
-1. **Need a short trial?** Compare a day pass and try the connection, desk and call policy yourself.
-2. **Considering a month?** Compare non-peak and unlimited terms before deciding; BWork and PUCO publish both short and longer passes.
-3. **Working from Ubud?** Check Outpost's current Ubud locations and ask for a price through its booking flow.
-4. **Want a founder network?** Check the [BSTC events calendar](/events) for a dated Canggu event. A workspace plan is a separate purchase.
+The older guide described bad experiences without a dated testing log, so it cannot rank unnamed spaces. Use the work-style sheet above, ask about construction or booked functions during your hours, and trial the desk before a month pass. Check Outpost's current Ubud location and price in its booking flow if Ubud suits your commute. For a founder conversation, check the [BSTC events calendar](/events); a workspace plan is a separate purchase.
 
 ## What this guide does not cover
 
-- **Cafes.** A cafe comparison needs current access rules and a dated visit; source needed for the old recommendations.
+- **Cafes.** The [Canggu cafe work guide](/blog/canggu-founders-neighbourhood-guide) compares stated laptop, power and Wi-Fi terms, but does not rank measured speed or quietness.
 - **Private offices.** Ask the venue directly about capacity and terms; the public desk offers do not establish team-office availability.
 - **Home workspaces.** Check your own connection, backup and call needs before relying on one; this guide does not verify villa internet.
 
