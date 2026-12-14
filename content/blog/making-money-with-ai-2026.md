@@ -39,6 +39,13 @@ seo:
 
 The five models below are ways to test demand. They are not claimed BSTC member case studies or guaranteed income ranges. Pick one problem, talk to potential customers and measure real payments before calling a model successful.
 
+## TL;DR
+
+- Choose one buyer, one job and one paid offer before expanding the tool stack.
+- Compare customer payments with the full cost of delivery, review, support and corrections.
+- Keep pipeline, contracted work, recognised revenue and cash received in separate records.
+- Ask permission before naming a customer or publishing their result.
+
 ## 1. AI-assisted service
 
 Offer a defined service such as a reviewed report, customer-support workflow, research brief or content package. AI may help with drafting or classification, while a person remains responsible for accuracy, privacy and client communication. Set a scope, acceptance criteria and revision limit. The [AI agency guide](/blog/rise-of-ai-agencies-bali) gives a delivery-cost worksheet.
@@ -82,6 +89,29 @@ Separate these measures in your own records:
 | Customer outcome | Whether the work solved a useful problem |
 
 Do not turn a booked meeting into a revenue claim or quote a projected run rate as cash collected. Keep receipts and cost records if you plan to tell a public case study. Obtain customer permission before using a name, result or confidential workflow.
+
+For formal accounts, use the standard that applies to the business and an accountant's advice. [IFRS 15](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) ties recognised revenue to the transfer of promised goods or services; it is not a rule to call every signed proposal or advance payment earned revenue. Keep a separate cash ledger so a founder can answer the simpler question of what has actually arrived in the bank.
+
+## Price the offer against the whole delivery path
+
+For a paid pilot, write down the agreed deliverable and what the customer will accept. Then list the work required before and after the AI step: discovery, data preparation, prompt or code changes, human review, revisions, customer meetings, support and payment processing. A fast model response may save drafting time but still leave expensive checking or integration work.
+
+Use an internal worksheet for each pilot:
+
+| Line | What to record |
+| --- | --- |
+| Customer payment | Amount invoiced, amount received and timing |
+| Direct delivery | Founder or staff time, contractors, usage, hosting and transaction charges |
+| Corrections | Rework, refunds, credits and support effort |
+| Repeatability | Which steps can serve the next customer without rebuilding the workflow |
+
+Calculate the margin using the accounting method and cost boundary appropriate to your business. The worksheet is for making the work visible, not a substitute for accounts. If every customer needs a bespoke integration, price and sell it as such rather than calling the offer a scalable product. If the customer pays for an outcome, test whether they will buy it again after the novelty of AI has worn off.
+
+## Turn a pilot into a credible case study
+
+A case study should say who bought the service, what was delivered, the measurement period and what changed. Separate the customer's statement from your own records. If you cannot disclose the customer, describe the work without a name and without a result you cannot substantiate. Ask for written permission before publishing identifiable quotes, logos, revenue or private workflow details.
+
+Public event talks can inspire questions for your own test. They do not provide access to a speaker's contracts, invoices or costs. If you hear a revenue claim at an event, ask what it means and when it was measured before repeating it. The [regional AI market guide](/blog/state-of-ai-southeast-asia-2026) makes the same distinction between broad digital-economy GMV and a product's own revenue.
 
 ## Test before scaling
 
