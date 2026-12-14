@@ -35,6 +35,8 @@ faq:
     answer: "Compare current workspace hours, pass terms and call-room access on each venue's own site. The BSTC coworking guide records dated checks for BWork and PUCO Rooftop; it does not claim a tested speed or founder-density ranking."
   - question: "How can I meet founders in Canggu?"
     answer: "Check the BSTC events calendar for a dated builder night or networking dinner in Canggu. Joining and attending BSTC events are free; attendees order and pay for their own food and drinks."
+  - question: "What is the best community for remote entrepreneurs in Bali?"
+    answer: "No single group is best for every remote entrepreneur. Look for a current calendar, relevant builder conversations and a clear way to join. BSTC lists free Canggu founder and builder gatherings on its events page; attendees order and pay for their own food and drinks."
   - question: "Which Canggu cafes publish laptop and WiFi conditions?"
     answer: "Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call."
 ---
@@ -123,7 +125,7 @@ The dated BSTC listings show places to meet builders in Canggu. Check the curren
 - **BSTC events** include free networking dinners and How I AI builder nights. A hackathon is only planned, date TBA.
 - **Informal founder dinners** may be listed by organisers; source needed for the old weekly-frequency claim.
 - **Coworking-space events** should be checked on each venue's dated calendar, not inferred from a workspace listing.
-- **The BSTC member chat** is available after an owned signup through [/join](/join?src=blog-canggu-founders-neighbourhood-guide-community); do not use a public invite link.
+- **The BSTC joining route** is the owned [/join page](/join?src=blog-canggu-founders-neighbourhood-guide-community). Use the current events calendar to choose a gathering.
 
 Meeting people is more reliable when you choose a dated event and arrive ready to talk. Source needed for the older founder-density and city-comparison claims.
 
@@ -133,7 +135,7 @@ If you are working remotely while building a company, the [Bali digital-nomad co
 
 1. **Test a mobile data backup.** Coverage varies by address; source needed for the old operator ranking.
 2. **Check banking requirements** before a longer stay. Ask a bank which identity and residency documents it requires for your circumstances, and compare its current fees and access rules. The [money and banking in Bali guide](/blog/banking-in-bali-for-foreigners) lists questions to take to a provider; it cannot establish your eligibility from a visa label alone.
-3. **Join BSTC** on day one at [/join](/join?src=blog-canggu-founders-neighbourhood-guide-inline). The Telegram member chat is how the community communicates.
+3. **Join BSTC** at [/join](/join?src=blog-canggu-founders-neighbourhood-guide-inline), then check the current event calendar for a date that fits.
 4. **Explore beyond Canggu.** Check actual travel times and current housing quotes for Ubud or Sanur; source needed for the old fixed times and relative-price claim.
 5. **Plan around weather.** Check the current forecast and your route before a site visit; do not assume a particular time of day will stay dry.
 
@@ -144,6 +146,9 @@ Compare current workspace hours, pass terms and call-room access on each venue's
 
 ### How can I meet founders in Canggu?
 Check the BSTC events calendar for a dated builder night or networking dinner in Canggu. Joining and attending BSTC events are free; attendees order and pay for their own food and drinks.
+
+### What is the best community for remote entrepreneurs in Bali?
+No single group is best for every remote entrepreneur. Look for a current calendar, relevant builder conversations and a clear way to join. BSTC lists free Canggu founder and builder gatherings on its events page; attendees order and pay for their own food and drinks.
 
 ### Which Canggu cafes publish laptop and WiFi conditions?
 Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call.
