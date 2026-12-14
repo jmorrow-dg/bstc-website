@@ -25,11 +25,16 @@ seo:
 
 Our 39th Community Networking Dinner/Drinks Event, 6:30 PM on Thursday 12 November 2026 at Yema Kitchen, Jl. Tanah Barak No.31, Canggu. Free to attend. New faces welcome.
 
-**Who's in the room:** real founders, builders and operators in Bali. Indie hackers, agency owners, solo devs, digital nomads and a few investors, all genuinely shipping something. No suits, no hard pitches.
+## Who the invitation addressed
 
-**How the night runs:** relaxed by design. A quick open mic session with a couple of short founder talks (the real story and learnings behind what they're building), then the rest of the night is yours for easy, no-pressure networking.
+The invitation addressed founders, builders and operators in Bali, including indie hackers, agency owners, solo developers, digital nomads and investors. It asked guests to leave hard pitches out.
 
-**The rules:**
+## Published plan for this Canggu dinner
+
+The published plan called for a relaxed format: a quick open mic, a couple of short founder talks about what they were building and learning, and open networking afterward.
+
+## Community ground rules
+
 - No hard selling
 - 60-second intros max
 - Signal > Noise

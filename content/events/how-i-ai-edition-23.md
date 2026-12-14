@@ -34,7 +34,8 @@ Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Communi
 
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
-**The rough schedule:**
+## Published plan for Edition 23
+
 - 6:00 PM: Doors open. Informal chat, drinks, settle in
 - 6:30 PM: Welcome + The Money Round: share what you've been building or shipping with AI this week, 1 minute each
 - 7:00 PM: AI Intel Drop: Josh Morrow breaks down the week in AI
@@ -42,7 +43,8 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - 7:30 PM: Builder Spotlights: two builders, 10 minutes each + Q&A. Real tools, real numbers
 - 8:00 PM onwards: Dinner, drinks & open networking
 
-**Who this is for:**
+## Who the invitation was for
+
 - Founders integrating AI into their products
 - Engineers building AI-powered features
 - Operators automating workflows with AI
