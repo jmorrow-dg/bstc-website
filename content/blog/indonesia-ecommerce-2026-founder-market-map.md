@@ -46,11 +46,11 @@ This market map separates the sources by what they measure. It does not rank eve
 
 The e-Conomy Indonesia chart gives **US$62 billion in 2024, US$73 billion in 2025 and an estimated US$85 billion in 2026** for e-commerce GMV. It reports 16% growth from 2025 to 2026. The same report estimates US$119 billion for the wider 2026 digital economy; that figure includes other sectors and should not be relabelled as e-commerce. GMV is the value of transactions, not the revenue or profit retained by platforms or sellers.
 
-| Measure | Source and period | What it can show | What it cannot show |
-|---|---|---|---|
-| E-commerce GMV, US$85 billion | [e-Conomy Indonesia 2026](https://services.google.com/fh/files/misc/indonesia_e_conomy_sea_2026_report.pdf), 2026 estimate | Market-level transaction value under the report's model | Merchant margin or a platform winner |
-| Platform use among 2,125 respondents | [Jakpat survey](https://insight.jakpat.net/stagnant-income-rising-costs-double-checking-on-social-media/), second half of 2025 | Stated behaviour in that sample and period | A full-year 2026 market-share ranking |
-| Shopee operational changes | [Sea Q3 2026 transcript](https://cdn.sea.com/investor/3Q2026/VZJl6wXWX76O8otphvf6/2026.11.10%20Sea%20Third%20Quarter%202026%20Earnings%20Call%20Transcript.pdf), company disclosure | What the company says it is improving | Independent comparison with all Indonesian rivals |
+| Measure and source | What it can and cannot show |
+|---|---|
+| E-commerce GMV, US$85 billion. [e-Conomy Indonesia 2026](https://services.google.com/fh/files/misc/indonesia_e_conomy_sea_2026_report.pdf), 2026 estimate | Shows market-level transaction value under the report's model. It does not show merchant margin or a platform winner. |
+| Platform use among 2,125 respondents. [Jakpat survey](https://insight.jakpat.net/stagnant-income-rising-costs-double-checking-on-social-media/), second half of 2025 | Shows stated behaviour in that sample and period. It does not rank full-year 2026 market share. |
+| Shopee operational changes. [Sea Q3 2026 transcript](https://cdn.sea.com/investor/3Q2026/VZJl6wXWX76O8otphvf6/2026.11.10%20Sea%20Third%20Quarter%202026%20Earnings%20Call%20Transcript.pdf), company disclosure | Shows what the company says it is improving. It does not independently compare all Indonesian rivals. |
 
 Do not add numbers from these rows together. The sample, geography, accounting and time period differ. A founder needs category-specific evidence from customers and actual channel economics, not a national total divided by a guessed market share.
 

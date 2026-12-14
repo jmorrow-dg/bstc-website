@@ -45,11 +45,11 @@ This playbook helps a founder plan each application and the milestone between ro
 
 ## A stage map without invented thresholds
 
-| Working stage | Question to answer | Evidence to prepare | Example of published route |
-|---|---|---|---|
-| Idea or pre-seed | Why this team, customer problem and approach? | Founder background, problem interviews, prototype or test plan | [Surge says idea-stage applications are welcome](https://surge.peakxv.com/faqs). |
-| Seed | What has been built or sold, and what should this capital prove next? | Product use, customer commitments, revenue if any, unit assumptions | [BANSEA lists seed operating companies](https://www.bansea.org/invest), while [Jungle First Cheque](https://www.jungle.vc/first-cheque) has its own early-stage process. |
-| Series A | Can a repeatable business plan support the proposed scale? | Cohort or contract evidence, revenue quality where relevant, delivery and governance records | [Vertex describes seed and Series A/B investing](https://www.vertexventures.sg/); fit still depends on the particular fund. |
+| Working stage and question | Evidence to prepare | Example of published route |
+|---|---|---|
+| Idea or pre-seed: why this team, customer problem and approach? | Founder background, problem interviews, prototype or test plan | [Surge says idea-stage applications are welcome](https://surge.peakxv.com/faqs). |
+| Seed: what has been built or sold, and what should this capital prove next? | Product use, customer commitments, revenue if any, unit assumptions | [BANSEA lists seed operating companies](https://www.bansea.org/invest), while [Jungle First Cheque](https://www.jungle.vc/first-cheque) has its own early-stage process. |
+| Series A: can a repeatable business plan support the proposed scale? | Cohort or contract evidence, revenue quality where relevant, delivery and governance records | [Vertex describes seed and Series A/B investing](https://www.vertexventures.sg/); fit still depends on the particular fund. |
 
 The table is a planning aid, not a rule imposed by these organisations. One investor's “seed” may overlap another's “pre-seed”. Do not insert a standard monthly recurring revenue or round-size band because an old blog post used one. Ask the investor what it will evaluate for your company and record the answer.
 

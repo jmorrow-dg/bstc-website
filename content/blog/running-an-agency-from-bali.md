@@ -62,17 +62,17 @@ Bali runs on WITA (Waktu Indonesia Tengah), UTC+8. The [1987 presidential decree
 
 The table shows each city's 9am to 5pm in Bali time. Clock change dates are from the [NSW Government](https://www.nsw.gov.au/about-nsw/daylight-saving), [GOV.UK](https://www.gov.uk/when-do-the-clocks-change) and [NIST](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst) (US rule), checked 26 Oct 2026; Melbourne changes on Sydney's dates, and we worked the offsets out with the IANA time zone database.
 
-| City | Season (2026 to 2027) | Hours vs Bali | Their 9am to 5pm in Bali time | Overlap with a Bali 9 to 5 |
-|---|---|---|---|---|
-| Sydney and Melbourne | Daylight saving, 4 Oct 2026 to 4 Apr 2027 | 3 ahead | 6am to 2pm | 5 hours |
-| Sydney and Melbourne | Standard time, 4 Apr to 3 Oct 2027 | 2 ahead | 7am to 3pm | 6 hours |
-| Singapore | No daylight saving | Same | 9am to 5pm | 8 hours |
-| London | GMT, 25 Oct 2026 to 28 Mar 2027 | 8 behind | 5pm to 1am | None |
-| London | BST, 28 Mar to 31 Oct 2027 | 7 behind | 4pm to midnight | 1 hour |
-| New York | EST, 1 Nov 2026 to 14 Mar 2027 | 13 behind | 10pm to 6am | None |
-| New York | EDT, 14 Mar to 7 Nov 2027 | 12 behind | 9pm to 5am | None |
-| San Francisco | PST, 1 Nov 2026 to 14 Mar 2027 | 16 behind | 1am to 9am | None |
-| San Francisco | PDT, 14 Mar to 7 Nov 2027 | 15 behind | Midnight to 8am | None |
+| City and season (2026 to 2027) | Their 9am to 5pm in Bali time; overlap with a Bali 9 to 5 |
+|---|---|
+| Sydney and Melbourne, daylight saving, 4 Oct 2026 to 4 Apr 2027; 3 hours ahead | 6am to 2pm; 5 hours overlap |
+| Sydney and Melbourne, standard time, 4 Apr to 3 Oct 2027; 2 hours ahead | 7am to 3pm; 6 hours overlap |
+| Singapore, no daylight saving; same time as Bali | 9am to 5pm; 8 hours overlap |
+| London, GMT, 25 Oct 2026 to 28 Mar 2027; 8 hours behind | 5pm to 1am; no overlap |
+| London, BST, 28 Mar to 31 Oct 2027; 7 hours behind | 4pm to midnight; 1 hour overlap |
+| New York, EST, 1 Nov 2026 to 14 Mar 2027; 13 hours behind | 10pm to 6am; no overlap |
+| New York, EDT, 14 Mar to 7 Nov 2027; 12 hours behind | 9pm to 5am; no overlap |
+| San Francisco, PST, 1 Nov 2026 to 14 Mar 2027; 16 hours behind | 1am to 9am; no overlap |
+| San Francisco, PDT, 14 Mar to 7 Nov 2027; 15 hours behind | Midnight to 8am; no overlap |
 
 What that means in practice:
 
