@@ -29,6 +29,8 @@ faq:
     answer: "Not necessarily. The current NIA target-sector notice describes matching support with programme-specific percentages and ceilings. Build a budget showing the applicant's contribution and eligible costs; the announced maximum is not an award."
   - question: "Does joining a Thai accelerator grant a founder work permission?"
     answer: "No programme listing alone answers immigration, company licensing or work-authorisation questions. Confirm the founder's activities and the current Thai requirements with programme organisers and qualified local advisers."
+  - question: "Is Thai BOI digital promotion the same as an NIA or depa startup grant?"
+    answer: "No. BOI investment promotion assesses a specific eligible activity and project for a promotion certificate and its stated privileges. NIA and depa publish separate funding calls with their own applicants, deadlines and award terms. Check each route independently and do not add incentive ceilings together."
 ---
 
 **Thailand has several startup-support routes, each with its own clock and applicant rules.** On 14 December 2026, the [National Innovation Agency's target-sector round](https://www.nia.or.th/event/detail/18224) lists a **15 December 2026** deadline and a **51% Thai-shareholding** requirement for the applicant entity. The [digital economy agency's fiscal-2027 Digital Startup Fund call](https://depa.or.th/th/article-view/70-00186) lists a first window through **25 December 2026** and says submissions close at **noon on the final day**. Earlier NIA international programmes closed in March. A founder should check the live notice and programme office before treating any of these as available funding.
@@ -83,6 +85,14 @@ NIA also [invited international startups to Corporate SPARK 2026](https://www.ni
 
 For an overseas team, these routes may be more relevant than a domestic grant with Thai-shareholding requirements. Yet the next intake could change its conditions. If a Thai customer pilot is the goal, prepare a specific corporate problem, proposed test, data and intellectual-property terms, responsible local partner, cost and success measure. A past sponsor logo or headline funding amount cannot replace a current written pilot offer.
 
+## Compare BOI promotion with startup grants
+
+The Thailand Board of Investment's [2026 Investment Promotion Guide](https://www.boi.go.th/upload/content/BOI_A_Guide_EN.pdf?v=20260906200218#page=167) lists a software, digital-platform and digital-content development activity with project conditions and tax-promotion terms. Its [application procedure](https://www.boi.go.th/upload/content/BOI_A_Guide_EN.pdf?v=20260906020846#page=15) asks for the eligible activity, business details, project documents, officer clarification and a promotion-certificate process. This is an investment-promotion assessment for a defined project, not an automatic cash award for being a startup.
+
+NIA's dated target-sector call and depa's Digital Startup Fund instead set particular application windows, entity tests, budgets and grant conditions. Compare each route separately: what is the applicant entity, what activity or project qualifies, what costs and evidence are required, when may spending start, and is the benefit a tax privilege, matched grant, reimbursement or another form of support? The [BOI e-Investment portal](https://boi-investment.boi.go.th/public/index_en.php) says an application is checked for completeness before acceptance; a submitted form is not a promotion certificate. Likewise, an NIA or depa application is not an award.
+
+Ask qualified Thai advisers and the programme offices whether the exact project can use one or more routes and how any interaction would be documented. Do not add a BOI incentive description to an NIA or depa headline ceiling to create an invented funding total. The 2026 guide is a starting point; the project's actual certificate and current call terms control its benefits.
+
 ## Plan a funded project with evidence and cash timing
 
 Write a one-page proposal before opening an application form: customer problem, product stage, technical novelty, owner of the core technology, Thai entity, users or revenue, pilot partner, project milestones and spend. Put each claim beside an evidence link. For a matching grant, show how the applicant will pay its own share. For a programme with reimbursements or staged payments, show working capital until each release. If the product needs a regulated licence, keep that approval separate from the grant decision.
@@ -124,3 +134,7 @@ Not necessarily. The current NIA target-sector notice describes matching support
 ### Does joining a Thai accelerator grant a founder work permission?
 
 No programme listing alone answers immigration, company licensing or work-authorisation questions. Confirm the founder's activities and the current Thai requirements with programme organisers and qualified local advisers.
+
+### Is Thai BOI digital promotion the same as an NIA or depa startup grant?
+
+No. BOI investment promotion assesses a specific eligible activity and project for a promotion certificate and its stated privileges. NIA and depa publish separate funding calls with their own applicants, deadlines and award terms. Check each route independently and do not add incentive ceilings together.

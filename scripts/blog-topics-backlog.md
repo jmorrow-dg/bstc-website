@@ -97,7 +97,7 @@ How this works: two queues.
 - [x] How does a Philippine startup verify a benefit under the Innovative Startup Act? Use the current implementing agencies and live application notices, not the act alone.
 - [x] What is the difference between Vietnam's investment registration and enterprise registration certificates? Use current official investment and business-registration sources.
 - [x] What personal-data obligations should a Vietnam startup check before collecting user research? Use current official rules and the existing user-research owner.
-- [ ] How do Thailand BOI digital incentives differ from startup grants? Compare the current BOI and NIA/depa routes without adding programme ceilings together.
+- [x] How do Thailand BOI digital incentives differ from startup grants? Compare the current BOI and NIA/depa routes without adding programme ceilings together.
 - [ ] What are the Singapore ACRA annual-return and company-secretary checks for a new founder company? Use current ACRA guidance and check the cross-border structure owner.
 - [ ] How should a Singapore SaaS startup document consent and notice under the PDPA? Use PDPC guidance and check the existing contract and onboarding owners.
 - [ ] Which tax questions arise when a Southeast Asian SaaS startup sells cross-border subscriptions? Use each relevant tax authority; do not imply one regional VAT or GST rule.
