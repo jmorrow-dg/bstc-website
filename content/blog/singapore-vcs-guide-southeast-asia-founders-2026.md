@@ -28,7 +28,7 @@ faq:
 
 A Bali founder looking at **Singapore VCs** should begin with fund fit and a current application route, not a generic cheque-size chart. On 14 December 2026, [Surge by Peak XV's FAQ](https://surge.peakxv.com/faqs) said applications were open on a rolling basis and described its own selection criteria. [Jungle Ventures' First Cheque page](https://jungle.vc/first-cheque) described a founder meeting and research process. Those primary sources show how two programmes describe their own approach; neither predicts what any founder will raise.
 
-The older version of this guide listed many named funds, cheque ranges, revenue bars, response rates and BSTC member deals without dated source records. **Source needed** for those claims. This version concentrates on what a founder can verify before applying. For angel-network routes, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
+The older version of this guide listed many named funds, cheque ranges, revenue bars, response rates and BSTC member deals without dated source records. **Source needed** for those claims. This version concentrates on what a founder can verify before applying. For the dated regional market picture, read the [2026 Southeast Asia VC funding guide](/blog/state-of-southeast-asia-venture-capital-2026); for angel-network routes, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
 
 ## First, choose the right investor type
 

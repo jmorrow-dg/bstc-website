@@ -40,7 +40,7 @@ How this works: two queues.
 - [x] How to hire engineers in Vietnam in 2026 (salaries, channels, EOR vs entity)
 - [x] How to hire engineers in the Philippines in 2026 (Cebu, Manila, remote)
 - [x] Tax residency playbook for SEA founders: Indonesia, Singapore, Thailand compared
-- [ ] The state of Southeast Asia VC: who's deploying, what stage, what thesis
+- [x] The state of Southeast Asia VC: who's deploying, what stage, what thesis
 - [ ] Pre-seed to Series A in Southeast Asia: a 2026 founder's playbook
 - [ ] Cross-border team setup in Southeast Asia: PT PMA vs Singapore Pte Ltd vs EOR
 - [ ] The state of crypto and Web3 in Bali (2026)
