@@ -1,166 +1,98 @@
 ---
-title: "Hiring Developers in Indonesia: A Founder's Guide (2026)"
+title: "Hiring Developers in Indonesia: Founder Guide"
 slug: hiring-developers-indonesia-founders-guide-2026
 date: "2026-04-08"
+updated: "2026-12-14"
 author: Josh Morrow
-authorRole: Founder, BSTC
+authorRole: Co-founder, BSTC
 category: guide
-readTime: "10 min"
+readTime: "8 min"
 tags: ["hiring", "indonesia", "engineering", "remote teams", "founders", "talent"]
-excerpt: "Salary ranges, where to source, what to pay, how to vet, and the legal structures that actually work. From founders who have hired 100+ engineers in Indonesia."
+excerpt: "A practical process for hiring developers in Indonesia: define the role, gather current pay evidence, assess candidates and choose a compliant engagement route."
+keyTakeaways:
+  - "Get current pay evidence for the exact role and location rather than using a broad national salary average."
+  - "Use a consistent assessment that resembles the work, and check references with consent."
+  - "Direct employment, an employer of record and contracting have different obligations; obtain Indonesian advice before choosing."
+  - "A PT PMA has a current capital rule under the November 2026 investment amendment; check it before assuming a cheap setup path."
+faq:
+  - question: "How much should I pay a developer in Indonesia?"
+    answer: "Get current rupiah quotes and candidate expectations for the specific role, seniority, location and engagement type. Add benefits, employer charges and any provider fees before comparing total costs."
+  - question: "Can a foreign startup hire Indonesian developers without a PT PMA?"
+    answer: "A contractor or employer-of-record arrangement may be possible, but the actual work and control determine legal and tax duties. Get qualified Indonesian employment advice before choosing a route or signing a contract."
+  - question: "Where can I find developers in Bali or elsewhere in Indonesia?"
+    answer: "Use a clear role brief across relevant job listings, technical communities, professional networks and dated BSTC events. Measure actual qualified responses instead of assuming one channel has the best candidates."
+  - question: "What does a PT PMA cost to set up?"
+    answer: "There is no verified universal agent fee or timeline. Indonesia's November 2026 amendment sets a Rp2.5 billion issued and paid-up capital minimum per PT PMA unless another rule applies. This capital is separate from service fees and a separate investment-value test."
 seo:
-  title: "Hiring Developers in Indonesia 2026: Pay, Sourcing"
-  description: "The complete founder's guide to hiring software engineers in Indonesia in 2026. Real salary ranges, sourcing channels, vetting playbook, and PT PMA setup."
-  keywords: ["hiring developers indonesia", "indonesia engineering salary", "hire indonesian developer", "indonesia tech talent", "PT PMA hiring", "remote developer indonesia", "jakarta engineers", "bandung engineers"]
+  title: "Hiring Developers in Indonesia | BSTC Guide"
+  description: "Hire developers in Indonesia with a role brief, current pay checks, a fair assessment and a compliant contractor, EOR or company route."
+  keywords: ["hiring developers indonesia", "indonesia engineering salary", "hire indonesian developer", "indonesia tech talent", "PT PMA hiring", "remote developer indonesia"]
 ---
 
-# Hiring Developers in Indonesia: A Founder's Guide (2026)
+**To hire a developer in Indonesia, define the work, price the full engagement with current evidence, assess candidates consistently and choose a lawful contract route.** If you plan to employ directly through a PT PMA, the [Investment Ministry's November 2026 amendment](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf) sets a Rp2.5 billion issued and paid-up capital minimum per company unless another law provides otherwise, plus a separate investment-value requirement. That is not an agent fee or a shortcut to hiring; the [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) explains the rule and its limits (checked 14 December 2026).
 
-Indonesia has the largest pool of software engineers in Southeast Asia. It is also the most underrated. For the same monthly cost as one mid-level engineer in Singapore or Sydney, you can hire a strong full-stack developer in Jakarta and still have budget left over.
+For a hiring decision, collect evidence for your exact role and engage qualified Indonesian employment and tax advisers.
 
-But the playbook is not obvious. Sourcing channels are fragmented. Salary expectations vary 4x between cities. The legal structures are confusing. And the cultural context around interviewing, offers, and notice periods catches a lot of foreign founders off guard.
+## Write a role brief before sourcing
 
-This is the real guide, written from the perspective of founders in the BSTC community who have collectively hired more than 100 engineers across Indonesia.
+State the customer problem, expected work, technologies that are actually required, team hours, location, manager, decision rights and whether the role is employment or a bounded project. Separate essential skills from tools the candidate can learn. Publish the same scope and compensation basis through every channel so applicants are compared fairly.
 
-## TL;DR
+| Question | Answer to write down |
+|---|---|
+| Outcome | What should the person deliver in the first 30 and 90 days? |
+| Collaboration | Who reviews work and makes product decisions? |
+| Time and location | Which meetings require overlap or attendance? |
+| Technical scope | What system, constraints and quality bar will they own? |
+| Contract | Who will engage and pay them, and under which reviewed terms? |
 
-- **Mid-level full-stack engineer in Jakarta:** $1,800 to $3,200/month
-- **Senior engineer with English fluency:** $3,000 to $5,500/month
-- **Best sourcing channels:** Kalibrr, Glints, TechInAsia Jobs, LinkedIn, BSTC referrals
-- **Legal structure:** PT PMA if you want to hire directly, EOR if you want speed
-- **Notice period norm:** 30 days (often longer for senior roles)
-- **Biggest mistake foreign founders make:** treating Indonesia like a low-cost outsourcing market instead of a real engineering hub
+## Build a current pay range
 
-## Salary ranges by role and city
+Do not rely on a broad USD table for “Indonesian engineers.” A fair offer depends on role, seniority, location, employment type, benefits and market timing. Request current local recruiter or employer-of-record quotes, review comparable live listings with stated terms, and ask candidates for their expectations. Record the date and currency of each source. A local adviser should check applicable wage floors, required benefits, social-security and tax obligations for the actual work location.
 
-These are 2026 numbers, sourced from BSTC members and verified against published market data from Glints and TechInAsia Talent Reports. All in USD/month, gross.
+Compare the *total employer cost* of each engagement route, including provider fees and equipment, not just the number in a salary field. Leave room to revise the range if the qualified candidate pool differs from your assumptions.
 
-### Jakarta (highest)
+## Find candidates through several channels
 
-| Role | Junior (0-2y) | Mid (2-5y) | Senior (5y+) |
-|------|---------------|------------|--------------|
-| Frontend (React/Next) | $900 - $1,500 | $1,800 - $2,800 | $3,200 - $5,000 |
-| Backend (Node/Go/Python) | $1,000 - $1,600 | $2,000 - $3,200 | $3,500 - $5,500 |
-| Full-stack | $1,000 - $1,600 | $2,000 - $3,200 | $3,500 - $5,500 |
-| DevOps / SRE | $1,200 - $1,800 | $2,500 - $3,800 | $4,000 - $6,500 |
-| Mobile (iOS/Android) | $1,000 - $1,600 | $2,000 - $3,200 | $3,500 - $5,500 |
-| ML / Data | $1,200 - $2,000 | $2,500 - $4,000 | $4,500 - $7,000 |
+A current [BSTC event](/events) can start conversations with builders in Bali. Joining and attendance are free; guests pay for food and drinks. An event is not a guaranteed recruitment funnel. Use relevant job listings, technical communities and professional networks as well, then track how many qualified candidates each channel actually produces. Ask for referrals without promising a response count or assuming that members are looking for work.
 
-### Bandung, Yogyakarta, Surabaya (mid)
+If the role can be performed elsewhere in Indonesia, say so in the brief. Do not exclude a candidate because of a city-wide claim about where engineering talent supposedly lives.
 
-Roughly **20 to 30 percent below Jakarta** for the same role and seniority. Bandung in particular has a strong engineering talent base from ITB (Bandung Institute of Technology) and is the second most active hiring market in the country.
+## Assess the work, not a stereotype
 
-### Bali (lowest, smallest)
+Use the same interview questions and scorecard for candidates. Give a realistic technical task or discussion about a problem similar to the job. If a task takes meaningful time or produces useful work, agree on payment and ownership terms beforehand. Ask how the person reasons about tradeoffs, tests, feedback and collaboration. Check relevant references with permission and give candidates a chance to ask about the team and product.
 
-The smallest engineering pool in Indonesia. Bali tech talent skews toward designers, frontend, and freelancers. If you need a full engineering team, source from Jakarta or Bandung and let them work remotely or fly down for offsites.
+If English is required for calls or documentation, assess the actual communication task. Do not infer skill from nationality, an accent or a list of frameworks on a CV. Confirm availability, notice obligations and the proposed start date directly with the candidate.
 
-## How to source
+## Choose the engagement route with advice
 
-Indonesia does not have a single dominant job board the way some markets do. You need to fish in 3 to 4 ponds simultaneously.
+| Route to evaluate | Questions for an Indonesian adviser |
+|---|---|
+| Direct employment through a local entity | Which company, contract, payroll, social-security and reporting obligations apply? |
+| Employer of record | Who is the legal employer, what services and liabilities are included, and what are the current written fees? |
+| Independent contractor | Does the actual control, schedule, exclusivity and work scope fit a contractor relationship? |
 
-### 1. Kalibrr
+A contract label alone does not resolve classification. The correct route depends on the relationship and current law. If considering a PT PMA, read the [current capital amendment and setup guide](/blog/pt-pma-indonesia-founder-playbook-2026) before relying on old “nominal capital” advice. Ask a qualified professional about any foreign-founder work permission through the [visa guide](/blog/indonesia-startup-visa-guide).
 
-The largest tech-focused job board in the Philippines, also strong in Indonesia. Best for mid-level developers with 2 to 5 years of experience. Free to post; paid tiers boost visibility.
+## Onboard and review
 
-### 2. Glints
+Agree on access, code ownership, security, review process, communication hours and the first milestones in writing. Give the new hire context about users and the product, then review the actual work against the role brief. Ask what is blocking progress and adjust the process. A careful onboarding plan is useful whether the person is in Bali, Jakarta or another location.
 
-Singapore-based but with deep Indonesia coverage. Strong UX, decent quality of inbound. Good for full-time and contract roles. Their Talent Hunt service is worth it for hard-to-fill senior roles.
+For a distributed team, see the [remote-team guide](/blog/remote-team-management-from-bali). To meet other founders who can share the questions they asked when hiring, [join BSTC](/join?src=blog-hiring-developers-indonesia-founders-guide-2026-inline) and check a dated [event](/events).
 
-### 3. TechInAsia Jobs
+## Frequently asked questions
 
-Niche, tech-only, smaller volume but higher signal. Good for senior and lead roles where you want fewer applications but more relevant ones.
+### How much should I pay a developer in Indonesia?
 
-### 4. LinkedIn
+Get current rupiah quotes and candidate expectations for the specific role, seniority, location and engagement type. Add benefits, employer charges and any provider fees before comparing total costs.
 
-Underused in Indonesia compared to Western markets, but the quality of senior candidates on LinkedIn is high. Use LinkedIn Recruiter Lite, search by company (target ex-Gojek, ex-Tokopedia, ex-Bukalapak, ex-Traveloka), and reach out directly.
+### Can a foreign startup hire Indonesian developers without a PT PMA?
 
-### 5. Community referrals
+A contractor or employer-of-record arrangement may be possible, but the actual work and control determine legal and tax duties. Get qualified Indonesian employment advice before choosing a route or signing a contract.
 
-The highest-signal channel. BSTC members regularly refer engineers from their networks. If you're a community member, post a hiring brief in the Telegram member chat and you will get 5 to 10 warm referrals within 48 hours, almost always better than what you get from job boards.
+### Where can I find developers in Bali or elsewhere in Indonesia?
 
-## How to vet
+Use a clear role brief across relevant job listings, technical communities, professional networks and dated BSTC events. Measure actual qualified responses instead of assuming one channel has the best candidates.
 
-Indonesian engineers are technically strong but interview culture in Indonesia is different from the US or EU. A few things to know:
+### What does a PT PMA cost to set up?
 
-### CVs over-index on certifications and frameworks
-
-You will see CVs listing 30+ technologies. Don't read this as "shallow." Read it as "this is how the local market signals."
-
-### English fluency varies dramatically
-
-If your team works in English, screen for English in the first 5 minutes of the call. Strong written English does not always mean strong spoken English. Don't rely on the CV.
-
-### Take-home tests work better than live coding
-
-Indonesian engineers in our community report that live coding under pressure is uncomfortable and culturally unusual. Take-home tests with a 3-to-5 day window get better signal and don't filter out good candidates who freeze on the spot.
-
-### Reference checks are gold
-
-Indonesia is a high-trust culture. A reference call with a previous manager (or even a peer) will tell you 10x more than another round of interviews. Always do them.
-
-## Legal structures
-
-You have three options for hiring engineers in Indonesia legally.
-
-### Option 1: PT PMA (your own Indonesian entity)
-
-The full setup. You incorporate a foreign-owned Indonesian company (PT PMA), get a tax number, register with BPJS (social security and health), and hire engineers as direct employees on Indonesian contracts.
-
-- **Setup cost:** $1,500 to $4,000 (one-time, via a local agent)
-- **Time:** 6 to 10 weeks
-- **Best for:** Founders committed to Indonesia long-term, planning to hire 5+ engineers
-- **Watch out for:** Minimum capital requirements (~IDR 10B nominally, though there are workarounds), annual compliance overhead
-
-### Option 2: Employer of Record (EOR)
-
-You contract with an EOR provider (Deel, Remote, Multiplier, Talenta) and they hire the engineer locally on your behalf. You manage day-to-day; they handle payroll, taxes, and compliance.
-
-- **Setup cost:** Zero
-- **Time:** Days
-- **Cost premium:** Usually $200 to $500/month per employee on top of salary
-- **Best for:** Founders testing the market, hiring 1 to 5 engineers, or not yet ready to incorporate
-
-### Option 3: Independent contractor
-
-You hire the engineer as a contractor and they invoice you monthly. Simple, fast, cheap.
-
-- **Setup cost:** Zero
-- **Time:** Hours
-- **Best for:** Short-term contracts, freelancers, fractional roles
-- **Watch out for:** Misclassification risk. If the engineer works 40+ hours/week, only for you, with your equipment, on your schedule, they are functionally an employee under Indonesian law. Tax authorities are increasingly enforcing this.
-
-Most founders we know start with EOR for the first 1 to 3 hires, then move to PT PMA once they're confident in the market.
-
-## Compensation, benefits, and the 13th month
-
-A few things foreign founders consistently miss:
-
-- **THR (13th-month bonus):** Indonesian labour law requires a religious holiday bonus equal to one month of salary, paid before Eid. If you're not budgeting for this, you're underpaying.
-- **BPJS Kesehatan and Ketenagakerjaan:** Mandatory health and social security contributions. Roughly 10 to 12 percent on top of gross salary.
-- **Annual leave:** 12 days minimum by law.
-- **Notice periods:** 30 days is the norm. Senior engineers often have 60 to 90 day notice on existing contracts. Plan accordingly.
-
-## The biggest mistake
-
-The single biggest mistake we see foreign founders make in Indonesia is treating the market like a low-cost outsourcing destination instead of a real engineering hub.
-
-This shows up as:
-
-- Lowballing offers based on "what they would accept"
-- Skipping structured onboarding because "they should figure it out"
-- Not investing in English upskilling, mentorship, or career growth
-- Treating engineers as ticket-takers instead of product partners
-
-Founders who make these mistakes get exactly what they pay for: high turnover, low ownership, and a team that quietly ships the bare minimum.
-
-The founders who do it right pay slightly above market, hire senior engineers as actual technical leads, and treat their Indonesian team with the same expectations they'd set for a team in San Francisco. Those teams ship.
-
-## Where to get help
-
-The fastest way to short-circuit the learning curve is to talk to founders who have already done it.
-
-- Join the [BSTC community](/community) and post a hiring question in the Telegram member chat
-- Come to the next [Builder Session](/events) where we regularly cover hiring topics
-- Read our related guides on [building a remote team from Bali](/blog/remote-team-management-from-bali) and the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide)
-
-If you're hiring engineers in Indonesia in 2026, you're doing the right thing. Just do it thoughtfully.
+There is no verified universal agent fee or timeline. Indonesia's November 2026 amendment sets a Rp2.5 billion issued and paid-up capital minimum per PT PMA unless another rule applies. This capital is separate from service fees and a separate investment-value test.
