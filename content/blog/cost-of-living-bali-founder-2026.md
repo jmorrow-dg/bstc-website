@@ -43,11 +43,13 @@ Use the categories below and replace every price with a quote for your own dates
 
 ## Two dated price checks, not a monthly total
 
-| Item | Published figure | What it does and does not show | Source checked 14 Dec 2026 |
-|---|---:|---|---|
-| One-bedroom apartment outside Bali's city centre | Rp10,672,179.72 / month | Crowdsourced indicator; not a villa listing or a rental offer | [Numbeo Bali](https://www.numbeo.com/cost-of-living/in/Bali), updated 13 Dec 2026 |
-| Canggu coworking day pass | Rp299,000 | Published pass price; check hours and room terms | [BWork Canggu](https://bwork.id/membership/canggu/) |
-| Canggu unlimited coworking month | Rp3,850,000 | A separate membership option, not a requirement for every founder | [BWork Canggu](https://bwork.id/membership/canggu/) |
+*Sources checked 14 December 2026.*
+
+| Item | Published price | Meaning and source |
+|---|---:|---|
+| One-bedroom apartment outside centre | Rp10,672,179.72 per month | Crowdsourced indicator, not a rental offer. [Numbeo Bali](https://www.numbeo.com/cost-of-living/in/Bali), updated 13 Dec 2026. |
+| Canggu coworking day pass | Rp299,000 | Check access hours and room terms. [BWork Canggu](https://bwork.id/membership/canggu/). |
+| Canggu unlimited month | Rp3,850,000 | Separate membership option, not a required expense. [BWork Canggu](https://bwork.id/membership/canggu/). |
 
 Prices can change. The apartment entry comes from a small, self-selected contributor set; it cannot establish a market average for your neighbourhood. BWork's own page is a listed price, not evidence that a pass will be available on every date. See our [coworking comparison](/blog/best-coworking-spaces-bali-founders-2026) for access terms and other options.
 
