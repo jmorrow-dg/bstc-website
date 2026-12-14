@@ -4,7 +4,7 @@ import { CITY_COMPARISONS } from "@/data/city-comparisons";
 import { SITE } from "@/lib/constants";
 import { MIN_INDEXABLE_MEMBERS, getBaliMembers } from "@/lib/rb-directory";
 
-import { getBaliDate, isValidEventDate } from "@/lib/event-status";
+import { getBaliDate, getEventState, isValidEventDate } from "@/lib/event-status";
 
 const BASE_URL = SITE.url;
 
@@ -12,7 +12,8 @@ const BASE_URL = SITE.url;
 export const revalidate = 86400;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const today = getBaliDate();
+  const now = new Date();
+  const today = getBaliDate(now);
   // A future event date is not a modification, so it gets no lastmod.
   const eventLastModified = (date: string) =>
     today && isValidEventDate(date) && date <= today ? date : undefined;
@@ -47,7 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const eventPages: MetadataRoute.Sitemap = events.filter((event) => event.frontmatter.pastList !== false).map((event) => ({
     url: `${BASE_URL}/events/${event.frontmatter.slug}`,
     lastModified: eventLastModified(event.frontmatter.updated || event.frontmatter.date),
-    changeFrequency: event.frontmatter.status === "upcoming" ? "weekly" as const : "monthly" as const,
+    changeFrequency: getEventState(event.frontmatter, now) === "upcoming" ? "weekly" as const : "monthly" as const,
     priority: 0.7,
   }));
 
