@@ -30,6 +30,13 @@ seo:
 
 A co-founder is a partner who helps shape the product and company. If you need a defined piece of engineering work now, the [hiring developers guide](/blog/hiring-developers-indonesia-founders-guide-2026) may be more useful.
 
+## TL;DR
+
+- Write a one-page brief that shows the customer problem, your evidence and the work you will own.
+- Meet builders through current events, repeated coworking conversations and online matching; ask about availability and goals.
+- Run a bounded, mutually agreed trial with clear ownership of work and data.
+- Decide whether to continue only after comparing how you handled delivery, customers and disagreement. Get professional advice before setting equity or company terms.
+
 ## Where to meet potential technical partners in Bali
 
 ### Current founder and builder events
@@ -52,11 +59,35 @@ Bring a short explanation of the customer problem, what you have tested and what
 
 Ask the other person what they want to build, how much time they can commit and what kinds of work they enjoy. Share constraints early: location, compensation needs, existing obligations, target market and expected decision-making. If you disagree on the basic problem or commitment, find out before discussing equity.
 
+## A one-page co-founder brief
+
+A useful brief makes the first conversation specific without asking a stranger to sign up for your whole vision. Keep it short enough to read before a coffee meeting:
+
+1. **Customer and problem:** who has the problem, what they do today, and what you observed directly.
+2. **Evidence and gaps:** separate paid demand, interviews and assumptions. Link a demo or anonymised customer notes only when you have permission to share them.
+3. **Next experiment:** name one decision you need to make and the smallest piece of work that could inform it.
+4. **Your contribution:** list the customer, sales, design, operations or technical work you will do. State what is already committed and what remains uncertain.
+5. **Practical constraints:** explain location, time available, runway, any paid work and whether you expect a full-time partner now or later.
+
+Invite the other person to bring an equivalent account of their interests and limits. That makes the conversation reciprocal. A technical candidate may want to know how you will get customers; you may want to see how they break an ambiguous problem into testable steps. Neither side needs to disclose confidential code or customer data to have an initial conversation.
+
+If a project already has contractors, investors or a company entity, disclose the relevant obligations before a trial. A prospective partner should know whether they are joining a new venture, an existing business or an idea that still needs validation.
+
 ## Test the working relationship
 
 Choose a bounded project with an agreed goal and finish date. It could be a customer interview sprint, a prototype or a small launch experiment. Decide who owns the work and data, how costs will be paid and what happens when the trial ends. A short trial gives both people more evidence than a pitch alone. [Y Combinator has published examples](https://www.ycombinator.com/blog/does-co-founder-matching-work) of matched teams that tested a project before committing; those are examples, not a predicted success rate for Bali.
 
 After the trial, compare how you handled disagreement, deadlines, customer feedback and unglamorous work. A good technical partner should also want to understand the users and business. A good non-technical partner should be able to contribute more than the original idea.
+
+## Design a trial both people can evaluate
+
+Before starting, write down the question the trial will answer. “Can we work well together?” is too broad on its own. A more useful question is whether the pair can agree on a customer problem, build or test a small response, and review the result honestly. Choose a scope that fits each person's real availability. A volunteer trial should not quietly become an open-ended product build.
+
+Agree on the deliverable, check-in times, costs and who can publish or reuse the output. If either person is paid, record the payment arrangement. Keep access to customer accounts and production systems proportionate to the task. The [remote team guide](/blog/remote-team-management-from-bali) has a simple handoff and access plan that can help even at this stage.
+
+At the end, each person can answer the same questions independently: What did we learn from users? Which decisions were easy or difficult? Did promised work get done? What would each person change about the process? Then compare answers together. A mismatch is useful information; it does not require either person to be at fault. You may choose a second, narrower trial, a paid contractor relationship or no further work.
+
+Do not treat a successful prototype as proof that a permanent partnership will work. Talk about the less exciting parts too: maintaining the product, customer support, hiring, fundraising and the possibility that one person wants to leave Bali or change priorities.
 
 ## Set terms with professional advice
 
