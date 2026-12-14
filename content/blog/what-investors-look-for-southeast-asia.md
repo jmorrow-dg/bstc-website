@@ -94,7 +94,7 @@ A pass can reflect fund fit, stage, timing, capacity or company-specific risk. I
 
 The earlier labels such as "tourist founders" and fixed claims about why investors reject companies were opinions, not documented investor decisions. They should not be presented as universal selection rules.
 
-## Where to meet investors and founders
+## Find founder events and investor application routes
 
 A community event can help you meet founders, learn from their experience and find public investor criteria. It is not a substitute for an investor's formal application route. [BSTC's events calendar](/events) lists free Canggu builder and networking gatherings. Attendees order and pay for their own food and drinks; the rule is no hard selling.
 
