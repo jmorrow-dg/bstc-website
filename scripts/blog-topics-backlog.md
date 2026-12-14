@@ -78,7 +78,7 @@ How this works: two queues.
 - [x] Cloud-cost controls for an early-stage AI startup: usage and margin worksheet
 - [x] Cybersecurity basics for a remote founder team: access, backup and recovery plan
 - [x] Multilingual onboarding for a Southeast Asian SaaS product: research and test plan
-- [ ] Accessibility checks for a Southeast Asian startup website: practical launch checklist
+- [x] Accessibility checks for a Southeast Asian startup website: practical launch checklist
 - [ ] Cross-border B2B contract questions for a Southeast Asian founder: scope, data and payment
 - [ ] Building a partner channel in Southeast Asia from Bali: a measured pilot
 - [ ] Email versus messaging support for Southeast Asian SaaS customers: channel test

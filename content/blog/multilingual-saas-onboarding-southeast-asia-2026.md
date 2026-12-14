@@ -67,6 +67,8 @@ Use realistic, permission-safe examples. A generic English sample company and US
 
 Check layout as text changes length. Labels, buttons and help text may wrap or truncate. Review narrow mobile screens and low-bandwidth conditions where they are part of the real user journey. Test screen-reader labels and focus order after language changes as well as visual layout. If a user switches languages mid-flow, preserve entered work and validation state where safe; do not force them to begin again.
 
+The [startup website accessibility checklist](/blog/startup-website-accessibility-launch-checklist-2026) gives a keyboard, form and text-resize test to repeat for each language.
+
 | Onboarding element | Research question | Test case |
 | --- | --- | --- |
 | Language choice | Which language does this user want for the task? | Switch before and after sign-in without losing the invitation |
