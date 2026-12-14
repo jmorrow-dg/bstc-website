@@ -19,7 +19,7 @@ faq:
   - question: "How much does coworking cost in Bali?"
     answer: "On 14 December 2026, BWork's Canggu page listed a Rp299K day pass and a Rp3,850K unlimited month. PUCO Rooftop listed an IDR 150K eight-hour pass and an IDR 2,000K 30-day pass. Confirm the price and access conditions on each venue's own page before paying."
   - question: "Where do digital nomads and founders work in Canggu?"
-    answer: "Start with a current Canggu workspace listing and its event calendar. BWork and PUCO Rooftop published coworking offers on their own sites on 14 December 2026. For an independent founder conversation, check BSTC's upcoming free events in Canggu."
+    answer: "Start with a current Canggu workspace listing and its event calendar. BWork and PUCO Rooftop listed coworking offers on their own sites when checked on 14 December 2026. For an independent founder conversation, check BSTC's upcoming free events in Canggu."
   - question: "Is coworking in Bali worth it versus working from a cafe?"
     answer: "A day pass can be useful if you need a dedicated desk or bookable call space. Compare the workspace's stated facilities and hours with a cafe's conditions before deciding. A desk membership alone does not guarantee founder events."
   - question: "Which coworking spaces in Canggu have founder events?"
@@ -173,7 +173,7 @@ There is no single best space for every founder. Compare the current day-pass te
 On 14 December 2026, BWork's Canggu page listed a Rp299K day pass and a Rp3,850K unlimited month. PUCO Rooftop listed an IDR 150K eight-hour pass and an IDR 2,000K 30-day pass. Confirm the price and access conditions on each venue's own page before paying.
 
 ### Where do digital nomads and founders work in Canggu?
-Start with a current Canggu workspace listing and its event calendar. BWork and PUCO Rooftop published coworking offers on their own sites on 14 December 2026. For an independent founder conversation, check BSTC's upcoming free events in Canggu.
+Start with a current Canggu workspace listing and its event calendar. BWork and PUCO Rooftop listed coworking offers on their own sites when checked on 14 December 2026. For an independent founder conversation, check BSTC's upcoming free events in Canggu.
 
 ### Is coworking in Bali worth it versus working from a cafe?
 A day pass can be useful if you need a dedicated desk or bookable call space. Compare the workspace's stated facilities and hours with a cafe's conditions before deciding. A desk membership alone does not guarantee founder events.
