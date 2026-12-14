@@ -100,6 +100,8 @@ The examples are illustrative, not results from BSTC research. Compare records w
 
 Do not turn an interview count into a market-size statistic. Document recruitment limits and the questions you did not answer. The next decision may be to change the buyer, narrow the task, or stop work on the idea. Those are valid outcomes of discovery.
 
+When a round of interviews is complete, use the [customer interview synthesis guide](/blog/ai-founder-customer-interview-synthesis-2026) to link each finding to observations, counterexamples and a product decision without copying private recordings into a broad team document.
+
 ## Move to a paid test
 
 When a recurring problem and a plausible buyer emerge, offer a small pilot with a defined deliverable, timeframe, quality check and price. Ask who can approve it and what would count as success. Record actual payment separately from a promise, a letter of interest or a projected pipeline. The [AI revenue guide](/blog/making-money-with-ai-2026) provides a full-cost worksheet if the solution uses AI.

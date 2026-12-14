@@ -83,7 +83,7 @@ How this works: two queues.
 - [x] Building a partner channel in Southeast Asia from Bali: a measured pilot
 - [x] Email versus messaging support for Southeast Asian SaaS customers: channel test
 - [x] Launching a new product in Southeast Asia: a source-led market-entry experiment
-- [ ] Customer interview synthesis for AI founders: evidence, consent and decision log
+- [x] Customer interview synthesis for AI founders: evidence, consent and decision log
 
 ## Evidence needed or owned by another PR
 
