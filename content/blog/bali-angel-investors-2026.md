@@ -25,7 +25,7 @@ faq:
   - question: "Are there VCs or investor events in Bali?"
     answer: "Check current event listings and the organiser's published programme for a named investor or a pitch slot. BSTC's Canggu events are community gatherings, not investment meetings. A regional investor network may offer a separate application process."
   - question: "Is there a pitch night in Bali for startups?"
-    answer: "Source needed for a currently scheduled Bali pitch night with a verified organiser and application route. BSTC's free builder nights are not pitch nights. Check the events calendar for community gatherings and each investor network's own site for formal pitch days."
+    answer: "We have not verified a currently scheduled Bali pitch night with a named organiser and application route. BSTC's free builder nights are not pitch nights. Check the events calendar for community gatherings and each investor network's own site for formal pitch days."
 ---
 
 For a Bali founder seeking **angel investors**, separate community introductions from a formal pitch process. On 14 December 2026, [BANSEA's published investment criteria](https://www.bansea.org/invest) accepted startups with a Singapore or Southeast Asia strategy and described submission, review and invitation to pitch as separate steps. That does not prove it has funded a Bali startup. Meet builders at [BSTC's free Canggu events](/events), then check an investor network's own current criteria before applying. [Join Bali Startup & Tech Community for free](/join?src=blog-bali-angel-investors-2026-answer).
@@ -48,7 +48,7 @@ Check current event listings and the organiser's published programme for a named
 
 ## Is there a pitch night in Bali for startups?
 
-Source needed for a currently scheduled Bali pitch night with a verified organiser and application route. BSTC's free builder nights are not pitch nights. Check the events calendar for community gatherings and each investor network's own site for formal pitch days.
+We have not verified a currently scheduled Bali pitch night with a named organiser and application route. BSTC's free builder nights are not pitch nights. Check the events calendar for community gatherings and each investor network's own site for formal pitch days.
 
 ## How can I meet angel investors in Bali?
 
