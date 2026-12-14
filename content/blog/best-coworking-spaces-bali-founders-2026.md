@@ -23,7 +23,7 @@ faq:
   - question: "Is coworking in Bali worth it versus working from a cafe?"
     answer: "A day pass can be useful if you need a dedicated desk or bookable call space. Compare the workspace's stated facilities and hours with a cafe's conditions before deciding. A desk membership alone does not guarantee founder events."
   - question: "Which coworking spaces in Canggu have founder events?"
-    answer: "Check the venue's own events calendar for a dated listing before planning around it. BSTC's upcoming Canggu builder nights and networking dinners are listed separately on the BSTC events page, and joining BSTC is free."
+    answer: "On its community calendar checked 14 December 2026, BWork Canggu listed a founder-to-founder mastermind for 2 December 2026. That is a past listing, not proof of a new session; check the venue's current calendar and access rules. BSTC's free Canggu builder nights and networking dinners are listed separately on the BSTC events page."
   - question: "Where do digital nomads network in Bali?"
     answer: "A coworking desk can start a conversation, but a dated event gives you a clearer meeting point. BSTC lists its free Canggu builder nights and networking dinners on its events page. Attendees order and pay for their own food and drinks."
 seo:
@@ -179,7 +179,9 @@ Start with a current Canggu workspace listing and its event calendar. BWork and 
 A day pass can be useful if you need a dedicated desk or bookable call space. Compare the workspace's stated facilities and hours with a cafe's conditions before deciding. A desk membership alone does not guarantee founder events.
 
 ### Which coworking spaces in Canggu have founder events?
-Check the venue's own events calendar for a dated listing before planning around it. BSTC's upcoming Canggu builder nights and networking dinners are listed separately on the BSTC events page, and joining BSTC is free.
+On its community calendar checked 14 December 2026, BWork Canggu listed a founder-to-founder mastermind for 2 December 2026. That is a past listing, not proof of a new session; check the venue's current calendar and access rules. BSTC's free Canggu builder nights and networking dinners are listed separately on the BSTC events page.
+
+The [BWork event record](https://bwork.id/canggu/bali-founders-startup-growth-mastermind-8/) shows the past date and venue. Use the current [BSTC calendar](/events) for an independent builder event; joining and attending are free, and guests pay for their own food and drinks.
 
 ### Where do digital nomads network in Bali?
 A coworking desk can start a conversation, but a dated event gives you a clearer meeting point. BSTC lists its free Canggu builder nights and networking dinners on its events page. Attendees order and pay for their own food and drinks.
