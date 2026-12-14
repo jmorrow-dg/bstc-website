@@ -29,6 +29,8 @@ faq:
     answer: "Use an approved channel and data-handling process, minimise what is requested, verify identity before account changes and move sensitive actions to a secure workflow. Limit staff access, retention and exports, then review the applicable privacy duties."
   - question: "Should support move to a new channel if first response is faster?"
     answer: "Only after checking whether the same issue types were resolved accurately with acceptable customer and staff effort. A fast greeting followed by repeated handoffs or wrong answers is not an improvement."
+  - question: "How should a small SaaS team set support hours across time zones?"
+    answer: "Publish staffed hours with the time zone, channels and issue types covered. Define an achievable first-response target during those hours and a separate path for urgent security or access incidents. Assign each handoff an owner, record after-hours cases, and test the promise before putting it in a contract."
 ---
 
 **Email and messaging should be compared by whether customers get a correct, usable resolution with a sustainable amount of team work.** A fast first reply is useful only if the issue is understood and solved. Neither channel is automatically best for all Southeast Asian SaaS buyers. The [Australian Cyber Security Centre's 2026 small business threat guidance](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/common-cyber-threats-to-small-businesses) warns that impersonation and unusual payment requests can arrive through business communications, so the channel test must include identity and escalation rules.
@@ -68,6 +70,12 @@ Use a shared issue record with a safe identifier, issue type, channel, start tim
 | Data handling | What may be stored, copied and deleted | Limits unnecessary exposure |
 
 If the product serves several countries or languages, begin with one defined segment. A support channel that works for an Indonesian self-serve user may not fit a Singapore enterprise buyer's procurement or audit trail. Test a second segment rather than publishing a broad regional conclusion from one cohort.
+
+### Make the time-zone promise operational
+
+Write the staffed window in one named time zone and show the equivalent time in the customer-facing markets when practical. State which issues and channels the window covers, the expected time to a useful first reply during that window, and what happens after it closes. Do not label an unattended inbox “24/7 support” because customers can submit tickets at any hour.
+
+Give urgent security, account-lockout and service-outage reports a separate verified escalation route, owner and backup. Test the handoff with a harmless practice case before putting a response time in an order form. For routine tickets, record arrival time, local customer time, staffed time, first useful reply and resolution so an overnight delay is interpreted honestly. If the team cannot cover a buyer's hours, negotiate a narrower support scope or arrange real staffed coverage before signing. Review the actual case mix and staff interruptions after the pilot.
 
 ## Measure the entire support outcome
 
@@ -114,3 +122,7 @@ Use an approved channel and data-handling process, minimise what is requested, v
 ### Should support move to a new channel if first response is faster?
 
 Only after checking whether the same issue types were resolved accurately with acceptable customer and staff effort. A fast greeting followed by repeated handoffs or wrong answers is not an improvement.
+
+### How should a small SaaS team set support hours across time zones?
+
+Publish staffed hours with the time zone, channels and issue types covered. Define an achievable first-response target during those hours and a separate path for urgent security or access incidents. Assign each handoff an owner, record after-hours cases, and test the promise before putting it in a contract.
