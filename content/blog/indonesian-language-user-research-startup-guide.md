@@ -35,6 +35,8 @@ faq:
 
 This is a product-research plan, not a claim that all Indonesian customers prefer one language or interface. The broader [Southeast Asia customer-discovery guide](/blog/customer-discovery-southeast-asia-founders) covers choosing a buyer and problem across countries. Use this guide when the narrower question is whether an Indonesian-language product can be understood and used by a specific group.
 
+If the product includes assisted support, the [Indonesian AI support evaluation guide](/blog/evaluate-ai-customer-support-indonesian-2026) covers ticket quality, approved sources, human review and escalation.
+
 ## TL;DR
 
 - Define the user role, task and language context before translating anything.
