@@ -31,7 +31,7 @@ seo:
 
 **A Bali founder's visa does not by itself decide Indonesian tax residence.** In guidance published 26 November 2026, [Indonesia's tax authority](https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) described domestic tax-subject tests that include living in Indonesia, being present for **more than 183 days in a 12-month period**, or intending to reside there during a tax year (checked 14 December 2026). One threshold does not replace the other tests or any relevant treaty assessment.
 
-This guide helps you prepare facts and questions for qualified Indonesian and home-country tax advisers. It cannot calculate what you owe or recommend an entity for your circumstances. Keep the [living-cost budget](/blog/cost-of-living-bali-founder-2026) separate from business and tax decisions.
+This guide helps you prepare facts and questions for qualified Indonesian and home-country tax advisers. It cannot calculate what you owe or recommend an entity for your circumstances. Keep the [living-cost budget](/blog/cost-of-living-bali-founder-2026) separate from business and tax decisions. For a three-country comparison, read the [Indonesia, Singapore and Thailand residency playbook](/blog/tax-residency-indonesia-singapore-thailand-founders-2026).
 
 ## The official residency tests to discuss
 
