@@ -4,8 +4,11 @@ slug: how-i-ai-editions-history
 updated: "2026-12-14"
 date: "2026-10-30"
 author: Bali Startup & Tech Community
+authorRole: Event organiser
 category: guide
 excerpt: "Browse How I AI and How I Build with AI event pages by date and venue, including editions listed ahead at the 14 December 2026 check."
+readTime: "4 min read"
+tags: ["How I AI", "How I Build with AI", "Bali builder events", "event history"]
 seo:
   title: "How I AI Editions: Event History | BSTC"
   description: "Find How I AI and How I Build with AI editions by date and venue. Explore the event history and dated Canggu listings checked 14 December 2026."
@@ -13,6 +16,9 @@ seo:
     - How I AI editions
     - Bali AI event history
     - Canggu builder nights
+    - How I Build with AI history
+    - BSTC event archive
+    - Canggu AI meetup
 keyTakeaways:
   - "This index covers BSTC event pages with a verified date and venue, checked 14 December 2026."
   - "The 27 May 2026 Meetup listing calls that night Edition 6, although the older site URL ends in edition-7."
@@ -27,6 +33,13 @@ faq:
 ---
 
 How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. At that check, the next listed free night was Edition 24 on 16 December; check the [current events calendar](/events) before travelling.
+
+## TL;DR
+
+- The table records published BSTC event pages and their listed dates, not an attendance count.
+- The original 27 May Meetup listing calls that night Edition 6 although the older site URL ends in edition-7.
+- Edition 19 on 11 November was cancelled and is excluded from the past-night list.
+- Check the current event calendar for the next date; the forward listings below were checked 14 December 2026.
 
 ## Past editions
 
