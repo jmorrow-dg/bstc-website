@@ -36,6 +36,13 @@ This guide is for an English-speaking founder comparing Philippine work bases wi
 
 If Vietnam is on your shortlist, the [Ho Chi Minh City versus Hanoi guide](/blog/ho-chi-minh-city-vs-hanoi-founders-2026) compares two further work bases through dated public programmes and a customer-led city test.
 
+## TL;DR
+
+- Manila and Cebu share UTC+8; choose around the people you need to meet and the work you can legally do.
+- The two crowdsourced rent entries are snapshots with different samples, not proof that either city is cheaper.
+- Look for a current, relevant event or programme rather than relying on a past conference listing.
+- Test a normal working week, backup connection, commute and current housing offer in each shortlisted area.
+
 ## Manila or Cebu: which one fits your actual work?
 
 Write down where customers, partners, staff and decision makers are. If you need regular meetings in the National Capital Region, test a Manila workweek and its journeys. If your work is tied to Cebu or Central Visayas, do the same there. For a fully remote team, test connection quality, a backup workspace and the hours you can keep with customers from either city. A city reputation cannot replace those checks.
@@ -54,6 +61,8 @@ The table uses one apartment category in the same currency. These are crowd-cont
 | Cebu | PHP 24,123.08 per month | [Numbeo Cebu](https://www.numbeo.com/cost-of-living/in/Cebu?displayCurrency=PHP), updated 5 Dec 2026; 577 entries from 19 contributors in the preceding year across all categories. |
 
 The entry is not a founder budget or a promise that a suitable apartment is available at that price. Get written offers for comparable dates, room sizes, internet, utilities, deposit and commute. Add a desk or meeting room, health cover, transport, food and trips to customers or family. If the comparison includes Bali, use the same categories from the [Bali cost guide](/blog/cost-of-living-bali-founder-2026) and date every quote.
+
+For the final budget, separate recurring expenses from deposits and setup costs. If one location requires more in-person customer travel, record both the fare and the time away from delivery. Keep the actual offer links beside the totals so the comparison can be refreshed when the lease or work plan changes.
 
 ## What do the startup listings show?
 
