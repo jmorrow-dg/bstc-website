@@ -39,6 +39,8 @@ faq:
     answer: "No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had."
   - question: "What if I go to a founder event alone?"
     answer: "Check the current listing so you know the format, then arrive in time for the welcome and ask the host where a new guest can join a conversation. Bring one genuine question about what you are building. You do not need a pitch or a list of people to collect."
+  - question: "How should I plan a first BSTC event visit after coworking in Canggu?"
+    answer: "Open the specific dated event listing and verify its live status, venue address, start time and RSVP route. Check the real route from your workspace on the day, allow for your own travel and food order, and ask the organiser if listings disagree. Do not use a generic weekly schedule or an old travel-time estimate."
 ---
 
 To network at a tech event in Bali, ask what someone is building, listen for a specific problem, and share your own work briefly. Make a relevant introduction only if it is welcome. Bali Startup & Tech Community had [2,850+ members on Meetup from 100+ countries (28 Nov 2026)](https://www.meetup.com/bali-start-ups-tech-community/), but a member count does not tell you whom you will meet at a particular event. Check the [current event calendar](/events) and come ready for a conversation rather than a pitch.
@@ -151,6 +153,8 @@ Leave a conversation when it has run its course, thank the person and give other
 
 If you spent the day at a desk, use the [Canggu coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for workspace terms and the [BSTC event calendar](/events) for a dated gathering. The [Bali digital-nomad community guide](/blog/digital-nomad-community-bali) compares working space with founder events for someone new to the island. A desk and an event are separate choices. Joining BSTC is free; attendees order and pay for their own food and drinks.
 
+For a first visit, open the specific event page and confirm its current status, exact venue address, local start time, format and RSVP route. Check the live route from your actual workspace on the day; an old article's travel-time estimate cannot account for your starting point or conditions. If two organiser listings disagree, ask the organiser before travelling. Leave room to order and pay for your own food and drinks if you want them. A coworking receipt is not an event registration, and a community signup does not replace the event's current instructions.
+
 ## Frequently asked questions
 
 ### How do I network at a tech event in Bali?
@@ -167,6 +171,9 @@ No. Ask permission before sending a message or sharing a contact, and never add 
 
 ### What if I go to a founder event alone?
 Check the current listing so you know the format, then arrive in time for the welcome and ask the host where a new guest can join a conversation. Bring one genuine question about what you are building. You do not need a pitch or a list of people to collect.
+
+### How should I plan a first BSTC event visit after coworking in Canggu?
+Open the specific dated event listing and verify its live status, venue address, start time and RSVP route. Check the real route from your workspace on the day, allow for your own travel and food order, and ask the organiser if listings disagree. Do not use a generic weekly schedule or an old travel-time estimate.
 
 ---
 
