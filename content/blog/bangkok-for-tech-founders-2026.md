@@ -72,6 +72,8 @@ Make one visit useful. Choose a public event relevant to your sector, verify the
 
 Compare the same work and standard of living. Bangkok may put you closer to Thai customers and programmes, while Bali offers [dated BSTC founder and builder gatherings](/events) in Canggu. Neither place guarantees customers, investors or a good work routine. The [Bali versus Chiang Mai and Lisbon guide](/blog/bali-vs-chiang-mai-vs-lisbon-founders-2026) has a reusable comparison checklist; apply it to Bangkok with quotes and visa advice for your own case.
 
+If the Philippines is another option, the [Manila versus Cebu founder guide](/blog/manila-vs-cebu-for-founders-2026) applies the same source and work-week checks to those cities.
+
 If you are spending time in Bali, [join Bali Startup & Tech Community for free](/join?src=blog-bangkok-for-tech-founders-2026-inline) and check the next [BSTC event](/events). Events are free; attendees order and pay for their own food and drinks.
 
 ## Frequently asked questions
