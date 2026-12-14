@@ -113,6 +113,8 @@ If your founder base is Bali, the [PT PMA playbook](/blog/pt-pma-indonesia-found
 
 Founder conversations can expose a confusing price metric or an overlooked implementation cost. They do not establish what a particular buyer will pay. Use them to sharpen the next test, then take a specific offer back to the target customer.
 
+If the buyer is an enterprise, use the [first-pilot guide](/blog/first-enterprise-pilot-southeast-asia-founder-guide) to map the sponsor, vendor review, data boundary and paid end decision alongside the price.
+
 [See BSTC's dated, free events](/events) for a founder conversation and [join Bali Startup & Tech Community for free](/join?src=blog-b2b-saas-pricing-emerging-markets-founder-guide-2026-inline). Guests order and pay for their own food and drinks. BSTC membership is not a pricing survey or a promise of customers.
 
 ## Frequently asked questions
