@@ -91,7 +91,7 @@ Set a first-month milestone that gives the engineer a real but bounded contribut
 
 Review the hire against the agreed work, support burden and candidate experience after the initial milestone. If the role has changed, update the agreement and expectations with advice rather than assuming the first job post covers every future task.
 
-To compare hiring decisions with other founders, [join BSTC](/join?src=blog-how-to-hire-engineers-malaysia-2026-inline) and check a current [event](/events). Joining and events are free; guests pay for food and drinks. Peer experience can suggest questions, while the actual employer duties need current local advice.
+To compare hiring decisions with other founders, [join BSTC](/join?src=blog-how-to-hire-engineers-malaysia-2026-inline) and check a current [BSTC event](/events). Joining and events are free; guests pay for food and drinks. Peer experience can suggest questions, while the actual employer duties need current local advice.
 
 ## Frequently asked questions
 

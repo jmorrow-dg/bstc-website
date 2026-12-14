@@ -93,7 +93,7 @@ A PT PMA may be relevant if the business will have Indonesian operations, employ
 
 Before committing, write down why an Indonesian company is needed, what it will actually do, who will own and manage it, and how the capital and ongoing obligations will be met. Ask qualified advisers to compare the appropriate options for your facts.
 
-To meet other builders who have navigated company questions, [join BSTC](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-advisers) and check a current [event](/events). Peer experience may suggest questions, but it cannot replace professional advice.
+To meet other builders who have navigated company questions, [join BSTC](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-advisers) and check a current [BSTC event](/events). Peer experience may suggest questions, but it cannot replace professional advice.
 
 ## Frequently asked questions about PT PMA
 

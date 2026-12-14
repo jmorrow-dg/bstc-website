@@ -91,7 +91,7 @@ Plan the first month around a small useful change, a named reviewer and access a
 
 If the founder is in Bali and the engineer is in Thailand, calendar real overlapping hours before committing. Bali is UTC+8 and Thailand UTC+7, but both parties' working days and holidays matter more than the one-hour offset. Review the arrangement after the first milestone using delivery, review quality and team experience, not a country stereotype.
 
-To meet other founders working through hiring questions, [join BSTC](/join?src=blog-how-to-hire-engineers-thailand-2026-inline) and check a current [event](/events). Joining and events are free; attendees pay for their own food and drinks. Peer stories can sharpen questions for advisers but do not establish current Thai legal duties.
+To meet other founders working through hiring questions, [join BSTC](/join?src=blog-how-to-hire-engineers-thailand-2026-inline) and check a current [BSTC event](/events). Joining and events are free; attendees pay for their own food and drinks. Peer stories can sharpen questions for advisers but do not establish current Thai legal duties.
 
 ## Frequently asked questions
 

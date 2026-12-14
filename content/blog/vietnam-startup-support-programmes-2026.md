@@ -99,7 +99,7 @@ For a foreign founder, include a legal-status worksheet: which entity owns the I
 6. What evidence is needed for selection and for each later payment or milestone?
 7. Who issues the decision, and where will it be published or sent?
 
-Save the response with the call PDF and proposal version. If a current route is absent, keep doing customer research rather than putting a speculative grant in the runway plan. For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-vietnam-startup-support-programmes-2026-inline) and check a current [event](/events). Guests pay for their food and drinks. Peer experiences may reveal a useful organiser, but the organiser sets eligibility.
+Save the response with the call PDF and proposal version. If a current route is absent, keep doing customer research rather than putting a speculative grant in the runway plan. For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-vietnam-startup-support-programmes-2026-inline) and check a current [BSTC event](/events). Guests pay for their food and drinks. Peer experiences may reveal a useful organiser, but the organiser sets eligibility.
 
 ## Frequently asked questions
 

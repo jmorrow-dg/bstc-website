@@ -99,7 +99,7 @@ Share an appropriately de-identified summary with the people who design, sell an
 
 After each interview, label the task, observations and open questions while the session is fresh. At a fixed weekly review, compare cases and counterexamples, then write one finding and one decision. If the team has too few relevant participants, make the next action recruitment rather than a product build. A useful research system can be modest: clear permissions, a traceable table and a decision that can be revisited.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-ai-founder-customer-interview-synthesis-2026-inline) and check a current [event](/events) to discuss research methods with peers. Guests pay for the food and drinks they order. Share anonymised methods and lessons, not interview recordings or identifiable customer stories.
+Founders building from Bali can [join BSTC for free](/join?src=blog-ai-founder-customer-interview-synthesis-2026-inline) and check a current [BSTC event](/events) to discuss research methods with peers. Guests pay for the food and drinks they order. Share anonymised methods and lessons, not interview recordings or identifiable customer stories.
 
 ## Frequently asked questions
 

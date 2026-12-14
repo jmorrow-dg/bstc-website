@@ -99,7 +99,7 @@ At review, choose to stop, change one major assumption or expand a proven patter
 
 Expansion to another country is another experiment. Language, payment, data, regulation, support and partner needs may differ. Keep the first market's evidence labelled with its scope and date; do not present it as a regional result. A source-led launch grows through verified customer and operating evidence, not through a map shaded with unsourced demand estimates.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-sea-product-market-entry-experiment-2026-inline) and check a current [event](/events) to discuss market-test methods with peers. Guests pay for the food and drinks they order. Share hypotheses and anonymised lessons without exposing interviewees or customer plans.
+Founders building from Bali can [join BSTC for free](/join?src=blog-sea-product-market-entry-experiment-2026-inline) and check a current [BSTC event](/events) to discuss market-test methods with peers. Guests pay for the food and drinks they order. Share hypotheses and anonymised lessons without exposing interviewees or customer plans.
 
 ## Frequently asked questions
 

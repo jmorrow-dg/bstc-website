@@ -99,7 +99,7 @@ Bring the product owner, commercial owner and relevant advisers together for one
 
 Keep the final signed documents and decision log accessible to the people who operate the deal. If support staff cannot see the agreed support scope or finance cannot see the billing trigger, the contract will not guide delivery. Revisit the terms when the product gains a new data flow, market or payment route. For a first sale, the goal is a clear, executable agreement reviewed for the actual facts.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-cross-border-b2b-contract-questions-sea-2026-inline) and check a current [event](/events) to discuss general commercial process with peers. Guests pay for the food and drinks they order. Keep customer terms and confidential negotiations out of public discussion.
+Founders building from Bali can [join BSTC for free](/join?src=blog-cross-border-b2b-contract-questions-sea-2026-inline) and check a current [BSTC event](/events) to discuss general commercial process with peers. Guests pay for the food and drinks they order. Keep customer terms and confidential negotiations out of public discussion.
 
 ## Frequently asked questions
 

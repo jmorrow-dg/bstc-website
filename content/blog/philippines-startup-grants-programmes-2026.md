@@ -98,7 +98,7 @@ If the founder is comparing Philippine and Indonesian programmes, use the [Indon
 6. Record other funding to prevent double granting and check the grant agreement before spending.
 7. Keep the submission acknowledgement and ask the programme office about the next review and decision date.
 
-For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-philippines-startup-grants-programmes-2026-inline) and check a current [event](/events). Guests pay for the food and drinks they order. A conversation can help refine a pitch, but only the agency can confirm eligibility or an award.
+For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-philippines-startup-grants-programmes-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. A conversation can help refine a pitch, but only the agency can confirm eligibility or an award.
 
 ## Frequently asked questions
 

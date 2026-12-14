@@ -103,7 +103,7 @@ In week one, define category, source, reviewer, exclusion and rubric. Assemble t
 
 At the end, decide one of three outcomes: continue manual support and fix the knowledge base, keep a reviewed drafting assistant for the narrow category, or test a carefully scoped expansion. Record the evidence and the next review date. A failed pilot can be a good result if it prevents automated misinformation and shows which help content needs work.
 
-For founder discussion while building from Bali, [join BSTC for free](/join?src=blog-evaluate-ai-customer-support-indonesian-2026-inline) and check a current [event](/events). Guests pay for the food and drinks they order. Discuss anonymised methods and learnings, not customer tickets or account details.
+For founder discussion while building from Bali, [join BSTC for free](/join?src=blog-evaluate-ai-customer-support-indonesian-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. Discuss anonymised methods and learnings, not customer tickets or account details.
 
 ## Frequently asked questions
 

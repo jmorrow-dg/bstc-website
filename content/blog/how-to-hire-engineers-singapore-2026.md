@@ -96,7 +96,7 @@ Give the new engineer a first-month milestone, a named reviewer, a safe developm
 
 Review after the first milestone: did the product work move forward, what support was needed, and does the role still match the agreement? Adjust the plan with the engineer. That feedback is more useful than a general claim about one country's engineering talent.
 
-For founder conversations from Bali, [join BSTC](/join?src=blog-how-to-hire-engineers-singapore-2026-inline) and check a current [event](/events). Joining and events are free; attendees pay for their own food and drinks. Community anecdotes can prompt questions, but current Singapore rules and the specific employer arrangement need their own verification.
+For founder conversations from Bali, [join BSTC](/join?src=blog-how-to-hire-engineers-singapore-2026-inline) and check a current [BSTC event](/events). Joining and events are free; attendees pay for their own food and drinks. Community anecdotes can prompt questions, but current Singapore rules and the specific employer arrangement need their own verification.
 
 ## Frequently asked questions
 

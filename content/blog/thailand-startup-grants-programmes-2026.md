@@ -101,7 +101,7 @@ Thailand's company and work rules require their own assessment. A programme sele
 6. Keep the submitted version, acknowledgement and decision dates.
 7. Recheck eligibility if ownership, product or customer activity changes.
 
-If you are comparing Thailand with Bali as a build base, [join BSTC for free](/join?src=blog-thailand-startup-grants-programmes-2026-inline) and check a current [event](/events) to exchange founder questions. Guests pay for their own food and drinks. Peers can suggest contacts, but the programme organiser decides its own rules.
+If you are comparing Thailand with Bali as a build base, [join BSTC for free](/join?src=blog-thailand-startup-grants-programmes-2026-inline) and check a current [BSTC event](/events) to exchange founder questions. Guests pay for their own food and drinks. Peers can suggest contacts, but the programme organiser decides its own rules.
 
 ## Frequently asked questions
 

@@ -99,7 +99,7 @@ Check the account inventory, recent joiners and leavers, MFA exceptions, device 
 
 Security work should support the product and team, not become a binder nobody uses. The [remote team guide](/blog/remote-team-management-from-bali) shows how to make ownership and handoffs visible. A useful security plan has a clear owner, a tested path and a record of what still needs work.
 
-To discuss practical founder operations in Bali, [join BSTC for free](/join?src=blog-remote-founder-team-cybersecurity-basics-2026-inline) and check a current [event](/events). Guests pay for the food and drinks they order. Share a checklist or an anonymised lesson with peers, not credentials or customer records.
+To discuss practical founder operations in Bali, [join BSTC for free](/join?src=blog-remote-founder-team-cybersecurity-basics-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. Share a checklist or an anonymised lesson with peers, not credentials or customer records.
 
 ## Frequently asked questions
 

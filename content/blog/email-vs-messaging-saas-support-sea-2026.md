@@ -91,7 +91,7 @@ At the pilot end, choose an explicit outcome: retain both channels for distinct 
 
 Write the public support promise to match what the team can actually provide. State the supported issue types, hours and expected first response without claiming an unmeasured guarantee. Keep account and privacy actions on the verified workflow. If the product expands to another market or language, repeat the relevant test rather than assuming the same channel mix will work.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-email-vs-messaging-saas-support-sea-2026-inline) and check a current [event](/events) to compare support test methods with peers. Guests pay for the food and drinks they order. Do not share customer messages, contact lists or private account details in a community discussion.
+Founders building from Bali can [join BSTC for free](/join?src=blog-email-vs-messaging-saas-support-sea-2026-inline) and check a current [BSTC event](/events) to compare support test methods with peers. Guests pay for the food and drinks they order. Do not share customer messages, contact lists or private account details in a community discussion.
 
 ## Frequently asked questions
 

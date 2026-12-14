@@ -95,7 +95,7 @@ The founder should also test whether customers, team meetings and delivery work 
 5. Confirm banking, capital, employment and tax responsibilities with the relevant advisers.
 6. Set dates to review the plan before travel, hiring and the first customer contract.
 
-For founder conversations while based in Bali, [join BSTC](/join?src=blog-vietnam-startup-visa-company-setup-founder-guide-2026-inline) and check a current [event](/events). Joining and events are free; guests pay for the food and drinks they order. A peer's experience can suggest questions, but it cannot establish the current Vietnamese route for your project.
+For founder conversations while based in Bali, [join BSTC](/join?src=blog-vietnam-startup-visa-company-setup-founder-guide-2026-inline) and check a current [BSTC event](/events). Joining and events are free; guests pay for the food and drinks they order. A peer's experience can suggest questions, but it cannot establish the current Vietnamese route for your project.
 
 ## Frequently asked questions
 

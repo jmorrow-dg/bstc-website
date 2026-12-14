@@ -103,7 +103,7 @@ At pilot end, choose to stop, repeat with one change, or expand a proven pattern
 
 A partner programme needs an owner who can train, monitor claims, resolve conflicts and keep the product information current. If the founding team cannot support those duties, a small referral network may be a better fit than a branded channel programme. Record what the pilot actually showed and what remains uncertain.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-partner-channel-pilot-southeast-asia-2026-inline) and check a current [event](/events) to compare channel-test methods with peers. Guests pay for the food and drinks they order. Community participation is for conversation, not access to a member list or an implied partnership endorsement.
+Founders building from Bali can [join BSTC for free](/join?src=blog-partner-channel-pilot-southeast-asia-2026-inline) and check a current [BSTC event](/events) to compare channel-test methods with peers. Guests pay for the food and drinks they order. Community participation is for conversation, not access to a member list or an implied partnership endorsement.
 
 ## Frequently asked questions
 

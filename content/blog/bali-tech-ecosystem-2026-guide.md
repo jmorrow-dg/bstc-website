@@ -23,7 +23,7 @@ faq:
   - question: "Is there a tech community in Bali?"
     answer: "Yes. BSTC publishes dated builder and networking events in Canggu, and its approved snapshot was 2,850+ Meetup members from 100+ countries on 28 November 2026. Check a current event listing for the actual date and venue."
   - question: "Where can I work with other founders in Bali?"
-    answer: "Compare current Canggu workspace passes and rules, then choose a dated event if you want a founder gathering. A busy coworking floor is not proof that an event is scheduled."
+    answer: "Compare current Canggu workspace passes and rules, then choose a dated BSTC event if you want a founder gathering. A busy coworking floor is not proof that an event is scheduled."
   - question: "Are there investors for Bali startups?"
     answer: "A Bali base does not establish investor fit. Check a fund or angel network's own stage, geography and application route. The BSTC investor guide lists public routes without promising a meeting or funding."
 seo:
@@ -111,7 +111,7 @@ Yes. BSTC publishes dated builder and networking events in Canggu, and its appro
 
 ### Where can I work with other founders in Bali?
 
-Compare current [Canggu workspace passes and rules](/blog/best-coworking-spaces-bali-founders-2026), then choose a dated [event](/events) if you want a founder gathering. A busy coworking floor is not proof that an event is scheduled.
+Compare current [Canggu workspace passes and rules](/blog/best-coworking-spaces-bali-founders-2026), then choose a dated [BSTC event](/events) if you want a founder gathering. A busy coworking floor is not proof that an event is scheduled.
 
 ### Are there investors for Bali startups?
 

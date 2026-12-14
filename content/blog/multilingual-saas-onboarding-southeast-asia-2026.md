@@ -100,7 +100,7 @@ Begin with one market, one user role and one first-value path. Translate and rev
 
 Expand to another locale when the customer evidence supports it and the team can maintain the content. Do not assume that translating the existing words is the whole work. Each new segment may reveal a different data format, workflow or support need. The right scope is the one the team can test and keep accurate.
 
-Founders building in Bali can [join BSTC for free](/join?src=blog-multilingual-saas-onboarding-southeast-asia-2026-inline) and check a current [event](/events) to discuss onboarding research with peers. Guests pay for the food and drinks they order. Share anonymised patterns and test methods, not customer recordings or identifiable responses.
+Founders building in Bali can [join BSTC for free](/join?src=blog-multilingual-saas-onboarding-southeast-asia-2026-inline) and check a current [BSTC event](/events) to discuss onboarding research with peers. Guests pay for the food and drinks they order. Share anonymised patterns and test methods, not customer recordings or identifiable responses.
 
 ## Frequently asked questions
 

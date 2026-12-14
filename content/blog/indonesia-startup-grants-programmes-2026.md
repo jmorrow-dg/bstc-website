@@ -96,7 +96,7 @@ If the programme fits, ask the organiser for the next batch's official call, cur
 6. Ask the organiser about the next decision date and whether there is a local partner requirement.
 7. Record the outcome: application submitted, declined, selected, pilot agreed or no current window.
 
-For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-indonesia-startup-grants-programmes-2026-inline) and check a dated [event](/events). Guests pay for food and drinks they order. Community advice can point to a programme contact, but only the organiser's current terms decide eligibility.
+For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-indonesia-startup-grants-programmes-2026-inline) and check a dated [BSTC event](/events). Guests pay for food and drinks they order. Community advice can point to a programme contact, but only the organiser's current terms decide eligibility.
 
 ## Frequently asked questions
 

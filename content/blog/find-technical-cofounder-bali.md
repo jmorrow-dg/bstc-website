@@ -93,7 +93,7 @@ Do not treat a successful prototype as proof that a permanent partnership will w
 
 There is no universal equity percentage or fixed time to find a co-founder. Discuss responsibilities, decision rights, vesting, intellectual property, existing code, cash contributions and an exit if either person leaves. Get qualified legal and tax advice for the countries and entities involved before signing. If the relationship is really a paid engineering role, describe and contract it that way.
 
-For a practical next step, [join BSTC](/join?src=blog-find-technical-cofounder-bali-inline), choose a current [event](/events), and read the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before testing an in-person routine.
+For a practical next step, [join BSTC](/join?src=blog-find-technical-cofounder-bali-inline), choose a current [BSTC event](/events), and read the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before testing an in-person routine.
 
 ## Frequently asked questions
 

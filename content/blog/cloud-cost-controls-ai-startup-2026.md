@@ -99,7 +99,7 @@ Bring four items to a short review: the latest reconciled bill, this week's prov
 
 Keep a decision log with the workload definition, allocation rule, period, data source and change made. If the definition of a successful outcome changes, start a new series or annotate the break. If the product moves from one-off reports to subscriptions, review cost per account-month as well as per report. The unit should follow the business decision, not the easiest chart to produce.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-cloud-cost-controls-ai-startup-2026-inline) and check a current [event](/events) to compare cost-control methods with peers. Guests pay for the food and drinks they order. Discuss a worksheet structure or anonymised lesson without exposing customer data, account bills or confidential infrastructure.
+Founders building from Bali can [join BSTC for free](/join?src=blog-cloud-cost-controls-ai-startup-2026-inline) and check a current [BSTC event](/events) to compare cost-control methods with peers. Guests pay for the food and drinks they order. Discuss a worksheet structure or anonymised lesson without exposing customer data, account bills or confidential infrastructure.
 
 ## Frequently asked questions
 
