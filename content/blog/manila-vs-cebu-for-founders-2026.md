@@ -34,6 +34,8 @@ faq:
 
 This guide is for an English-speaking founder comparing Philippine work bases with Bali and other Southeast Asian cities. [The Philippine Constitution](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/353) names Filipino and English as official languages for communication and instruction; it does not mean every conversation or administrative process will be in English. For another regional option, see the [Bangkok founder guide](/blog/bangkok-for-tech-founders-2026).
 
+If Vietnam is on your shortlist, the [Ho Chi Minh City versus Hanoi guide](/blog/ho-chi-minh-city-vs-hanoi-founders-2026) compares two further work bases through dated public programmes and a customer-led city test.
+
 ## Manila or Cebu: which one fits your actual work?
 
 Write down where customers, partners, staff and decision makers are. If you need regular meetings in the National Capital Region, test a Manila workweek and its journeys. If your work is tied to Cebu or Central Visayas, do the same there. For a fully remote team, test connection quality, a backup workspace and the hours you can keep with customers from either city. A city reputation cannot replace those checks.
