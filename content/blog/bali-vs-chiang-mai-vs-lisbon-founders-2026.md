@@ -49,6 +49,8 @@ Price the same length of stay and standard of accommodation in each place. Inclu
 
 The [Bali cost guide](/blog/cost-of-living-bali-founder-2026) offers a category checklist. Replace illustrative figures with your own Bali quotes, and build the same list for Chiang Mai and Lisbon. If a city reduces rent but adds customer travel, calculate both.
 
+If Bangkok is also on your shortlist, the [Bangkok founder guide](/blog/bangkok-for-tech-founders-2026) checks Thai visa routes, dated rent and desk figures, and official startup-programme listings in more detail.
+
 ## Customer and team hours
 
 Bali is UTC+8 and Chiang Mai is UTC+7. Lisbon changes between UTC+0 and UTC+1; your customers may change clocks on different dates too. Put recurring calls on a calendar for a real month in each location. Count the hours that fall outside your preferred workday and the days you would need to travel in person. Time-zone fit is a business constraint when sales and delivery require live meetings.
