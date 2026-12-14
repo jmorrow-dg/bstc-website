@@ -98,7 +98,7 @@ For multi-day formats, write down overnight access, supervision, transport home 
 
 Keep a change log once the invitation is public. If a speaker, prize, venue or time changes, update the event page and tell registered people through the channel they used. A copy of the original listing helps resolve what was promised. These steps are part of the cost of the event and should have an assigned organiser, not an unowned last-minute task.
 
-## After the event
+## Write a truthful post-event recap
 
 Ask participants what worked, share projects only with their consent, thank the venue and sponsors, and publish a factual recap if you have verified details and photo permissions. A recap should distinguish registrations from attendance and should not invent project outcomes. Bring interested builders to a current [BSTC event](/events) or the [community](/community) for follow-up.
 

@@ -69,7 +69,7 @@ If a BSTC night includes an open mic, keep your introduction short and follow th
 
 **A useful test:** Can a new person understand what you do from a sentence or two? If not, try a simpler explanation.
 
-## What Works
+## How to start a useful event conversation
 
 ### 1. Give Before You Ask
 
@@ -134,7 +134,7 @@ Handing out business cards to everyone in the room. Nobody wants a stack of card
 ### The Follow-Up Spammer
 Adding everyone you met to your newsletter, CRM, or sales sequence. This is the fastest way to burn the trust you just built.
 
-## The BSTC Advantage
+## What a BSTC event listing tells you
 
 BSTC's current event pages give a date, venue and format, so a guest can choose a night that fits. For past dates and the source check behind them, browse the [How I AI edition history](/blog/how-i-ai-editions-history). The conversation still depends on who attends and what each person wants to discuss:
 

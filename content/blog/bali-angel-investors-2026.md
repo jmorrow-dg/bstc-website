@@ -133,7 +133,7 @@ The earlier article's fixed next-round timeline, ticket sizes and claims about i
 
 No closing timeline or success rate is promised. The older advice to fly to a specific city or close within a fixed number of weeks was a suggestion without a source, so it is not presented as a rule.
 
-## Next steps
+## Next steps for a Bali founder seeking investors
 
 Start with the [current BSTC event calendar](/events) if you want founder conversations in Canggu. For formal pitching, read the primary network pages above and verify whether your company fits before submitting anything. BSTC does not broker investments or guarantee that an investor will attend an event.
 

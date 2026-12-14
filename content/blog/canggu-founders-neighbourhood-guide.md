@@ -91,13 +91,13 @@ If you need confidential conversations, a guaranteed desk or a booked room, comp
 
 **Backup plan:** carry a mobile data option you have tested in the area. Source needed for the old SIM-price range and claims about network reliability.
 
-## Event Venues
+## Check dated Canggu event venues
 
 - **Yema Kitchen:** the [BSTC calendar](/events) lists networking drinks and dinner editions there; check the next date before visiting. Source needed for the old acoustics and venue-quality claims.
 - **Seoul Soul Project:** the [BSTC calendar](/events) lists How I AI editions there; check the current event page for venue and time. Source needed for the old AV-quality claim.
 - **Outpost event space:** source needed for current event-space availability and equipment; contact the venue directly.
 
-## Where to Live
+## Where to live near your work
 
 Canggu and nearby areas offer different commutes. Visit a potential home and the workspaces you expect to use before signing a longer lease. The prices below in older editions were unsupported; use the [founder cost-of-living guide](/blog/cost-of-living-bali-founder-2026) for sourced planning questions, not a guaranteed rent quote.
 
@@ -110,7 +110,7 @@ Compare a particular property's noise, access and commute at the times you will 
 ### Pererenan
 Check the actual route and work setup for a specific address. Source needed for the old rent range and fixed scooter time.
 
-## Getting Around
+## Getting around Canggu
 
 - **Scooter:** check licensing, safety, insurance and a current local quote before deciding. Source needed for the old rent range.
 - **Car or ride service:** check an actual route and departure time; fixed travel-time claims in the older guide were not sourced.
@@ -118,16 +118,16 @@ Check the actual route and work setup for a specific address. Source needed for 
 
 ## The Community Layer
 
-This is what makes Canggu different from other digital nomad destinations. The tech community here is organised and active.
+The dated BSTC listings show places to meet builders in Canggu. Check the current event calendar before planning a visit.
 
-- **BSTC events** (monthly networking and How I AI, with hackathons coming soon, date TBA) are the anchor
+- **BSTC events** include free networking dinners and How I AI builder nights. A hackathon is only planned, date TBA.
 - **Informal founder dinners** may be listed by organisers; source needed for the old weekly-frequency claim.
 - **Coworking-space events** should be checked on each venue's dated calendar, not inferred from a workspace listing.
 - **The BSTC member chat** is available after an owned signup through [/join](/join?src=blog-canggu-founders-neighbourhood-guide-community); do not use a public invite link.
 
 Meeting people is more reliable when you choose a dated event and arrive ready to talk. Source needed for the older founder-density and city-comparison claims.
 
-## Practical Tips
+## Practical checks before a longer stay
 
 1. **Test a mobile data backup.** Coverage varies by address; source needed for the old operator ranking.
 2. **Set up a local bank account** if staying long-term. BCA or Mandiri for daily expenses. Both banks ask foreigners for a KITAS or KITAP, so on a visit visa use a multi-currency card instead (see [money and banking in Bali](/blog/banking-in-bali-for-foreigners), checked 26 October 2026).

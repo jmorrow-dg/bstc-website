@@ -124,9 +124,9 @@ An in-person event can help you meet collaborators and other agency owners. Chec
 - **Networking drinks and dinner:** the [Drinks & Dinner page](/drinks-and-dinner) has the next listed date and venue. Entry is free; guests pay for their own orders.
 - **Read the local guide.** [The rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) examines service models and client questions; use your own costs and a qualified adviser to check packaging, pricing and contracts.
 
-BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and go back the next week; referrals come from people who've seen you more than once. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline).
+BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and return for another conversation; that gives someone more context before deciding whether an introduction would be useful. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline).
 
-## Tax
+## Separate personal and company tax questions
 
 Where you live and where your agency is registered are separate tax questions. Start with the [Bali tax guide](/blog/bali-founder-tax-guide-2026) for Indonesian residency, then ask a qualified adviser about the agency and your personal position in each relevant country.
 
@@ -156,6 +156,6 @@ Test the exact accommodation connection during your working hours. Keep mobile d
 
 Check the current [BSTC events calendar](/events) for a dated AI session or networking dinner. Entry is free; guests pay for their own food and drinks. [Joining BSTC](/join?src=blog-running-an-agency-from-bali-faq) gives you the current community route.
 
-## Join BSTC
+## Meet other builders at BSTC events
 
 Sign up at [balistartupandtech.com/join](/join?src=blog-running-an-agency-from-bali-inline) to find the current community route. Our [events](/events) are free.
