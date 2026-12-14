@@ -49,6 +49,8 @@ Write down where customers, partners, staff and decision makers are. If you need
 
 If your decision depends on engineering recruitment, use the [Philippines engineering hiring guide](/blog/how-to-hire-engineers-philippines-2026) to separate dated pay evidence, candidate channels and the legal-employer model.
 
+If the plan includes Philippine customers, contracts or staff, the [Philippine company-options guide](/blog/philippine-company-options-overseas-founders-2026) compares a domestic corporation, one-person corporation, branch and representative office using current SEC guidance.
+
 The [Philippine standard-time agency](https://www.pagasa.dost.gov.ph/astronomy) maintains one national time reference. [Manila's time-zone record](https://www.timeanddate.com/time/zone/philippines/manila) lists UTC+8, and Cebu uses the same national time; [Bali uses WITA UTC+8](https://www.bmkg.go.id/tanda-waktu). That makes customer location and travel more useful comparison questions than a Manila-versus-Cebu time-zone chart.
 
 ## Compare costs without a false city ranking
