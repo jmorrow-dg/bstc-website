@@ -34,7 +34,7 @@ faq:
     answer: "No. Edition 19 on 11 November 2026 was cancelled and is not counted as a past night in this index."
 ---
 
-How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. At that check, the next listed free night was Edition 24 on 16 December; check the [current events calendar](/events) before travelling.
+How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. Edition 24 was listed for 16 December, but its Meetup page marks it cancelled while Luma still shows registration. Confirm its status with the organiser and check the [current events calendar](/events) before travelling.
 
 ## TL;DR
 
@@ -87,6 +87,8 @@ The dated listings below are for Wednesdays, 6:00 to 9:00 PM WITA at Seoul Soul 
 | [How I AI, Edition 37](/events/how-i-ai-edition-37) | 2027-03-31 | Seoul Soul Project, Canggu |
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community
+
+The [Edition 24 Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) marked that edition cancelled when checked 14 December 2026; [Luma](https://luma.com/n966ij43) still offered registration. This index cannot settle the conflict. Confirm the organiser's decision before making plans.
 
 ## Questions about the edition history
 
