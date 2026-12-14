@@ -29,6 +29,8 @@ faq:
     answer: "Define a meaningful first-value event, count eligible users by language and market, then inspect completion, time, abandonment and support questions with denominators visible. Pair the event data with observed user tests and interviews."
   - question: "Can one translated flow serve every Southeast Asian country?"
     answer: "Do not assume so. Language, payment, identity, business process and support expectations can differ within and across markets. Reuse a shared product structure where it works, but test the task and claims with users in each target segment."
+  - question: "What should a team test before launching a low-bandwidth mobile onboarding flow?"
+    answer: "Test the first-value task on a real target device and network, then repeat with throttled bandwidth, high latency and an interrupted connection. Check load time, form recovery, image weight, text resize, touch targets and assistive technology. Record real user task completion; a simulated score alone is insufficient."
 ---
 
 **Multilingual onboarding works when a user can choose a language, understand the task and reach the product's first useful result.** Translation alone does not establish that outcome. The [W3C's internationalisation guidance](https://www.w3.org/International/questions/qa-i18n.var), checked 14 December 2026, describes localisation as more than interface text, while [Unicode's CLDR project](https://cldr.unicode.org/) covers locale differences in dates, numbers and other formats. A SaaS team serving Southeast Asia should test those details against a defined customer job.
@@ -68,6 +70,12 @@ Use realistic, permission-safe examples. A generic English sample company and US
 Check layout as text changes length. Labels, buttons and help text may wrap or truncate. Review narrow mobile screens and low-bandwidth conditions where they are part of the real user journey. Test screen-reader labels and focus order after language changes as well as visual layout. If a user switches languages mid-flow, preserve entered work and validation state where safe; do not force them to begin again.
 
 The [startup website accessibility checklist](/blog/startup-website-accessibility-launch-checklist-2026) gives a keyboard, form and text-resize test to repeat for each language.
+
+### Test the mobile journey under poor connectivity
+
+Choose a device and connection that target users actually have. Run the first-value task on that device, then use the [web.dev poor-connectivity test guidance](https://web.dev/articles/performance-poor-connectivity) to simulate lower bandwidth, higher latency and a dropped connection. Start with a cold load; repeat after a failed submission and after returning to the flow. Record whether the customer can read the instructions, complete the form, recover entered work and see a reliable completion state. A fast desktop result is not evidence for this journey.
+
+The [W3C mobile accessibility guidance](https://www.w3.org/WAI/standards-guidelines/mobile/) applies existing accessibility standards to mobile use. Check text resize, zoom, form labels, focus order and touch operation on the narrow screen. Use [W3C's preliminary checks](https://www.w3.org/WAI/test-evaluate/preliminary/) as a starting point, then observe a real user doing the task with their usual settings and assistive technology where relevant. Log the device, network, language, task outcome and failure point. Fix the largest barrier and retest; a single speed or accessibility score cannot show whether the person reached first value.
 
 | Onboarding element | Research question | Test case |
 | --- | --- | --- |
@@ -123,3 +131,7 @@ Define a meaningful first-value event, count eligible users by language and mark
 ### Can one translated flow serve every Southeast Asian country?
 
 Do not assume so. Language, payment, identity, business process and support expectations can differ within and across markets. Reuse a shared product structure where it works, but test the task and claims with users in each target segment.
+
+### What should a team test before launching a low-bandwidth mobile onboarding flow?
+
+Test the first-value task on a real target device and network, then repeat with throttled bandwidth, high latency and an interrupted connection. Check load time, form recovery, image weight, text resize, touch targets and assistive technology. Record real user task completion; a simulated score alone is insufficient.

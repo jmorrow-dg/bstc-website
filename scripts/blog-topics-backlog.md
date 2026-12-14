@@ -102,7 +102,7 @@ How this works: two queues.
 - [x] How should a Singapore SaaS startup document consent and notice under the PDPA? Use PDPC guidance and check the existing contract and onboarding owners (purpose-by-purpose record added to product-analytics owner, 14 Dec 2026).
 - [x] Which tax questions arise when a Southeast Asian SaaS startup sells cross-border subscriptions? Use each relevant tax authority; do not imply one regional VAT or GST rule (country-source questions added to contract owner, 14 Dec 2026).
 - [x] How should an early SaaS team compare cards and local payment methods in one Southeast Asian market? Check current payment-provider and central-bank terms for that country (Indonesia card-versus-QRIS buyer test added to QRIS owner, 14 Dec 2026).
-- [ ] What should a founder test before launching a low-bandwidth mobile product in Southeast Asia? Use official performance and accessibility guidance plus a real user test.
+- [x] What should a founder test before launching a low-bandwidth mobile product in Southeast Asia? Use official performance and accessibility guidance plus a real user test (mobile task protocol added to multilingual-onboarding owner, 14 Dec 2026).
 - [ ] What should a founder ask counsel before agreeing to equity vesting across borders? Explain the diligence questions without asserting one jurisdiction's default terms.
 - [ ] How can a startup request a customer reference without exposing confidential data? Check contract and consent boundaries and the first-enterprise-pilot owner.
 - [ ] How should a multilingual SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese? Expand the existing multilingual-onboarding owner if it already covers the task.
