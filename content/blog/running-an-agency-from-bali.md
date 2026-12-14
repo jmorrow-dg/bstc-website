@@ -54,13 +54,7 @@ The [BSTC visa guide](/blog/indonesia-startup-visa-guide) has more context and s
 
 An overseas company may be relevant to an E33G application, but its location alone does not prove that an owner qualifies or settle where the agency and owner owe tax. Document the actual employer, work, clients and management decisions before getting legal and tax advice. Our [visa guide](/blog/indonesia-startup-visa-guide) describes the categories to investigate.
 
-Which base suits you is a global question, so Remote Builders covers it:
-
-- [Where to incorporate as a remote founder](https://remotebuilders.io/guides/where-to-incorporate-remote-founder/?src=bstc-running-an-agency-from-bali) compares the usual bases.
-- [US LLC for non-US founders](https://remotebuilders.io/guides/us-llc-for-non-us-founders/?src=bstc-running-an-agency-from-bali) covers the US route.
-- [Business accounts for remote founders](https://remotebuilders.io/guides/business-account-for-remote-founders/?src=bstc-running-an-agency-from-bali) covers getting paid.
-
-One Bali-specific point: your company's location doesn't settle where you pay personal tax, because days in Indonesia count. Read the [Bali tax guide](/blog/bali-founder-tax-guide-2026) and [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-running-an-agency-from-bali).
+Compare the proposed entity with the work you will actually do. Ask where clients will contract, where staff will work, where the agency will be managed, and which bank can serve the entity. A foreign registration alone does not establish permission to work in Indonesia or decide Indonesian tax residency. The [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) covers the Indonesian company route; the [Bali tax guide](/blog/bali-founder-tax-guide-2026) covers residency questions. Get advice for each relevant jurisdiction before setting up the company or receiving local payments.
 
 ## Time zones: what a Bali workday overlaps
 
@@ -87,7 +81,7 @@ What that means in practice:
 - **US East Coast clients** mean a 7 to 9am Bali slot (the previous evening in New York) or a 9 to 11pm Bali slot (their morning).
 - **US West Coast clients** get your early morning: 7 to 9am Bali is 3 to 5pm the previous day in San Francisco in winter, and 4 to 6pm in summer.
 
-Around the March, April, October and November clock changes, check a converter before you send invites. For running a team across these gaps, see [running a remote team across time zones](https://remotebuilders.io/guides/run-a-remote-team-across-time-zones/?src=bstc-running-an-agency-from-bali).
+Around the March, April, October and November clock changes, check a converter before you send invites. The [remote team guide](/blog/remote-team-management-from-bali) covers handovers and shared working hours from Bali.
 
 ## Hiring in Indonesia
 
@@ -101,7 +95,7 @@ Our [hiring developers guide](/blog/hiring-developers-indonesia-founders-guide-2
 
 Before offering pay, have a local adviser check the current provincial and regency wage rules for the role and location. A legal minimum is not a market salary. Get current candidate and employer-of-record quotes for your actual hiring plan.
 
-For hiring people outside Indonesia, see [hiring remote employees internationally](https://remotebuilders.io/guides/hire-remote-employees-internationally/?src=bstc-running-an-agency-from-bali).
+For hiring people outside Indonesia, check the worker's location, employment status, payroll and tax duties with qualified advisers in that jurisdiction. The [BSTC remote team guide](/blog/remote-team-management-from-bali) covers the collaboration side.
 
 ## Client meetings: coworking with meeting rooms
 
@@ -128,13 +122,13 @@ An in-person event can help you meet collaborators and other agency owners. Chec
 
 - **How I AI:** the [events calendar](/events) has dated sessions and venue details. Entry is free; guests pay for their own food and drinks.
 - **Networking drinks and dinner:** the [Drinks & Dinner page](/drinks-and-dinner) has the next listed date and venue. Entry is free; guests pay for their own orders.
-- **Read the playbooks.** [The rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) covers the models people run here, and Remote Builders' [AI automation agency guide](https://remotebuilders.io/guides/ai-automation-agency/?src=bstc-running-an-agency-from-bali) covers packaging, pricing and contracts.
+- **Read the local guide.** [The rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) examines service models and client questions; use your own costs and a qualified adviser to check packaging, pricing and contracts.
 
 BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and go back the next week; referrals come from people who've seen you more than once. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline).
 
 ## Tax
 
-Where you live and where your agency is registered are separate tax questions. Start with our [Bali tax guide](/blog/bali-founder-tax-guide-2026) for Indonesian residency, then [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-running-an-agency-from-bali) for the home-country side. Get advice in both countries early.
+Where you live and where your agency is registered are separate tax questions. Start with the [Bali tax guide](/blog/bali-founder-tax-guide-2026) for Indonesian residency, then ask a qualified adviser about the agency and your personal position in each relevant country.
 
 ## Frequently asked questions
 
@@ -164,4 +158,4 @@ Check the current [BSTC events calendar](/events) for a dated AI session or netw
 
 ## Join BSTC
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-running-an-agency-from-bali-inline). The Telegram community link arrives straight after you sign up, so you can ask about visas, coworking and referrals before you land. Our [events](/events) are free.
+Sign up at [balistartupandtech.com/join](/join?src=blog-running-an-agency-from-bali-inline) to find the current community route. Our [events](/events) are free.
