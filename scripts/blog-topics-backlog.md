@@ -118,7 +118,7 @@ How this works: two queues.
 Each item needs a current owner-page and primary-source check before drafting. Upgrade an existing owner when it can answer the question; do not create a duplicate page or imply that an event, price, grant, investor or venue is confirmed without a dated source.
 
 - [x] How can a Bali founder compare a coworking day pass with a café work session for calls? Check live first-party access and minimum-spend terms, then expand the coworking owner (neighbourhood owner now compares dated day-pass/focus-room terms with cafe access; no unlisted cafe minimum spend asserted, 14 Dec 2026).
-- [ ] What should a Canggu founder verify before booking a coworking meeting room for a buyer call? Check the venue's current booking, cancellation and privacy terms.
+- [x] What should a Canggu founder verify before booking a coworking meeting room for a buyer call? Check the venue's current booking, cancellation and privacy terms (first-party room listings and unknown cancellation/privacy terms added to neighbourhood owner, 14 Dec 2026).
 - [ ] How should a founder plan a first visit to a BSTC event from a coworking space? Use only current event listings and actual travel details; check the event and coworking owners.
 - [ ] What evidence should a founder record after a community introduction before calling it a lead? Use the owned-signup definition and the networking owner; do not infer conversion from attendance.
 - [ ] How can a founder compare a Bali founder meetup and an investor event without promising access to capital? Check current listings and the investor guide.

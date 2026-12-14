@@ -41,6 +41,8 @@ faq:
     answer: "Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call."
   - question: "Is a cafe or coworking pass better for a customer call in Canggu?"
     answer: "For a confidential or time-critical call, compare a bookable focus room and its pass terms with the cafe's stated laptop policy and live seating. BWork and PUCO publish day-pass and focus-room terms; cafe pages do not guarantee a private call space or a minimum-spend amount for your visit. Confirm both with the venue before relying on either."
+  - question: "What should I confirm before booking a Canggu meeting room for a buyer call?"
+    answer: "Confirm the room size, exact time and time zone, pass requirement, total price, availability, cancellation terms, privacy, connection and backup contact in writing. The published BWork and PUCO pages show room types and some prices, but a listing is not a booking confirmation or a promise that a confidential call will be private."
 ---
 
 For a founder choosing where to work in Canggu, compare a current desk pass with the events you can actually attend. On 14 December 2026, [BWork's own Canggu membership page](https://bwork.id/membership/canggu/) listed a Rp299K day pass and a Rp3,850K unlimited month. Those are venue prices, not a general cost-of-living benchmark. The [BSTC events calendar](/events) is the separate route for dated, free builder and networking gatherings.
@@ -54,6 +56,8 @@ For a **cafe work session**, the best choice is the place whose stated laptop, p
 Compare the full cost and the privacy needed for the particular call, not just whether WiFi is advertised. [BWork Canggu](https://bwork.id/membership/canggu/) lists a Rp299K day pass with one focus-room hour, subject to limited walk-in availability. [PUCO Rooftop](https://pucorooftop.com/coworking-space/) lists an IDR 150K eight-hour communal pass and an IDR 200K 24-hour day pass with one focus-room hour, subject to availability. These first-party terms were checked 14 December 2026; confirm the room and any added charge before paying.
 
 Roasted and LOOP publish laptop, WiFi and seating information, but their cited work pages do not promise a private call table or state a visit-wide minimum spend. ZIN asks workers to use designated areas. Ask staff about calls, seating and current food-order expectations, then budget from the live menu. For a confidential buyer conversation, test the focus room and a mobile-data backup. For writing or email, a cafe may fit after a short on-site trial. No venue's advertised WiFi speed is a measured guarantee at your seat.
+
+For a group buyer call, the [BWork Canggu plan page](https://bwork.id/membership/canggu/) and [PUCO coworking page](https://pucorooftop.com/coworking-space/) list separate meeting-room sizes and prices. Ask which room is available at your date and hour, whether a day pass is also required, what equipment works, and whether the door and acoustics meet the buyer's confidentiality needs. BWork's published membership terms restrict refunds after payment and activation; ask how the specific room booking can be changed or cancelled. PUCO's public page does not settle a booking's cancellation terms. Get those terms and the total price in writing, then test the connection and identify a backup contact before the buyer joins.
 
 ## TL;DR
 
@@ -163,6 +167,9 @@ Roasted Canggu says laptops are welcome all day with WiFi and power at its long 
 
 ### Is a cafe or coworking pass better for a customer call in Canggu?
 For a confidential or time-critical call, compare a bookable focus room and its pass terms with the cafe's stated laptop policy and live seating. BWork and PUCO publish day-pass and focus-room terms; cafe pages do not guarantee a private call space or a minimum-spend amount for your visit. Confirm both with the venue before relying on either.
+
+### What should I confirm before booking a Canggu meeting room for a buyer call?
+Confirm the room size, exact time and time zone, pass requirement, total price, availability, cancellation terms, privacy, connection and backup contact in writing. The published BWork and PUCO pages show room types and some prices, but a listing is not a booking confirmation or a promise that a confidential call will be private.
 
 ---
 
