@@ -47,6 +47,6 @@ The published invitation offered free entry and asked guests to order and pay fo
 
 Previous edition: [How I AI: Edition #10](/events/how-i-ai-edition-10).
 
-Next edition: [How I AI | Edition 18](/events/how-i-ai-season-2-edition-18).
+Later listed edition: [How I AI | Edition 18](/events/how-i-ai-season-2-edition-18).
 
 [Join BSTC for free](/join?src=event-how-i-ai-edition-11-archive) for community and event updates.

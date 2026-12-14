@@ -30,6 +30,6 @@ For a current date, see [upcoming BSTC events](/events). [Join BSTC for free](/j
 
 ## More in this series
 
-Previous events: [browse the verified event record](/drinks-and-dinner).
+Browse other [drinks and dinner listings](/drinks-and-dinner).
 
 Next listed edition: [BSTC networking drinks and dinner in Berawa, 30 April](/events/networking-drinks-berawa-april-2026).

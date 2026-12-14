@@ -36,6 +36,6 @@ Entry was free; guests paid for their own food and drinks. The listing directed 
 
 Previous edition: [BSTC Networking Night: April 2026](/events/networking-night-april-2026).
 
-Later events: [browse the verified event record](/events). The earlier May page was unpublished; its event record is source needed.
+Browse other [event listings](/events). The earlier May page was unpublished; its event record is source needed.
 
 [Join BSTC for free](/join?src=event-networking-drinks-berawa-april-2026-archive) for community and event updates.

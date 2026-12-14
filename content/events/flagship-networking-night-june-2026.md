@@ -42,8 +42,8 @@ Entry to this edition was free. Guests paid for their own food and drinks.
 
 ## More in this series
 
-Previous events: [browse the verified event record](/events). The earlier May page was unpublished; its event record is source needed.
+Browse other [event listings](/events). The earlier May page was unpublished; its event record is source needed.
 
-Next edition: [Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39](/events/networking-drinks-dinner-canggu-39).
+Later listed edition: [Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39](/events/networking-drinks-dinner-canggu-39).
 
 [Join BSTC for free](/join?src=event-flagship-networking-night-june-2026-archive) for community and event updates.
