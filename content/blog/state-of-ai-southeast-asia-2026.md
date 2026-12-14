@@ -39,7 +39,7 @@ seo:
     - AI Indonesia Singapore
 ---
 
-**The current regional digital-economy estimate is not a measure of AI startup revenue.** The [2026 e-Conomy SEA report](https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/) from Google, Temasek and Bain projects **US$368 billion in digital-economy gross merchandise value (GMV) for 2026**, up 17% year on year across its covered sectors. The report was published 21 October 2026 and checked 14 December. It discusses AI use, but the GMV number covers commerce, travel, food and transport, online media and digital financial services—not sales by AI startups.
+**The current regional digital-economy estimate is not a measure of AI startup revenue.** The [2026 e-Conomy SEA report](https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/) from Google, Temasek and Bain projects **US$368 billion in digital-economy gross merchandise value (GMV) for 2026**, up 17% year on year across its covered sectors. The report was published 21 October 2026 and checked 14 December. It discusses AI use, but the GMV number covers commerce, travel, food and transport, online media and digital financial services, not sales by AI startups.
 
 For a founder, the useful next question is narrower: which customer task in which country can a product improve enough that someone will pay for it? This guide uses the report as a starting map, not as a forecast for a particular company.
 

@@ -100,7 +100,7 @@ For arrival tasks such as phone registration and local payments, use the [first-
 4. **Meet people.** Choose a current [BSTC event](/events) and introduce yourself; joining and attendance are free, with food and drinks at your own cost.
 5. **Commit when the evidence fits.** Compare the actual stay with your budget and business needs before agreeing to a longer lease.
 
-For next steps, see the [Bali visa guide](/blog/indonesia-startup-visa-guide), [Canggu founder guide](/blog/canggu-founders-neighbourhood-guide), [coworking comparison](/blog/best-coworking-spaces-bali-founders-2026) and [BSTC community](/community).
+For next steps, see the [Bali visa guide](/blog/indonesia-startup-visa-guide), [Canggu founder guide](/blog/canggu-founders-neighbourhood-guide) and [coworking comparison](/blog/best-coworking-spaces-bali-founders-2026). Browse the [BSTC community](/community) and [join for free](/join?src=blog-living-in-bali-next-steps) if you want to meet other builders at a current event.
 
 ## Frequently asked questions
 
