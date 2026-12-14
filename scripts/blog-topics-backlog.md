@@ -141,6 +141,12 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [ ] What should a Southeast Asian startup verify before citing a public grant as available? Check the issuing agency's live window and applicant criteria for that market.
 - [ ] How should a founder record the date and source of a market-size claim in an investor deck? Check official data and the investor-readiness owner.
 - [ ] What should a startup ask a customer before publishing an anonymised pilot result? Check the signed contract, privacy terms and first-pilot owner.
+- [ ] How should a founder verify an event that appears differently on two organiser platforms? Check both live listings and the organiser's confirmed status before suggesting travel or RSVP.
+- [ ] What can an event recap say when no attendee count or photo permission has been recorded? Check the event archive owner and use only verified programme facts.
+- [ ] How can a founder test whether a coworking room's advertised WiFi supports a real call? Use a permitted on-site test and a mobile-data fallback, without publishing an unmeasured speed ranking.
+- [ ] What should a founder check before putting a public investor name in a fundraising guide? Verify the person's current role, mandate, application route and permission to imply any relationship.
+- [ ] How should a product team set a multilingual support handoff for an urgent account issue? Check the support and onboarding owners and test a real escalation path.
+- [ ] How should a startup record which legal entity issued each cross-border SaaS invoice? Check the contract, company-structure and payment owners before making a tax claim.
 
 ## Evidence needed or owned by another PR
 
