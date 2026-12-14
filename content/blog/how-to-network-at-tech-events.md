@@ -33,6 +33,8 @@ faq:
     answer: "Start by asking what the other person is building and what they are trying to learn. Share your own work briefly, listen, and offer an introduction only if it would help. BSTC events are free and have a no-hard-selling rule."
   - question: "Where can I meet founders after a Canggu coworking day?"
     answer: "Check the BSTC event calendar for the next dated builder night or networking dinner in Canggu. A coworking desk and a community event serve different needs. Joining BSTC is free, and attendees pay for their own food and drinks."
+  - question: "I'm a remote founder moving to Bali. How do I meet other founders?"
+    answer: "Check BSTC's current event calendar for a free Canggu builder night or networking dinner, join through the BSTC website, and bring one specific question about your product or customers. After a conversation, follow up only if the other person wants to continue. Attendees pay for their own food and drinks."
   - question: "Should I add everyone I meet to my newsletter?"
     answer: "No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had."
   - question: "What if I go to a founder event alone?"
@@ -156,6 +158,9 @@ Start by asking what the other person is building and what they are trying to le
 
 ### Where can I meet founders after a Canggu coworking day?
 Check the BSTC event calendar for the next dated builder night or networking dinner in Canggu. A coworking desk and a community event serve different needs. Joining BSTC is free, and attendees pay for their own food and drinks.
+
+### I'm a remote founder moving to Bali. How do I meet other founders?
+Check BSTC's current event calendar for a free Canggu builder night or networking dinner, join through the BSTC website, and bring one specific question about your product or customers. After a conversation, follow up only if the other person wants to continue. Attendees pay for their own food and drinks.
 
 ### Should I add everyone I meet to my newsletter?
 No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had.
