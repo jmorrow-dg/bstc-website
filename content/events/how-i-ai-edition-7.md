@@ -8,7 +8,7 @@ type: how-i-build-with-ai
 status: completed
 capacity: 60
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/
-description: "Builders share the AI tools, workflows, and revenue behind their products. Open floor, Intel Drop, and two Builder Spotlights. Real numbers, no theory."
+description: "Archived How I AI invitation. The series format planned an open floor, AI Intel Drop and Builder Spotlights; edition-specific proceedings are not verified here."
 seo:
   title: "How I AI: Edition #7 | BSTC Bali"
   description: "Wed May 27 at Seoul Soul Project, Canggu. The builder-focused series about profiting from AI. Free entry. Order your own dinner and drinks at the venue."
@@ -21,21 +21,24 @@ seo:
 
 The seventh edition of **How I AI**: BSTC's builder-focused series about profiting from AI.
 
+This is an archived invitation, not a verified recap of the talks or attendance. The BSTC [event record](/events) lists the date and venue; an edition-specific external invitation and proceedings are source needed.
+
+Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
+
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
-**Format:**
-- 6:30 PM: Open floor: share what you're shipping with AI
-- 7:00 PM: Intel Drop: the week in AI, broken down
-- 7:30 PM: Builder Spotlight #1: real product, real revenue
-- 8:00 PM: Builder Spotlight #2: real product, real revenue
-- 8:30 PM: Open networking & dinner
+**Planned series format (not a recap):**
+- Open floor for projects and experiments
+- AI Intel Drop
+- Builder Spotlights and questions
+- Dinner and open networking
 
 **Who this is for:**
 - Founders integrating AI into their products
 - Engineers building AI-powered features
 - Operators automating workflows with AI
 
-Free entry. You order and pay for your own food and drinks at the venue, which supports the host. RSVP on MeetUp.
+Entry was free under the published BSTC event policy; guests paid for their own food and drinks. See [upcoming BSTC events](/events) for a current RSVP.
 
 ## More in this series
 
