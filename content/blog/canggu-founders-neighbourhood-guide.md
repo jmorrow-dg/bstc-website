@@ -4,7 +4,7 @@ slug: canggu-founders-neighbourhood-guide
 updated: "2026-12-14"
 date: "2026-03-20"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
+authorRole: Founder, BSTC
 category: bali-tech-scene
 excerpt: "A source-led Canggu guide for founders: current coworking options, free BSTC events, location choices and questions to check before moving."
 keyTakeaways:
@@ -28,16 +28,29 @@ seo:
     - Canggu tech scene
     - best coworking Bali
     - Canggu neighbourhood guide
+    - laptop friendly cafes Canggu
+    - best cafes Canggu work
 faq:
   - question: "Where can a founder work in Canggu?"
     answer: "Compare current workspace hours, pass terms and call-room access on each venue's own site. The BSTC coworking guide records dated checks for BWork and PUCO Rooftop; it does not claim a tested speed or founder-density ranking."
   - question: "How can I meet founders in Canggu?"
     answer: "Check the BSTC events calendar for a dated builder night or networking dinner in Canggu. Joining and attending BSTC events are free; attendees order and pay for their own food and drinks."
+  - question: "Which Canggu cafes publish laptop and WiFi conditions?"
+    answer: "Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call."
 ---
 
 For a founder choosing where to work in Canggu, compare a current desk pass with the events you can actually attend. On 14 December 2026, [BWork's own Canggu membership page](https://bwork.id/membership/canggu/) listed a Rp299K day pass and a Rp3,850K unlimited month. Those are venue prices, not a general cost-of-living benchmark. The [BSTC events calendar](/events) is the separate route for dated, free builder and networking gatherings.
 
 This guide covers workspaces, meeting people and moving decisions. Source needed for the older claims that Canggu spans a specific distance or has one of the world's highest concentrations of founders; neither claim is used to rank it here.
+
+For a **cafe work session**, the best choice is the place whose stated laptop, power and seating conditions fit your actual task. [Roasted Canggu](https://roastedcafecanggu.com/visit), [LOOP Pererenan](https://loopbali.com/work-friendly-cafe-canggu) and [ZIN Cafe](https://zin.world/zin-cafe/) each publish some work conditions on their own sites, checked 14 December 2026. No quietness or internet speed was measured by BSTC, so treat these as options to test, not a ranked list.
+
+## TL;DR
+
+- Compare a current desk pass or cafe policy with the work you need to do.
+- Use a cafe for a session only after checking laptop rules, power, seating and call suitability.
+- Check the BSTC events calendar separately for dated founder gatherings.
+- Test a particular address and route before choosing where to live.
 
 ## Coworking spaces in Canggu
 
@@ -57,7 +70,7 @@ This guide covers workspaces, meeting people and moving decisions. Source needed
 
 For a fuller source table, read the [Canggu and Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026).
 
-## Cafes to check for a workday
+## Cafes in Canggu to test for deep work
 
 The older guide named these cafes as workday options, but source needed for current WiFi quality, power access and work policies. Check each venue directly before planning calls there:
 
@@ -65,6 +78,16 @@ The older guide named these cafes as workday options, but source needed for curr
 - **Sensorium:** check seating and connection before relying on it for calls.
 - **Machinery:** confirm outlets and current opening hours.
 - **The Loft:** confirm seating, connection and any minimum spend.
+
+Three other venues publish more specific laptop information. These are first-party statements, not a BSTC visit or measured speed test:
+
+- **[Roasted Canggu, Tibubeneng](https://roastedcafecanggu.com/visit):** laptops welcome all day, WiFi and power at a long bench; the site lists 08:00 to 17:00 daily. Check bench space during the breakfast rush, when the venue says guests may need to share it (checked 14 December 2026).
+- **[LOOP, Pererenan boundary](https://loopbali.com/work-friendly-cafe-canggu):** indoor air-conditioned work area, guest WiFi and power sockets; the site lists 06:00 to 20:00 daily. Check for a suitable table and current seating conditions (checked 14 December 2026).
+- **[ZIN Cafe, Canggu](https://zin.world/zin-cafe/):** separate ZIN@Work area and WiFi; the site lists 06:30 to 02:00 daily and asks workers to use designated areas. Confirm access, power at the particular seat and any event reservation (checked 14 December 2026).
+
+For a founder's deep-work block, choose a task that can be done without a private call, then trial the cafe during the same hours you would normally work. Use your own connection test at the seat, check noise with your own ears and take a short break to see how crowded the area becomes. A page claiming “fast WiFi” cannot establish the speed or reliability you will get on the day. Ask staff before placing a long call or occupying a group table for hours.
+
+If you need confidential conversations, a guaranteed desk or a booked room, compare a [coworking pass and focus-room terms](/blog/best-coworking-spaces-bali-founders-2026). A cafe may be a good place to write or read while a workspace is better for predictable calls. Budget food and drinks according to the venue's current menu and your actual stay; no cafe price or minimum-spend promise is made here.
 
 **Backup plan:** carry a mobile data option you have tested in the area. Source needed for the old SIM-price range and claims about network reliability.
 
@@ -119,6 +142,9 @@ Compare current workspace hours, pass terms and call-room access on each venue's
 
 ### How can I meet founders in Canggu?
 Check the BSTC events calendar for a dated builder night or networking dinner in Canggu. Joining and attending BSTC events are free; attendees order and pay for their own food and drinks.
+
+### Which Canggu cafes publish laptop and WiFi conditions?
+Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call.
 
 ---
 

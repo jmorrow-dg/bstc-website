@@ -47,7 +47,7 @@ How this works: two queues.
 - [x] How to raise a pre-seed round from Southeast Asia (covered in the pre-seed to Series A owner guide)
 - [x] Building an AI agency in Bali: the BSTC operator playbook (expanded the existing AI agency owner guide)
 - [x] Why Singapore founders are relocating to Bali in 2026 (unverified trend; bounded decision section added to existing Bali owner guide)
-- [ ] Best cafes in Canggu for founder deep work
+- [x] Best cafes in Canggu for founder deep work (expanded the existing Canggu owner guide with sourced cafe conditions)
 - [ ] How to hire your first 5 employees as a solo founder in Bali
 - [ ] How to build distribution from Bali when your customers are in the US
 - [ ] B2B SaaS pricing strategies for founders in emerging markets
