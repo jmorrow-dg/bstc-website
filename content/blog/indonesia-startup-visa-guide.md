@@ -17,11 +17,11 @@ tags:
   - PT PMA
 keyTakeaways:
   - "Choose a visa for the activities you will actually do in Indonesia; attending meetings, remote employment and operating a local company raise different questions."
-  - "The official E33G guidance describes a one-year remote worker route tied to an employment agreement with a company outside Indonesia and an annual USD 60,000 income requirement."
+  - "The official E33G guidance describes a one-year remote worker route tied to an employment agreement with a company outside Indonesia and a minimum annual USD 60,000 salary."
   - "A PT PMA is a company structure, not a visa. Its current paid-up capital rule is in BKPM Regulation 7/2026, which amended the 2025 regulation."
 faq:
   - question: "Is there a digital nomad visa for Bali?"
-    answer: "Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia and at least USD 60,000 in annual salary or income. Check the current eVisa conditions before applying."
+    answer: "Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia and at least USD 60,000 in annual salary. Check the current eVisa conditions before applying."
   - question: "Can I work remotely on a C1 or C2 visit visa?"
     answer: "The C1 and C2 pages list visit activities, including specified meetings, but do not list remote work as a permitted activity. Check the current conditions with Indonesian immigration or a qualified adviser before working from Indonesia."
   - question: "Does a founder need a PT PMA to live in Bali?"
@@ -108,7 +108,7 @@ Plan immigration, company and household spending separately. Use the [cost-of-li
 ## Frequently asked questions
 
 ### Is there a digital nomad visa for Bali?
-Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia and at least USD 60,000 in annual salary or income. Check the current eVisa conditions before applying.
+Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia and at least USD 60,000 in annual salary. Check the current eVisa conditions before applying.
 
 ### Can I work remotely on a C1 or C2 visit visa?
 The C1 and C2 pages list visit activities, including specified meetings, but do not list remote work as a permitted activity. Check the current conditions with Indonesian immigration or a qualified adviser before working from Indonesia.
