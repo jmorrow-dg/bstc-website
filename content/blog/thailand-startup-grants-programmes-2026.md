@@ -10,13 +10,13 @@ readTime: "9 min"
 tags: ["thailand", "startup grants", "NIA", "depa", "founders", "southeast asia"]
 excerpt: "Check the December 2026 NIA and depa startup funding windows, Thai ownership rules, prior international cohorts and application evidence."
 keyTakeaways:
-  - "A current NIA target-sector round closes 15 December 2026 and requires at least 51% Thai shareholding."
-  - "depa lists a digital-startup funding round from 1 to 25 December 2026, with separate early and growth stages."
+  - "On 14 December, an NIA target-sector round listed a 15 December 2026 close and at least 51% Thai shareholding."
+  - "depa's dated notice lists a digital-startup funding round from 1 to 25 December 2026, with separate early and growth stages."
   - "NIA's earlier international Corporate SPARK and Global Startup Hub 2026 intakes closed in March."
   - "Grant ceilings, matching rates and programme branding do not establish a founder's eligibility."
 seo:
   title: "Thailand Startup Grants in 2026 | BSTC"
-  description: "Review current NIA and depa Thailand startup support, December 2026 deadlines, Thai ownership checks and official application routes."
+  description: "Review dated NIA and depa Thailand startup support, December 2026 deadlines, Thai ownership checks and official application routes."
   keywords: ["thailand startup grants 2026", "NIA startup funding Thailand", "depa Digital Startup Fund 2026", "Thailand startup programme foreign founder", "NIA matching grant eligibility", "Startup Thailand Global Startup Hub", "Thailand innovation grant application"]
 faq:
   - question: "Can a foreign-owned startup apply for NIA's December 2026 target-sector round?"
@@ -37,7 +37,7 @@ This is a dated screening worksheet for a founder comparing Thai opportunities w
 
 ## TL;DR
 
-- The current NIA target-sector call closes 15 December 2026 and has Thai legal-entity, ownership, technology and experience tests.
+- On 14 December, the NIA target-sector call listed a 15 December 2026 close and Thai legal-entity, ownership, technology and experience tests.
 - depa's Digital Startup Fund lists a December 2026 window plus later windows in 2027; its early and growth routes differ.
 - The NIA Global Startup Hub and Corporate SPARK pages describe useful international pathways but their 2026 intakes closed in March.
 - Separate matching grant, paid pilot, investment access and mentoring when building a financing plan.
