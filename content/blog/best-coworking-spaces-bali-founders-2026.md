@@ -44,7 +44,7 @@ Choose a pass around the work you actually do. For calls, look for a stated focu
 
 For a separate route into the community, browse [upcoming BSTC events in Bali](/events) and [join Bali Startup & Tech Community for free](/join?src=blog-best-coworking-spaces-bali-founders-2026-answer). The [digital-nomad community guide](/blog/digital-nomad-community-bali) covers the wider work-and-community decision. At BSTC events, attendees order and pay for their own food and drinks.
 
-> **Update, 14 December 2026:** [Dojo Bali says it closed in December 2022](https://dojobali.org/contact/). [Outpost's current coworking list](https://destinationoutpost.co/cowork/) shows Ubud Nyuh Kuning and Ubud Penestanan, with no Canggu location. Check a venue's own current location list before travelling. For a separate founder gathering, see [how to meet founders in Bali](/blog/meet-founders-in-bali).
+**Update, 14 December 2026:** [Dojo Bali says it closed in December 2022](https://dojobali.org/contact/). [Outpost's current coworking list](https://destinationoutpost.co/cowork/) shows Ubud Nyuh Kuning and Ubud Penestanan, with no Canggu location. Check a venue's own current location list before travelling. For a separate founder gathering, see [how to meet founders in Bali](/blog/meet-founders-in-bali).
 
 ## Workspace options and source checks
 
