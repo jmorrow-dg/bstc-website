@@ -33,6 +33,8 @@ faq:
     answer: "Ask the authorised buyer what, if anything, may be shared. Separate a private reference call from a named public quote or case study, and obtain specific approval for each claim, name, logo and data point. Check confidentiality, privacy and contract terms; record the approved wording and withdrawal contact before publishing."
   - question: "What evidence should a small vendor keep for a first enterprise security questionnaire?"
     answer: "Keep a dated control inventory with owners and proof of what actually operates: access reviews, MFA coverage, backup and restore tests, incident contacts, vendor/data map and any real audit report. Match each buyer question to evidence or a labelled gap. Do not claim a certification, uptime or control that has not been verified."
+  - question: "How can a first enterprise pilot define support before procurement?"
+    answer: "Write the staffed hours and time zone, supported channels and issue types, named owner, escalation route, buyer dependencies and end date in the pilot brief. Test the response process with a practice case and price the actual coverage. Keep any unmeasured uptime or response guarantee out of the proposal."
 ---
 
 **A first enterprise pilot in Southeast Asia should be a small, paid test with a named buyer, a defined workflow and an agreed end decision.** Ask the buyer how its organisation approves vendors before promising a start date. [NIST's supplier-risk quick-start guide](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-cybersecurity-supply-chain-risk) describes due diligence and supplier requirements as part of technology purchasing; the exact process belongs to the buyer. A founder should prepare evidence for the real product and data, not assume every company in a country follows one checklist.
@@ -76,6 +78,12 @@ A one-page pilot brief can include:
 6. **End decision:** the date and people who will decide whether to stop, repeat, expand or contract.
 
 Treat the brief as a discussion aid. A qualified adviser should review the actual agreement and any regulated, cross-border or personal-data processing. Avoid promising a result that depends on access or approvals the buyer has not yet granted.
+
+### Define the support boundary before procurement
+
+Put support in the same pilot brief as scope and price. Record the staffed hours and time zone, contact channels, issue types covered, who owns a request, what the buyer must provide and the route for an urgent security or access problem. Say what is outside the pilot, including custom integration or after-hours coverage if neither is funded. Ask the buyer which of these terms its procurement and operations reviewers need in an order form.
+
+Walk one harmless practice request through the proposed handoff before quoting a response commitment. Count the time spent by support and engineering, including a specialist escalation. The [support-channel test guide](/blog/email-vs-messaging-saas-support-sea-2026) explains how to compare resolution and staff effort, while the [cross-border contract worksheet](/blog/cross-border-b2b-contract-questions-sea-2026) covers scope and service terms. The [UNCITRAL cloud contract notes](https://uncitral.un.org/en/cloud/drafting%20a%20contract) treat service quality and performance as terms to define for the actual transaction. If coverage, uptime or response time has not been measured and staffed, leave it out of the promise and agree on a narrower test. Review support load at the end date before expanding the contract.
 
 ## Prepare a small vendor evidence pack
 
@@ -148,3 +156,7 @@ Ask the authorised buyer what, if anything, may be shared. Separate a private re
 ### What evidence should a small vendor keep for a first enterprise security questionnaire?
 
 Keep a dated control inventory with owners and proof of what actually operates: access reviews, MFA coverage, backup and restore tests, incident contacts, vendor/data map and any real audit report. Match each buyer question to evidence or a labelled gap. Do not claim a certification, uptime or control that has not been verified.
+
+### How can a first enterprise pilot define support before procurement?
+
+Write the staffed hours and time zone, supported channels and issue types, named owner, escalation route, buyer dependencies and end date in the pilot brief. Test the response process with a practice case and price the actual coverage. Keep any unmeasured uptime or response guarantee out of the proposal.

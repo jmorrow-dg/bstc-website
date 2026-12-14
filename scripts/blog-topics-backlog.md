@@ -130,7 +130,7 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [x] How should an Indonesian startup prepare a trademark class list before filing? Check current DGIP class guidance and the trademark owner (DJKI classification-system worksheet added to trademark owner, 14 Dec 2026).
 - [x] What should a startup retain as evidence of original software authorship? Check DGIP copyright guidance and the software-recordal owner (existing recordal owner already lists repository/release, creators, assignments, third-party licences, receipt and exact submitted version; no duplicate copy, 14 Dec 2026).
 - [ ] How should a small Indonesian SaaS team reconcile QRIS payments with invoices? Check current provider reports and the QRIS owner (owner covers the method; a live merchant report still needs a permitted check before this item is complete).
-- [ ] How can a first enterprise pilot define a support boundary before procurement? Check the pilot, support and contract owners; avoid unsupported service-level promises.
+- [x] How can a first enterprise pilot define a support boundary before procurement? The pilot owner now has a support-boundary worksheet and exact FAQ, linked to the support and contract owners; no unmeasured service-level promise was added (14 Dec 2026).
 - [ ] What should a founder ask a buyer before proposing usage-based SaaS pricing? Check the pricing owner and test a real invoice scenario.
 - [ ] How should a startup calculate the staff cost of manual support before adding AI drafts? Check the AI-support and support-channel owners.
 - [ ] What should a pre-seed founder do when an activation event changes definition mid-test? Check the product-analytics owner and document the cohort break.
