@@ -94,7 +94,7 @@ How this works: two queues.
 - [x] How should a Bali-based SaaS team collect payments from overseas business customers? Compare actual provider terms, currency and tax questions with the existing pricing and contract owners.
 - [x] What data-transfer questions should an Indonesian startup ask before using an overseas cloud service? Check current PDP rules and the security owner before a new page.
 - [x] What BIR registration steps apply to a new Philippine digital startup? Use current BIR guidance and separate company formation from tax registration.
-- [ ] How does a Philippine startup verify a benefit under the Innovative Startup Act? Use the current implementing agencies and live application notices, not the act alone.
+- [x] How does a Philippine startup verify a benefit under the Innovative Startup Act? Use the current implementing agencies and live application notices, not the act alone.
 - [ ] What is the difference between Vietnam's investment registration and enterprise registration certificates? Use current official investment and business-registration sources.
 - [ ] What personal-data obligations should a Vietnam startup check before collecting user research? Use current official rules and the existing user-research owner.
 - [ ] How do Thailand BOI digital incentives differ from startup grants? Compare the current BOI and NIA/depa routes without adding programme ceilings together.

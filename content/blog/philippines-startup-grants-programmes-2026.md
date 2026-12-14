@@ -29,6 +29,8 @@ faq:
     answer: "No. Its official 2026 call accepted proposals from 16 February to 15 April 2026. Check the council's official site for a later call and its technology and applicant criteria."
   - question: "Does listing a programme on Startup Philippines guarantee funding?"
     answer: "No. The government portal is a discovery and registration point. Each agency publishes its own application window, selection process, budget and grant agreement. Verify the live call and exact programme terms before treating support as available."
+  - question: "How does a founder verify an Innovative Startup Act benefit?"
+    answer: "Identify the specific host agency and benefit, then read its current call, applicant criteria, budget, selection route and written award terms. The Startup Philippines portal says verification may open eligibility, but registration or verification does not guarantee a grant or another individual benefit."
 ---
 
 **Start with the revised DICT Startup Grant Fund rules, then check sector-specific DOST calls.** The [Philippine Startup portal](https://startup.gov.ph/) announced a DICT call on 23 November 2026 after the [new DICT circular](https://resources.startup.gov.ph/startup-resources-production/uploads/Department_Circular_No__RMDC-001_s__2026_2dd48467-d163-46b5-bd0e-ebd78c64ff14.pdf) set three product-stage tracks. A separate [DOST agriculture and natural-resources 2026 call](https://pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/dost-pcaarrd-opens-call-for-2026-startup-grant-fund-program) closed in April. The programmes differ in applicant nationality, sector, readiness and timing. A portal headline is not a grant award.
@@ -80,6 +82,12 @@ For health technology, the [DOST-PCHRD Startup Grant Fund page](https://www.pchr
 
 The [Innovative Startup Act implementation rules](https://www.dost.gov.ph/phocadownload/Downloads/Resources/IRR/IRR-R.A.-11337-Innovative-Startup-Act_signed.pdf) describe government support across agencies, but each agency decides its own selection and budget. An act or portal account does not create a personal entitlement to a DOST grant, visa, tax incentive or procurement award.
 
+## Verify a specific Innovative Startup Act benefit
+
+The [official Startup Philippines FAQ](https://startup.gov.ph/contact/) distinguishes startup validation or verification from an award. It says programmes and benefits depend on government funds, agency rules and the particular call; registration does not guarantee financial assistance. The [Act's implementation rules](https://www.dost.gov.ph/phocadownload/Downloads/Resources/IRR/IRR-R.A.-11337-Innovative-Startup-Act_signed.pdf#page=7) allow host agencies to offer subsidies, endorsements, facilities and grants to applicants that pass their selection process. That is a menu of possible support, not a single universal application.
+
+Make a benefit card for the exact opportunity: host agency, current notice URL, applicant type and nationality, product or sector fit, opening and closing dates, required documents, budget availability, selection stages, written award terms and a contact route. If the founder seeks intellectual-property help, check the host agency's current endorsement route; if the founder seeks a startup visa, ask the relevant agency about its current process and the applicant's status. Neither is established merely by creating a portal account. Keep a dated screenshot or PDF of the live call and ask the agency when the page and circular disagree.
+
 ## Budget for a milestone award, not a headline maximum
 
 For each proposed track, write down the cash needed before the first disbursement, the work tied to later tranches and what happens if a milestone is delayed. Add registration, bank, legal, accounting, prototype, field-testing and reporting costs. Separate eligible expenses from costs the startup must pay itself. Request the current agency template and agreement terms, because an article cannot decide which line item will be approved.
@@ -121,3 +129,7 @@ No. Its official 2026 call accepted proposals from 16 February to 15 April 2026.
 ### Does listing a programme on Startup Philippines guarantee funding?
 
 No. The government portal is a discovery and registration point. Each agency publishes its own application window, selection process, budget and grant agreement. Verify the live call and exact programme terms before treating support as available.
+
+### How does a founder verify an Innovative Startup Act benefit?
+
+Identify the specific host agency and benefit, then read its current call, applicant criteria, budget, selection route and written award terms. The Startup Philippines portal says verification may open eligibility, but registration or verification does not guarantee a grant or another individual benefit.
