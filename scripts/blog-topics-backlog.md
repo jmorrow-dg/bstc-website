@@ -57,7 +57,7 @@ How this works: two queues.
 - [x] How to get Indonesian press coverage for your startup (verified newsroom routes and source-led pitch workflow, 14 Dec 2026)
 - [ ] The community-led growth playbook: lessons from BSTC's first 2,500 members
 - [x] How to host a tech event in Bali: venues, sponsors, logistics (distinct meetup-hosting checklist and venue worksheet, 14 Dec 2026)
-- [ ] Indonesia's e-commerce founder boom: who's winning in 2026
+- [x] Indonesia's e-commerce founder boom: who's winning in 2026 (bounded 2026 market map; no unsupported all-platform winner ranking)
 - [ ] The Bali founder's guide to mental health and avoiding burnout
 - [ ] How to find a co-working space that matches your work style
 - [ ] Building a Discord vs WhatsApp community in Southeast Asia
