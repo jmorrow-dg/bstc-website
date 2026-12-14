@@ -71,7 +71,7 @@ If English is required for calls or documentation, assess the actual communicati
 | Employer of record | Who is the legal employer, what services and liabilities are included, and what are the current written fees? |
 | Independent contractor | Does the actual control, schedule, exclusivity and work scope fit a contractor relationship? |
 
-A contract label alone does not resolve classification. The correct route depends on the relationship and current law. If considering a PT PMA, read the [current capital amendment and setup guide](/blog/pt-pma-indonesia-founder-playbook-2026) before relying on old “nominal capital” advice. Ask a qualified professional about any foreign-founder work permission through the [visa guide](/blog/indonesia-startup-visa-guide).
+A contract label alone does not resolve classification. [Indonesia's Law No. 27 of 2026](https://jdih.kemnaker.go.id/peraturan/detail/3126/undang-undang-nomor-27-tahun-2026), in force from 28 October, reorganised employment protections including outsourcing; ask local counsel how it and any compatible implementing rules apply to the proposed role. The [cross-border team structure guide](/blog/cross-border-team-setup-southeast-asia-2026) compares the entity and provider questions. If considering a PT PMA, read the [current capital amendment and setup guide](/blog/pt-pma-indonesia-founder-playbook-2026) before relying on old “nominal capital” advice. Ask a qualified professional about any foreign-founder work permission through the [visa guide](/blog/indonesia-startup-visa-guide).
 
 ## Onboard and review
 

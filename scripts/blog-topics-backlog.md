@@ -42,7 +42,7 @@ How this works: two queues.
 - [x] Tax residency playbook for SEA founders: Indonesia, Singapore, Thailand compared
 - [x] The state of Southeast Asia VC: who's deploying, what stage, what thesis
 - [x] Pre-seed to Series A in Southeast Asia: a 2026 founder's playbook
-- [ ] Cross-border team setup in Southeast Asia: PT PMA vs Singapore Pte Ltd vs EOR
+- [x] Cross-border team setup in Southeast Asia: PT PMA vs Singapore Pte Ltd vs EOR
 - [ ] The state of crypto and Web3 in Bali (2026)
 - [ ] How to raise a pre-seed round from Southeast Asia
 - [ ] Building an AI agency in Bali: the BSTC operator playbook
