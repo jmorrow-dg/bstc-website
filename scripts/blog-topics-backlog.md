@@ -45,7 +45,7 @@ How this works: two queues.
 - [x] Cross-border team setup in Southeast Asia: PT PMA vs Singapore Pte Ltd vs EOR
 - [x] The state of crypto and Web3 in Bali (2026)
 - [x] How to raise a pre-seed round from Southeast Asia (covered in the pre-seed to Series A owner guide)
-- [ ] Building an AI agency in Bali: the BSTC operator playbook
+- [x] Building an AI agency in Bali: the BSTC operator playbook (expanded the existing AI agency owner guide)
 - [ ] Why Singapore founders are relocating to Bali in 2026
 - [ ] Best cafes in Canggu for founder deep work
 - [ ] How to hire your first 5 employees as a solo founder in Bali
