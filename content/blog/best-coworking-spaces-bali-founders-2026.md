@@ -60,13 +60,13 @@ For a separate route into the community, browse [upcoming BSTC events in Bali](/
 
 Prices are as each space publishes them, in IDR. Check before you go: they change often.
 
-### Closed or changed (checked 25 October 2026)
+### Closed or changed locations (source dates below)
 
 - **Dojo Bali (Canggu):** closed in December 2022. Its old site still carries pre-closure copy under the "officially closed Dec '22" banner.
-- **Outpost Canggu:** no longer on Outpost's own list of locations (Ubud, Ubud Penestanan and Weligama Bay only).
-- **Genesis (Canggu):** coworking appears discontinued. Its coworking page returns "not found" and its booking portal is suspended.
-- **Karya Coworking (Berawa):** paused, with no reopening date on its own site.
-- **Kinship Studio (Berawa):** listed as permanently closed on Wanderlog, which mirrors Google Maps data. We couldn't confirm on its own site.
+- **Outpost Canggu:** not on [Outpost's current coworking list](https://destinationoutpost.co/cowork/), checked 14 December 2026. The list shows two Bali workspaces in Ubud and a separate Weligama location in Sri Lanka; absence from the list does not establish when a Canggu site closed.
+- **Genesis (Canggu):** coworking appeared discontinued in the 25 October 2026 check: its coworking page returned "not found" and its booking portal was suspended. Recheck before visiting.
+- **Karya Coworking (Berawa):** its own site showed a pause and no reopening date on 25 October 2026. Current status needs a new check.
+- **Kinship Studio (Berawa):** a third-party listing marked it permanently closed on 25 October 2026; its own site did not confirm that status. Check directly before travelling.
 
 ## Match the space to your work style
 
