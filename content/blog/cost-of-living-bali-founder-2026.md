@@ -88,6 +88,18 @@ Get a current health or travel insurance quote that covers your activities and c
 
 For immigration, compare the [official Indonesian visa categories](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) with the [BSTC visa guide](/blog/indonesia-startup-visa-guide), then obtain qualified advice for your activities. A founder also considering local invoicing, employees or an Indonesian company should read the [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) and [tax guide](/blog/bali-founder-tax-guide-2026). These are business decisions and may create costs that a household budget does not capture. The [banking guide](/blog/banking-in-bali-for-foreigners) covers payment questions.
 
+## Match the worksheet to your stay
+
+The earlier guide offered lean, comfortable and senior-operator monthly totals without dated receipts for the underlying housing, transport and other prices. The categories are still useful if you fill them from your own quotes.
+
+**Short solo trial.** Price a cancellable room or apartment for the actual dates, a few workspace days, mobile data, local trips and your normal food routine. Add flights and a deposit as upfront cash, not a monthly expense. A short stay is a way to test the daily work setup; it is not evidence that a long lease will cost the same per day.
+
+**Longer solo work stay.** Compare the full lease terms, utilities, fixed internet, a mobile backup, insurance and the workspace plan you would really use. Include visa and tax advice as separate lines. If you mostly work from home, check the desk, call privacy and connection before treating a cheaper room as a saving.
+
+**Founder with a team or family.** Use the right housing size, school or childcare requirements if relevant, insurance cover, transport for every person and any meeting space the team needs. Keep company payroll, staff travel and an offsite venue outside the personal living budget. That separation shows whether a change is a household cost or a business cost.
+
+For each scenario, write the quote date and the assumption that would change it. Compare cash needed on arrival with recurring monthly spending. Do not choose a published "Bali average" as a target and then force your actual needs into it.
+
 ## How to test your number
 
 1. Gather dated quotes for the housing and workspace you would use, plus insurance and transport.
