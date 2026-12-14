@@ -4,7 +4,7 @@ slug: why-bali-for-startups
 date: "2026-04-01"
 updated: "2026-12-14"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
+authorRole: Founder, BSTC
 category: bali-tech-scene
 excerpt: "Assess Bali as a startup base using customer hours, visa permission, real costs, workspaces, health needs and dated founder events."
 readTime: "6 min read"
@@ -52,6 +52,14 @@ The useful question is not whether Bali wins a global founder-city ranking. It i
 
 A good working week is stronger evidence than a holiday, a social-media clip or somebody else's budget.
 
+## Build a comparable monthly budget
+
+Use the same period and assumptions for Bali and your alternative city. Start with written housing and workspace quotes for the dates you would actually stay, then add transport, insurance, visa and professional costs, customer travel, backup internet and any local payroll or company work. Keep personal living costs separate from company expenditure. A quote in one currency should be converted using the date and rate you used, so a later review can reproduce the comparison.
+
+The [Bali founder cost guide](/blog/cost-of-living-bali-founder-2026) is designed as a worksheet and explains why a single monthly number is unreliable. Housing quality, neighbourhood, travel pattern and whether a founder supports family members change the result. A coworking day pass is different from a monthly membership; use the terms for the access you need. Do not infer team-wide savings from one person's rent.
+
+For a startup, the more important output is the effect on the next milestone. If the move requires regular flights to customers or interrupts hiring, put those costs and time into the plan. If a trial makes a founder more effective, record the work completed and the actual conditions that helped. The evidence might support a move, a shorter stay or keeping the original base.
+
 ## What Bali does not solve automatically
 
 **Customer proximity.** If important customers, investors or partners expect frequent face-to-face meetings elsewhere, price and schedule the travel. Compare another base using your own meeting pattern; the [Bali vs Jakarta guide](/blog/bali-vs-jakarta-for-founders-2026) gives a decision worksheet.
@@ -61,6 +69,14 @@ A good working week is stronger evidence than a holiday, a social-media clip or 
 **Health and safety.** [Australian Government advice for Indonesia](https://www.smartraveller.gov.au/destinations/asia/indonesia), current on 14 December 2026, recommends a high degree of caution and discusses road, health and weather risks. Read the advice for your nationality, check insurance and choose housing with your own health needs in mind.
 
 **Hiring.** Define roles and candidate locations first. The [Indonesia developer-hiring guide](/blog/hiring-developers-indonesia-founders-guide-2026) provides a sourcing and legal-engagement checklist. A general claim that one city has cheaper or better engineers cannot replace real candidate evidence.
+
+## If your current base is Singapore
+
+**A Singapore-to-Bali move is an individual operating decision, not an established 2026 migration trend.** Source needed for a measured count of founders relocating between the two places, their reasons or business outcomes. The [Bali versus Singapore comparison](/bali-vs/singapore) is a starting question list, but check its cost and tax claims against primary sources before using them in a budget.
+
+Keep the parts of the business separate. [Singapore's company registrar](https://www.acra.gov.sg/register/business/registering-different-business-structures/local-company/appointing-company-directors-other-key-officers/) sets director and secretary duties for a Singapore company. [Singapore's tax authority](https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/tax-residency-of-a-company-certificate-of-residence) generally assesses company residence by where control and management occur, not incorporation alone. [Indonesia's tax authority](https://www.pajak.go.id/en/tax-education/tax-learning-resources/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) also discusses management and control for a body and has separate individual-residence tests. Ask advisers in both countries how an actual move would affect the founder, the company and any employees.
+
+Test a normal month rather than copying a lifestyle claim. Put your Singapore customer and investor meetings on a calendar, estimate travel you would still need, price actual Bali housing, workspace, insurance and transport, and check [Indonesian work permission](/blog/indonesia-startup-visa-guide) for what you would do. The [cross-border team structure guide](/blog/cross-border-team-setup-southeast-asia-2026) helps prepare entity and employment questions. A cheaper rent quote cannot by itself establish a longer runway if travel, compliance or lost customer access increases.
 
 ## How to test the community
 
@@ -75,6 +91,10 @@ For a broader view, see the [Bali tech ecosystem map](/blog/bali-tech-ecosystem-
 3. Work a normal week, including customer calls and a backup connection test.
 4. Attend a dated event if meeting founders is part of your goal.
 5. Compare actual cost, travel time, health access and work quality with your alternative.
+
+Before the trial, write down what would count as a good result. Include the customer calls you must keep, the hours you can sustain, a connection test during a real delivery window and the professional advice needed for your proposed work. After the trial, compare actual performance with those criteria. A single exciting event or an inexpensive villa should not override a repeated missed customer window or an unsuitable legal route.
+
+If in-person founder contact matters, attend more than one dated gathering and follow up with permission. Ask whether the conversations helped you solve a product, hiring or operating question. The approved Meetup member snapshot describes the size of the online group at a date; it does not tell you who will be in a room on a particular night. Keep an alternative way to build relationships if events are cancelled or do not fit your work.
 
 If the test fits, [join BSTC](/join?src=blog-why-bali-for-startups-inline) for the current community route and continue with the [events calendar](/events).
 
