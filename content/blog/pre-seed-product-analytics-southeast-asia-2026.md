@@ -55,13 +55,13 @@ Write down who is eligible. A bot, staff test account, invited teammate or custo
 
 Create a dictionary before adding tracking calls. The [current recommended-event documentation](https://developers.google.com/analytics/devguides/collection/ga4/reference/events) provides names such as `sign_up`, `generate_lead` and `purchase` for specific behaviours; custom product actions need an equally precise local definition. Do not let two teams reuse one event name for different outcomes.
 
-| Event in a sample B2B product | Trigger | Why it exists | QA question |
-| --- | --- | --- | --- |
-| `sign_up` | New account is created successfully | Defines account cohort | Is it fired once per account, not on form click? |
-| `workspace_created` | First usable workspace is saved | Detects setup friction | Are failed and duplicate saves excluded? |
-| `teammate_invited` | Valid invitation is issued | Shows team setup | Does it count an invite, not an acceptance? |
-| `first_task_completed` | Eligible customer completes the core job | Candidate first-value action | Is it tied to a real saved outcome? |
-| `second_task_completed` | Same customer completes a later distinct job | Candidate return action | Is the second task real and in the chosen window? |
+| Event in a sample B2B product | Trigger | Purpose and QA question |
+| --- | --- | --- |
+| `sign_up` | New account is created successfully | Defines account cohort. Is it fired once per account, not on form click? |
+| `workspace_created` | First usable workspace is saved | Detects setup friction. Are failed and duplicate saves excluded? |
+| `teammate_invited` | Valid invitation is issued | Shows team setup. Does it count an invite, not an acceptance? |
+| `first_task_completed` | Eligible customer completes the core job | Candidate first-value action. Is it tied to a real saved outcome? |
+| `second_task_completed` | Same customer completes a later distinct job | Candidate return action. Is the second task real and in the chosen window? |
 
 For each event, store a trigger description, event owner, product version, safe anonymous or pseudonymous identifier if needed, relevant properties and exclusion rules. Use the fewest properties needed for a decision. Keep names consistent across the web app, mobile app and manual CRM handoff. A spreadsheet with five clear rows can be more useful than a large catalogue nobody maintains.
 
