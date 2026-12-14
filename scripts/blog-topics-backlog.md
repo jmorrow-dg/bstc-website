@@ -62,7 +62,7 @@ How this works: two queues.
 - [x] How to find a co-working space that matches your work style (decision sheet added to existing coworking owner guide, 14 Dec 2026)
 - [x] Building a Discord vs WhatsApp community in Southeast Asia (current platform-source comparison and opt-in pilot guide, 14 Dec 2026)
 - [ ] The honest cost of running monthly tech events (BSTC's open books)
-- [ ] How to write a technical job post that actually attracts senior engineers
+- [x] How to write a technical job post that actually attracts senior engineers (senior-role post template added to existing developer hiring owner guide, 14 Dec 2026)
 - [ ] Bali's solo founder economy: 2026 trends report
 - [ ] What we learned from 12 months of How I Build with AI sessions
 
