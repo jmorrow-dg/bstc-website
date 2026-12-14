@@ -96,6 +96,8 @@ The example is a template, not a BSTC or customer incident. Keep sensitive custo
 
 Document which systems each role needs, who approves access, and how access ends when an engagement does. Use the security settings appropriate to the product and data. [NIST's telework security guide](https://www.nist.gov/publications/guide-enterprise-telework-remote-access-and-bring-your-own-device-byod-security) explains why remote access and personal devices need a threat-based policy rather than a default assumption that any laptop is acceptable. It is general guidance, not a claim that one tool is mandatory for every startup.
 
+The [remote founder cybersecurity checklist](/blog/remote-founder-team-cybersecurity-basics-2026) turns that access decision into an account inventory, backup test and incident contact plan.
+
 For a team working across countries, the legal employer, customer data and work location may require separate review. The [cross-border team setup guide](/blog/cross-border-team-setup-southeast-asia-2026) compares entity and provider questions. Do not use a shared password or informal personal account to avoid deciding who owns access. When the team changes, update the working agreement and the access record together.
 
 ## Review output and workload together

@@ -76,7 +76,7 @@ How this works: two queues.
 - [x] Product analytics for a pre-seed Southeast Asian startup: a small-team measurement plan (event dictionary, cohort and privacy checks, 14 Dec 2026)
 - [x] Evaluating an AI customer-support workflow in Indonesian: quality and human review (review-first test set and escalation rubric, 14 Dec 2026)
 - [x] Cloud-cost controls for an early-stage AI startup: usage and margin worksheet
-- [ ] Cybersecurity basics for a remote founder team: access, backup and recovery plan
+- [x] Cybersecurity basics for a remote founder team: access, backup and recovery plan
 - [ ] Multilingual onboarding for a Southeast Asian SaaS product: research and test plan
 - [ ] Accessibility checks for a Southeast Asian startup website: practical launch checklist
 - [ ] Cross-border B2B contract questions for a Southeast Asian founder: scope, data and payment
