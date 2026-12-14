@@ -31,6 +31,8 @@ faq:
     answer: "Do not assume so. Applicable law and the forum or dispute process are separate questions. Ask counsel to check whether the chosen clauses work together and can be enforced for the parties and countries involved."
   - question: "Which tax questions arise when a SaaS startup sells subscriptions across Southeast Asian borders?"
     answer: "Identify the seller, buyer and place of use; check whether the supply is a taxable digital service, which party registers or accounts for VAT or GST, whether withholding applies, and what evidence supports the invoice. Check each destination's tax authority and get local advice. There is no single regional VAT or GST treatment."
+  - question: "Which payment, FX and renewal terms should a SaaS founder review?"
+    answer: "Confirm invoice and settlement currencies, who bears conversion and bank charges, the exchange-rate source and date, payment due date, failed-payment process, renewal notice, price-change notice and cancellation route. Test the actual provider flow and have counsel review the clauses for the parties involved."
 ---
 
 **A cross-border B2B contract should answer who is responsible for what work, where customer data goes and how payment actually arrives.** The [UNCITRAL notes on cloud computing contracts](https://uncitral.un.org/en/cloud/drafting%20a%20contract), checked 14 December 2026, identify service description, performance, data, confidentiality and dispute questions that matter in a SaaS arrangement. The [ASEAN model data clauses guide](https://asean.org/book/joint-guide-to-asean-model-contractual-clauses-and-eu-standard-contractual-clauses/) treats cross-border personal-data safeguards as a specific contractual topic. Neither source turns a generic template into advice for every company.
@@ -84,6 +86,8 @@ Clarify intellectual property and confidentiality. What does each party bring, w
 Write the invoice entity, price basis, currency, tax treatment, billing period or milestone, due date and payment method. Identify which side bears bank charges and what exchange-rate source and date apply if the invoice and settlement currencies differ. If a buyer needs a purchase order, vendor onboarding or tax document before paying, learn that before the delivery milestone. An enforceable-looking invoice clause does not make a bank able to receive the transfer.
 
 Separate a fixed subscription from implementation work, variable usage and out-of-scope changes. Define any usage meter and how a buyer can inspect it. If a price changes after the first term, state the notice and renewal mechanism rather than assuming a sales email will control. If work is accepted in stages, link each milestone to a deliverable and a clear approval path. A dispute process should identify whether undisputed amounts remain payable and how an error is corrected, subject to counsel's advice.
+
+Test an invoice and renewal: currencies, conversion source, bank charges, due date, payment failure, price-change notice and cancellation. Compare the contract with the [provider flow](/blog/b2b-saas-pricing-emerging-markets-founder-guide-2026); ask counsel to resolve mismatches.
 
 Tax and withholding questions are fact-specific. Ask advisers where the seller and buyer are established, what is being supplied, whether local registration or withholding applies, and which invoices or certificates are needed. Do not put an unsupported tax rate in a proposal. Record the advised treatment and revisit it if the entity, country, service or contracting route changes.
 
@@ -140,3 +144,7 @@ Do not assume so. Applicable law and the forum or dispute process are separate q
 ### Which tax questions arise when a SaaS startup sells subscriptions across Southeast Asian borders?
 
 Identify the seller, buyer and place of use; check whether the supply is a taxable digital service, which party registers or accounts for VAT or GST, whether withholding applies, and what evidence supports the invoice. Check each destination's tax authority and get local advice. There is no single regional VAT or GST treatment.
+
+### Which payment, FX and renewal terms should a SaaS founder review?
+
+Confirm invoice and settlement currencies, who bears conversion and bank charges, the exchange-rate source and date, payment due date, failed-payment process, renewal notice, price-change notice and cancellation route. Test the actual provider flow and have counsel review the clauses for the parties involved.
