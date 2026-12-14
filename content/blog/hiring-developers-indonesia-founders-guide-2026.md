@@ -77,7 +77,7 @@ A contract label alone does not resolve classification. [Indonesia's Law No. 27 
 
 Agree on access, code ownership, security, review process, communication hours and the first milestones in writing. Give the new hire context about users and the product, then review the actual work against the role brief. Ask what is blocking progress and adjust the process. A careful onboarding plan is useful whether the person is in Bali, Jakarta or another location.
 
-For a distributed team, see the [remote-team guide](/blog/remote-team-management-from-bali). To meet other founders who can share the questions they asked when hiring, [join BSTC](/join?src=blog-hiring-developers-indonesia-founders-guide-2026-inline) and check a dated [event](/events).
+For a distributed team, see the [remote-team guide](/blog/remote-team-management-from-bali). Solo founders planning roles beyond engineering can use the [first-five-hires worksheet](/blog/first-five-hires-bali-solo-founder-2026). To meet other founders who can share the questions they asked when hiring, [join BSTC](/join?src=blog-hiring-developers-indonesia-founders-guide-2026-inline) and check a dated [event](/events).
 
 ## Frequently asked questions
 
