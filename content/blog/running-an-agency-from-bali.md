@@ -81,7 +81,7 @@ What that means in practice:
 - **US East Coast clients** mean a 7 to 9am Bali slot (the previous evening in New York) or a 9 to 11pm Bali slot (their morning).
 - **US West Coast clients** get your early morning: 7 to 9am Bali is 3 to 5pm the previous day in San Francisco in winter, and 4 to 6pm in summer.
 
-Around the March, April, October and November clock changes, check a converter before you send invites. The [remote team guide](/blog/remote-team-management-from-bali) covers handovers and shared working hours from Bali.
+Around the March, April, October and November clock changes, check a converter before you send invites. The [US distribution guide](/blog/distribution-from-bali-us-customers-2026) turns these hours into a buyer, channel and follow-up plan. The [remote team guide](/blog/remote-team-management-from-bali) covers handovers and shared working hours from Bali.
 
 ## Hiring in Indonesia
 
