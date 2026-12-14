@@ -31,6 +31,8 @@ faq:
     answer: "Name the first contact and backup contact, a secure way to reach them, the systems to isolate or revoke, the evidence to preserve, the person who decides on customer or regulator notices, and the steps to restore and review. Get qualified help for applicable notice duties."
   - question: "What should an Indonesian startup check before using an overseas cloud service for personal data?"
     answer: "Map which personal data leaves Indonesia, who controls and processes it, the destination and onward access, security and deletion terms, and the proposed transfer basis under Article 56 of the PDP Law. Obtain qualified advice on the current and upcoming implementing rules before relying on a contract or consent alone."
+  - question: "What should a remote founder team test in a backup-restore drill?"
+    answer: "Restore a representative recovery point into a safe test location. Check that files, application data and settings work together, permissions are correct, a real task completes, and the runbook works without the usual administrator. Record elapsed time, missing dependencies and the next retest date."
 ---
 
 **A remote founder team can start its security plan with an account inventory, strong sign-in, tested backups and a written recovery contact.** The [Australian Cyber Security Centre's small business handbook, published October 2026](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook), recommends multi-factor authentication, timely updates and backups that can be restored. [NIST's Cybersecurity Framework 2.0 small business guide](https://www.nist.gov/itl/smallbusinesscyber/nist-cybersecurity-framework-0) gives a wider structure: govern, identify, protect, detect, respond and recover. A small team can apply that structure with a short working document.
@@ -91,7 +93,7 @@ Decide what must survive a deletion, account compromise or service outage: sourc
 
 For each critical data set, record its owner, backup frequency, retention, storage location, separation from production administration and the person allowed to restore. Choose frequency from the maximum data loss the business can tolerate, not a generic slogan. If a day's customer work cannot be recreated, a weekly backup may be too sparse. If a record contains personal data, align retention and deletion with applicable obligations and customer commitments.
 
-Test a representative restore. Retrieve a file, database snapshot or clean application environment into a safe test location and check that it is readable and complete. Record how long it took, what permissions were needed and whether the instructions worked without the usual administrator. A green backup status is evidence that a job ran, not proof that the business can recover. The [ACSC's backup guidance in its small business guide](https://www.cyber.gov.au/sites/default/files/2023-03/ACSC_Small_Business_Guide_A4_First_Nations_0.pdf) recommends testing backups by attempting to restore data.
+Test a representative restore into a safe location. Restore a file and, for a stateful product, the application data and settings needed at one consistent point in time. Verify readability, record counts or checksums where available, permissions, a real user task, elapsed time and whether the runbook works without the usual administrator. Record missing dependencies and retest after a material change. The [ACSC's December 2026 system-management guidance](https://www.cyber.gov.au/ism/2026-12/guidelines-for-system-management) calls for coordinated restoration of data, applications and settings to a common point in time. A green backup job alone does not prove recovery.
 
 ## Write the incident and recovery card
 
@@ -136,3 +138,7 @@ Name the first contact and backup contact, a secure way to reach them, the syste
 ### What should an Indonesian startup check before using an overseas cloud service for personal data?
 
 Map which personal data leaves Indonesia, who controls and processes it, the destination and onward access, security and deletion terms, and the proposed transfer basis under Article 56 of the PDP Law. Obtain qualified advice on the current and upcoming implementing rules before relying on a contract or consent alone.
+
+### What should a remote founder team test in a backup-restore drill?
+
+Restore a representative recovery point into a safe test location. Check that files, application data and settings work together, permissions are correct, a real task completes, and the runbook works without the usual administrator. Record elapsed time, missing dependencies and the next retest date.
