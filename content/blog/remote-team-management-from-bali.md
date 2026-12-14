@@ -1,21 +1,32 @@
 ---
-title: "Managing a Remote Team from Bali: What Actually Works"
+title: "Managing a Remote Team from Bali: A Practical System"
 slug: remote-team-management-from-bali
 date: "2026-03-22"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: thought-leadership
-excerpt: "You've moved to Bali. Your team is in three time zones. Your investors are in San Francisco. Here's how founders in the BSTC community actually make remote team management work: without the productivity theatre."
-readTime: "7 min read"
+excerpt: "Set time-zone overlap, decision records and response rules for a distributed team led from Bali, with a worksheet founders can adapt."
+readTime: "6 min read"
 tags:
   - remote work
   - team management
   - async work
   - Bali remote
   - distributed teams
+keyTakeaways:
+  - "Bali uses WITA, UTC+8, with no daylight saving; calculate overlap against each teammate's current zone before fixing meeting times."
+  - "Write down response times, decision ownership and escalation paths so a remote team does not rely on constant availability."
+  - "Check whether your system works through delivery, review time and team feedback rather than an assumed productivity gain."
+faq:
+  - question: "What time zone is Bali in for remote work?"
+    answer: "Bali uses Central Indonesian Time, WITA, at UTC+8 and does not observe daylight saving. Other team locations may change clocks, so recalculate overlap when their daylight-saving rules change."
+  - question: "How should a Bali-based founder schedule a distributed team?"
+    answer: "List every teammate's local hours, choose a small shared decision window and put updates in a written record. Agree on response expectations and an urgent escalation route before the schedule becomes a problem."
+  - question: "Are Bali team retreats always cheaper than an office?"
+    answer: "No universal cost comparison is supported. Price flights, accommodation, workspace, travel time and the work to be done using current quotes, then compare that with your actual alternatives."
 seo:
-  title: "Managing a Remote Team from Bali: What Actually Works | BSTC"
-  description: "How founders in Bali manage distributed teams across time zones: async communication, time zone leverage and avoiding the traps. From BSTC's community."
+  title: "Managing a Remote Team from Bali | BSTC"
+  description: "A practical Bali remote-team system: time-zone overlap, written decisions, response rules and a simple operating worksheet for founders."
   keywords:
     - remote team management Bali
     - managing team from Bali
@@ -25,116 +36,57 @@ seo:
     - time zone management startup
 ---
 
-# Managing a Remote Team from Bali
+**Managing a remote team from Bali starts with a shared working agreement.** Bali uses [Central Indonesian Time, UTC+8, with no daylight saving](https://www.timeanddate.com/time/zone/indonesia/bali). That fixed clock makes planning possible, but colleagues elsewhere may change clocks during the year. Set overlap, decisions and response rules from the team's actual locations, then review the arrangement after it has been used. Source checked 14 December 2026.
 
-You've made the move. You're building from Bali, your team is distributed across three continents, and your investors send emails at 2am your time. How do you actually make this work?
+The earlier version of this article attributed practices to hundreds of BSTC founder conversations and included an unnamed founder quote. We have no dated interview record or permission for those claims. The suggestions below are a working template, not a report of what members typically do.
 
-After hundreds of conversations with BSTC founders who manage remote teams, here are the patterns that consistently work: and the traps that don't.
+## Map overlap before setting meetings
 
-## The Time Zone Advantage (It's Real)
+Make a table with each person's city, usual local working hours and the corresponding Bali hours for the next month. Recalculate when another location enters or leaves daylight saving. [Bali's time-zone record](https://www.timeanddate.com/time/change/indonesia/bali) is stable; the other locations may not be.
 
-Bali sits at UTC+8 (WITA, no daylight saving). For a team spread across Asia-Pacific and Europe it works well; for the US it means early starts. Times below were worked out from the IANA time zone database for January and July 2026, so they include daylight saving at the other end.
+| Team situation | Scheduling decision |
+| --- | --- |
+| Several people share hours with Bali | Reserve a short window for decisions that need live discussion |
+| A colleague has little overlap | Put context and a clear question in writing before their day begins |
+| A customer needs out-of-hours support | Assign a rota and escalation owner rather than relying on the founder |
 
-**Morning and midday (8am-3pm Bali = the same hours in Singapore, late morning to evening in Sydney and Melbourne)**
-- Full overlap with Singapore, Kuala Lumpur, Hong Kong and Perth; Sydney and Melbourne are 2 hours ahead (3 hours during Australian daylight saving)
-- Sync calls, collaborative work, real-time decisions
+Do not assume an early morning, evening or fixed number of meetings suits every team. Ask teammates to mark protected hours and adjust the rota for work, care and travel needs.
 
-**Late afternoon and evening (3pm-8pm Bali = morning to lunchtime in Europe)**
-- 3pm Bali is 7am in London in winter and 8am in summer; 8pm Bali is midday to 1pm in London and an hour later in Berlin and Amsterdam
-- Client calls and standups with European teams
+## Write a working agreement
 
-**Early morning (6am-9am Bali = the previous afternoon or evening in the US)**
-- 6am Bali is 2pm to 3pm the previous day in San Francisco and LA, and 5pm to 6pm in New York, Boston and Toronto
-- Investor updates and US client calls, if needed: most founders batch these into two or three early mornings a week
+[Atlassian's working-agreements guide](https://wac-cdn.atlassian.com/team-playbook/plays/working-agreements) includes location, time zone, tools and communication preferences as decisions a team can make together. [GitLab's remote communication handbook](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/handbook/communication) shows how a distributed organisation uses written decisions and asynchronous updates. Adapt the method to your team rather than copying a company's meeting rule.
 
-**The unlock:** A Bali workday covers Asia-Pacific all day and Europe in the afternoon without working nights. The US is the one region that costs you an early morning, so plan for it rather than letting it spread across your evenings.
+Start with five explicit agreements:
 
-## What Actually Works
+1. **Decision owner:** name who decides, who gives input and where the decision is recorded.
+2. **Response window:** say when a message needs a reply and what counts as urgent.
+3. **Handoff format:** include status, next action, blocker, owner and due date.
+4. **Meeting purpose:** reserve live time for a decision, conflict or discussion that needs it; circulate context beforehand.
+5. **Review date:** revisit the agreement after two weeks of actual work.
 
-### 1. Default to Async, Sync for Decisions
+A document, task tracker or issue is enough if everyone can find it. The value is in an accessible record, not a specific brand or a large stack of tools.
 
-The biggest mistake remote-from-Bali founders make: trying to replicate an office schedule with wall-to-wall video calls.
+## Review output and workload together
 
-**Instead:**
-- **Async by default.** Loom videos for updates. Written documents for proposals. Slack threads for discussion.
-- **Sync for decisions.** When you need alignment, real-time conversation, or brainstorming: schedule a call. Otherwise, don't.
-- **The 2-meeting max.** Most BSTC founders cap themselves at 2 synchronous meetings per day. Everything else is async.
+For each project, define a deliverable and how it will be accepted. Review whether work reached that standard, how much clarification it took and whether the schedule is sustainable. If a teammate is regularly working outside agreed hours, change the handoff or coverage plan. Presence indicators and meeting counts do not by themselves show whether the work is good.
 
-**Why it works from Bali:** Your best deep work hours (early morning, before the heat) are uninterrupted by calls. By the time Europe comes online, you've already done 3 hours of focused building.
+A short weekly review can ask: What shipped? Which decision waited too long? Where did a handoff fail? Did anyone lose protected time? Change one rule and test it the following week. This is a proposed operating rhythm, not a measured BSTC-wide result.
 
-### 2. Over-Document Everything
+## Plan in-person time against a goal and a quote
 
-Remote teams fail when knowledge lives in people's heads. It works when knowledge lives in systems.
+An offsite can be useful for a specific decision, onboarding or relationship building. Define the outcome before booking travel. Compare current quotes for flights, accommodation, workspace and local transport with other ways of doing the work; there is no verified general claim that a Bali retreat costs less than an office. The [Canggu workspace guide](/blog/best-coworking-spaces-bali-founders-2026) helps gather venue options, and the [founder neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) helps plan a local base.
 
-**What to document:**
-- **Decision logs.** Every significant decision gets a written record: what was decided, why, by whom, and what changes.
-- **Process playbooks.** How to deploy. How to handle a customer complaint. How to run a sprint. If you've explained it twice, write it down.
-- **Context, not just tasks.** Don't just tell your team what to do: tell them why. Context enables autonomous decision-making.
+To meet other builders outside your team, see [BSTC events](/events) or [join the community](/join?src=blog-remote-team-management-from-bali-inline). Events are free to attend; participants pay for their own food and drinks.
 
-**The tool stack that works:**
-- **Notion or Linear** for project management and documentation
-- **Slack** for quick communication (with threads, not channels full of noise)
-- **Loom** for async video updates (show, don't tell)
-- **GitHub** for code (obviously), but also for technical decisions via RFCs
+## Frequently asked questions
 
-### 3. Build Trust Through Output, Not Activity
+### What time zone is Bali in for remote work?
+Bali uses Central Indonesian Time, WITA, at UTC+8 and does not observe daylight saving. Other team locations may change clocks, so recalculate overlap when their daylight-saving rules change.
 
-The death of remote teams: measuring hours logged instead of outcomes produced.
+### How should a Bali-based founder schedule a distributed team?
+List every teammate's local hours, choose a small shared decision window and put updates in a written record. Agree on response expectations and an urgent escalation route before the schedule becomes a problem.
 
-**What to do:**
-- Set clear weekly outcomes, not daily task lists
-- Review output in async standups (written, not meetings)
-- Trust people to manage their own time
-- Judge by what was shipped, not when it was shipped
+### Are Bali team retreats always cheaper than an office?
+No universal cost comparison is supported. Price flights, accommodation, workspace, travel time and the work to be done using current quotes, then compare that with your actual alternatives.
 
-**What not to do:**
-- Require cameras on for every call
-- Check Slack status as a proxy for "working"
-- Micromanage task order or hourly schedules
-- Guilt people for being offline during your working hours
-
-**From a BSTC founder:** "I stopped asking my team for daily standups and started asking for weekly demos. Output went up. Stress went down. They're adults: treat them like it."
-
-### 4. Protect Your Bali Advantage
-
-You moved to Bali for a reason. Don't recreate a worse version of an SF office.
-
-**Protect your mornings.** The hours before 10am in Bali: when it's cool, quiet, and no one is pinging you: are the most productive hours you'll ever have. Guard them aggressively.
-
-**Use the environment.** Walking meetings (call someone while walking through rice fields). Working sessions at a beachfront cafe. A quick surf before an afternoon of client calls. This isn't slacking: it's using the environment to sustain performance over years, not just months.
-
-**Set boundaries with your team.** "I'm available 9am-5pm Bali time. Urgent matters only outside those hours." If you don't set boundaries, your team will assume you're always on.
-
-### 5. Invest in In-Person Rituals
-
-The best remote teams from Bali aren't fully remote: they build in regular in-person moments:
-
-- **Quarterly team retreats in Bali.** Bring the team here. The cost of flights + a week of co-working is cheaper than a month of SF office rent.
-- **Annual strategy offsites.** Full team, 3-5 days, mix of work and bonding.
-- **Bali as a team perk.** "Work from Bali for a month" is a powerful recruiting tool for global talent.
-
-Several BSTC founders have turned Bali into a team retreat destination. The combination of quality co-working, affordable accommodation, and excellent food makes it ideal.
-
-## Common Traps
-
-### The Always-On Trap
-You're 14 hours ahead of SF. If you take calls at night to accommodate US clients *and* work during the day, you'll burn out in 3 months. Set a schedule. Stick to it.
-
-### The Isolation Trap
-Working remotely from paradise sounds great until it's Thursday afternoon and you haven't spoken to another human about work in three days. This is why communities like BSTC exist: regular in-person connection with other builders keeps you sharp and accountable.
-
-### The Tool Trap
-Adopting 15 tools because each one is "the best." Pick 4-5 core tools, get everyone aligned, and stop switching. The tool matters less than the discipline of using it consistently.
-
-### The Perfection Trap
-"We need to be 100% async" or "We need daily standups." Neither extreme works. Find the rhythm that works for your team, your time zones, and your product: and evolve it over time.
-
-## The Bottom Line
-
-Managing a remote team from Bali isn't harder than managing one from San Francisco. It's different. The time zone is an advantage. The environment is an advantage. The cost is an advantage. But only if you design your systems to leverage those advantages instead of fighting them.
-
-The founders who make it work share one trait: they think of remote management as a *system design problem*, not a people problem. Design the system right, hire adults, and get out of their way.
-
----
-
-*BSTC connects founders managing remote teams from Bali and across Southeast Asia. [Join the community](/join?src=blog-remote-team-management-from-bali-inline) for events, connections, and shared wisdom from builders who've figured it out.*
+*Time-zone and working-agreement sources checked 14 December 2026.*
