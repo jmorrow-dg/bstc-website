@@ -31,7 +31,7 @@ faq:
     answer: "Change it after a measured workload shows the likely saving exceeds migration, quality, security and operating costs. Test on representative customer tasks and record the before-and-after cost and outcome quality before committing."
 ---
 
-**An early AI startup should know what it costs to deliver one successful customer outcome, not just what its cloud bill was last month.** The [FinOps Foundation's unit economics guidance](https://www.finops.org/framework/capabilities/unit-economics/) connects technology cost to a measurable business unit. For a founder, that unit might be a completed, quality-checked report, a resolved support request or a customer account served for a month. Choose one before buying more capacity or changing architecture.
+**An early AI startup should know what it costs to deliver one successful customer outcome, not just what its cloud bill was last month.** The [FinOps Foundation's unit economics guidance](https://www.finops.org/framework/capabilities/unit-economics/), checked 14 December 2026, connects technology cost to a measurable business unit. For a founder, that unit might be a completed, quality-checked report, a resolved support request or a customer account served for a month. Choose one before buying more capacity or changing architecture.
 
 This worksheet is for a small team with changing workloads and imperfect data. It is a decision tool, not a published price comparison or an accounting standard. Provider prices, regions, discounts and billing terms change; check current terms for the actual account. If the product is still in discovery, use the [customer-discovery guide](/blog/customer-discovery-southeast-asia-founders) to define the valuable outcome before optimising delivery.
 

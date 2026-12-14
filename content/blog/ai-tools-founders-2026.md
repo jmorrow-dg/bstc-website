@@ -35,7 +35,7 @@ seo:
     - AI for business
 ---
 
-**The useful AI stack is the smallest set of tools that improves a real founder workflow.** Pick a task, define what a good result looks like, run a controlled trial and record the total cost. The earlier version of this article described a survey of more than 50 BSTC founders and attributed quotes and productivity gains to members. We have no dated survey or consent record for those claims, so they are not evidence for choosing a tool.
+**The useful AI stack is the smallest set of tools that improves a real founder workflow.** Pick a task, define what a good result looks like, run a controlled trial and record the total cost. The [NIST generative AI profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence), checked 14 December 2026, treats evaluation, oversight and risk management as ongoing work. The earlier version of this article described a survey of more than 50 BSTC founders and attributed quotes and productivity gains to members. We have no dated survey or consent record for those claims, so they are not evidence for choosing a tool.
 
 ## TL;DR
 

@@ -32,7 +32,7 @@ faq:
 
 **To host a useful tech event in Bali, define the participant outcome, confirm a room and its terms, and publish only what is actually arranged.** A simple discussion that helps builders meet the right people can outperform an elaborate programme with no clear audience, but there is no universal format or attendance target. The organiser's job is to make the invitation accurate and the experience safe, accessible and easy to follow.
 
-This is a checklist for a founder or community organiser, not a claim that BSTC offers event-production services. BSTC's [dated event listings](/events) show one public model: free admission, with guests ordering and paying for their own food and drinks. The [hackathon planning guide](/blog/how-to-run-tech-hackathon-bali-operator-playbook) covers a different, longer build format with judging, equipment and prize questions.
+This is a checklist for a founder or community organiser, not a claim that BSTC offers event-production services. BSTC's [dated event listings](/events), checked 14 December 2026, show one public model: free admission, with guests ordering and paying for their own food and drinks. The [hackathon planning guide](/blog/how-to-run-tech-hackathon-bali-operator-playbook) covers a different, longer build format with judging, equipment and prize questions.
 
 ## TL;DR
 
