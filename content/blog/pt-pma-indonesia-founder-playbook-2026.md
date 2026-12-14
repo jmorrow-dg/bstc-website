@@ -69,6 +69,8 @@ For each step, ask who is responsible, what official record will show completion
 
 The plan should also state who will maintain OSS details after incorporation. A company can change its products, address, owners or hiring plan after launch. Ask the adviser which changes require an update and what records to retain. An incorporation package answers only the opening step; it does not operate the business for you.
 
+If the product will use a new name or logo, check the separate [Indonesian trademark search and filing route](/blog/indonesia-trademark-search-filing-startup-guide-2026). Company formation, a domain and a mark application are different records; a filing receipt is not a registration decision.
+
 ## Quote the full cost, not a headline package
 
 The regulation's capital requirement is different from a service provider's fee. Request comparable written quotes with scope, currency, tax and exclusions for:

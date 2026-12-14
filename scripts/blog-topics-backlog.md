@@ -88,7 +88,7 @@ How this works: two queues.
 
 ## Next evergreen questions (source check and owner-page check required)
 
-- [ ] How does an Indonesian startup search and file a trademark? Use the current DGIP route and separate search, filing and approval.
+- [x] How does an Indonesian startup search and file a trademark? Use the current DGIP route and separate search, filing and approval.
 - [ ] When should a founder register software copyright in Indonesia? Check DGIP's current process and distinguish registration from ownership.
 - [ ] What should an Indonesian SaaS founder verify before accepting QRIS payments? Check Bank Indonesia rules and provider terms, without promising eligibility.
 - [ ] How should a Bali-based SaaS team collect payments from overseas business customers? Compare actual provider terms, currency and tax questions with the existing pricing and contract owners.
