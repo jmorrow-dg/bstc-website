@@ -1,5 +1,5 @@
 ---
-title: "Running an agency from Bali: visas, clients, hiring and time zones (2026)"
+title: "Running an Agency from Bali: Founder Guide (2026)"
 slug: running-an-agency-from-bali
 date: "2026-10-26"
 updated: "2026-12-14"
