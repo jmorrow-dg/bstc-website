@@ -91,7 +91,7 @@ How this works: two queues.
 - [x] How does an Indonesian startup search and file a trademark? Use the current DGIP route and separate search, filing and approval.
 - [x] When should a founder register software copyright in Indonesia? Check DGIP's current process and distinguish registration from ownership.
 - [x] What should an Indonesian SaaS founder verify before accepting QRIS payments? Check Bank Indonesia rules and provider terms, without promising eligibility.
-- [ ] How should a Bali-based SaaS team collect payments from overseas business customers? Compare actual provider terms, currency and tax questions with the existing pricing and contract owners.
+- [x] How should a Bali-based SaaS team collect payments from overseas business customers? Compare actual provider terms, currency and tax questions with the existing pricing and contract owners.
 - [ ] What data-transfer questions should an Indonesian startup ask before using an overseas cloud service? Check current PDP rules and the security owner before a new page.
 - [ ] What BIR registration steps apply to a new Philippine digital startup? Use current BIR guidance and separate company formation from tax registration.
 - [ ] How does a Philippine startup verify a benefit under the Innovative Startup Act? Use the current implementing agencies and live application notices, not the act alone.

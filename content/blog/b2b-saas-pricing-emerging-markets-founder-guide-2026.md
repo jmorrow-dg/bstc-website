@@ -109,6 +109,18 @@ For each market, confirm who contracts with the buyer, who issues the invoice, w
 
 For an Indonesian checkout, the [QRIS merchant-payment guide](/blog/indonesia-saas-qris-merchant-payments-guide-2026) asks whether a licensed provider can support the actual invoice, settlement and renewal flow. A local QR payment option and a recurring SaaS billing agreement are different capabilities to verify.
 
+### If the seller is in Indonesia and the business buyer is overseas
+
+Compare the actual selling entity, buyer country, invoice currency, card or transfer method, settlement currency and renewal process before adding a payment button. A provider's global marketing page does not prove that an Indonesian startup has an active account or the particular feature enabled. As checked on 14 December 2026, the published terms below make different promises:
+
+| Route to verify | Published condition and founder question |
+|---|---|
+| [Stripe Indonesia](https://support.stripe.com/questions/requirements-to-open-a-stripe-account-in-indonesia) | Indonesia is still marked [Preview](https://stripe.com/global) and local onboarding is invite-only. Has the actual selling entity received an invitation and passed verification? |
+| [Xendit Indonesian card acceptance](https://help.xendit.co/hc/en-us/articles/360035083551-Can-Xendit-help-me-accept-payments-in-USD-or-other-currencies) | Its help page says foreign cards can be assessed, while an Indonesian merchant's card settlement is in rupiah. A [6 December 2026 settlement note](https://help.xendit.co/hc/en-us/articles/360026742831-How-long-is-the-settlement-time-for-Credit-Card-Payments-to-our-bank-account) lists T+2 business days for Indonesian card funds. What appears on the buyer statement, invoice and seller ledger in a real test? |
+| [QRIS cross-border](https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/qris-antarnegara/default.aspx) | Bank Indonesia describes a visitor using a participating foreign app at an Indonesian merchant, with rupiah received by that merchant. Does the provider support the buyer's app and the actual invoice, rather than only a visitor checkout? |
+
+Ask each provider for written eligibility, supported methods, fees, refunds, settlement, conversion and recurring-payment terms. Compare a test invoice with the amount in the bank account. The [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) frames separate Indonesian tax questions; processor approval does not decide invoice or tax treatment. If the buyer needs a purchase order or bank transfer, test that route alongside cards and QRIS.
+
 If your founder base is Bali, the [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) describes company setup questions and the [tax residency guide](/blog/tax-residency-indonesia-singapore-thailand-founders-2026) separates personal residence from company issues. Price changes can also affect contracted customers and displayed taxes; review the change before announcing it.
 
 ## Learn with other operators, keep the buyer evidence separate
