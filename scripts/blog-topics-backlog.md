@@ -60,7 +60,7 @@ How this works: two queues.
 - [x] Building a Discord vs WhatsApp community in Southeast Asia (current platform-source comparison and opt-in pilot guide, 14 Dec 2026)
 - [x] How to write a technical job post that actually attracts senior engineers (senior-role post template added to existing developer hiring owner guide, 14 Dec 2026)
 
-- [ ] Customer discovery across Indonesia, the Philippines and Vietnam: a country-by-country interview plan
+- [x] Customer discovery across Indonesia, the Philippines and Vietnam: a country-by-country interview plan (source-led interview and paid-pilot guide, 14 Dec 2026)
 - [ ] Selling a first B2B pilot to a Southeast Asian enterprise: procurement and evidence checklist
 - [ ] Indonesian-language user research for a startup product: recruitment, consent and testing
 - [ ] Hiring software engineers in Thailand: role, pay-source and employer checks

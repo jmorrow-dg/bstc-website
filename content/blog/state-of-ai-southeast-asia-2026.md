@@ -98,6 +98,8 @@ Create an error path before inviting a customer into a pilot: where a disputed r
 
 For the pilot, keep a small table of each task attempted, human correction, completion time and customer decision. Compare it with the original process on equivalent work. Record infrastructure and review costs as well as tool charges. If the customer will not pay for a result that passes their quality bar, investigate the purchasing problem before expanding the model or marketing reach.
 
+The [Southeast Asia customer-discovery guide](/blog/customer-discovery-southeast-asia-founders) has an interview and evidence log for testing that buyer question in Indonesia, the Philippines or Vietnam.
+
 If Bali is your base, [BSTC's dated builder events](/events) are a way to meet people testing AI workflows. Joining BSTC and attending are free; guests pay for their own food and drinks. [Join the community](/join?src=blog-state-of-ai-southeast-asia-2026-inline) for the current route, and see [how founders test AI business models](/blog/making-money-with-ai-2026) for a revenue checklist.
 
 ## Frequently asked questions
