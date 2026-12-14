@@ -49,7 +49,7 @@ Ask what a member should be able to do in the first week. A founder might want t
 
 Write three journeys: a new member joins, a current member asks a question, and a moderator handles an irrelevant promotion. For each, list the clicks, information exposed and person responsible. Invite a few people who match the audience to try the journeys and describe where they get stuck. Do not use the test as a claim about all Southeast Asian founders' preferences.
 
-If the community is tied to an in-person event, make the [event page](/events) authoritative for date, venue, admission and food terms. A chat message can point to it. This avoids an old forwarded message becoming the apparent current schedule. The [Bali tech-event hosting guide](/blog/host-tech-event-bali-founder-checklist-2026) has a listing and follow-up checklist.
+If the community is tied to an in-person event, make the [current BSTC event calendar](/events) authoritative for date, venue, admission and food terms. A chat message can point to it. This avoids an old forwarded message becoming the apparent current schedule. The [Bali tech-event hosting guide](/blog/host-tech-event-bali-founder-checklist-2026) has a listing and follow-up checklist.
 
 ## What the current products offer
 

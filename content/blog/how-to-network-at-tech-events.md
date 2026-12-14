@@ -53,7 +53,7 @@ This is a practical conversation guide. Source needed for the previous claims ab
 
 ## The 60-Second Intro
 
-If a BSTC night includes an open mic, keep your introduction short and follow the host's timing. The exact format can change between events; the [event page](/events) is the current source.
+If a BSTC night includes an open mic, keep your introduction short and follow the host's timing. The exact format can change between events; the [current BSTC event calendar](/events) is the source for the next listing.
 
 **A concise introduction:**
 
