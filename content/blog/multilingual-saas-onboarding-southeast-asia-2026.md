@@ -31,6 +31,8 @@ faq:
     answer: "Do not assume so. Language, payment, identity, business process and support expectations can differ within and across markets. Reuse a shared product structure where it works, but test the task and claims with users in each target segment."
   - question: "What should a team test before launching a low-bandwidth mobile onboarding flow?"
     answer: "Test the first-value task on a real target device and network, then repeat with throttled bandwidth, high latency and an interrupted connection. Check load time, form recovery, image weight, text resize, touch targets and assistive technology. Record real user task completion; a simulated score alone is insufficient."
+  - question: "How should a SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese?"
+    answer: "Recruit target users for each language, give them the same first-value task, and ask them to explain instructions, permissions, errors and billing in their own words. Log completion and misunderstandings by locale, review with local language experts, and retest corrected messages."
 ---
 
 **Multilingual onboarding works when a user can choose a language, understand the task and reach the product's first useful result.** Translation alone does not establish that outcome. The [W3C's internationalisation guidance](https://www.w3.org/International/questions/qa-i18n.var), checked 14 December 2026, describes localisation as more than interface text, while [Unicode's CLDR project](https://cldr.unicode.org/) covers locale differences in dates, numbers and other formats. A SaaS team serving Southeast Asia should test those details against a defined customer job.
@@ -94,6 +96,8 @@ Include a first-time user, an invited colleague and a returning user if those pa
 
 Have the local reviewer inspect the same sessions. A participant who completes a step may still misunderstand a permission or the consequence of submitting data. Ask them to paraphrase sensitive instructions. Treat wrong comprehension as a product defect even if the completion metric is high. Do not publish a claim that a translation is “native” or “fully localised” without checking the full journey it describes.
 
+For Indonesian, Filipino and Vietnamese versions, use the same first-value task and a comparable buyer segment in each test. Ask participants to explain the call to action, permission, error and billing message in their own words. Log the exact misunderstood phrase, locale and task result; let a local reviewer revise it, then retest. Treat each locale's result separately rather than averaging all three.
+
 ## Measure first value and support load
 
 Instrument the same meaningful value event across language versions. Define the start of the onboarding cohort, eligibility, market, selected language, product version and completion window. Show the counts behind completion rates. If only a few people used a new locale, review their journeys rather than presenting a precise percentage as a trend. Compare like with like: invited users may behave differently from self-serve signups, and enterprise procurement may take longer than a consumer task.
@@ -135,3 +139,7 @@ Do not assume so. Language, payment, identity, business process and support expe
 ### What should a team test before launching a low-bandwidth mobile onboarding flow?
 
 Test the first-value task on a real target device and network, then repeat with throttled bandwidth, high latency and an interrupted connection. Check load time, form recovery, image weight, text resize, touch targets and assistive technology. Record real user task completion; a simulated score alone is insufficient.
+
+### How should a SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese?
+
+Recruit target users for each language, give them the same first-value task, and ask them to explain instructions, permissions, errors and billing in their own words. Log completion and misunderstandings by locale, review with local language experts, and retest corrected messages.
