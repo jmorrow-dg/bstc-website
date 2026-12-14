@@ -98,18 +98,18 @@ These remain editorial candidates, but the scheduled agent must not treat the cl
 
 ## Recently published (auto-appended by the agent)
 
-- 2026-04-08 — best-coworking-spaces-bali-founders-2026
-- 2026-04-08 — hiring-developers-indonesia-founders-guide-2026
-- 2026-04-08 — cost-of-living-bali-founder-2026
-- 2026-04-08 — bali-vs-chiang-mai-vs-lisbon-founders-2026
-- 2026-04-09 — bali-founder-tax-guide-2026
-- 2026-04-10 — find-technical-cofounder-bali
-- 2026-04-14 — pt-pma-indonesia-founder-playbook-2026
-- 2026-04-15 — best-bali-villas-founder-retreats-team-offsites-2026
-- 2026-04-16 — how-to-run-tech-hackathon-bali-operator-playbook
-- 2026-04-20 — bali-vs-jakarta-for-founders-2026
-- 2026-04-20 — singapore-vcs-guide-southeast-asia-founders-2026
-- 2026-04-23 — end-of-subsidised-ai-claude-code-pricing-sea-founders-2026
+- 2026-04-08 - best-coworking-spaces-bali-founders-2026
+- 2026-04-08 - hiring-developers-indonesia-founders-guide-2026
+- 2026-04-08 - cost-of-living-bali-founder-2026
+- 2026-04-08 - bali-vs-chiang-mai-vs-lisbon-founders-2026
+- 2026-04-09 - bali-founder-tax-guide-2026
+- 2026-04-10 - find-technical-cofounder-bali
+- 2026-04-14 - pt-pma-indonesia-founder-playbook-2026
+- 2026-04-15 - best-bali-villas-founder-retreats-team-offsites-2026
+- 2026-04-16 - how-to-run-tech-hackathon-bali-operator-playbook
+- 2026-04-20 - bali-vs-jakarta-for-founders-2026
+- 2026-04-20 - singapore-vcs-guide-southeast-asia-founders-2026
+- 2026-04-23 - end-of-subsidised-ai-claude-code-pricing-sea-founders-2026
 
 ## Signals queue (weekly timely posts)
 
@@ -138,4 +138,4 @@ Candidate signals (top runs next when the trigger fires):
 
 ## Recently published signals (auto-appended)
 
-- 2026-04-23 — end-of-subsidised-ai-claude-code-pricing-sea-founders-2026
+- 2026-04-23 - end-of-subsidised-ai-claude-code-pricing-sea-founders-2026
