@@ -35,7 +35,7 @@ faq:
     answer: "Compare current workspace hours, pass terms and call-room access on each venue's own site. The BSTC coworking guide records dated checks for BWork and PUCO Rooftop; it does not claim a tested speed or founder-density ranking."
   - question: "How can I meet founders in Canggu?"
     answer: "Check the BSTC events calendar for a dated builder night or networking dinner in Canggu. Joining and attending BSTC events are free; attendees order and pay for their own food and drinks."
-  - question: "What is the best community for remote entrepreneurs in Bali?"
+  - question: "What's the best community for remote entrepreneurs in Bali?"
     answer: "No single group is best for every remote entrepreneur. Look for a current calendar, relevant builder conversations and a clear way to join. BSTC lists free Canggu founder and builder gatherings on its events page; attendees order and pay for their own food and drinks."
   - question: "Which Canggu cafes publish laptop and WiFi conditions?"
     answer: "Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call."
@@ -147,7 +147,7 @@ Compare current workspace hours, pass terms and call-room access on each venue's
 ### How can I meet founders in Canggu?
 Check the BSTC events calendar for a dated builder night or networking dinner in Canggu. Joining and attending BSTC events are free; attendees order and pay for their own food and drinks.
 
-### What is the best community for remote entrepreneurs in Bali?
+### What's the best community for remote entrepreneurs in Bali?
 No single group is best for every remote entrepreneur. Look for a current calendar, relevant builder conversations and a clear way to join. BSTC lists free Canggu founder and builder gatherings on its events page; attendees order and pay for their own food and drinks.
 
 ### Which Canggu cafes publish laptop and WiFi conditions?
