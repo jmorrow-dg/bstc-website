@@ -3,7 +3,7 @@ title: "How to Network at Tech Events Without Being That Person"
 slug: how-to-network-at-tech-events
 date: "2026-03-26"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
+authorRole: Founder, BSTC
 category: guide
 excerpt: "A practical guide to meeting builders at a free BSTC event: ask about their work, offer a useful connection and follow up only when invited."
 updated: "2026-12-14"
@@ -11,7 +11,7 @@ keyTakeaways:
   - "Ask what someone is building before explaining your own project."
   - "Make a specific, relevant offer only if the other person wants it."
   - "Check the current event calendar and join BSTC through the owned signup."
-readTime: "6 min read"
+readTime: "7 min"
 tags:
   - networking
   - tech events
@@ -27,6 +27,7 @@ seo:
     - tech event networking
     - startup networking tips
     - how to introduce yourself at events
+    - networking at Canggu tech events
 faq:
   - question: "How do I network at a tech event in Bali?"
     answer: "Start by asking what the other person is building and what they are trying to learn. Share your own work briefly, listen, and offer an introduction only if it would help. BSTC events are free and have a no-hard-selling rule."
@@ -34,24 +35,34 @@ faq:
     answer: "Check the BSTC event calendar for the next dated builder night or networking dinner in Canggu. A coworking desk and a community event serve different needs. Joining BSTC is free, and attendees pay for their own food and drinks."
   - question: "Should I add everyone I meet to my newsletter?"
     answer: "No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had."
+  - question: "What if I go to a founder event alone?"
+    answer: "Check the current listing so you know the format, then arrive in time for the welcome and ask the host where a new guest can join a conversation. Bring one genuine question about what you are building. You do not need a pitch or a list of people to collect."
 ---
 
 To network at a tech event in Bali, ask what someone is building, listen for a specific problem, and share your own work briefly. Make a relevant introduction only if it is welcome. Bali Startup & Tech Community had [2,850+ members on Meetup from 100+ countries (28 Nov 2026)](https://www.meetup.com/bali-start-ups-tech-community/), but a member count does not tell you whom you will meet at a particular event. Check the [current event calendar](/events) and come ready for a conversation rather than a pitch.
 
 This is a practical conversation guide. Source needed for the previous claims about a specific number of hosted events or introductions, so the advice below is presented as suggestions rather than a measured result.
 
+## TL;DR
+
+- Choose a current event whose format fits the conversation you want.
+- Introduce yourself with the problem you are working on and one question.
+- Listen before offering a resource or introduction.
+- Ask permission before sharing a person's contact or sending a follow-up.
+- Keep community conversation separate from a sales sequence.
+
 ## The 60-Second Intro
 
 If a BSTC night includes an open mic, keep your introduction short and follow the host's timing. The exact format can change between events; the [event page](/events) is the current source.
 
-**The formula that works:**
+**A concise introduction:**
 
 1. **Your name.** Say it clearly.
 2. **What you're building.** Explain the product or problem in one sentence.
 3. **What you're trying to learn.** Ask for feedback or an introduction only when it is relevant.
 4. **Stop and listen.** Give the next person room to speak.
 
-**The formula that fails:**
+**A long backstory:**
 
 - "So, I have this really exciting company, we started in 2019, and originally we were doing X but then we pivoted to Y, and now we're doing Z which is like Uber but for..."
 - A long backstory leaves little room for a useful exchange.
@@ -69,7 +80,7 @@ Try to help before making a request. The earlier claim that this is the single b
 - "I read an article about exactly this problem last week, let me send it to you."
 - "My friend at [Company] is hiring for that exact role. Want me to make an intro?"
 
-People remember the person who helped them. They forget the person who pitched them.
+An offer is useful only if the other person wants it and the resource is relevant. Ask before sharing someone else's contact details.
 
 ### 2. Ask Good Questions
 
@@ -94,14 +105,20 @@ There is no measured deadline after which a connection is "cold". A respectful, 
 
 ### 4. Be Specific About What You Need
 
-"I'm looking for connections" is useless. Everyone is looking for connections.
+"I'm looking for connections" leaves the other person guessing about what would help.
 
 Instead:
 - "I need an introduction to someone who's sold enterprise software to Indonesian banks."
 - "I'm looking for a React developer who's interested in joining a pre-seed AI startup."
-- "I need feedback on my pricing model from someone who's scaled a B2B SaaS past $1M ARR."
+- "I need feedback from someone who has sold this type of B2B SaaS."
 
-The more specific your ask, the more likely someone can actually help you.
+A specific ask lets the other person decide whether they have a relevant idea. It does not oblige them to make an introduction.
+
+## Make an introduction with consent
+
+If two people might benefit from meeting, ask each one separately before connecting them. Give enough context that both can decide: what each person is building, why the conversation may be relevant, and whether they want an email or in-person introduction. Do not hand one person's phone number to the other because you happen to have it. If either declines or does not respond, leave it there.
+
+The same rule applies when you are asking for an investor, hiring or customer introduction. A community event is a chance to learn about people; it is not a source of permission to send a deck or recruitment message. Keep any notes about the conversation brief and private. The [founder hiring guide](/blog/first-five-hires-bali-solo-founder-2026) has a role brief if you are exploring a hire, and the [Bali angel guide](/blog/bali-angel-investors-2026) separates community conversation from a formal pitch route.
 
 ## What Doesn't Work
 
@@ -119,18 +136,20 @@ Adding everyone you met to your newsletter, CRM, or sales sequence. This is the 
 
 ## The BSTC Advantage
 
-BSTC events are designed to make good networking easy:
+BSTC's current event pages give a date, venue and format, so a guest can choose a night that fits. The conversation still depends on who attends and what each person wants to discuss:
 
-- **The host floats.** They're actively introducing people who should meet, based on what they're building and what they need.
-- **No hard selling enforced.** You can relax and have a real conversation without watching your back.
-- **Short introductions when the event has an open mic.** Follow the host's instructions and leave time for others.
-- **A specific event choice.** Check the current listing for the format, venue and date; source needed for the old attendance range.
+- **Ask the host for orientation.** If you are new, ask where to start or whether there is a conversation open to another guest. Do not expect a particular introduction.
+- **Respect no hard selling.** Ask about someone's work before discussing a product or service.
+- **Use a short introduction when the event has an open mic.** Follow the host's instructions and leave time for others.
+- **Check the current listing.** The format, venue and date are more useful than the old unsupported attendance range.
 
-The best networking doesn't feel like networking. It feels like conversation.
+Leave a conversation when it has run its course, thank the person and give others room to speak. A good night can be one useful exchange; there is no quota of cards or contacts.
 
 ## After a coworking day in Canggu
 
 If you spent the day at a desk, use the [Canggu coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for workspace terms and the [BSTC event calendar](/events) for a dated gathering. A desk and an event are separate choices. Joining BSTC is free; attendees order and pay for their own food and drinks.
+
+## Frequently asked questions
 
 ### How do I network at a tech event in Bali?
 Start by asking what the other person is building and what they are trying to learn. Share your own work briefly, listen, and offer an introduction only if it would help. BSTC events are free and have a no-hard-selling rule.
@@ -140,6 +159,9 @@ Check the BSTC event calendar for the next dated builder night or networking din
 
 ### Should I add everyone I meet to my newsletter?
 No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had.
+
+### What if I go to a founder event alone?
+Check the current listing so you know the format, then arrive in time for the welcome and ask the host where a new guest can join a conversation. Bring one genuine question about what you are building. You do not need a pitch or a list of people to collect.
 
 ---
 
