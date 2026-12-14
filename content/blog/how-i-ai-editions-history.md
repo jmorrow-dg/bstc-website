@@ -32,6 +32,8 @@ faq:
     answer: "The original Meetup listing labels the 27 May 2026 night Edition 6, while the older site URL retains an Edition 7 slug."
   - question: "Was Edition 19 held on 11 November 2026?"
     answer: "No. Edition 19 on 11 November 2026 was cancelled and is not counted as a past night in this index."
+  - question: "Can a listed past event be called a recap without attendance records?"
+    answer: "No. An elapsed listing can state its published date, venue and planned format, with the source. A recap of what happened, an attendee count or a photo claim needs a separate event record and permission where relevant."
 ---
 
 How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. Edition 24 was listed for 16 December, but its Meetup page marks it cancelled while Luma still shows registration. Confirm its status with the organiser and check the [current events calendar](/events) before travelling.
@@ -43,9 +45,9 @@ How I AI is Bali Startup & Tech Community's builder night in Canggu. This index 
 - Edition 19 on 11 November was cancelled and is excluded from the past-night list.
 - Check the current event calendar for the next date; the forward listings below were checked 14 December 2026.
 
-## Past editions
+## Elapsed edition listings
 
-Dates and venues below come from the linked event pages. This is an index of available pages, not a claim that every historical edition has a page.
+Dates and venues below come from the linked event pages. This is an index of elapsed listings, not evidence that every planned session took place or that every historical edition has a page.
 
 | Edition | Date | Venue |
 |---|---|---|
@@ -64,6 +66,8 @@ Dates and venues below come from the linked event pages. This is an index of ava
 | [How I AI, Edition 23](/events/how-i-ai-edition-23) | 2026-12-09 | Seoul Soul Project, Canggu |
 
 The [original 27 May Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/314360296/) calls that night Edition 6. Its site URL retains an older Edition 7 slug. A distinct 20 May Edition 6 or 27 May Edition 7 is not verified. The earlier How I Build with AI Edition 1 entry also needs a verified event record before inclusion. Edition 19 on 11 November was cancelled, so it is not counted as a past night.
+
+These links preserve published dates, venues and planned formats. Without an organiser record of proceedings, an attendee count or photo permission, they are listing archives rather than recaps. Add an actual outcome only when its source and permission can be checked.
 
 ## Editions listed ahead on 14 December 2026
 
@@ -113,5 +117,9 @@ The [original Meetup record](https://www.meetup.com/bali-start-ups-tech-communit
 ### Was Edition 19 held on 11 November 2026?
 
 No. Edition 19 on 11 November 2026 was cancelled and is not counted as a past night in this index.
+
+### Can a listed past event be called a recap without attendance records?
+
+No. An elapsed listing can state its published date, venue and planned format, with the source. A recap of what happened, an attendee count or a photo claim needs a separate event record and permission where relevant.
 
 [Join BSTC for free](/join?src=blog-how-i-ai-editions-history-footer) and check the [current event calendar](/events) for the next dated gathering.
