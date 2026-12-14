@@ -1,107 +1,85 @@
 ---
-title: "The AI Stack for Founders in 2026: What Builders Are Actually Using"
+title: "AI Tools for Founders in 2026: Choose a Working Stack"
 slug: ai-tools-founders-2026
 date: "2026-04-03"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: thought-leadership
-excerpt: "We surveyed 50+ founders in the BSTC community about which AI tools they use daily. Not the tools they talk about: the ones they actually ship with. Here's the real stack."
-readTime: "6 min read"
+excerpt: "A founder's method for choosing coding, research and workflow tools without treating an unverified community survey as evidence."
+readTime: "5 min read"
 tags:
   - AI tools
   - founder stack
-  - Claude
-  - ChatGPT
   - AI automation
   - builder tools
+keyTakeaways:
+  - "Choose tools by a repeatable task, a quality check, data handling and total cost rather than a general best-tools list."
+  - "Test a coding assistant on a small real change with review and tests before trusting it with a larger workflow."
+  - "Record current pricing and plan limits from each provider before comparing tools; they can change."
+faq:
+  - question: "What AI tools should a founder start with?"
+    answer: "Start with one repeatable bottleneck. Test a general assistant or coding tool on that task, measure time and error rate, then add automation only if the manual process is understood. The best starting stack depends on your work and data requirements."
+  - question: "How should I compare AI coding tools?"
+    answer: "Give each tool the same small task, repository context and acceptance checks. Compare review time, correctness, test results, data controls and the current plan limits. A generated change still needs human review."
+  - question: "Do founders need an AI automation platform?"
+    answer: "Only after a workflow has clear inputs, approvals, failure handling and a useful outcome. Check the platform's current documentation and pricing against the actual volume of work."
 seo:
-  title: "AI Tools Founders Actually Use in 2026 | BSTC"
-  description: "50+ founders reveal the AI tools they ship with daily. Not hype: real usage data from Bali's largest tech community. Claude, Cursor, n8n, and more."
+  title: "AI Tools for Founders in 2026: Pick a Stack | BSTC"
+  description: "Compare AI coding, research and automation tools with a repeatable founder test. Check quality, data controls and current costs before scaling."
   keywords:
     - AI tools for founders
     - best AI tools 2026
     - AI stack for startups
-    - Claude vs ChatGPT
     - AI automation tools
     - AI for business
 ---
 
-# The AI Tools Founders Are Actually Using
+**The useful AI stack is the smallest set of tools that improves a real founder workflow.** Pick a task, define what a good result looks like, run a controlled trial and record the total cost. The earlier version of this article described a survey of more than 50 BSTC founders and attributed quotes and productivity gains to members. We have no dated survey or consent record for those claims, so they are not evidence for choosing a tool.
 
-Every week at BSTC events, we hear from founders who are building with AI. Not theorising about it: building revenue-generating products and workflows with it. After dozens of "How I Build with AI" conversations, a clear pattern has emerged.
+## Start with a job, not a brand
 
-Here's what the builders in our community are actually using, and why.
+Choose one task that recurs every week: reviewing a small code change, summarising customer interviews, drafting a first response to a support question, or moving structured data between systems. Write down the input, the expected output, the person who approves it and what happens when the tool is wrong.
 
-## Code & Development
+| Job | Example tool category | What to test |
+| --- | --- | --- |
+| Research and writing | General assistant | Source checking, revision time and data handling |
+| Code changes | Coding assistant or editor | Correctness, tests, review effort and repository access |
+| Repeated handoffs | Workflow automation | Error recovery, approvals, logs and run cost |
+| Media production | Image, audio or video tool | Rights, editing time and usable output |
 
-### Cursor
-**What it is:** AI-native code editor built on VS Code.
-**Why founders love it:** It's not an AI assistant bolted onto an editor: the entire editing experience is built around AI pair programming. Founders tell us it cuts development time by 40-60%.
+This is a test plan, not a claim that BSTC members use or endorse a particular product.
 
-**Common use case:** "I describe what I want in natural language, Cursor writes the implementation, I review and ship.": Multiple BSTC members
+## Coding and analysis
 
-### Claude (Anthropic)
-**What it is:** Large language model with strong reasoning and long context windows.
-**Why founders love it:** The 200K context window means you can paste entire codebases, documents, or data sets and get coherent analysis. Founders use it for everything from code review to business strategy.
+A coding assistant can propose changes, but the founder still owns the acceptance criteria, code review and deployment decision. Run the same small, real issue through any candidates you are considering. Record whether the result passes the repository's tests, what you had to repair and how long review took. Product documentation for [Cursor](https://cursor.com/docs) and [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) describes their current workflows; check the live plan and privacy terms before adopting either. For non-code analysis, [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) can keep task context together, subject to the account's available features.
 
-**Common use case:** Complex analysis, document processing, content generation, and code architecture decisions. Several founders in our community use Claude as their primary "thinking partner."
+Avoid treating old tool features as permanent. For example, [OpenAI's current custom GPT guidance](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts), checked 14 December 2026, describes retirement of standard custom GPTs on 11 December 2026 and a migration route. A workflow built on a feature needs a maintenance owner and an exit path.
 
-### ChatGPT (OpenAI)
-**What it is:** The most widely-known LLM, with strong general capabilities.
-**Why founders love it:** Broad capability, strong at creative tasks, and the custom GPT feature lets founders build specialised tools for their team.
+## Automation and sales workflows
 
-**Common use case:** Quick research, brainstorming, customer support drafts, and image generation via DALL-E.
+An automation tool is useful when the steps are already clear. [n8n's documentation](https://docs.n8n.io/) describes hosted and self-hosted workflow options; [Make's help centre](https://help.make.com/) documents visual scenarios. Check the current run limits, data access, human approval steps and failure logs for your own use case. No single platform is universally cheaper or easier.
 
-## Automation & Workflows
+For sales work, define the audience and lawful data source before automating enrichment or outreach. [Clay's enrichment documentation](https://university.clay.com/docs/enrichments) explains how a lookup is run and controlled. A generated prospect list or message still needs review for accuracy, permission and relevance. Do not infer conversion from the fact that a workflow runs.
 
-### n8n
-**What it is:** Open-source workflow automation platform.
-**Why founders love it:** Self-hosted, no per-execution pricing, and deeply customisable. Founders building AI-powered workflows choose n8n because they need fine-grained control over data flow.
+## A two-week trial worksheet
 
-**Common use case:** "We built our entire lead qualification pipeline in n8n: it pulls from Apollo, enriches with Claude, scores with custom logic, and routes to Slack.": BSTC founder
+1. **Write the baseline.** Record how long the current task takes and its error rate over a small sample.
+2. **Set a pass condition.** Example: the output meets a checklist and saves review time without increasing errors.
+3. **Run equivalent work.** Give each candidate the same inputs and human reviewer.
+4. **Price the full path.** Include subscriptions, usage, integration work, review and failures using current provider quotes.
+5. **Decide or remove.** Keep a tool only if the observed benefit justifies the cost and risk. Document who owns the workflow.
 
-### Make (formerly Integromat)
-**What it is:** Visual automation platform.
-**Why founders love it:** Lower learning curve than n8n, good for non-technical founders who need to connect APIs without code.
+If you want to compare real building methods with other founders, see upcoming [How I Build with AI sessions](/how-i-build-with-ai) and [join BSTC](/join?src=blog-ai-tools-founders-2026-inline). BSTC events are free to attend; participants pay for their own food and drinks.
 
-## Sales & GTM
+## Frequently asked questions
 
-### Apollo.io
-**What it is:** Sales intelligence and engagement platform.
-**Why founders love it:** Prospecting, enrichment, and outreach in one tool. When combined with AI (Claude for personalisation, n8n for automation), it becomes a self-running outreach engine.
+### What AI tools should a founder start with?
+Start with one repeatable bottleneck. Test a general assistant or coding tool on that task, measure time and error rate, then add automation only if the manual process is understood. The best starting stack depends on your work and data requirements.
 
-### Clay
-**What it is:** Data enrichment and outreach tool with AI capabilities.
-**Why founders love it:** The waterfall enrichment approach (try multiple data sources, keep the best result) produces higher-quality prospect data than any single tool.
+### How should I compare AI coding tools?
+Give each tool the same small task, repository context and acceptance checks. Compare review time, correctness, test results, data controls and the current plan limits. A generated change still needs human review.
 
-## Design & Content
+### Do founders need an AI automation platform?
+Only after a workflow has clear inputs, approvals, failure handling and a useful outcome. Check the platform's current documentation and pricing against the actual volume of work.
 
-### DALL-E / Midjourney
-**What it is:** AI image generation.
-**Why founders love it:** Event graphics, social media assets, product mockups: generated in minutes instead of hours.
-
-### Descript
-**What it is:** AI-powered audio/video editor.
-**Why founders love it:** Edit audio by editing a transcript. Remove filler words automatically. Generate show notes. Essential for founders launching podcasts.
-
-## The Pattern: Build Stacks, Not Point Solutions
-
-The founders who are getting the most value from AI aren't using one tool: they're building stacks. A typical high-performing AI stack looks like:
-
-1. **Thinking:** Claude or ChatGPT for strategy, analysis, writing
-2. **Building:** Cursor for development
-3. **Automating:** n8n or Make for workflow orchestration
-4. **Selling:** Apollo + Clay for prospecting, AI for personalisation
-5. **Creating:** DALL-E for visuals, Descript for audio/video
-
-The key insight: AI tools are most powerful when they're connected to each other and to your specific business context. A standalone AI chatbot is interesting. An AI-powered pipeline that prospects, qualifies, personalises, and follows up automatically is a revenue engine.
-
-## What's Next
-
-The AI tool landscape is evolving weekly. New tools ship, existing tools add AI features, and the cost of intelligence keeps dropping. What doesn't change is the principle: **the founders who win are the ones who build systems, not the ones who experiment with tools.**
-
-If you want to see how founders are actually building these stacks, join us at the next "How I Build with AI" session. Every edition features a different builder showing their real workflow: live, unscripted, with no pitch.
-
----
-
-*[See upcoming "How I Build with AI" sessions](/how-i-build-with-ai) or [join the BSTC community](/join?src=blog-ai-tools-founders-2026-inline) to connect with 2,850+ members on Meetup from 100+ countries (28 Nov 2026).*
+*Provider documentation checked 14 December 2026. Product features, availability and prices may change.*
