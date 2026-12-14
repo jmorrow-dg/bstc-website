@@ -29,6 +29,8 @@ faq:
     answer: "Set a schedule based on how much data the business can afford to lose and how quickly it must resume. Test a representative restore after setup and changes, record the result, and repeat often enough to catch broken backups before an incident."
   - question: "What should a two-person incident plan contain?"
     answer: "Name the first contact and backup contact, a secure way to reach them, the systems to isolate or revoke, the evidence to preserve, the person who decides on customer or regulator notices, and the steps to restore and review. Get qualified help for applicable notice duties."
+  - question: "What should an Indonesian startup check before using an overseas cloud service for personal data?"
+    answer: "Map which personal data leaves Indonesia, who controls and processes it, the destination and onward access, security and deletion terms, and the proposed transfer basis under Article 56 of the PDP Law. Obtain qualified advice on the current and upcoming implementing rules before relying on a contract or consent alone."
 ---
 
 **A remote founder team can start its security plan with an account inventory, strong sign-in, tested backups and a written recovery contact.** The [Australian Cyber Security Centre's small business handbook, published October 2026](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook), recommends multi-factor authentication, timely updates and backups that can be restored. [NIST's Cybersecurity Framework 2.0 small business guide](https://www.nist.gov/itl/smallbusinesscyber/nist-cybersecurity-framework-0) gives a wider structure: govern, identify, protect, detect, respond and recover. A small team can apply that structure with a short working document.
@@ -74,6 +76,14 @@ Set automatic security updates where possible and give someone responsibility fo
 The [Australian handbook's device and network section](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/protecting-devices-systems-and-networks) covers updates, backups and network safeguards. A private home or coworking network does not automatically make a device trusted; business accounts still need strong sign-in and current software. Use secure connections and the access method approved for the company's systems. Do not treat an unknown public network as a reason to copy sensitive files to a personal account.
 
 Keep customer data in the approved system and share links with scoped permissions instead of duplicating files into multiple personal drives. When a contractor needs a sample, use the minimum data required and remove unnecessary identifiers. Review who can export records, because an ordinary reader permission may include bulk download. A small monthly access review can catch stale invitations and unexpected administrator roles.
+
+## Check an overseas cloud transfer before enabling it
+
+For an Indonesian business, list the personal data that a cloud service would receive, the controller and processor, storage region, remote support access, backups and subcontractors. A region label on a sales page is not a complete data-flow map. Ask the provider for its contract, security controls, breach support, retention and deletion route, and changes to its subprocessors. Record the actual product and account settings, not a generic promise about a vendor's infrastructure.
+
+[Article 56 of Indonesia's PDP Law](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang%2Bnomor%2B27%2Btahun%2B2022) sets a sequence for transfer to a controller or processor outside Indonesia: consider an equivalent or higher protection level, then adequate binding protection if that is unmet, then data-subject consent if neither condition is met. The founder should not treat a checkbox as a universal shortcut. Ask qualified Indonesian counsel which current mechanism fits the destination, recipient and processing purpose.
+
+An [official November 2026 Bawaslu notice](https://makassar.bawaslu.go.id/berita/pp-332026-berlaku-januari-2027-kpu-dan-bawaslu-wajib-siapkan-tata-kelola-pelindungan-data) says Government Regulation 33 of 2026 adds implementation detail from January 2027. Recheck the authentic text and effective date before launch, especially for a service that will keep operating after that transition. Put the transfer decision beside the team's access and incident records; security settings alone do not settle the legal transfer basis.
 
 ## Back up what the business must recover
 
@@ -122,3 +132,7 @@ Set a schedule based on how much data the business can afford to lose and how qu
 ### What should a two-person incident plan contain?
 
 Name the first contact and backup contact, a secure way to reach them, the systems to isolate or revoke, the evidence to preserve, the person who decides on customer or regulator notices, and the steps to restore and review. Get qualified help for applicable notice duties.
+
+### What should an Indonesian startup check before using an overseas cloud service for personal data?
+
+Map which personal data leaves Indonesia, who controls and processes it, the destination and onward access, security and deletion terms, and the proposed transfer basis under Article 56 of the PDP Law. Obtain qualified advice on the current and upcoming implementing rules before relying on a contract or consent alone.
