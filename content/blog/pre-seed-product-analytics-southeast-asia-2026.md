@@ -31,6 +31,8 @@ faq:
     answer: "Treat identifiable data and interview notes separately from routine event measurement. Check the applicable privacy rules, notice, consent or other lawful basis, access, retention and vendor terms for each country before sending personal data to a tool."
   - question: "How should a Singapore SaaS team document consent and notice under the PDPA?"
     answer: "Map each personal-data field to a specific purpose and show the relevant notice before collection. Record which consent route or exception the team relies on, the notice version, when it was shown, any consent or withdrawal event, and downstream vendors. Check the PDPC guidance and obtain advice for the actual product flow."
+  - question: "What if the activation event changes during a product test?"
+    answer: "Record the old and new event definitions, code release time, affected cohorts and reason for the change. Mark a break in the activation series. Recalculate both periods from the same retained raw events only if the data and rules allow it; otherwise start a new baseline and do not claim a before-and-after lift."
 ---
 
 **At pre-seed, product analytics should answer whether a defined customer reached a defined value, then what the team should change.** A dashboard full of page views cannot answer that by itself. The [analytics event guidance](https://support.google.com/analytics/answer/9267735), checked 14 December 2026, distinguishes a `sign_up` from later actions such as `generate_lead` or `purchase`, and says recommended events require implementation rather than appearing automatically. Those names are examples, not a universal product metric. The founder must decide which action proves the product's promise was delivered.
@@ -111,6 +113,10 @@ Set one short review meeting. Bring the event-QA status, a table of new eligible
 
 Choose one decision: improve a setup step, change a customer segment, test a new onboarding explanation or stop a feature that nobody uses. State the predicted effect and when it will be checked. Keep a decision log with the previous metric definition. If the metric changes, mark a break in the series. Otherwise a dashboard can appear to improve simply because the event trigger was renamed or duplicated.
 
+### Preserve the cohort break when activation changes
+
+If a team discovers mid-test that its first-value event fires on a click instead of a completed outcome, freeze the old definition in the event dictionary. Record the corrected trigger, release time, affected cohorts, exclusions and owner. Keep raw counts under each definition separate. Only recalculate both periods with one common rule when retained raw events support the same test for every cohort; label the reconstruction and its limits. Otherwise begin a new baseline. Tell the pilot buyer and product team which chart segments cannot be compared, rather than describing the definition change as a product improvement. The [analytics implementation guidance](https://support.google.com/analytics/answer/9267735) is a reminder to verify what actually fires before interpreting a report.
+
 When a B2B account reaches first value, connect that evidence to the [pilot end-decision worksheet](/blog/first-enterprise-pilot-southeast-asia-founder-guide). Activation is useful only if the buyer's real outcome and commercial decision also move. A small team can manage this in a shared document before investing in a heavier analytics stack.
 
 For peer feedback while building from Bali, [join BSTC for free](/join?src=blog-pre-seed-product-analytics-southeast-asia-2026-inline) and check a current [BSTC event](/events). Guests pay for their own food and drinks. Share metric definitions and methods with peers without exposing customer personal data.
@@ -140,3 +146,7 @@ Treat identifiable data and interview notes separately from routine event measur
 ### How should a Singapore SaaS team document consent and notice under the PDPA?
 
 Map each personal-data field to a specific purpose and show the relevant notice before collection. Record which consent route or exception the team relies on, the notice version, when it was shown, any consent or withdrawal event, and downstream vendors. Check the PDPC guidance and obtain advice for the actual product flow.
+
+### What if the activation event changes during a product test?
+
+Record the old and new event definitions, code release time, affected cohorts and reason for the change. Mark a break in the activation series. Recalculate both periods from the same retained raw events only if the data and rules allow it; otherwise start a new baseline and do not claim a before-and-after lift.

@@ -133,7 +133,7 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [x] How can a first enterprise pilot define a support boundary before procurement? The pilot owner now has a support-boundary worksheet and exact FAQ, linked to the support and contract owners; no unmeasured service-level promise was added (14 Dec 2026).
 - [ ] What should a founder ask a buyer before proposing usage-based SaaS pricing? Check the pricing owner and test a real invoice scenario.
 - [x] How should a startup calculate the staff cost of manual support before adding AI drafts? The Indonesian AI-support owner now has a same-issue cost-per-correct-resolution worksheet and exact FAQ linked to the support-channel owner; no unmeasured savings claim was added (14 Dec 2026).
-- [ ] What should a pre-seed founder do when an activation event changes definition mid-test? Check the product-analytics owner and document the cohort break.
+- [x] What should a pre-seed founder do when an activation event changes definition mid-test? The product-analytics owner now has a versioned cohort-break process and exact FAQ; it forbids an unsupported before-and-after lift (14 Dec 2026).
 - [ ] How can a team ask users about a translated error message without leading them? Check the multilingual onboarding owner and W3C guidance.
 - [ ] What should an Indonesian-language research plan do with participant recordings after synthesis? Check the research owner and current privacy rules.
 - [ ] What should a remote founder team test in a backup-restore drill? Check current cyber-authority guidance and the security owner.
