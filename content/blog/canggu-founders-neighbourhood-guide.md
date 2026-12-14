@@ -39,6 +39,8 @@ faq:
     answer: "No single group is best for every remote entrepreneur. Look for a current calendar, relevant builder conversations and a clear way to join. BSTC lists free Canggu founder and builder gatherings on its events page; attendees order and pay for their own food and drinks."
   - question: "Which Canggu cafes publish laptop and WiFi conditions?"
     answer: "Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call."
+  - question: "Is a cafe or coworking pass better for a customer call in Canggu?"
+    answer: "For a confidential or time-critical call, compare a bookable focus room and its pass terms with the cafe's stated laptop policy and live seating. BWork and PUCO publish day-pass and focus-room terms; cafe pages do not guarantee a private call space or a minimum-spend amount for your visit. Confirm both with the venue before relying on either."
 ---
 
 For a founder choosing where to work in Canggu, compare a current desk pass with the events you can actually attend. On 14 December 2026, [BWork's own Canggu membership page](https://bwork.id/membership/canggu/) listed a Rp299K day pass and a Rp3,850K unlimited month. Those are venue prices, not a general cost-of-living benchmark. The [BSTC events calendar](/events) is the separate route for dated, free builder and networking gatherings.
@@ -46,6 +48,12 @@ For a founder choosing where to work in Canggu, compare a current desk pass with
 This guide covers workspaces, meeting people and moving decisions. Source needed for the older claims that Canggu spans a specific distance or has one of the world's highest concentrations of founders; neither claim is used to rank it here.
 
 For a **cafe work session**, the best choice is the place whose stated laptop, power and seating conditions fit your actual task. [Roasted Canggu](https://roastedcafecanggu.com/visit), [LOOP Pererenan](https://loopbali.com/work-friendly-cafe-canggu) and [ZIN Cafe](https://zin.world/zin-cafe/) each publish some work conditions on their own sites, checked 14 December 2026. No quietness or internet speed was measured by BSTC, so treat these as options to test, not a ranked list.
+
+## Cafe or day pass for a customer call?
+
+Compare the full cost and the privacy needed for the particular call, not just whether WiFi is advertised. [BWork Canggu](https://bwork.id/membership/canggu/) lists a Rp299K day pass with one focus-room hour, subject to limited walk-in availability. [PUCO Rooftop](https://pucorooftop.com/coworking-space/) lists an IDR 150K eight-hour communal pass and an IDR 200K 24-hour day pass with one focus-room hour, subject to availability. These first-party terms were checked 14 December 2026; confirm the room and any added charge before paying.
+
+Roasted and LOOP publish laptop, WiFi and seating information, but their cited work pages do not promise a private call table or state a visit-wide minimum spend. ZIN asks workers to use designated areas. Ask staff about calls, seating and current food-order expectations, then budget from the live menu. For a confidential buyer conversation, test the focus room and a mobile-data backup. For writing or email, a cafe may fit after a short on-site trial. No venue's advertised WiFi speed is a measured guarantee at your seat.
 
 ## TL;DR
 
@@ -152,6 +160,9 @@ No single group is best for every remote entrepreneur. Look for a current calend
 
 ### Which Canggu cafes publish laptop and WiFi conditions?
 Roasted Canggu says laptops are welcome all day with WiFi and power at its long bench. LOOP Pererenan lists an indoor work area, WiFi and power near the Canggu boundary. ZIN Cafe lists a separate work area and WiFi. Recheck each venue's current policy and seating before a call.
+
+### Is a cafe or coworking pass better for a customer call in Canggu?
+For a confidential or time-critical call, compare a bookable focus room and its pass terms with the cafe's stated laptop policy and live seating. BWork and PUCO publish day-pass and focus-room terms; cafe pages do not guarantee a private call space or a minimum-spend amount for your visit. Confirm both with the venue before relying on either.
 
 ---
 
