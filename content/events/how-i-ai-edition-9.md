@@ -8,8 +8,8 @@ venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
 status: completed
 capacity: 60
-rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/
-description: "Builders share the AI tools, workflows, and revenue behind their products. Open floor, Intel Drop, and two Builder Spotlights. Real numbers, no theory."
+rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/314360301/
+description: "Archived invitation for How I AI. The Meetup listing planned an open floor, AI Intel Drop, Builder Spotlights and dinner; this is not a verified recap."
 seo:
   title: "How I AI: Edition #9 | BSTC Bali"
   description: "Wed June 10 at Seoul Soul Project, Canggu. The builder-focused series about profiting from AI. Free entry. Order your own dinner and drinks at the venue."
@@ -22,21 +22,26 @@ seo:
 
 The ninth edition of **How I AI**: BSTC's builder-focused series about profiting from AI.
 
+This page preserves the [published Meetup invitation](https://www.meetup.com/bali-start-ups-tech-community/events/314360301/), checked 14 December 2026. Its programme was planned, and a verified recap of the talks, attendance and photos is not yet available.
+
+Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
+
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
-**Format:**
-- 6:30 PM: Open floor: share what you're shipping with AI
-- 7:00 PM: Intel Drop: the week in AI, broken down
-- 7:30 PM: Builder Spotlight #1: real product, real revenue
-- 8:00 PM: Builder Spotlight #2: real product, real revenue
-- 8:30 PM: Open networking & dinner
+**Published invitation format (not a recap):**
+- 6:00 PM: Doors open for informal conversation
+- 6:30 PM: Welcome and Money Round, an open floor for projects and experiments
+- 7:00 PM: AI Intel Drop
+- 7:15 PM: Dinner and drinks break
+- 7:30 PM: Planned Builder Spotlights and questions
+- 8:00 PM onwards: Open networking
 
 **Who this is for:**
 - Founders integrating AI into their products
 - Engineers building AI-powered features
 - Operators automating workflows with AI
 
-Free entry. You order and pay for your own food and drinks at the venue, which supports the host. RSVP on MeetUp.
+The published invitation offered free entry and asked guests to order and pay for their own food and drinks. This archived page is not an RSVP for a future event. See [upcoming BSTC events](/events) for current dates.
 
 ## More in this series
 
