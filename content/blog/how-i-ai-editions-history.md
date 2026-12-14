@@ -11,7 +11,7 @@ seo:
   description: "Find How I AI and How I Build with AI editions by date and venue. Explore past event pages and the free Wednesday events in Canggu, Bali."
 ---
 
-How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links the editions with verified pages on this site and separates elapsed dates from upcoming events. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. The next listed free night is Edition 24 on 16 December; check the [current events calendar](/events) before travelling.
+How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. At that check, the next listed free night was Edition 24 on 16 December; check the [current events calendar](/events) before travelling.
 
 ## Past editions
 
@@ -35,9 +35,9 @@ Dates and venues below come from the linked event pages. This is an index of ava
 
 The [original 27 May Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/314360296/) calls that night Edition 6. Its site URL retains an older Edition 7 slug. A distinct 20 May Edition 6 or 27 May Edition 7 is not verified. The earlier How I Build with AI Edition 1 entry also needs a verified event record before inclusion. Edition 19 on 11 November was cancelled, so it is not counted as a past night.
 
-## Upcoming editions
+## Editions listed ahead on 14 December 2026
 
-Every Wednesday, 6:00 to 9:00 PM WITA at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu. Free entry; order and pay for your own food and drinks.
+The dated listings below are for Wednesdays, 6:00 to 9:00 PM WITA at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu. Free entry; order and pay for your own food and drinks. A listed date becomes an archive after it passes; use the current event page to check any change.
 
 | Edition | Date | Venue |
 |---|---|---|
