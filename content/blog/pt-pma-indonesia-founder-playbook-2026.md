@@ -8,9 +8,9 @@ authorRole: Co-founder, BSTC
 category: guide
 readTime: "8 min"
 tags: ["PT PMA", "indonesia", "founders", "incorporation", "bali", "legal", "company setup"]
-excerpt: "A PT PMA setup checklist for founders using Indonesia's November 2026 capital-rule amendment, official OSS links and questions for qualified advisers."
+excerpt: "A PT PMA setup checklist using Indonesia's current capital rules, official OSS links and questions for qualified advisers."
 keyTakeaways:
-  - "The November 2026 amendment sets a Rp2.5 billion issued and paid-up capital minimum per PT PMA unless another law provides otherwise."
+  - "The November 2026 amendment retains the Rp2.5 billion issued and paid-up capital minimum per PT PMA and narrows the capital-use exceptions."
   - "Capital is restricted in the company account for at least 12 months, with specified exceptions for assets, building construction and machinery or equipment; ordinary operations are not listed in the amended exception."
   - "A separate investment-value requirement depends on the activity and location; check the current KBLI and exceptions with an adviser."
   - "Get written quotes for setup, licensing, accounting and any work-permission steps before choosing an agent."
@@ -29,11 +29,11 @@ faq:
     answer: "Audit duties depend on the company's circumstances and current rules. This guide does not establish a universal requirement. Ask an Indonesian accountant or corporate lawyer to assess your company."
 seo:
   title: "PT PMA Indonesia 2026: Capital and Setup Guide"
-  description: "PT PMA setup in Indonesia: the November 2026 capital amendment, OSS and KBLI checks, a quote worksheet and questions for a qualified adviser."
+  description: "PT PMA setup in Indonesia: current capital and investment rules, OSS and KBLI checks, a quote worksheet and questions for a qualified adviser."
   keywords: ["PT PMA setup", "indonesia company registration", "PT PMA cost", "foreign company indonesia", "bali incorporation", "PT PMA timeline", "KBLI codes", "indonesia business license"]
 ---
 
-**A PT PMA is an Indonesian company structure for foreign investment, with a capital rule that changed in November 2026.** The [current Investment Ministry amendment, Regulation No. 7 of 2026](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf), published 19 November and checked 14 December 2026, states in **Article 26(11)** a minimum **Rp2.5 billion in issued and paid-up capital per limited liability company**, unless another law provides otherwise. **Article 27** restricts moving that capital from the company account for at least 12 months, with specified exceptions. A separate investment-value requirement also needs assessment for the actual activity and location.
+**A PT PMA is an Indonesian company structure for foreign investment; check both its capital minimum and the permitted uses of that capital.** The [2025 Investment Ministry regulation](https://jdih-storage.bkpm.go.id/jdih/jdih/2025Permeninvest005Eng-.pdf) already stated a **Rp2.5 billion issued and paid-up capital minimum per limited liability company**. The [November 2026 amendment](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf), checked 14 December 2026, retains that minimum in **Article 26(11)** unless another law provides otherwise, while **Article 27** narrows the exceptions to the 12-month restriction on moving the capital from the company account. A separate investment-value requirement also needs assessment for the actual activity and location.
 
 These are company rules, not a personal [Bali living-cost budget](/blog/cost-of-living-bali-founder-2026) or a promise that a particular founder qualifies. Take the activity and ownership facts to a qualified Indonesian corporate adviser before paying an agent or filing through [OSS, Indonesia's business-licensing portal](https://oss.go.id/id).
 
