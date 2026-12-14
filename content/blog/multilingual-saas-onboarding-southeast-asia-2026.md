@@ -96,7 +96,7 @@ Include a first-time user, an invited colleague and a returning user if those pa
 
 Have the local reviewer inspect the same sessions. A participant who completes a step may still misunderstand a permission or the consequence of submitting data. Ask them to paraphrase sensitive instructions. Treat wrong comprehension as a product defect even if the completion metric is high. Do not publish a claim that a translation is “native” or “fully localised” without checking the full journey it describes.
 
-For Indonesian, Filipino and Vietnamese versions, use the same first-value task and a comparable buyer segment in each test. Ask participants to explain the call to action, permission, error and billing message in their own words. Log the exact misunderstood phrase, locale and task result; let a local reviewer revise it, then retest. Treat each locale's result separately rather than averaging all three.
+For Indonesian, Filipino and Vietnamese versions, give comparable users the same first-value task. Trigger a validation error, then ask “What happened?” and “What would you do next?” without suggesting the expected fix. Check whether the user finds the field and understands the correction; [W3C's form checks](https://www.w3.org/WAI/test-evaluate/preliminary/) call for clear, specific error guidance. Log each misunderstanding, revise with a local reviewer and retest by locale.
 
 ## Measure first value and support load
 

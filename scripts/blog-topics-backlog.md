@@ -134,7 +134,7 @@ Each item needs a current owner-page and primary-source check before drafting. U
 - [ ] What should a founder ask a buyer before proposing usage-based SaaS pricing? Check the pricing owner and test a real invoice scenario.
 - [x] How should a startup calculate the staff cost of manual support before adding AI drafts? The Indonesian AI-support owner now has a same-issue cost-per-correct-resolution worksheet and exact FAQ linked to the support-channel owner; no unmeasured savings claim was added (14 Dec 2026).
 - [x] What should a pre-seed founder do when an activation event changes definition mid-test? The product-analytics owner now has a versioned cohort-break process and exact FAQ; it forbids an unsupported before-and-after lift (14 Dec 2026).
-- [ ] How can a team ask users about a translated error message without leading them? Check the multilingual onboarding owner and W3C guidance.
+- [x] How can a team ask users about a translated error message without leading them? The multilingual onboarding owner now uses neutral prompts after a triggered error, with W3C form-check guidance and locale-by-locale retest (14 Dec 2026).
 - [ ] What should an Indonesian-language research plan do with participant recordings after synthesis? Check the research owner and current privacy rules.
 - [ ] What should a remote founder team test in a backup-restore drill? Check current cyber-authority guidance and the security owner.
 - [ ] How should a founder separate partner introductions from paid referrals in a channel pilot? Check the partner-channel and contract owners.
