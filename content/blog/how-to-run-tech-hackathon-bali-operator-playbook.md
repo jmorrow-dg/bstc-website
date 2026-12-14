@@ -4,7 +4,7 @@ slug: how-to-run-tech-hackathon-bali-operator-playbook
 date: "2026-04-16"
 updated: "2026-12-14"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
+authorRole: Founder, BSTC
 category: guide
 readTime: "8 min"
 tags: ["hackathon", "bali", "events", "operator playbook", "community", "BSTC", "tech events"]
@@ -24,12 +24,22 @@ faq:
 seo:
   title: "Plan a Tech Hackathon in Bali | BSTC Guide"
   description: "Plan a Bali tech hackathon with a practical checklist for format, venue, budget quotes, sponsors, food, judging and follow-up."
-  keywords: ["how to run hackathon bali", "bali hackathon", "tech hackathon indonesia", "organise hackathon bali", "hackathon operator playbook"]
+  keywords: ["how to run hackathon bali", "bali hackathon", "tech hackathon indonesia", "organise hackathon bali", "hackathon operator playbook", "bali tech event planning"]
 ---
 
 **A Bali hackathon starts with a clear participant outcome, a feasible format and written supplier quotes.** If you are choosing a 2027 date, check Indonesia's [official 2027 public-holiday schedule](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027): the government lists Nyepi on 8 March 2027 (checked 14 December 2026). Confirm local restrictions with your venue before publishing a date.
 
 This is a planning framework for a *possible first BSTC hackathon*. It does not describe a BSTC hackathon that has already happened. Use actual local quotes for your date and format.
+
+For a shorter talk or founder meetup without teams, judging or prizes, use the [Bali tech-event hosting checklist](/blog/host-tech-event-bali-founder-checklist-2026).
+
+## TL;DR
+
+- Define the participant outcome and format before asking a venue for a quote.
+- Confirm room access, power, internet, food, accessibility and cancellation terms in writing.
+- Publish the rules, judging criteria and any prize terms before registration opens.
+- Distinguish a planned first event from a completed BSTC hackathon.
+- Use the current event calendar for actual dates; do not convert a planning guide into an RSVP.
 
 ## Decide what participants should leave with
 
@@ -80,6 +90,14 @@ Tell judges what they are scoring before anyone builds. A simple rubric might co
 
 If prizes include introductions, credits or services, secure those offers before publication and explain the conditions. Do not imply an investor meeting or funding decision is guaranteed.
 
+## Rehearse the failure points
+
+Before people arrive, run one dry test with the actual equipment and a connection load that resembles the planned format. Ask who can restore sound or Wi-Fi, who can pause the programme, and whether a phone hotspot is sufficient for a demonstration rather than assuming it will cover every participant. Have a low-tech submission route if the presentation system fails. Confirm that the person holding venue keys or approving access will be on site for the full booked period.
+
+For multi-day formats, write down overnight access, supervision, transport home and the venue's safety responsibilities. Do not treat participant enthusiasm as consent to an unsafe schedule. Give each team a way to report a conduct problem privately and say who will act on it. If the venue has a capacity limit or local noise condition, design the schedule around it rather than hoping that a late demo will be exempt.
+
+Keep a change log once the invitation is public. If a speaker, prize, venue or time changes, update the event page and tell registered people through the channel they used. A copy of the original listing helps resolve what was promised. These steps are part of the cost of the event and should have an assigned organiser, not an unowned last-minute task.
+
 ## After the event
 
 Ask participants what worked, share projects only with their consent, thank the venue and sponsors, and publish a factual recap if you have verified details and photo permissions. A recap should distinguish registrations from attendance and should not invent project outcomes. Bring interested builders to a current [BSTC event](/events) or the [community](/community) for follow-up.
@@ -90,7 +108,7 @@ To test interest in a future hackathon, [join BSTC](/join?src=blog-hackathon-pla
 
 ### Has BSTC already run a hackathon in Bali?
 
-This article is a planning framework for a possible first BSTC hackathon. It does not document a completed BSTC hackathon. Check the [BSTC events calendar](/events) for announced events.
+This article is a planning framework for a possible first BSTC hackathon. It does not document a completed BSTC hackathon. Check the BSTC events calendar for announced events.
 
 ### How much does a Bali hackathon cost?
 

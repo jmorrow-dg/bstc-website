@@ -56,7 +56,7 @@ How this works: two queues.
 - [x] Visa runs are dead: the new reality of staying in Bali long-term (absolute claim unsupported; current visa-run decision section added to existing visa owner guide)
 - [x] How to get Indonesian press coverage for your startup (verified newsroom routes and source-led pitch workflow, 14 Dec 2026)
 - [ ] The community-led growth playbook: lessons from BSTC's first 2,500 members
-- [ ] How to host a tech event in Bali: venues, sponsors, logistics
+- [x] How to host a tech event in Bali: venues, sponsors, logistics (distinct meetup-hosting checklist and venue worksheet, 14 Dec 2026)
 - [ ] Indonesia's e-commerce founder boom: who's winning in 2026
 - [ ] The Bali founder's guide to mental health and avoiding burnout
 - [ ] How to find a co-working space that matches your work style
