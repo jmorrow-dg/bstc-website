@@ -41,4 +41,4 @@ Our 40th Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 10 Decemb
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-Free entry; order and pay for your own food and drinks. [RSVP on Luma](https://luma.com/bqa10v0m?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+The [archived Luma listing](https://luma.com/bqa10v0m) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The open mic and talks above describe the planned format, not a verified recap. See [upcoming BSTC events](/events) and [join the community](/join?src=event-networking-drinks-dinner-canggu-40-archive) for current dates.

@@ -6,7 +6,7 @@ time: "18:30"
 endTime: "22:00" # from the Luma 43kdn9aw listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
-status: upcoming
+status: completed
 capacity: 80
 announced: "2026-10-25T19:34:21+08:00"
 rsvpUrl: https://luma.com/43kdn9aw?utm_source=website
@@ -36,4 +36,4 @@ Our 39th Community Networking Dinner/Drinks Event, 6:30 PM on Thursday 12 Novemb
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-Free entry; order and pay for your own food and drinks. [RSVP on Luma](https://luma.com/43kdn9aw?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+The [archived Luma listing](https://luma.com/43kdn9aw) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The open mic and talks above describe the planned format, not a verified recap. See [upcoming BSTC events](/events) and [join the community](/join?src=event-networking-drinks-dinner-canggu-39-archive) for current dates.
