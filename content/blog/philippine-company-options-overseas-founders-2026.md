@@ -35,6 +35,8 @@ faq:
 
 This is a decision checklist for overseas founders, not a filing instruction for a particular company. For a city choice, see [Manila versus Cebu](/blog/manila-vs-cebu-for-founders-2026). For a regional employer comparison, see the [cross-border team guide](/blog/cross-border-team-setup-southeast-asia-2026).
 
+If public support is part of the plan, the [Philippine startup-grants guide](/blog/philippines-startup-grants-programmes-2026) checks the revised DICT tracks and dated DOST calls, including applicant nationality rules.
+
 ## TL;DR
 
 - Map customers, contracting entity, staff, owners and the founder's own activities.
