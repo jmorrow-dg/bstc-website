@@ -33,7 +33,7 @@ How this works: two queues.
 - [x] The SEA founder's guide to Singapore VCs: who invests, cheque sizes, how to pitch
 - [x] Jakarta vs Bali for founders in 2026: capital, talent, and lifestyle compared
 - [x] Bangkok for tech founders: the honest 2026 guide (cost, visas, ecosystem)
-- [ ] Manila vs Cebu: where should English-speaking founders build in the Philippines
+- [x] Manila vs Cebu: where should English-speaking founders build in the Philippines
 - [ ] Kuala Lumpur for founders: the underrated SEA hub (MDEC, tax, visas)
 - [ ] Ho Chi Minh City vs Hanoi: two founder hubs, two very different plays
 - [ ] Da Nang for founders: Vietnam's quiet builder city
