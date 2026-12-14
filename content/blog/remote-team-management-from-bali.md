@@ -4,10 +4,10 @@ slug: remote-team-management-from-bali
 updated: "2026-12-14"
 date: "2026-03-22"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
-category: thought-leadership
+authorRole: Founder, BSTC
+category: guide
 excerpt: "Set time-zone overlap, decision records and response rules for a distributed team led from Bali, with a worksheet founders can adapt."
-readTime: "6 min read"
+readTime: "8 min"
 tags:
   - remote work
   - team management
@@ -25,6 +25,8 @@ faq:
     answer: "List every teammate's local hours, choose a small shared decision window and put updates in a written record. Agree on response expectations and an urgent escalation route before the schedule becomes a problem."
   - question: "Are Bali team retreats always cheaper than an office?"
     answer: "No universal cost comparison is supported. Price flights, accommodation, workspace, travel time and the work to be done using current quotes, then compare that with your actual alternatives."
+  - question: "What should a remote-team handoff include?"
+    answer: "Name the current state, next decision or deliverable, owner, deadline, blocker and where the relevant source record lives. Write it so the next teammate can act without waiting for a live call. Agree on an escalation route for work that truly cannot wait."
 seo:
   title: "Managing a Remote Team from Bali | BSTC"
   description: "A practical Bali remote-team system: time-zone overlap, written decisions, response rules and a simple operating worksheet for founders."
@@ -40,6 +42,14 @@ seo:
 **Managing a remote team from Bali starts with a shared working agreement.** Bali uses [Central Indonesian Time, UTC+8, with no daylight saving](https://www.timeanddate.com/time/zone/indonesia/bali). That fixed clock makes planning possible, but colleagues elsewhere may change clocks during the year. Set overlap, decisions and response rules from the team's actual locations, then review the arrangement after it has been used. Source checked 14 December 2026.
 
 The earlier version of this article attributed practices to hundreds of BSTC founder conversations and included an unnamed founder quote. We have no dated interview record or permission for those claims. The suggestions below are a working template, not a report of what members typically do.
+
+## TL;DR
+
+- Map each teammate's actual local hours and daylight-saving changes.
+- Reserve live overlap for decisions that need it; document the rest.
+- Give each handoff a state, owner, next action and escalation route.
+- Make access and device rules part of the working agreement.
+- Review delivery and workload together, then adjust the process.
 
 ## Map overlap before setting meetings
 
@@ -67,6 +77,27 @@ Start with five explicit agreements:
 
 A document, task tracker or issue is enough if everyone can find it. The value is in an accessible record, not a specific brand or a large stack of tools.
 
+## Make a handoff another person can use
+
+An update such as “still working on it” creates another round of questions. Write what is complete, what remains, what decision is needed, who owns it, when it matters and where the source material lives. Link the latest design, customer note or issue rather than relying on a screenshot in a private chat. The next person should be able to act during their own day even when the founder is asleep.
+
+| Handoff field | Example of a useful answer |
+|---|---|
+| State | The customer issue is reproduced; the fix is not deployed |
+| Evidence | Link to the permitted issue and test result |
+| Next action | Review the proposed fix and decide whether to release |
+| Owner | One named decision maker and a backup if absent |
+| Deadline | The customer's agreed response time, in both local zones |
+| Escalation | A contact route for an actual service outage |
+
+The example is a template, not a BSTC or customer incident. Keep sensitive customer information in an authorised system. A clear handoff can reduce unnecessary meetings, but do not remove a live discussion when the decision is ambiguous or a person needs support. The [GitLab communication handbook](https://handbook.gitlab.com/handbook/communication/) is one public example of documenting distributed decisions; adapt its principles to your team and product.
+
+## Check remote access before the team grows
+
+Document which systems each role needs, who approves access, and how access ends when an engagement does. Use the security settings appropriate to the product and data. [NIST's telework security guide](https://www.nist.gov/publications/guide-enterprise-telework-remote-access-and-bring-your-own-device-byod-security) explains why remote access and personal devices need a threat-based policy rather than a default assumption that any laptop is acceptable. It is general guidance, not a claim that one tool is mandatory for every startup.
+
+For a team working across countries, the legal employer, customer data and work location may require separate review. The [cross-border team setup guide](/blog/cross-border-team-setup-southeast-asia-2026) compares entity and provider questions. Do not use a shared password or informal personal account to avoid deciding who owns access. When the team changes, update the working agreement and the access record together.
+
 ## Review output and workload together
 
 For each project, define a deliverable and how it will be accepted. Review whether work reached that standard, how much clarification it took and whether the schedule is sustainable. If a teammate is regularly working outside agreed hours, change the handoff or coverage plan. Presence indicators and meeting counts do not by themselves show whether the work is good.
@@ -89,5 +120,8 @@ List every teammate's local hours, choose a small shared decision window and put
 
 ### Are Bali team retreats always cheaper than an office?
 No universal cost comparison is supported. Price flights, accommodation, workspace, travel time and the work to be done using current quotes, then compare that with your actual alternatives.
+
+### What should a remote-team handoff include?
+Name the current state, next decision or deliverable, owner, deadline, blocker and where the relevant source record lives. Write it so the next teammate can act without waiting for a live call. Agree on an escalation route for work that truly cannot wait.
 
 *Time-zone and working-agreement sources checked 14 December 2026.*
