@@ -20,6 +20,8 @@ faq:
     answer: "It is one more channel, not a guarantee. Y Combinator's platform lets approved people create profiles and invite potential matches. Compare any online connection with how you work together on a bounded project."
   - question: "How should we split founder equity?"
     answer: "There is no universal split. Discuss expected work, decision rights, vesting, intellectual property and what happens if someone leaves, then obtain qualified legal and tax advice before signing."
+  - question: "What should cross-border co-founders ask counsel about vesting?"
+    answer: "Ask which entity issues equity, what instrument and approval process apply, when vesting begins, what happens if someone leaves or changes work country, and how tax, immigration, IP and company filings interact. Give counsel the actual people, entities and dates; do not copy a foreign default schedule into a local agreement."
 seo:
   title: "Find a Technical Co-founder in Bali | BSTC"
   description: "Find a technical co-founder in Bali: current founder events, coworking, online matching, trial projects and questions to settle before equity."
@@ -93,6 +95,14 @@ Do not treat a successful prototype as proof that a permanent partnership will w
 
 There is no universal equity percentage or fixed time to find a co-founder. Discuss responsibilities, decision rights, vesting, intellectual property, existing code, cash contributions and an exit if either person leaves. Get qualified legal and tax advice for the countries and entities involved before signing. If the relationship is really a paid engineering role, describe and contract it that way.
 
+### Bring a cross-border vesting brief to counsel
+
+[Y Combinator's equity discussion](https://www.ycombinator.com/library/5x-how-to-split-equity-among-co-founders) explains why founders discuss vesting and departure before issuing shares. Its example schedule is a US startup practice, not a legal default for an Indonesian, Singaporean or other entity. Write a one-page fact brief before asking counsel to draft: each person's role, work country, immigration and employment status, existing shares or options, proposed issuing entity, contribution and start date, and what each person thinks should happen if the work stops.
+
+Ask counsel which instrument is possible for that entity, who must approve it, whether shares issue now or later, how vesting or repurchase rights are documented, what happens on a voluntary departure, termination or sale, and how a move between countries changes tax and reporting. Ask an accountant to check the timing and valuation of any taxable event. For a Singapore company, [ACRA's share-transaction overview](https://www.acra.gov.sg/manage/companies/shares/overview-share-transactions/) shows that an allotment and its filing affect the official register; a private handshake about future equity is not the same record. Other jurisdictions need their own check.
+
+Record the agreed answer alongside the trial-project IP and access terms. Both founders should understand the cap table, decision rights and exit outcome before signing, and each should be able to obtain independent advice. Do not infer an appropriate percentage or schedule from a meetup introduction.
+
 For a practical next step, [join BSTC](/join?src=blog-find-technical-cofounder-bali-inline), choose a current [BSTC event](/events), and read the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before testing an in-person routine.
 
 ## Frequently asked questions
@@ -108,3 +118,7 @@ It is one more channel, not a guarantee. Y Combinator's platform lets approved p
 ### How should we split founder equity?
 
 There is no universal split. Discuss expected work, decision rights, vesting, intellectual property and what happens if someone leaves, then obtain qualified legal and tax advice before signing.
+
+### What should cross-border co-founders ask counsel about vesting?
+
+Ask which entity issues equity, what instrument and approval process apply, when vesting begins, what happens if someone leaves or changes work country, and how tax, immigration, IP and company filings interact. Give counsel the actual people, entities and dates; do not copy a foreign default schedule into a local agreement.
