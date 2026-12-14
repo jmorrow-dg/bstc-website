@@ -40,6 +40,8 @@ If Vietnam is on your shortlist, the [Ho Chi Minh City versus Hanoi guide](/blog
 
 Write down where customers, partners, staff and decision makers are. If you need regular meetings in the National Capital Region, test a Manila workweek and its journeys. If your work is tied to Cebu or Central Visayas, do the same there. For a fully remote team, test connection quality, a backup workspace and the hours you can keep with customers from either city. A city reputation cannot replace those checks.
 
+If your decision depends on engineering recruitment, use the [Philippines engineering hiring guide](/blog/how-to-hire-engineers-philippines-2026) to separate dated pay evidence, candidate channels and the legal-employer model.
+
 The [Philippine standard-time agency](https://www.pagasa.dost.gov.ph/astronomy) maintains one national time reference. [Manila's time-zone record](https://www.timeanddate.com/time/zone/philippines/manila) lists UTC+8, and Cebu uses the same national time; [Bali uses WITA UTC+8](https://www.bmkg.go.id/tanda-waktu). That makes customer location and travel more useful comparison questions than a Manila-versus-Cebu time-zone chart.
 
 ## Compare costs without a false city ranking
