@@ -56,7 +56,7 @@ For a **cafe work session**, the best choice is the place whose stated laptop, p
 
 ## Coworking spaces in Canggu
 
-> **Update, 26 October 2026:** Dojo Bali closed in December 2022 and Outpost no longer lists a Canggu location, though both still appear on some 2026 lists. The descriptions below are kept for reference. For spaces confirmed open, see the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026).
+**Update, 14 December 2026:** [Dojo's own site](https://dojobali.org/contact/) says it closed in December 2022; [Outpost's current coworking list](https://destinationoutpost.co/cowork/) shows two Ubud locations and no Canggu location. The historical descriptions below remain for reference. For published current desk options, see the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026).
 
 ### Outpost: historical Canggu listing
 **Current status:** [Outpost's own Bali coworking page](https://destinationoutpost.co/cowork-in-ubud/), checked 14 December 2026, lists Ubud Nyuh Kuning and Penestanan, not Canggu. The older description of multiple Canggu sites, speed and desk price is source needed and should not guide a booking.
