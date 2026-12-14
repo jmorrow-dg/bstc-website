@@ -108,7 +108,7 @@ How this works: two queues.
 - [x] How should a multilingual SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese? Expand the existing multilingual-onboarding owner if it already covers the task (three-locale comprehension protocol added, 14 Dec 2026).
 - [x] What evidence should a small vendor keep for a first enterprise security questionnaire? Check the first-pilot and remote-team-security owners before drafting (dated evidence register added to pilot owner, 14 Dec 2026).
 - [x] How should a SaaS founder set support hours and an escalation promise across time zones? Check the email-versus-messaging support owner first (staffed-window and escalation protocol added, 14 Dec 2026).
-- [ ] How should an AI support team record consent and retention for an evaluation set? Check the existing Indonesian-language AI-support owner first.
+- [x] How should an AI support team record consent and retention for an evaluation set? Check the existing Indonesian-language AI-support owner first (case-provenance and deletion record added, 14 Dec 2026).
 - [ ] Which payment, FX and renewal clauses deserve a founder's review in a cross-border B2B contract? Expand the contract owner if it already answers the question.
 - [ ] How should a Bali event organiser plan accessibility and photo consent before publishing a listing? Check the event-hosting owner and current venue conditions first.
 - [ ] What is a source-backed way to compare founder coworking day passes in Canggu? Refresh the existing coworking owner with dated first-party prices and access terms.

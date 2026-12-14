@@ -27,6 +27,8 @@ faq:
     answer: "A reply fails if it invents a policy, price or promise, misses the customer's request, exposes personal data, gives a wrong next step or fails to escalate a case outside scope. Record the failure type and corrected answer, not only a pass percentage."
   - question: "Can customer tickets be copied into any AI service for testing?"
     answer: "No blanket permission follows from having tickets. Map personal data, purpose, access, retention, vendor handling and applicable Indonesian privacy obligations before using real cases. Redact or use synthetic cases where appropriate and get qualified review."
+  - question: "How should an AI support team record consent and retention for an evaluation set?"
+    answer: "For each case, record its source, purpose, notice or consent route reviewed by counsel, fields retained, redactions, permitted reviewers, vendor destination, retention end date and deletion owner. Keep the evaluation copy separate from production tickets. If the lawful route or retention period is unclear, use synthetic cases until it is resolved."
   - question: "When is an AI support workflow ready to expand?"
     answer: "Expand only after a representative test and a limited live pilot show acceptable quality for the chosen category, with clear human ownership, escalation, incident response and a way to roll back. Set the acceptance threshold before reviewing results."
 ---
@@ -95,6 +97,10 @@ Indonesia's [Personal Data Protection Law, Law 27 of 2022](https://peraturan.bpk
 
 Redact data from test cases wherever the data is not needed to judge the answer. Keep production support records separate from an evaluation notebook, restrict reviewer access and set deletion and incident routes. Do not paste full customer histories into a shared document simply to make a benchmark. Tell customers truthfully how support data is handled under the applicable notice and process.
 
+For each evaluation case, keep a short provenance record: original support source, approved evaluation purpose, notice or consent route reviewed with counsel, fields copied, redactions, reviewer access, external vendor, retention end date and deletion owner. A production ticket's retention period does not automatically authorise a second, indefinite model-test copy. Record when a customer withdraws permission if that is the relevant route, and check whether the case must be removed from the evaluation set and any downstream storage. Test the deletion process with a sample before scaling the set.
+
+Use synthetic cases where the team can test a failure mode without real personal data. If a real case is essential, have the privacy owner check the applicable Indonesian rules and vendor terms before copying it. Keep the evaluation set versioned so a reviewer can tell which cases were active for a particular model or policy test without preserving unnecessary identifiers. This is an operational record for qualified review, not a legal determination that one consent route always applies.
+
 The AI output should also avoid exposing internal policies or another customer's record. A ticket is untrusted input, and a retrieved article may be stale or tampered with. Give the support assistant only the approved information it needs, and require a person before sensitive actions. The [OWASP support-bot example](https://genai.owasp.org/llm2026/llm012026-prompt-injection/) illustrates why an apparently normal conversation should not have broad backend privileges.
 
 ## A two-week evaluation plan
@@ -122,6 +128,10 @@ A reply fails if it invents a policy, price or promise, misses the customer's re
 ### Can customer tickets be copied into any AI service for testing?
 
 No blanket permission follows from having tickets. Map personal data, purpose, access, retention, vendor handling and applicable Indonesian privacy obligations before using real cases. Redact or use synthetic cases where appropriate and get qualified review.
+
+### How should an AI support team record consent and retention for an evaluation set?
+
+For each case, record its source, purpose, notice or consent route reviewed by counsel, fields retained, redactions, permitted reviewers, vendor destination, retention end date and deletion owner. Keep the evaluation copy separate from production tickets. If the lawful route or retention period is unclear, use synthetic cases until it is resolved.
 
 ### When is an AI support workflow ready to expand?
 
