@@ -51,20 +51,50 @@ How this works: two queues.
 - [x] How to hire your first 5 employees as a solo founder in Bali (source-led first-five guide and role worksheet, 14 Dec 2026)
 - [x] How to build distribution from Bali when your customers are in the US (buyer and channel experiment guide, 14 Dec 2026)
 - [x] B2B SaaS pricing strategies for founders in emerging markets (buyer-led metric, packaging and cross-border payment guide, 14 Dec 2026)
-- [ ] How BSTC vetted 12 dev shops in Indonesia: who actually delivers
-- [ ] The founder's guide to Indonesian banking: Wise, Jenius, BCA, and what to actually use
 - [x] Visa runs are dead: the new reality of staying in Bali long-term (absolute claim unsupported; current visa-run decision section added to existing visa owner guide)
 - [x] How to get Indonesian press coverage for your startup (verified newsroom routes and source-led pitch workflow, 14 Dec 2026)
-- [ ] The community-led growth playbook: lessons from BSTC's first 2,500 members
 - [x] How to host a tech event in Bali: venues, sponsors, logistics (distinct meetup-hosting checklist and venue worksheet, 14 Dec 2026)
 - [x] Indonesia's e-commerce founder boom: who's winning in 2026 (bounded 2026 market map; no unsupported all-platform winner ranking)
 - [x] The Bali founder's guide to mental health and avoiding burnout (WHO and health-authority sourced work-and-support guide, 14 Dec 2026)
 - [x] How to find a co-working space that matches your work style (decision sheet added to existing coworking owner guide, 14 Dec 2026)
 - [x] Building a Discord vs WhatsApp community in Southeast Asia (current platform-source comparison and opt-in pilot guide, 14 Dec 2026)
-- [ ] The honest cost of running monthly tech events (BSTC's open books)
 - [x] How to write a technical job post that actually attracts senior engineers (senior-role post template added to existing developer hiring owner guide, 14 Dec 2026)
-- [ ] Bali's solo founder economy: 2026 trends report
-- [ ] What we learned from 12 months of How I Build with AI sessions
+
+- [ ] Customer discovery across Indonesia, the Philippines and Vietnam: a country-by-country interview plan
+- [ ] Selling a first B2B pilot to a Southeast Asian enterprise: procurement and evidence checklist
+- [ ] Indonesian-language user research for a startup product: recruitment, consent and testing
+- [ ] Hiring software engineers in Thailand: role, pay-source and employer checks
+- [ ] Hiring software engineers in Malaysia: role, pay-source and employer checks
+- [ ] Hiring software engineers in Singapore: role, pay-source and employer checks
+- [ ] Vietnam founder visa and company setup: official routes and adviser questions
+- [ ] Philippine company options for overseas founders: official registration and adviser questions
+- [ ] Singapore startup grants and programmes: current eligibility and application routes
+- [ ] Indonesian startup grants and programmes: current official routes and limits
+- [ ] Philippine startup support programmes: current official routes and limits
+- [ ] Thailand startup support programmes: current official routes and limits
+- [ ] Vietnam startup support programmes: current official routes and limits
+- [ ] Product analytics for a pre-seed Southeast Asian startup: a small-team measurement plan
+- [ ] Evaluating an AI customer-support workflow in Indonesian: quality and human review
+- [ ] Cloud-cost controls for an early-stage AI startup: usage and margin worksheet
+- [ ] Cybersecurity basics for a remote founder team: access, backup and recovery plan
+- [ ] Multilingual onboarding for a Southeast Asian SaaS product: research and test plan
+- [ ] Accessibility checks for a Southeast Asian startup website: practical launch checklist
+- [ ] Cross-border B2B contract questions for a Southeast Asian founder: scope, data and payment
+- [ ] Building a partner channel in Southeast Asia from Bali: a measured pilot
+- [ ] Email versus messaging support for Southeast Asian SaaS customers: channel test
+- [ ] Launching a new product in Southeast Asia: a source-led market-entry experiment
+- [ ] Customer interview synthesis for AI founders: evidence, consent and decision log
+
+## Evidence needed or owned by another PR
+
+These remain editorial candidates, but the scheduled agent must not treat the claims as verified or pick them without the missing records or overlap clearance.
+
+- How BSTC vetted 12 dev shops in Indonesia: needs the vetting record and permission to name firms.
+- Indonesian banking comparison: `banking-in-bali-for-foreigners` is in flight with #71 and #51; no competing page until those PRs resolve.
+- Community-led growth from BSTC's first 2,500 members: the figure is retired and there is no measured lessons record.
+- BSTC monthly event open books: needs actual budgets and permission to publish them.
+- Bali solo-founder economy trends report: needs a defined Bali sample and methodology.
+- Twelve months of How I Build with AI lessons: needs session transcripts or organiser notes and consent.
 
 ## Recently published (auto-appended by the agent)
 
