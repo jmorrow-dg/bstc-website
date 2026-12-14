@@ -31,6 +31,8 @@ faq:
     answer: "For each case, record its source, purpose, notice or consent route reviewed by counsel, fields retained, redactions, permitted reviewers, vendor destination, retention end date and deletion owner. Keep the evaluation copy separate from production tickets. If the lawful route or retention period is unclear, use synthetic cases until it is resolved."
   - question: "When is an AI support workflow ready to expand?"
     answer: "Expand only after a representative test and a limited live pilot show acceptable quality for the chosen category, with clear human ownership, escalation, incident response and a way to roll back. Set the acceptance threshold before reviewing results."
+  - question: "How should a team compare manual support cost with AI draft cost?"
+    answer: "Sample comparable resolved tickets by issue type. Add agent handling, specialist escalation, correction and review time, then multiply by the team's loaded hourly cost. For AI drafts, also count tool charges, setup, source maintenance and human review. Compare cost per correct resolution with the same service hours and issue mix."
 ---
 
 **Test an Indonesian-language support assistant as a reviewed workflow before letting it send customer replies.** A wrong refund policy, invented product promise or leaked account detail can do more harm than a slow answer. The [Australian Government's 2026 AI adoption guidance](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-foundations) says human oversight should match the stakes of the use. [OWASP's 2026 prompt-injection guide](https://genai.owasp.org/llm2026/llm012026-prompt-injection/) identifies support tickets and retrieved content as possible paths for malicious instructions. Those are reasons to build a bounded test, not proof that a particular model will fail every ticket.
@@ -103,6 +105,12 @@ Use synthetic cases where the team can test a failure mode without real personal
 
 The AI output should also avoid exposing internal policies or another customer's record. A ticket is untrusted input, and a retrieved article may be stale or tampered with. Give the support assistant only the approved information it needs, and require a person before sensitive actions. The [OWASP support-bot example](https://genai.owasp.org/llm2026/llm012026-prompt-injection/) illustrates why an apparently normal conversation should not have broad backend privileges.
 
+## Cost the manual workflow before adding drafts
+
+Choose one issue category and a dated sample of resolved tickets. For each case, record the agent's handling minutes, specialist escalation, rework after a wrong answer and any later reopen. Multiply the total staff time by the team's own loaded hourly cost; keep the rate and source in the private operating worksheet. Divide by correctly resolved cases, with unresolved cases shown separately. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) explains why issue mix, staffed hours and resolution quality belong beside response speed.
+
+Run the same calculation for reviewed AI drafts. Add tool charges, setup, approved-source upkeep, reviewer time, corrections and escalations. Compare the same issue types and service window. A draft that saves typing but adds checking or reopens may raise the cost of a correct resolution. Do not publish a savings percentage from a small or mixed sample; use the team's actual ticket and payroll data to decide whether the bounded test merits another round.
+
 ## A two-week evaluation plan
 
 In week one, define category, source, reviewer, exclusion and rubric. Assemble the test set, run it, classify errors and repair the largest source or workflow problem. Do not change the model and policy at the same time without recording which changed. In week two, run a small live draft-only pilot. Review every reply and record correction time, critical failures, escalations and customer follow-ups.
@@ -136,3 +144,7 @@ For each case, record its source, purpose, notice or consent route reviewed by c
 ### When is an AI support workflow ready to expand?
 
 Expand only after a representative test and a limited live pilot show acceptable quality for the chosen category, with clear human ownership, escalation, incident response and a way to roll back. Set the acceptance threshold before reviewing results.
+
+### How should a team compare manual support cost with AI draft cost?
+
+Sample comparable resolved tickets by issue type. Add agent handling, specialist escalation, correction and review time, then multiply by the team's loaded hourly cost. For AI drafts, also count tool charges, setup, source maintenance and human review. Compare cost per correct resolution with the same service hours and issue mix.
