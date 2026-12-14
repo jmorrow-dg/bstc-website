@@ -55,7 +55,7 @@ For a separate route into the community, browse [upcoming BSTC events in Bali](/
 | **BWork** | Canggu | Rp299K day pass; Rp3,850K unlimited month | [Canggu membership page](https://bwork.id/membership/canggu/), 14 Dec 2026 |
 | **PUCO Rooftop** | Canggu | IDR 150K eight-hour pass; IDR 2,000K 30-day pass | [Coworking page](https://pucorooftop.com/coworking-space/), 14 Dec 2026 |
 | **Outpost Ubud** | Ubud | Nyuh Kuning workspace and membership options; confirm live price in its booking flow | [Cowork in Ubud](https://destinationoutpost.co/cowork-in-ubud/), 14 Dec 2026 |
-| **Tropical Nomad** | Canggu | Source needed for current availability and rates | [Own site](https://www.tropicalnomad.org/), last attempted 25 Oct 2026; recheck before visiting |
+| **Tropical Nomad** | Canggu | Own site lists 24-hour access and meeting rooms; confirm current pass prices before visiting | [Current own site](https://tropicalnomad.id/), 14 Dec 2026 |
 | **Biliq** | Seminyak and Sunset Road | Flexidesk advertised from IDR 500 per minute | [Own site](https://www.biliqbali.com/), 14 Dec 2026 |
 
 Prices are as each space publishes them, in IDR. Check before you go: they change often.
@@ -85,13 +85,13 @@ Canggu is BSTC's event base. Use a desk here if the location and pass terms fit 
 
 ### Tropical Nomad: check availability directly
 
-Older editions ranked this space first for quiet work and founder conversations. Its own site did not load during the 25 October 2026 check, and a fresh status could not be verified on 14 December. Treat the older ranking as an unverified editorial note, not a current recommendation.
+Older editions ranked this space first for quiet work and founder conversations. That ranking had no visit record. The [current official site](https://tropicalnomad.id/), checked 14 December 2026, lists the Canggu location, 24-hour access, meeting rooms and dated upcoming events. It does not prove that a desk or room will be available when you visit.
 
 - **Connection and power:** source needed for the older fibre and generator claims.
 - **Founder conversations:** source needed for the earlier anecdote about BSTC members met there.
-- **Desk and call-room conditions:** confirm directly before travelling or paying.
-- **Availability:** source needed for current booking status; do not rely on the old high-season note.
-- **Check first:** its own website was unavailable in our checks; an older [Canggu coworking roundup](https://finnsbeachclub.com/guides/best-coworking-in-canggu/) lists it, but that is not a live booking confirmation.
+- **Desk and call-room conditions:** its own site lists meeting rooms and 24-hour access; confirm the pass terms directly before travelling or paying.
+- **Availability:** check the current booking flow or contact the venue; do not rely on the old high-season note.
+- **Check first:** use the [current venue site](https://tropicalnomad.id/) for its location and contact details. A listed event or facility is not a live booking confirmation.
 
 ### BWork: published Canggu plans
 
@@ -213,7 +213,7 @@ If your goal extends beyond finding a desk, a dated BSTC event gives you a place
 - PUCO Rooftop: [coworking page](https://pucorooftop.com/coworking-space/) (read 14 December 2026)
 - BWork: [Canggu prices and pass terms](https://bwork.id/membership/canggu/) (read 14 December 2026)
 - Outpost: [Ubud coworking and locations](https://destinationoutpost.co/cowork-in-ubud/) (read 14 December 2026; live price not shown)
-- Tropical Nomad: [own site](https://www.tropicalnomad.org/) (not loading); [Finns Beach Club, updated 21 Jul 2026](https://finnsbeachclub.com/guides/best-coworking-in-canggu/)
+- Tropical Nomad: [current own site](https://tropicalnomad.id/) (read 14 December 2026; pass prices need confirmation)
 - Biliq: [biliqbali.com](https://www.biliqbali.com/) (read 14 December 2026)
 - Dojo Bali: [closure notice](https://dojobali.org/) (read 14 December 2026)
 - Genesis: [inspireatgenesis.com](https://www.inspireatgenesis.com/)
