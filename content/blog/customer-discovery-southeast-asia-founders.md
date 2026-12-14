@@ -35,6 +35,8 @@ faq:
 
 This is a field plan for founders, not a claim about BSTC member interviews. [Y Combinator's advice on talking to users](https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/) favours specific accounts of the problem over pitching an idea. The [BSTC regional AI market guide](/blog/state-of-ai-southeast-asia-2026) explains why a broad market figure must be separated from a product's own demand evidence.
 
+Once a product has users, the [pre-seed analytics guide](/blog/pre-seed-product-analytics-southeast-asia-2026) turns interview findings into a defined first-value event, cohort checks and a weekly product decision.
+
 ## TL;DR
 
 - Define the buyer, user and task in one target country; those may be different people.

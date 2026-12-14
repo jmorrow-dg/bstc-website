@@ -73,7 +73,7 @@ How this works: two queues.
 - [x] Philippine startup support programmes: current official routes and limits (November 2026 DICT rules and dated DOST calls, 14 Dec 2026)
 - [x] Thailand startup support programmes: current official routes and limits (December 2026 NIA/depa windows and ownership checks, 14 Dec 2026)
 - [x] Vietnam startup support programmes: current official routes and limits (2026 strategy, NATEC and closed NIC cohort, 14 Dec 2026)
-- [ ] Product analytics for a pre-seed Southeast Asian startup: a small-team measurement plan
+- [x] Product analytics for a pre-seed Southeast Asian startup: a small-team measurement plan (event dictionary, cohort and privacy checks, 14 Dec 2026)
 - [ ] Evaluating an AI customer-support workflow in Indonesian: quality and human review
 - [ ] Cloud-cost controls for an early-stage AI startup: usage and margin worksheet
 - [ ] Cybersecurity basics for a remote founder team: access, backup and recovery plan
