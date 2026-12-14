@@ -80,7 +80,7 @@ Test a normal month rather than copying a lifestyle claim. Put your Singapore cu
 
 ## How to test the community
 
-BSTC's [event calendar](/events) lists the next sessions and their RSVP routes. Joining BSTC and attending events are free; guests pay for food and drinks. The approved Meetup snapshot is **2,850+ members from 100+ countries (28 November 2026)**, but membership does not predict the attendance or expertise at a particular event. Ask people about the work they are doing and follow up with permission.
+BSTC's [event calendar](/events) lists the next sessions and their RSVP routes. Joining BSTC and attending events are free; guests pay for food and drinks. The approved Meetup snapshot is **2,850+ members on Meetup from 100+ countries (28 Nov 2026)**, but membership does not predict the attendance or expertise at a particular event. Ask people about the work they are doing and follow up with permission.
 
 For a broader view, see the [Bali tech ecosystem map](/blog/bali-tech-ecosystem-2026-guide) and [Canggu founder guide](/blog/canggu-founders-neighbourhood-guide). They answer where to check a workspace and a current gathering, without promising a referral or deal.
 

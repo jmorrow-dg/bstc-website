@@ -21,7 +21,7 @@ keyTakeaways:
   - "An investor's published stage, geography and application route matter more than an anecdote about local deal flow."
 faq:
   - question: "Is there a tech community in Bali?"
-    answer: "Yes. BSTC publishes dated builder and networking events in Canggu, and its approved snapshot was 2,850+ Meetup members from 100+ countries on 28 November 2026. Check a current event listing for the actual date and venue."
+    answer: "Yes. BSTC publishes dated builder and networking events in Canggu, and its approved snapshot was 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Check a current event listing for the actual date and venue."
   - question: "Where can I work with other founders in Bali?"
     answer: "Compare current Canggu workspace passes and rules, then choose a dated BSTC event if you want a founder gathering. A busy coworking floor is not proof that an event is scheduled."
   - question: "Are there investors for Bali startups?"
@@ -37,7 +37,7 @@ seo:
     - Bali startup hub
 ---
 
-**Bali's most useful tech-ecosystem evidence is a dated event you can attend and a workspace you can verify.** As of 14 December 2026, BSTC's [events calendar](/events) links builder and networking listings, while [BWork's Canggu page](https://bwork.id/membership/canggu/) publishes current pass terms. BSTC's approved member snapshot is **2,850+ on Meetup from 100+ countries (28 November 2026)**. A member total does not tell you who will attend a particular event or work in a particular venue.
+**Bali's most useful tech-ecosystem evidence is a dated event you can attend and a workspace you can verify.** As of 14 December 2026, BSTC's [events calendar](/events) links builder and networking listings, while [BWork's Canggu page](https://bwork.id/membership/canggu/) publishes current pass terms. BSTC's approved member snapshot is **2,850+ members on Meetup from 100+ countries (28 Nov 2026)**. A member total does not tell you who will attend a particular event or work in a particular venue.
 
 This guide maps routes into the ecosystem for a founder considering Bali. Use the [Bali relocation guide](/blog/living-in-bali) for housing, visa and safety checks, and the [cost guide](/blog/cost-of-living-bali-founder-2026) to build an actual budget.
 
@@ -107,7 +107,7 @@ Keep the observations in one document with the listing date, venue or operator U
 
 ### Is there a tech community in Bali?
 
-Yes. BSTC publishes dated builder and networking events in Canggu, and its approved snapshot was 2,850+ Meetup members from 100+ countries on 28 November 2026. Check a current [event listing](/events) for the actual date and venue.
+Yes. BSTC publishes dated builder and networking events in Canggu, and its approved snapshot was 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Check a current [event listing](/events) for the actual date and venue.
 
 ### Where can I work with other founders in Bali?
 
