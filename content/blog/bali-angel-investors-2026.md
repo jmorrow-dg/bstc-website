@@ -30,7 +30,7 @@ faq:
 
 For a Bali founder seeking **angel investors**, separate community introductions from a formal pitch process. On 14 December 2026, [BANSEA's published investment criteria](https://www.bansea.org/invest) accepted startups with a Singapore or Southeast Asia strategy and described submission, review and invitation to pitch as separate steps. That does not prove it has funded a Bali startup. Meet builders at [BSTC's free Canggu events](/events), then check an investor network's own current criteria before applying. [Join Bali Startup & Tech Community for free](/join?src=blog-bali-angel-investors-2026-answer).
 
-## Where to meet investors at BSTC events
+## Meet founders before approaching investors
 
 See the [next How I AI night and Networking Drinks & Dinner](/events). These are free community events, not guaranteed investor meetings or pitch slots. Attendees order and pay for their own food and drinks. Source needed for the old weekly attendance claim.
 
