@@ -32,7 +32,7 @@ How this works: two queues.
 - [x] Bali angel investors: who's actually writing cheques in 2026
 - [x] The SEA founder's guide to Singapore VCs: who invests, cheque sizes, how to pitch
 - [x] Jakarta vs Bali for founders in 2026: capital, talent, and lifestyle compared
-- [ ] Bangkok for tech founders: the honest 2026 guide (cost, visas, ecosystem)
+- [x] Bangkok for tech founders: the honest 2026 guide (cost, visas, ecosystem)
 - [ ] Manila vs Cebu: where should English-speaking founders build in the Philippines
 - [ ] Kuala Lumpur for founders: the underrated SEA hub (MDEC, tax, visas)
 - [ ] Ho Chi Minh City vs Hanoi: two founder hubs, two very different plays
