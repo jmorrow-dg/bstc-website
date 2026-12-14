@@ -64,6 +64,30 @@ For a company discussion, draw a simple map of who signs client agreements, wher
 
 Keep advice tied to its assumptions. A written opinion about a solo founder working for foreign clients may no longer cover local employees, an Indonesian customer contract or a new director. Note the date and facts used so the next review is a real update, not a fresh guess.
 
+## Four founder situations to map before choosing an entity
+
+The older edition suggested a preferred company structure for each founder profile without the facts needed for tax advice. These situations are useful as preparation, provided the answer stays open until qualified advisers examine the real arrangement.
+
+**A solo founder serving customers outside Indonesia.** List where you live, how long you stay, where you do the work, who signs each contract and where payments arrive. Ask an Indonesian adviser and an adviser in the company's jurisdiction whether your actual presence or management affects the personal or company position. A foreign customer address does not answer those questions on its own.
+
+**An agency founder adding Indonesian customers or staff.** Draw separate paths for customer contracts, employees or contractors, payroll and local service delivery. Ask which entity and work permissions fit each activity, and whether the earlier tax advice assumed foreign customers only. The [agency operations guide](/blog/running-an-agency-from-bali) keeps the immigration, hiring and client questions separate.
+
+**A funded founder with an overseas company.** Bring formation documents, board minutes, investor agreements, decision records and the location of each director's work to an adviser. Ask which company bears the product's costs and revenue, where management decisions occur, and what a move to Bali changes. Funding or an overseas registration does not automatically determine the founder's residence or the company's Indonesian obligations.
+
+**A founder building a long-term Indonesia operation.** Describe the proposed local customers, team, premises, management and visa activity before selecting a company route. The [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) gives an entity checklist, but personal tax residence and work permission still need their own advice. Revisit the advice as operations, directors and ownership change.
+
+These are question sets, not tax categories or recommendations. A founder can move between them during a year, which is why each written opinion needs a date and an accurate fact pattern.
+
+## Documents that do not settle the answer alone
+
+- **A visa approval** permits only the activities in its terms; it does not replace the tax authority's residence tests.
+- **A registration certificate** records where an entity was formed; it does not show where all management and work occur.
+- **A bank statement** shows an account and payments; it does not establish where services were performed or decisions made.
+- **A travel-day total** helps with the presence test; it does not rule out residence or intention tests.
+- **An old adviser letter** depends on its stated assumptions; it may need updating after a move, new customers or a hire.
+
+Keep these documents because they are evidence. Ask advisers to explain how each is weighed with the rest of the record, including any relevant treaty. Do not choose an entity by copying a founder whose home country, clients and work are different from yours.
+
 ## Facts to bring to an adviser
 
 | Record | Why it matters to the discussion |
