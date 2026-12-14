@@ -59,11 +59,11 @@ Turn on multi-factor authentication for email, identity, finance, code, hosting 
 
 Plan access changes as part of onboarding and offboarding. A person joining gets the minimum accounts needed, a named approver and a review date. When a contract ends, remove access, revoke active sessions where supported, rotate any shared secrets they knew and check delegated integrations or service accounts. Record completion. The [2026 small business handbook's access guidance](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook) calls for restricted and monitored access; a team does not need a large identity project to follow that principle.
 
-| Service or data | Business owner | Who has access | Second factor | Recovery route | Last review |
-| --- | --- | --- | --- | --- | --- |
-| Primary email and identity | Named founder | Named users and two administrators | Enabled and tested | Protected emergency record | Date checked |
-| Code and deployment | Named technical owner | Role-limited builders | Enabled and tested | Backup administrator | Date checked |
-| Customer records | Named data owner | Only delivery roles | Enabled and tested | Restore and access procedure | Date checked |
+| Service or data | Review record to keep |
+| --- | --- |
+| Primary email and identity | Owner, named users and administrators, second factor, protected emergency route and review date |
+| Code and deployment | Technical owner, role-limited builders, second factor, backup administrator and review date |
+| Customer records | Data owner, approved delivery roles, second factor, restore procedure and review date |
 
 Use the table as a template, not an assertion that BSTC or another startup has these controls already. Write actual names and evidence in a private internal record.
 

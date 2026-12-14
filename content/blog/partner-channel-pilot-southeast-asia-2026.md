@@ -57,11 +57,11 @@ Distinguish a warm introduction from a full selling role. In a referral pilot, t
 
 The [ICC agency and distribution models](https://iccwbo.org/business-solutions/model-contracts-clauses/icc-short-form-model-contracts-agency-distributorship/) are a reminder to specify what the partner can and cannot do. Ask counsel whether local agency, distribution, tax or sector rules affect the proposed relationship. Keep the pilot in one market, buyer segment and product scope. Avoid exclusivity, large territories or permission to make price and security promises before the team has evidence and a way to supervise those commitments.
 
-| Pilot role | Partner action | Startup action | Boundary to write down |
-| --- | --- | --- | --- |
-| Referral | Introduces a buyer who agrees to meet | Qualifies, contracts and supports | No promise about price or product capability |
-| Joint discovery | Helps explain the buyer's workflow | Runs product evaluation and proposal | Who records notes and contacts the buyer |
-| Implementation ally | Configures a permitted integration | Owns product roadmap and service | Access, training, support and change control |
+| Pilot role | Responsibilities and boundary to write down |
+| --- | --- |
+| Referral | Partner introduces a buyer who agrees to meet; startup qualifies, contracts and supports. Partner makes no unsupported price or capability promise. |
+| Joint discovery | Partner helps explain the workflow; startup runs evaluation and proposal. Agree who records notes and contacts the buyer. |
+| Implementation ally | Partner configures a permitted integration; startup owns product roadmap and service. Agree access, training, support and change control. |
 
 These are pilot examples, not legal definitions. Write what each party will actually do. The [cross-border B2B contract question guide](/blog/cross-border-b2b-contract-questions-sea-2026) covers entities, data, invoice and dispute issues if the relationship advances.
 
