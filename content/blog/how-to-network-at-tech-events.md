@@ -41,6 +41,8 @@ faq:
     answer: "Check the current listing so you know the format, then arrive in time for the welcome and ask the host where a new guest can join a conversation. Bring one genuine question about what you are building. You do not need a pitch or a list of people to collect."
   - question: "How should I plan a first BSTC event visit after coworking in Canggu?"
     answer: "Open the specific dated event listing and verify its live status, venue address, start time and RSVP route. Check the real route from your workspace on the day, allow for your own travel and food order, and ask the organiser if listings disagree. Do not use a generic weekly schedule or an old travel-time estimate."
+  - question: "When does an event introduction become a lead?"
+    answer: "A conversation alone is an introduction. For your company, record the problem discussed, who agreed to follow up, the permitted contact route and the next action before calling it a qualified opportunity. For BSTC measurement, only a completed owned signup through /join counts as a signup; attendance and informal introductions are separate facts."
 ---
 
 To network at a tech event in Bali, ask what someone is building, listen for a specific problem, and share your own work briefly. Make a relevant introduction only if it is welcome. Bali Startup & Tech Community had [2,850+ members on Meetup from 100+ countries (28 Nov 2026)](https://www.meetup.com/bali-start-ups-tech-community/), but a member count does not tell you whom you will meet at a particular event. Check the [current event calendar](/events) and come ready for a conversation rather than a pitch.
@@ -124,6 +126,12 @@ If two people might benefit from meeting, ask each one separately before connect
 
 The same rule applies when you are asking for an investor, hiring or customer introduction. A community event is a chance to learn about people; it is not a source of permission to send a deck or recruitment message. Keep any notes about the conversation brief and private. The [founder hiring guide](/blog/first-five-hires-bali-solo-founder-2026) has a role brief if you are exploring a hire, and the [Bali angel guide](/blog/bali-angel-investors-2026) separates community conversation from a formal pitch route.
 
+## Keep introductions and leads distinct
+
+After a useful conversation, note only what the other person agreed you may retain: the problem discussed, a relevant next step, who will follow up and the permitted contact route. A friendly exchange is not a buyer commitment, and attendance is not a conversion. If they agree to a product conversation, record the specific task or buying question and the follow-up outcome. If they do not, leave the interaction as an introduction rather than putting them into a sales list.
+
+BSTC measures an owned signup only when someone completes the [community signup](/join?src=blog-how-to-network-at-tech-events-lead-definition). Joining is free. An event RSVP, a conversation and a signup are separate actions; none proves that a founder gained a customer. Without a verified signup record, report no signup figure. This distinction keeps the event useful for people who came to meet builders, not to be counted as prospects.
+
 ## What Doesn't Work
 
 ### The Pitch Assault
@@ -174,6 +182,9 @@ Check the current listing so you know the format, then arrive in time for the we
 
 ### How should I plan a first BSTC event visit after coworking in Canggu?
 Open the specific dated event listing and verify its live status, venue address, start time and RSVP route. Check the real route from your workspace on the day, allow for your own travel and food order, and ask the organiser if listings disagree. Do not use a generic weekly schedule or an old travel-time estimate.
+
+### When does an event introduction become a lead?
+A conversation alone is an introduction. For your company, record the problem discussed, who agreed to follow up, the permitted contact route and the next action before calling it a qualified opportunity. For BSTC measurement, only a completed owned signup through /join counts as a signup; attendance and informal introductions are separate facts.
 
 ---
 
