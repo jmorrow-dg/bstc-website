@@ -91,6 +91,7 @@ export default async function DrinksAndDinnerPage() {
 
       <div className="max-w-site mx-auto px-6 pt-6">
         <Breadcrumbs
+          currentUrl="/drinks-and-dinner"
           items={[
             { label: "Home", href: "/" },
             { label: "Events", href: "/events" },
