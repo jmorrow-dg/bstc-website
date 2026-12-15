@@ -36,7 +36,7 @@ faq:
     answer: "No. An elapsed listing can state its published date, venue and planned format, with the source. A recap of what happened, an attendee count or a photo claim needs a separate event record and permission where relevant."
 ---
 
-How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. Edition 24 was listed for 16 December, but its Meetup page marks it cancelled while Luma still shows registration. Confirm its status with the organiser and check the [current events calendar](/events) before travelling.
+How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. A separate 16 December check found that the original Edition 24 Meetup entry was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) now lists a replacement for 16 December and [Luma](https://luma.com/n966ij43) offers registration. Check the [current events calendar](/events) before travelling.
 
 ## TL;DR
 
@@ -92,7 +92,7 @@ The dated listings below are for Wednesdays, 6:00 to 9:00 PM WITA at Seoul Soul 
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community
 
-The [Edition 24 Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) marked that edition cancelled when checked 14 December 2026; [Luma](https://luma.com/n966ij43) still offered registration. This index cannot settle the conflict. Confirm the organiser's decision before making plans.
+The [original Edition 24 Meetup entry](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) was cancelled. At the 16 December check, the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) listed a replacement for the same date, and [Luma](https://luma.com/n966ij43) offered registration. Check the live listing before making plans.
 
 ## Questions about the edition history
 

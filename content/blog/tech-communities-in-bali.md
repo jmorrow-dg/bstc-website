@@ -11,7 +11,7 @@ seo:
   description: "Directory of Bali's startup and tech communities: BSTC, GDG Bali, Ubud Tech Meetup, AI Tinkerers, Build Club, Startup Grind and more. Checked 25 Oct 2026."
 faq:
   - question: "What is the biggest startup community in Bali?"
-    answer: "BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed."
+    answer: "The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). GDG Bali's chapter page listed 2,869 members when checked on 25 Oct 2026. Membership is not the same as activity, so check each group's current event calendar before choosing where to go."
   - question: "Are there AI meetups in Bali?"
     answer: "Yes. BSTC's How I AI runs weekly in Canggu (every Wednesday from 4 November 2026), and GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked."
   - question: "Is Startup Grind still active in Bali?"
@@ -24,7 +24,7 @@ faq:
     answer: "Every group shows its \"last checked\" date. If you run a Bali tech group and something here is out of date, tell us in the community chat and we'll recheck it."
 ---
 
-Bali Startup & Tech Community is the largest tech and founder community in Bali, with 2,700+ members (Meetup, 25 Oct 2026) and 3,900+ across Meetup and WhatsApp. [Join BSTC for free](/join?src=blog-tech-communities-in-bali-answer) to meet founders, engineers and operators at free events in Canggu.
+Bali Startup & Tech Community's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). [Join BSTC for free](/join?src=blog-tech-communities-in-bali-answer) to meet founders, engineers and operators at free events in Canggu.
 
 **BSTC's regular events:** How I AI runs every Wednesday, 6:00 to 9:00 PM WITA at Seoul Soul Project, and Networking Drinks & Dinner runs on the second Thursday of every month, from 6:30 PM WITA at Yema Kitchen. Both are free; order and pay for your own food and drinks. Every upcoming date is on the [events page](/events).
 
@@ -59,7 +59,7 @@ All rows last checked 25 Oct 2026. Details and sources below.
 - **Who goes:** founders, engineers, operators and people building with AI. Hosted by Josh Morrow and Lachlan McRitchie.
 - **Where:** Canggu. The weekly How I AI series runs at Seoul Soul Project and the networking dinners at Yema Kitchen ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
 - **How often:** How I AI runs every Wednesday from 4 November 2026, 6 to 9pm, free ([event page](/events/how-i-ai-season-2-edition-18)). The networking drinks and dinner runs monthly on the second Thursday at 6:30pm ([all dates](/drinks-and-dinner)).
-- **Size:** 3,900+ across Meetup and WhatsApp: 2,700+ members on Meetup (2,735 on 27 Oct 2026) and 1,200+ in the WhatsApp community (28 Oct 2026), plus a Telegram member chat. Rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
+- **Size:** 2,850+ members on Meetup from 100+ countries (28 Nov 2026), plus a Telegram member chat. The [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) showed a 4.7 rating from 155 ratings and 54 past events when checked on 25 Oct 2026.
 - **Most recent dated event:** How I AI Edition 17, Wednesday 29 July (2026) at Seoul Soul Project. Meetup also lists six upcoming events, starting with How I AI Edition 18 on 4 November 2026 ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
 - **Join:** [balistartupandtech.com/join](/join?src=blog-tech-communities-in-bali-inline). The Telegram link arrives after you sign up.
 - **Last checked 25 Oct 2026.**
@@ -148,7 +148,7 @@ Then read [how to meet founders and tech people in Bali](/blog/meet-founders-in-
 
 ### What is the biggest startup community in Bali?
 
-BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed.
+The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). GDG Bali's chapter page listed 2,869 members when checked on 25 Oct 2026. Membership is not the same as activity, so check each group's current event calendar before choosing where to go.
 
 ### Are there AI meetups in Bali?
 

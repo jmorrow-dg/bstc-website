@@ -172,7 +172,7 @@ The fastest way to know people is to go to the same weekly event two or three ti
 | Every Wednesday from 4 Nov 2026, 6 to 9pm | How I AI (BSTC) | Seoul Soul Project, Canggu | Free |
 | Second Thursday of the month, 6:30pm ([dates](/drinks-and-dinner)) | Networking Drinks & Dinner (BSTC) | Yema Kitchen, Canggu | Free entry |
 
-Bali Startup & Tech (BSTC) is a founder-led community for startup founders, builders and tech people in Bali, with 2,700+ on Meetup (25 Oct 2026). RSVP on the [events page](/events), and [sign up](/join?src=blog-new-to-bali-first-week-checklist-inline) before you land so you can say hello in the community chat. For a day-by-day plan see [how to meet founders in Bali](/blog/meet-founders-in-bali), and for every other group, [startup and tech communities in Bali](/blog/tech-communities-in-bali).
+Bali Startup & Tech (BSTC) is a founder-led community for startup founders, builders and tech people in Bali. Its approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). RSVP on the [events page](/events), and [sign up](/join?src=blog-new-to-bali-first-week-checklist-inline) before you land so you can say hello in the community chat. For a day-by-day plan see [how to meet founders in Bali](/blog/meet-founders-in-bali), and for every other group, [startup and tech communities in Bali](/blog/tech-communities-in-bali).
 
 ## Weeks two to four
 

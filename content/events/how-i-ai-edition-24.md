@@ -6,13 +6,12 @@ time: "18:00"
 endTime: "21:00" # from the Luma n966ij43 listing, read 13 Nov 2026
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
-registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 2026
+registerUrls: # Meetup relisted 15 Dec 2026; other listings were checked 30 Nov 2026
   meetup: https://www.meetup.com/bali-start-ups-tech-community/events/317836231/
   luma: https://luma.com/n966ij43
   balisquad: https://balisquad.com/event/bali-startup-tech-community-nRe3Xw
   nomeo: https://nomeo.io/m/tnXc7
 status: upcoming
-capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/n966ij43
 coverImage: /images/photos/events/undated_bstc_speaker-at-projector.jpg
@@ -20,7 +19,7 @@ coverImageAlt: "A speaker presenting to the room at a past Bali Startup & Tech n
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 24 | BSTC Bali"
-  description: "How I AI #24 was listed for 16 December 2026 in Canggu. Meetup marks it cancelled while Luma still shows registration; verify before attending."
+  description: "How I AI #24 is listed for 16 December 2026 in Canggu. An earlier Meetup entry was cancelled; the group now lists a replacement and Luma offers registration."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -30,7 +29,7 @@ seo:
 
 **How I AI, Edition 24.** BSTC's builder series at Seoul Soul Project. Check the [current BSTC event calendar](/events) for the next confirmed date.
 
-**Status check, 14 December 2026:** the [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) marks this 16 December edition cancelled, while the [Luma listing](https://luma.com/n966ij43) still offers registration. Ask the organiser to confirm whether this edition will take place before travelling or RSVPing. The planned format below is from the Luma invitation, not a confirmed event outcome.
+**Status check, 16 December 2026:** the [original Meetup entry](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) now lists a replacement for this edition. [Luma](https://luma.com/n966ij43) also offers registration. Check the live listing before travelling. The format below is the published plan, not a recap of an event that has already taken place.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 

@@ -186,7 +186,7 @@ export default async function EventPage({
                 {eventTimeRange(e)}
               </span>
               <EventVenueLine venue={e.venue} />
-              {(hasRecap || isUpcoming) && (
+              {(hasRecap || (isUpcoming && typeof e.capacity === "number" && e.capacity > 0)) && (
                 <span className="flex items-center gap-2">
                   <Users size={16} className="text-brand-red" />
                   {hasRecap
