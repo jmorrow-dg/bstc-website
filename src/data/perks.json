@@ -286,9 +286,9 @@
    "programme": "Amplitude Startup Plan (formerly Startup Scholarship)",
    "type": "open",
    "category": "Analytics & product",
-   "headline": "1 year free Growth plan, then 40% off",
+   "headline": "1 year free Growth plan, then 40% off annual Plus",
    "one_line": "Product analytics, session replay, experimentation",
-   "offer": "Year 1: Growth plan 100% free (up to 100M events/month, stated $60,000 value). Year 2: 40% off",
+   "offer": "Year 1: Growth plan 100% free (up to 100M events/month, stated $60,000 value). Year 2: 40% off the annual Plus plan.",
    "notes": "Sign up free first, then apply in-app. Separate Tech for Black Founders track (US-based, under $30M raised, under 150 staff).",
    "website": "https://amplitude.com",
    "featured": false,
@@ -297,8 +297,9 @@
    "bootstrapped_ok": true,
    "claim_route": "direct",
    "claim_url": "https://amplitude.com/startups",
-   "checked": "2026-10-26",
-   "verified": true
+   "checked": "2026-11-28",
+   "verified": true,
+   "member_status": "available_now"
   },
   {
    "id": "infobip",
@@ -1807,7 +1808,7 @@
    "notes": "Verified on Carta's support FAQ (marketing page returned 403). Carta has extended Launch to APAC and MENA per its blog.",
    "website": "https://carta.com",
    "featured": false,
-   "eligibility": "Less than $1M raised and 25 stakeholders or fewer; needs email and certificate of incorporation",
+   "eligibility": "Less than $1M raised and under 25 stakeholders; needs email and certificate of incorporation",
    "bootstrapped_ok": true,
    "claim_route": "direct",
    "claim_url": "https://carta.com/equity-management/launch/",
@@ -1818,7 +1819,8 @@
     "checked": "2026-10-26"
    },
    "checked": "2026-10-26",
-   "verified": true
+   "verified": true,
+   "member_status": "available_now"
   },
   {
    "id": "cartesia",
@@ -3133,6 +3135,26 @@
    "verified": true
   },
   {
+   "id": "fibery",
+   "status": "live",
+   "company": "Fibery",
+   "programme": "Fibery Startup Program",
+   "type": "open",
+   "member_status": "available_now",
+   "category": "Productivity & collaboration",
+   "headline": "Six months of Fibery Pro free",
+   "one_line": "Workspace for product teams",
+   "offer": "Product teams with fewer than 42 employees can apply for six months of Fibery Pro free, as long as you are not a service provider and not already an active paid Fibery customer. Apply on Fibery's startup programme page.",
+   "website": "https://fibery.com",
+   "featured": false,
+   "eligibility": "Product teams with fewer than 42 employees, that are not service providers (for example consultancies) and are not already active paid Fibery customers.",
+   "bootstrapped_ok": true,
+   "claim_route": "direct",
+   "claim_url": "https://fibery.com/startup-program",
+   "checked": "2026-11-28",
+   "verified": true
+  },
+  {
    "id": "gamma",
    "company": "Gamma",
    "website": "https://gamma.app",
@@ -3299,20 +3321,6 @@
    "eligibility": "All members, new customers",
    "bootstrapped_ok": true,
    "featured": false
-  },
-  {
-   "id": "granola",
-   "company": "Granola",
-   "website": "https://www.granola.ai",
-   "type": "exclusive",
-   "status": "example",
-   "verified": false,
-   "category": "Productivity & collaboration",
-   "offer": "1 year free: Granola Business (10 seats)",
-   "one_line": "AI meeting notepad",
-   "eligibility": "All members, new customers",
-   "bootstrapped_ok": true,
-   "featured": true
   },
   {
    "id": "gumloop",
@@ -3582,20 +3590,6 @@
    "featured": false
   },
   {
-   "id": "worldfirst",
-   "company": "WorldFirst",
-   "website": "https://www.worldfirst.com",
-   "type": "exclusive",
-   "status": "example",
-   "verified": false,
-   "category": "Finance, legal & HR",
-   "offer": "£100 Sign Up Offer",
-   "one_line": "Multi-currency business card with cashback",
-   "eligibility": "All members, new customers",
-   "bootstrapped_ok": true,
-   "featured": false
-  },
-  {
    "id": "wordpress",
    "company": "Wordpress",
    "website": "https://wordpress.com",
@@ -3750,20 +3744,6 @@
    "featured": false
   },
   {
-   "id": "close-crm",
-   "company": "Close CRM",
-   "website": "https://www.close.com",
-   "type": "exclusive",
-   "status": "example",
-   "verified": false,
-   "category": "Sales & marketing",
-   "offer": "35% off Annual Plans",
-   "one_line": "The All-In-One CRM for growing teams",
-   "eligibility": "All members, new customers",
-   "bootstrapped_ok": true,
-   "featured": false
-  },
-  {
    "id": "descript",
    "company": "Descript",
    "website": "https://www.descript.com",
@@ -3787,20 +3767,6 @@
    "category": "AI tools",
    "offer": "20% Off Any Pro Plan",
    "one_line": "AI Writing Assistant",
-   "eligibility": "All members, new customers",
-   "bootstrapped_ok": true,
-   "featured": false
-  },
-  {
-   "id": "monday",
-   "company": "Monday.com",
-   "website": "https://monday.com",
-   "type": "exclusive",
-   "status": "example",
-   "verified": false,
-   "category": "Productivity & collaboration",
-   "offer": "18% off annual subscriptions",
-   "one_line": "Visual work management platform",
    "eligibility": "All members, new customers",
    "bootstrapped_ok": true,
    "featured": false

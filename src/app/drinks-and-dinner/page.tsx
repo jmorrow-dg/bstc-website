@@ -7,7 +7,9 @@ import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
 import { getAllEvents, getUpcomingEvents, formatEventDate } from "@/lib/content";
 import { getFAQSchema } from "@/lib/schema";
-import { getEventPhotos } from "@/lib/event-photos";
+import { goingKeyFor } from "@/lib/going-key";
+import { GoingPill } from "@/components/events/Going";
+import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
   findEventPageForNight,
@@ -16,6 +18,8 @@ import {
   shortDate,
 } from "@/lib/event-history";
 import { VENUES, formatVenueAddress, venueMapsUrl } from "@/lib/venues";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
 // The next dates come from the event files, judged on the Bali date: re-render hourly.
 export const revalidate = 3600;
@@ -24,17 +28,18 @@ const STATS = getHistoryStats("drinks-and-dinner");
 const YEMA_NIGHTS = getNights("drinks-and-dinner").filter((n) => n.venue === "Yema Kitchen").length;
 const YEMA = VENUES.find((v) => v.name === "Yema Kitchen")!;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Founder Networking Dinner in Canggu, Bali: Drinks & Dinner",
   description: `Drinks & Dinner is Bali Startup & Tech's free monthly founder night at Yema Kitchen, Canggu: a couple of short founder talks, then open networking. ${STATS.nights} nights since ${shortDate(STATS.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
   alternates: { canonical: "/drinks-and-dinner" },
   openGraph: {
+    images: [roomShareImage()],
     title: "Drinks & Dinner: the monthly founder night in Canggu",
     description:
       "A free monthly networking dinner for founders, builders and remote workers at Yema Kitchen in Canggu, Bali.",
     type: "website",
   },
-};
+});
 
 const FAQS = [
   {
@@ -96,7 +101,7 @@ export default async function DrinksAndDinnerPage() {
 
       {/* Hero */}
       <section className="py-12 md:py-20">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               Monthly founder night
@@ -123,11 +128,12 @@ export default async function DrinksAndDinnerPage() {
                   Next dinner: {shortDate(nextDates[0].frontmatter.date)}
                 </Link>
               )}
-              <Link href="/join?src=drinks-and-dinner-hero" className="gl-btn gl-btn-line">
+              <a href="/join?src=drinks-and-dinner-hero" className="gl-btn gl-btn-line">
                 Join the community
-              </Link>
+              </a>
             </div>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.drinksAndDinner} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
@@ -151,6 +157,7 @@ export default async function DrinksAndDinnerPage() {
                         {e.time}
                         {e.endTime ? ` to ${e.endTime}` : ""} WITA, {e.venue}
                       </span>
+                      <GoingPill going={goingKeyFor(e)} variant="row" />
                     </span>
                     <ArrowRight size={16} className="flex-shrink-0 text-brand-red" aria-hidden="true" />
                   </Link>
@@ -266,7 +273,7 @@ export default async function DrinksAndDinnerPage() {
               return page ? `/events/${page.slug}` : undefined;
             }}
             title="Every past Drinks & Dinner"
-            caption={`All ${nights.length} nights on Meetup since ${shortDate(STATS.firstDate)}, newest first: ${YEMA_NIGHTS} at Yema Kitchen, plus Berawa and Melbourne. RSVPs on Meetup, checked ${HISTORY_CHECKED}. Many people register on Luma instead, so these are Meetup RSVPs only.`}
+            caption={`All ${nights.length} nights on Meetup since ${shortDate(STATS.firstDate)}, newest first: ${YEMA_NIGHTS} at Yema Kitchen, plus Berawa and Melbourne. Registrations add up Meetup, Luma, BaliSquad and Nomeo wherever a night was listed, and some people register on more than one. A night marked "on Meetup" counts Meetup RSVPs only, checked ${HISTORY_CHECKED}, so read it as a floor.`}
           />
         </div>
       </section>
@@ -299,9 +306,9 @@ export default async function DrinksAndDinnerPage() {
             profile.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
-            <Link href="/join?src=drinks-and-dinner" className="gl-btn gl-btn-red">
+            <a href="/join?src=drinks-and-dinner" className="gl-btn gl-btn-red">
               Join the community
-            </Link>
+            </a>
             <Link href="/how-i-build-with-ai" className="gl-btn gl-btn-line">
               See How I AI
             </Link>

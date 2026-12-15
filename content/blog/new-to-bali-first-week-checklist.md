@@ -19,7 +19,7 @@ faq:
   - question: "What do I need to do before flying to Bali?"
     answer: "Check your passport has at least six months left and blank pages, choose and apply for your visa (an e-VOA, a C1 visit visa or the E33G remote worker visa), fill in the free All Indonesia arrival card in the three days before you land, and pay the IDR 150,000 Bali tourist levy on the Love Bali website. Sign up at /join too, so you're in the community chat when you land."
   - question: "How much is the Bali tourist levy in 2026?"
-    answer: "IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card."
+    answer: "IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card. Golden Visa and other non-tourist visa holders must apply for an exemption through Love Bali at least 5 days before arrival (checked 29 November 2026)."
   - question: "Can I work remotely in Bali on a visa on arrival?"
     answer: "The visa on arrival and C1 visit visa pages don't list remote work as a permitted activity, and both bar you from selling goods or services or taking pay from anyone in Indonesia. The E33G remote worker visa is the one designed for working for an overseas company. Get advice from a visa agent or lawyer for your situation."
   - question: "Do I need to register my phone's IMEI in Indonesia?"
@@ -86,6 +86,13 @@ Since 1 October 2025, every international arrival has had to complete one declar
 Bali charges foreign tourists **IDR 150,000 per person, once per trip**, under the Love Bali scheme ([official Love Bali FAQ](https://lovebali.baliprov.go.id/faq), checked 26 Oct 2026). Pay online before you fly, at the payment counters at Bali's airport and port, or through registered hotels and travel agents. Cards, bank transfer, virtual account, UnionPay and QRIS are accepted, and the QR voucher arrives by email.
 
 KITAS and KITAP holders are exempt by showing their card. Golden Visa holders and holders of some other visas have to apply for the exemption through the Love Bali site.
+
+The exemptions in full, from the [Love Bali FAQ](https://lovebali.baliprov.go.id/faq) and [terms](https://lovebali.baliprov.go.id/terms) (checked 29 Nov 2026):
+
+- **Show the card or visa at the gate:** holders of diplomatic and official visas, crew members on transport vehicles, KITAS and KITAP holders, family unification visa holders and student visa holders.
+- **Apply through Love Bali first:** Golden Visa holders and holders of other visas issued for non-tourist purposes. The terms say to apply at least 5 days before you reach Bali's arrival gates. Apply later than that and you pay the levy.
+- **Paid levies aren't refundable,** according to the terms, so check whether you're exempt before you pay.
+- **Where it comes from:** the FAQ lists Bali Provincial Regulation No. 6 of 2023 as amended by Regulation No. 2 of 2025. Pay through the Love Bali site or a hotel, travel agent or attraction registered with it.
 
 ### Customs basics
 
@@ -190,7 +197,7 @@ Check your passport has at least six months left and blank pages, choose and app
 
 ### How much is the Bali tourist levy in 2026?
 
-IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card.
+IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card. Golden Visa and other non-tourist visa holders must apply for an exemption through Love Bali at least 5 days before arrival (checked 29 November 2026).
 
 ### Can I work remotely in Bali on a visa on arrival?
 

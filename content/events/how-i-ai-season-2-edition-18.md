@@ -10,7 +10,8 @@ status: upcoming
 capacity: 50
 announced: "2026-10-25T19:34:21+08:00"
 rsvpUrl: https://luma.com/nf8gu11f?utm_source=website
-coverImage: /images/events/how-i-ai-season-2.jpg
+coverImage: /images/photos/events/undated_bstc_night-05.jpg
+coverImageAlt: "An audience facing the screen during a talk at a past Bali Startup & Tech night"
 description: "How I AI is back at Seoul Soul Project, every Wednesday: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 18 | BSTC Bali"

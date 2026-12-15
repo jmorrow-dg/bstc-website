@@ -3,8 +3,11 @@
 // proof and the history tables on /events, /drinks-and-dinner,
 // /how-i-build-with-ai and each event page.
 //
-// RSVP counts are Meetup RSVPs only: many people register on Luma instead, so
-// always label them "RSVPs on Meetup" and show the checked date and source.
+// A night's rsvps are Meetup's. Since 30 Nov 2026 a night can also carry its
+// registrations on Luma, BaliSquad and Nomeo, copied from Remote Builders'
+// content/event-history.json, where the weekly refresh reads them; the history
+// tables show their sum (registrationsOf). A Meetup-only total is always
+// labelled "RSVPs on Meetup", with the checked date and source.
 import history from "../data/event-history.json";
 
 export type SeriesSlug = "drinks-and-dinner" | "how-i-ai";
@@ -20,7 +23,18 @@ export interface HistoryNight {
   locality: string;
   rsvps: number;
   url: string;
+  // Counts per platform the night was listed on; Meetup's equals rsvps.
+  registrations?: Partial<Record<Platform, number>>;
 }
+
+const PLATFORMS = [
+  ["meetup", "Meetup"],
+  ["luma", "Luma"],
+  ["balisquad", "BaliSquad"],
+  ["nomeo", "Nomeo"],
+] as const;
+
+export type Platform = (typeof PLATFORMS)[number][0];
 
 export interface EventHistory {
   checked: string;
@@ -47,6 +61,24 @@ export const HISTORY_CHECKED = shortDate(EVENT_HISTORY.checked);
 
 export function formatCount(n: number): string {
   return n.toLocaleString("en-AU");
+}
+
+/** "Meetup, Luma and BaliSquad". */
+function andList(items: string[]): string {
+  return items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+}
+
+/**
+ * A past night's registrations: the sum across every platform it was listed
+ * on, and the platforms that had any, e.g. { total: 63, label: "on Meetup,
+ * Luma, BaliSquad and Nomeo" }. Meetup's figure is always the night's own
+ * RSVPs, and a night with Meetup only gives "on Meetup".
+ */
+export function registrationsOf(n: Pick<HistoryNight, "rsvps" | "registrations">): { total: number; label: string } {
+  const counts: Partial<Record<Platform, number>> = { ...n.registrations, meetup: n.rsvps };
+  const total = PLATFORMS.reduce((sum, [p]) => sum + (counts[p] ?? 0), 0);
+  const on: string[] = PLATFORMS.filter(([p]) => (counts[p] ?? 0) > 0).map(([, name]) => name);
+  return { total, label: `on ${andList(on.length ? on : ["Meetup"])}` };
 }
 
 /**
@@ -103,6 +135,31 @@ export function eventNumber(e: { slug: string; title: string }): number | null {
     e.slug.match(/canggu-(\d+)$/) ||
     e.title.match(/(?:#|edition\s+)(\d+)\s*$/i);
   return m ? Number(m[1]) : null;
+}
+
+/** Said after a total summed across platforms, as Remote Builders' page does. */
+export const OVERLAP_NOTE = "Some people register on more than one platform.";
+
+/**
+ * "104 registrations on Meetup, Luma and BaliSquad. Some people register on more than one platform.",
+ * "15 registrations on Luma" for one other platform, or "41 RSVPs on Meetup" for a Meetup-only night.
+ */
+export function registrationsLine(n: Pick<HistoryNight, "rsvps" | "registrations">): string {
+  const { total, label } = registrationsOf(n);
+  if (label === "on Meetup") return `${formatCount(total)} RSVPs on Meetup`;
+  const line = `${formatCount(total)} registrations ${label}`;
+  return label.includes(" and ") ? `${line}. ${OVERLAP_NOTE}` : line;
+}
+
+/**
+ * The history night for one of this site's event pages: same series, Bali
+ * date and number (findEventPageForNight the other way round), or undefined.
+ */
+export function nightForEvent<T extends { slug: string; title: string; date: string; type: string }>(
+  e: T,
+  h: EventHistory = EVENT_HISTORY
+): HistoryNight | undefined {
+  return h.nights.find((n) => findEventPageForNight(n, [e]) === e);
 }
 
 /**

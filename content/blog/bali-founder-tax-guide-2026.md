@@ -38,6 +38,8 @@ Indonesian tax residency is not based on visa type. It is based on three tests, 
 2. **You reside in Indonesia with the intention to stay.**
 3. **You have your "centre of vital interests" in Indonesia** (family, primary economic ties, primary home).
 
+The law's own wording, checked 29 November 2026 on the [Audit Board of Indonesia's legal database](https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023): Article 2 of the Income Tax Law, as Law No. 6 of 2023 last rewrote it, makes a foreign national a domestic taxpayer if they live in Indonesia, are in Indonesia for more than 183 days in 12 months, or are there during a tax year intending to live there. A foreign national who is there 183 days or fewer in 12 months is a foreign taxpayer.
+
 If you trip any of these, you are an Indonesian tax resident and Indonesia taxes your **worldwide income** at progressive rates topping out at 35 percent on income above IDR 5 billion (~USD $315,000).
 
 The 183-day test is the one most foreign founders trip without realising. It's a rolling 12-month window, not a calendar year. If you arrive in Bali in March and stay through October, you've already crossed it. Visa type does not matter. Tourist visa, KITAS, Golden Visa, all the same. The immigration system and the tax system run on different tracks.
@@ -45,6 +47,8 @@ The 183-day test is the one most foreign founders trip without realising. It's a
 ### What "worldwide income" actually means
 
 If you become an Indonesian tax resident and you operate a Singapore Pte Ltd or a Delaware LLC with no Indonesian operations, Indonesia still expects you to declare and pay tax on the income you draw from those entities (salary, dividends, distributions). They credit foreign taxes paid under double tax treaties, but the net effect is that you owe Indonesia the difference up to Indonesian rates.
+
+The law makes one exception for foreign nationals, checked 29 November 2026 on the [Audit Board of Indonesia's legal database](https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021). Under Article 4 of the Income Tax Law, as Law No. 7 of 2021 rewrote it, a foreign national with expertise recognised under Indonesian rules is taxed only on income from Indonesia for their first four tax years as a resident, unless they use a tax treaty for their foreign income. Pay for work done in Indonesia still counts as income from Indonesia, even when it's paid abroad. Ask an Indonesian tax professional whether your expertise qualifies before you rely on it.
 
 This is why almost every BSTC founder we know who plans to be in Bali long-term either:
 

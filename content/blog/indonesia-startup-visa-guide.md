@@ -67,6 +67,29 @@ This guide covers the practical options for foreign founders building from Bali 
 
 Sources: [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1) and [C2](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C2) on Indonesia's immigration site, read 26 October 2026. For the full arrival list (visa, arrival card, tourist levy), see our [first-week checklist for new arrivals](/blog/new-to-bali-first-week-checklist).
 
+**What the official eVisa portal adds for the C1** ([portal C1 page](https://evisa.imigrasi.go.id/front/faq/aff9642b-0b57-443f-8de1-a51601de0ebb), checked 29 November 2026): you need a personal bank statement showing at least US$2,000 (or the equivalent) for the last three months, and the visa must be used to enter Indonesia within 90 days of the date it was issued. The page lists the fee as IDR 1,000,000 and the stay as up to 60 days, extendable, and it repeats that holders can't carry out profit-making activities in any form or attend events as a speaker.
+
+### Visa on Arrival (B1)
+
+*Checked 29 November 2026 on the [official eVisa portal's B1 page](https://evisa.imigrasi.go.id/front/faq/4eb7326f-ddfb-4e61-a24a-fb02adceb67f).*
+
+**Duration:** up to 30 days, extendable for another 30. **Fee:** Rp500,000.
+**What it covers:** tourism, visiting friends or family, discussing, negotiating and signing business agreements, site visits and medical treatment.
+**What it bars:** you can't sell goods or services or receive rewards or wages from individuals or companies in Indonesia. You need a passport valid for at least 6 months and an outbound ticket. If you overstay, break the conditions or break Indonesian law, the page says you may face fines, deportation or other legal charges.
+
+### D1 Multiple-Entry Visitor Visa
+
+*Checked 29 November 2026 on [Indonesia's immigration site](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/D1?lang=en-US).*
+
+**What it is:** a visitor visa that allows multiple entries, for founders who come and go rather than staying in one block. The initial stay is up to 60 days from the date you arrive, and it can be extended several times up to 180 days.
+**Government fee:** IDR 3,000,000 for one year, IDR 5,000,000 for two years or IDR 10,000,000 for five years.
+**You need a sponsor.** The sponsor applies for you through their own account on evisa.imigrasi.go.id, with a letter from a government agency or private institution explaining the connection to you (or a family letter if you have Indonesian family), a bank statement of at least US$2,000 over the last three months in your name or the sponsor's, a CV and a travel itinerary.
+
+**Key notes:**
+- The D1 can't be converted into a temporary stay permit (KITAS)
+- Holders can't sell goods or services or take salary, wages or other compensation from people or companies in Indonesia
+- The page lists a processing time of five working days after the visa payment is received
+
 ### Remote Worker Visa / "Digital Nomad Visa" (E33G)
 
 *Updated 26 October 2026 with the sources below. Not legal advice.*
@@ -76,6 +99,8 @@ Sources: [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1) and [C2](
 **Good for:** Salaried remote employees of a foreign company who want a legitimate longer stay without repeated visit-visa extensions.
 
 **What Indonesia's immigration site asks for** ([E33G page](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G), read 26 October 2026): a bank account showing salary or income of at least **US$60,000 a year**, and an **employment agreement with a company set up outside Indonesia**. The fee is **IDR 7,000,000** for a one-year stay, and the page says the stay can be extended online.
+
+**What the official eVisa portal adds** ([portal E33G page](https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923), checked 29 November 2026): a personal bank statement showing at least US$2,000 (or the equivalent) for the last three months, a CV and a travel itinerary, alongside the income proof and the contract with a company set up outside Indonesia. The visa must be used to enter Indonesia within 90 days of the date it was issued. The page says holders can't sell goods or services or work for compensation or wages from people or companies in Indonesia, and the portal doesn't say whether a founder employed by their own foreign company qualifies.
 
 **What the guides agree on:**
 - **Income:** at least **US$60,000 a year** (about US$5,000 a month) from sources outside Indonesia, plus a bank balance of at least US$2,000 over the last three months ([Emerhub](https://emerhub.com/bali/visas/remote-worker-visa/)).

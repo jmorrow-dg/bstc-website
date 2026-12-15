@@ -7,7 +7,7 @@ authorRole: Founder, BSTC
 category: guide
 readTime: "10 min"
 tags: ["hackathon", "bali", "events", "operator playbook", "community", "BSTC", "tech events"]
-excerpt: "The operator playbook for running a tech hackathon in Bali. Venue, sponsors, judging, prizes, food, AV, and the timeline that actually works. Drawn from the prep behind BSTC Hackathon Edition #1 in June 2026."
+excerpt: "The operator playbook for running a tech hackathon in Bali. Venue, sponsors, judging, prizes, food, AV, and the timeline that actually works. Drawn from our planning for a first BSTC hackathon."
 seo:
   title: "How to Run a Tech Hackathon in Bali (2026): Operator Playbook"
   description: "The full operator playbook for running a tech hackathon in Bali: venue selection, sponsor outreach, judging panel, prize structure, food, AV, and the 8 week run-up timeline that works."
@@ -18,7 +18,7 @@ seo:
 
 A great hackathon in Bali takes 8 to 12 weeks of preparation, between USD $5,000 and $25,000 in budget depending on scale, and a clear answer to one question: what is this hackathon actually for?
 
-This post is the operator playbook we built while planning BSTC Hackathon Edition #1 (June 2026). It is the version of this guide we wished existed when we started, and it pulls from conversations with operators who have run hackathons in Singapore, Jakarta, Ho Chi Minh City, and Berlin.
+This post is the operator playbook we built while planning a first BSTC hackathon. It is the version of this guide we wished existed when we started, and it pulls from conversations with operators who have run hackathons in Singapore, Jakarta, Ho Chi Minh City, and Berlin.
 
 If you are thinking about running a hackathon in Bali, this is the full sequence: what to decide first, who to call, what to budget, and the mistakes that have killed Bali hackathons before they shipped.
 
@@ -41,7 +41,7 @@ Every other decision flows from this. The four most common hackathon goals, in o
 
 Pick one primary goal. State it explicitly in your sponsor deck and your participant comms. Hackathons that try to be all four become none of them.
 
-For BSTC Hackathon Edition #1, our primary is goal 1: community building and signalling Bali's developer ecosystem to the wider region. Goal 2 is secondary (sponsor leads). Goals 3 and 4 are not on the table for Edition #1.
+For a first BSTC hackathon, goal 1 would come first: community building and signalling Bali's developer ecosystem to the wider region. Goal 2 (sponsor leads) would be secondary. Goals 3 and 4 are not on the table for a first edition.
 
 ## The 8 week run-up timeline
 
@@ -136,7 +136,7 @@ The most interesting option, the most logistically complex. Bali has a few cultu
 
 **Pricing:** USD $2,000 to $6,000 for venue, plus USD $2,000 to $4,000 in setup costs.
 
-For BSTC Hackathon Edition #1, we are leaning toward a coworking space buyout in Canggu for the working hours and a separate venue for the closing ceremony.
+For a first BSTC hackathon, we would lean toward a coworking space buyout in Canggu for the working hours and a separate venue for the closing ceremony.
 
 ## Sponsors: how to actually land them
 
@@ -169,7 +169,7 @@ The prize pool is less important than most people think. A USD $5,000 cash prize
 - A featured slot at the next BSTC event
 - A trip to Singapore or Jakarta for a regional showcase
 
-For Edition #1, the prize structure leans on credit packages and intro rounds rather than cash, because the goal is community and ecosystem building.
+For a first BSTC hackathon, the prize structure would lean on credit packages and intro rounds rather than cash, because the goal is community and ecosystem building.
 
 ### Judging
 
@@ -195,6 +195,6 @@ AV vendors in Bali have improved dramatically since 2024. For a stage with scree
 4. **Read the related guides:** [why Bali for startups](/blog/why-bali-for-startups) for the broader ecosystem context, and [the rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) for a sense of who is actually building locally.
 5. **Plug into the [BSTC community](/community)** for venue and sponsor referrals. Most of the venues and vendors above came from BSTC member recommendations.
 
-A great Bali hackathon is a flywheel for the entire ecosystem: founders meet engineers, sponsors discover talent, the wider region notices Bali as a serious tech hub. Edition #1 is in June 2026. Edition #2 will follow because the first one will be worth doing again.
+A great Bali hackathon is a flywheel for the entire ecosystem: founders meet engineers, sponsors discover talent, the wider region notices Bali as a serious tech hub.
 
 If you are running one yourself, share your prep notes back with the community. Every operator who has done this in Bali has wished for a playbook like this. Now there is one.

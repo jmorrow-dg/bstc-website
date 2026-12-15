@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { getBreadcrumbSchema } from "@/lib/schema";
+import { MEMBERS_APP_URL, signInLink } from "@/lib/members-app.mjs";
+import { withShareCard } from "@/lib/og";
 import {
   MIN_INDEXABLE_MEMBERS,
   RB_DIRECTORY_URL,
@@ -10,6 +11,11 @@ import {
 
 // The member list comes from the Remote Builders directory feed; refresh daily.
 export const revalidate = 86400;
+
+// Members coming back: "Members" in the menu opens this page, so it carries the
+// same Sign in as the header (src/lib/members-app.mjs), straight to the
+// members' area. Null, so no line, while that's off.
+const SIGN_IN = signInLink(MEMBERS_APP_URL);
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -30,14 +36,14 @@ function initials(name: string) {
 export async function generateMetadata(): Promise<Metadata> {
   const { members } = await getBaliMembers();
   const indexable = members.length >= MIN_INDEXABLE_MEMBERS;
-  return {
+  return withShareCard({
     title: "Bali members: who you'll meet at the dinners",
     description:
       "Founders, entrepreneurs and remote builders in the Bali Startup & Tech community, based in Canggu, Ubud, Uluwatu and across Bali. Each links to their member profile.",
     alternates: { canonical: "/members" },
     // A short list stays out of search until it's worth finding.
     robots: indexable ? { index: true, follow: true } : { index: false, follow: true },
-  };
+  });
 }
 
 function MemberCard({ member }: { member: BaliMember }) {
@@ -96,13 +102,21 @@ export default async function MembersPage() {
               member directory, which follows them wherever they build from next.
             </p>
             <div className="gl-head-ctas">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=members-head">
+              <a className="gl-btn gl-btn-paper" href="/join?src=members-head">
                 Join and get your profile
-              </Link>
+              </a>
               <a className="gl-link" href={RB_DIRECTORY_URL}>
                 See the full member directory
               </a>
             </div>
+            {SIGN_IN && (
+              <p className="gl-head-signin">
+                Already a member?{" "}
+                <a className="gl-link" href={SIGN_IN.href}>
+                  {SIGN_IN.label}
+                </a>
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -143,9 +157,9 @@ export default async function MembersPage() {
               </p>
             </div>
             <div className="gl-spot-actions">
-              <Link className="gl-btn gl-btn-paper" href="/join?src=members-spot">
+              <a className="gl-btn gl-btn-paper" href="/join?src=members-spot">
                 Join and get your page
-              </Link>
+              </a>
               <a className="gl-link" href={RB_DIRECTORY_URL}>
                 See the member directory
               </a>

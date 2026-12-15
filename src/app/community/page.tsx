@@ -11,15 +11,19 @@ import {
   Globe,
   Calendar,
 } from "lucide-react";
-import { MEETUP_CHECKED, STATS, SITE } from "@/lib/constants";
+import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, SITE, MEMBERS_PLUS } from "@/lib/constants";
 import { getFAQSchema } from "@/lib/schema";
+import { getEventPhotos, PHOTO_CAPTION, HERO_PHOTOS } from "@/lib/event-photos";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Community",
   description:
-    `Join 2,700+ founders, engineers, and operators (Meetup, ${MEETUP_CHECKED}) in Southeast Asia's most active tech community. Learn about our values, events, and how to get involved.`,
+    `Join ${MEMBERS_PLUS} founders, engineers, and operators (Meetup, ${MEETUP_CHECKED}) in Southeast Asia's most active tech community. Learn about our values, events, and how to get involved.`,
+  openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/community" },
-};
+});
 
 const COMMUNITY_FAQS = [
   {
@@ -84,7 +88,7 @@ export default function CommunityPage() {
 
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <div className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               The Community
@@ -99,9 +103,11 @@ export default function CommunityPage() {
               BSTC is the largest founder-led tech community in Bali and
               Southeast Asia. We connect founders, engineers, investors, and
               operators through high-signal events and a private community
-              network. No fluff. No noise. Just builders helping builders.
+              network. No fluff. No noise. Just builders helping builders.{" "}
+              {ATTENDEES_LINE}
             </p>
           </div>
+          <HeroPhoto name={HERO_PHOTOS.community} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
@@ -241,17 +247,10 @@ export default function CommunityPage() {
             Scenes from the Community
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-            {[
-              { src: "/images/photos/events/2024-11_bstc_atmospheric-venue.jpg", alt: "BSTC event at tropical venue in Bali" },
-              { src: "/images/photos/events/2024-05_bstc_packed-venue-networking.jpg", alt: "Packed venue at BSTC networking night" },
-              { src: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg", alt: "Full venue wide shot at BSTC event" },
-              { src: "/images/photos/events/2024-05_bstc_people-laughing.jpg", alt: "BSTC members laughing and socialising" },
-              { src: "/images/photos/events/2024-11_bstc_packed-house.jpg", alt: "Packed house at BSTC presentation" },
-              { src: "/images/photos/events/2024-08_bstc_startup-pitch.jpg", alt: "Founder pitching at BSTC event" },
-            ].map((photo, i) => (
+            {getEventPhotos("all").slice(0, 12).map((photo) => (
               <div
-                key={i}
-                className="relative aspect-[3/2] rounded-lg overflow-hidden border border-ink/15 group"
+                key={photo.src}
+                className="relative aspect-[3/2] min-w-0 rounded-lg overflow-hidden border border-ink/15 group"
               >
                 <Image
                   src={photo.src}
@@ -263,6 +262,7 @@ export default function CommunityPage() {
               </div>
             ))}
           </div>
+          <p className="mt-4 text-xs text-brand-grey text-center">{PHOTO_CAPTION}</p>
         </div>
       </section>
 
@@ -417,13 +417,13 @@ export default function CommunityPage() {
             It takes 30 seconds. Sign up, get the Telegram link straight after, RSVP on Meetup, and show up.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
+            <a
               href="/join?src=community"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors glow-red"
             >
               <MessageCircle size={18} />
               Join the Community
-            </Link>
+            </a>
             <Link
               href="/events"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"

@@ -11,6 +11,7 @@ import ReadingProgress from "@/components/ui/ReadingProgress";
 import ScrollToTop from "@/components/ui/ScrollToTop";
 import WhatsAppCTA from "@/components/ui/WhatsAppCTA";
 import { SITE } from "@/lib/constants";
+import { ogImage } from "@/lib/og";
 import { getOrganizationSchema, getWebSiteSchema } from "@/lib/schema";
 import "./globals.css";
 import "./season.css";
@@ -44,14 +45,7 @@ export const metadata: Metadata = {
     siteName: SITE.fullName,
     title: `${SITE.fullName} | ${SITE.tagline}`,
     description: SITE.description,
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: SITE.fullName,
-      },
-    ],
+    images: [ogImage()],
   },
   twitter: {
     card: "summary_large_image",

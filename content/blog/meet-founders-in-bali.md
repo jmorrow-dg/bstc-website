@@ -46,6 +46,11 @@ All dates checked against the event pages on 25 October 2026.
 
 **Outside Canggu:** the Ubud Tech Meetup says it meets on the last Tuesday of every month, but its most recent listed event was 30 June 2026 ([Luma](https://luma.com/bp7doqpy), checked 25 Oct 2026), so check before you ride up. GDG Bali's last listed meetup was 19 July 2026 in Denpasar and none was listed as upcoming ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026). For every other group and its last dated event, see [startup and tech communities in Bali](/blog/tech-communities-in-bali).
 
+**Two other sources, checked on their own pages on 29 November 2026:**
+
+- **Nomads.com Canggu meetups.** The [Canggu page](https://nomads.com/meetups/canggu) showed no upcoming meetups, and the latest listed was a karaoke night on Friday 30 October 2026. They're social rather than business, but an easy way to meet people in your first week.
+- **Founders Network.** The [Founders Network site](https://foundersnetwork.com/) lists a Bali chapter. It describes itself as invite-only, with annual dues based on your experience and a monthly application deadline, so it suits founders who want a vetted peer group more than a first-week plan.
+
 ## Your first week, day by day
 
 This assumes you land early in the week and base yourself in or near Canggu.
