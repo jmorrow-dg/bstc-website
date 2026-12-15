@@ -19,7 +19,7 @@ coverImageAlt: "A speaker presenting to the room at a past Bali Startup & Tech n
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 24 | BSTC Bali"
-  description: "How I AI #24 is listed for 16 December 2026 in Canggu. An earlier Meetup entry was cancelled; the group now lists a replacement and Luma offers registration."
+  description: "How I AI #24 is listed for 16 December 2026 in Canggu. An old Meetup entry was cancelled; a replacement and Luma now offer registration."
   keywords:
     - How I AI
     - AI builder event Bali
