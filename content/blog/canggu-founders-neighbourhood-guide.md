@@ -11,7 +11,7 @@ keyTakeaways:
   - "Check current workspace terms before paying for a longer pass."
   - "BSTC's free Canggu events offer a separate way to meet founders and builders."
   - "Old rental and travel-time estimates in this guide need fresh sources."
-readTime: "6 min read"
+readTime: "10 min read"
 tags:
   - Canggu
   - coworking

@@ -2,12 +2,12 @@
 title: "AI Agencies in Bali: Service Model Guide"
 slug: rise-of-ai-agencies-bali
 date: "2026-04-06"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: thought-leadership
 excerpt: "A practical guide to testing an AI-assisted service business from Bali: choose a workflow, measure quality and cost, and price from real delivery data."
-readTime: "6 min read"
+readTime: "9 min read"
 tags:
   - AI agency
   - service business

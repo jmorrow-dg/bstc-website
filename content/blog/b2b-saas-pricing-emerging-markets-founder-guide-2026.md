@@ -2,11 +2,11 @@
 title: "B2B SaaS Pricing in Emerging Markets: Founder Guide"
 slug: b2b-saas-pricing-emerging-markets-founder-guide-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "8 min"
+readTime: "11 min"
 tags: ["saas", "pricing", "southeast asia", "founders", "b2b", "payments"]
 excerpt: "A buyer-led way to choose B2B SaaS price metrics, packages and currencies across markets, with a practical test worksheet."
 keyTakeaways:

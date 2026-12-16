@@ -2,11 +2,11 @@
 title: "Cross-Border Team Setup in SEA: PT PMA, Pte or EOR"
 slug: cross-border-team-setup-southeast-asia-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "8 min"
+readTime: "10 min"
 tags: ["cross-border teams", "PT PMA", "Singapore company", "employer of record", "hiring", "southeast asia"]
 excerpt: "Compare an Indonesian PT PMA, a Singapore private company and a local employment provider using current registration, capital and work-pass sources."
 keyTakeaways:
