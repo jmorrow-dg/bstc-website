@@ -37,6 +37,7 @@ export async function generateMetadata({
       description: p.seo?.description || p.excerpt,
       type: "article",
       publishedTime: p.date,
+      ...(p.updated && { modifiedTime: p.updated }),
       authors: [p.author],
       images: [
         {
@@ -221,6 +222,15 @@ export default async function BlogPostPage({
                   day: "numeric",
                 })}
               </span>
+              {p.updated && p.updated !== p.date && (
+                <span className="flex items-center gap-2">
+                  Updated {new Date(p.updated).toLocaleDateString("en-AU", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </span>
+              )}
               {p.readTime && (
                 <span className="flex items-center gap-2">
                   <Clock size={14} />
@@ -328,8 +338,7 @@ export default async function BlogPostPage({
             Join the Conversation
           </h2>
           <p className="text-brand-grey mb-6">
-            {MEMBERS_PLUS} builders (Meetup, {MEETUP_CHECKED}) discussing AI, startups, and
-            technology in Southeast Asia.
+            {MEMBERS_PLUS} members on Meetup from 100+ countries ({MEETUP_CHECKED}).
           </p>
           <a
             href={`/join?src=blog-${p.slug}-footer`}
