@@ -2,7 +2,7 @@
 title: "Ho Chi Minh City vs Hanoi for Tech Founders"
 slug: ho-chi-minh-city-vs-hanoi-founders-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -52,7 +52,7 @@ The two cities have identifiable public programmes. They do not give a clean ran
 
 ### Ho Chi Minh City
 
-The city's [science and technology department reported WISE HCMC+ opening on 2 December 2026](https://dost.hochiminhcity.gov.vn/hoat-dong-so-khcn/khai-mac-wise-hcmc-2026-ket-noi-cong-nghe-tien-phong-thuc-day-kinh-te-so-va-xa-hoi-so/). That is evidence of a public innovation event, not a registration route today. The same department [published a 2026 incubation support notice](https://dost.hochiminhcity.gov.vn/thong-bao/tp-ho-chi-minh-tiep-nhan-ho-so-de-xuat-ho-tro-chi-phi-uom-tao-du-an-khoi-nghiep-sang-tao-nam-2026/) with an application deadline of 22 January 2027. The notice describes project fields, stages and selection conditions. It does not imply that every founder, especially a foreign applicant, qualifies. Read the full notice and ask the administering body about eligibility before preparing an application.
+The city's [science and technology department reported WISE HCMC+ opening on 2 December 2026](https://dost.hochiminhcity.gov.vn/hoat-dong-so-khcn/khai-mac-wise-hcmc-2026-ket-noi-cong-nghe-tien-phong-thuc-day-kinh-te-so-va-xa-hoi-so/). That is evidence of a public innovation event, not a registration route today. The same department [published a 2026 incubation support notice](https://dost.hochiminhcity.gov.vn/thong-bao/tp-ho-chi-minh-tiep-nhan-ho-so-de-xuat-ho-tro-chi-phi-uom-tao-du-an-khoi-nghiep-sang-tao-nam-2026/) with a **22 January 2027, 5 pm** deadline for the recognised incubator to submit its proposal. A founder or startup first applies through an eligible incubator; a direct founder filing with the fund is not the route described. The notice sets project fields, stages and selection conditions, and does not imply that every founder, especially a foreign applicant, qualifies. Ask the administering body and an eligible incubator about the actual route before preparing an application.
 
 The department also [reported that a city venture investment fund began operating in September 2026](https://dost.hochiminhcity.gov.vn/hoat-dong-so-khcn/hcm-vif-chinh-thuc-van-hanh-huong-von-vao-cac-cong-nghe-chien-luoc/). Its existence is a route to examine, not evidence that it invested in a particular startup or will fund your sector. Verify current mandate and application steps on the fund's own site before adding it to a fundraising plan.
 
