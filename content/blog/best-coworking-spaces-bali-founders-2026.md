@@ -1,7 +1,7 @@
 ---
 title: "Coworking in Canggu and Bali for Founders (2026)"
 slug: best-coworking-spaces-bali-founders-2026
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-04-08"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -26,6 +26,8 @@ faq:
     answer: "On its community calendar checked 14 December 2026, BWork Canggu listed a founder-to-founder mastermind for 2 December 2026. That is a past listing, not proof of a new session; check the venue's current calendar and access rules. BSTC's free Canggu builder nights and networking dinners are listed separately on the BSTC events page."
   - question: "Where do digital nomads network in Bali?"
     answer: "A coworking desk can start a conversation, but a dated event gives you a clearer meeting point. BSTC lists its free Canggu builder nights and networking dinners on its events page. Attendees order and pay for their own food and drinks."
+  - question: "Which Canggu day pass includes a room for a customer call?"
+    answer: "On 16 December 2026, BWork listed one hour of focus-room use with its Rp299K day pass. PUCO Rooftop listed no focus-room allowance with its IDR 150K eight-hour pass, but one hour with its IDR 200K 24-hour pass, subject to availability. Confirm the room booking and pass terms directly before relying on either for a call."
 seo:
   title: "Coworking in Canggu and Bali for Founders | BSTC"
   description: "Compare Canggu and Bali coworking options using dated venue sources, then find free BSTC founder events and join the community."
@@ -41,6 +43,8 @@ There are no affiliate links or paid placements in this guide.
 ## Coworking in Canggu: where should a founder start?
 
 Choose a pass around the work you actually do. For calls, look for a stated focus room policy; for flexible hours, check the current access window; for meeting founders, check a dated event calendar rather than treating a busy desk area as proof of a community. [BWork's Canggu page](https://bwork.id/membership/canggu/) lists focus-room access by plan, while [PUCO Rooftop's coworking page](https://pucorooftop.com/coworking-space/) lists day and month options. Both were checked 14 December 2026. Neither venue listing alone proves that a founder event will happen on the day you visit.
+
+**Need a room for a customer call?** On 16 December, [BWork listed one focus-room hour](https://bwork.id/membership/canggu/) with its Rp299K day pass, subject to limited day-pass places. [PUCO listed no focus-room hour with its IDR 150K eight-hour pass](https://pucorooftop.com/coworking-space/), but one hour with its IDR 200K 24-hour pass, subject to room availability. Confirm the room booking before scheduling a call; a pass description is not a reservation.
 
 For a separate route into the community, browse [upcoming BSTC events in Bali](/events) and [join Bali Startup & Tech Community for free](/join?src=blog-best-coworking-spaces-bali-founders-2026-answer). The [digital-nomad community guide](/blog/digital-nomad-community-bali) covers the wider work-and-community decision. At BSTC events, attendees order and pay for their own food and drinks.
 
@@ -186,6 +190,9 @@ The [BWork event record](https://bwork.id/canggu/bali-founders-startup-growth-ma
 ### Where do digital nomads network in Bali?
 A coworking desk can start a conversation, but a dated event gives you a clearer meeting point. BSTC lists its free Canggu builder nights and networking dinners on its events page. Attendees order and pay for their own food and drinks.
 
+### Which Canggu day pass includes a room for a customer call?
+On 16 December 2026, BWork listed one hour of focus-room use with its Rp299K day pass. PUCO Rooftop listed no focus-room allowance with its IDR 150K eight-hour pass, but one hour with its IDR 200K 24-hour pass, subject to availability. Confirm the room booking and pass terms directly before relying on either for a call.
+
 ## Come work with us
 
 If your goal extends beyond finding a desk, a dated BSTC event gives you a place to meet founders and builders in Bali. Joining BSTC and attending its events are free; attendees order and pay for their own food and drinks. Source needed for the old attendance estimates, so none is used here.
@@ -194,8 +201,8 @@ If your goal extends beyond finding a desk, a dated BSTC event gives you a place
 
 ## Sources and check dates
 
-- PUCO Rooftop: [coworking page](https://pucorooftop.com/coworking-space/) (read 14 December 2026)
-- BWork: [Canggu prices and pass terms](https://bwork.id/membership/canggu/) (read 14 December 2026)
+- PUCO Rooftop: [coworking page](https://pucorooftop.com/coworking-space/) (read 14 and 16 December 2026)
+- BWork: [Canggu prices and pass terms](https://bwork.id/membership/canggu/) (read 14 and 16 December 2026)
 - Outpost: [Ubud coworking and locations](https://destinationoutpost.co/cowork-in-ubud/) (read 14 December 2026; live price not shown)
 - Tropical Nomad: [current own site](https://tropicalnomad.id/) (read 14 December 2026; pass prices need confirmation)
 - Biliq: [biliqbali.com](https://www.biliqbali.com/) (read 14 December 2026)
