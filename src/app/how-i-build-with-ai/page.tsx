@@ -6,7 +6,6 @@ import {
   getAllEvents,
   getHIWAEvents,
   getUpcomingEvents,
-  formatEventDate,
   ContentItem,
   EventFrontmatter,
 } from "@/lib/content";
@@ -67,7 +66,7 @@ const HIWA_FAQS = [
   {
     question: "Are 'How I Build with AI' sessions recorded?",
     answer:
-      "Yes. Every session is recorded and published as a podcast episode and video. Transcripts and key takeaways are published on our website.",
+      "No podcast episodes are published yet. Details of past sessions are on each event page.",
   },
 ];
 
@@ -78,7 +77,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
 
   return (
     <Link
-      href={`/how-i-build-with-ai/${e.slug}`}
+      href={`/events/${e.slug}`}
       className="group block rounded-lg border border-ink/10 bg-white/70 hover:bg-white hover:border-brand-red/20 transition-all overflow-hidden"
     >
       {/* Cover image */}
@@ -86,7 +85,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
             src={e.coverImage}
-            alt={e.title}
+            alt={e.coverImageAlt || e.title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, 33vw"
@@ -116,7 +115,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
           </span>
           {isUpcoming && <GoingPill going={goingKeyFor(e)} />}
           <span className="text-xs text-brand-grey">
-            {formatEventDate(e.date)}
+            {formatBaliDate(e.date)}
           </span>
         </div>
 
@@ -207,7 +206,6 @@ export default async function HIWAPage() {
           __html: JSON.stringify(jsonLd),
         }}
       />
-
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
@@ -242,6 +240,9 @@ export default async function HIWAPage() {
                 </Link>, {when}. Free entry.
               </p>
             )}
+            <a href="/join?src=how-i-ai-hero" className="inline-flex items-center gap-2 text-brand-red font-medium mt-6">
+              Join the community <ArrowRight size={16} aria-hidden="true" />
+            </a>
           </div>
           <HeroPhoto name={HERO_PHOTOS.howIBuildWithAi} className="max-w-xl lg:max-w-none" />
         </div>
@@ -250,6 +251,7 @@ export default async function HIWAPage() {
       {/* Episodes Grid */}
       <section className="pb-16 md:pb-24">
         <div className="max-w-site mx-auto px-6">
+          <h2 className="sr-only">How I AI editions</h2>
           {orderedHiwa.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {orderedHiwa.map((event) => (
@@ -289,7 +291,7 @@ export default async function HIWAPage() {
               {
                 time: "0:00",
                 title: "Welcome",
-                desc: "Host frames the session. Sponsor mention.",
+                desc: "Host frames the session and welcomes the room.",
               },
               {
                 time: "0:05",

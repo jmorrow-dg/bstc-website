@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import { Calendar, ArrowRight, Clock } from "lucide-react";
 import { getAllBlogPosts, ContentItem, BlogFrontmatter } from "@/lib/content";
 import { withShareCard } from "@/lib/og";
+import { getItemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = withShareCard({
   title: "Blog: Insights on Bali's Tech Scene, AI, and Startup Culture",
@@ -24,7 +25,7 @@ export const metadata: Metadata = withShareCard({
 });
 
 function formatDate(dateStr: string): string {
-  return new Date(dateStr).toLocaleDateString("en-US", {
+  return new Date(dateStr).toLocaleDateString("en-AU", {
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -121,9 +122,20 @@ export default async function BlogPage() {
   const posts = await getAllBlogPosts();
   const featured = posts[0];
   const rest = posts.slice(1);
+  const postListSchema = getItemListSchema({
+    name: "BSTC founder guides and articles",
+    items: posts.map(({ frontmatter }) => ({
+      name: frontmatter.title,
+      url: `/blog/${frontmatter.slug}`,
+    })),
+  });
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(postListSchema) }}
+      />
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6">
@@ -174,7 +186,7 @@ export default async function BlogPage() {
             community updates. No spam: just signal.
           </p>
           <a
-            href="/join?src=blog-index"
+            href="/join?src=blog-index-footer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join the Community

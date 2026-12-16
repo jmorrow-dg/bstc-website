@@ -8,7 +8,10 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import NewsletterSignup from "@/components/layout/NewsletterSignup";
 import { getAllBlogPosts, getBlogPostBySlug, ContentItem, BlogFrontmatter } from "@/lib/content";
 import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
-import { getBreadcrumbSchema, getFAQSchema } from "@/lib/schema";
+import { getBreadcrumbSchema, getFAQSchema, personId } from "@/lib/schema";
+import { FOUNDERS } from "@/data/founders";
+
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const posts = await getAllBlogPosts();
@@ -34,6 +37,7 @@ export async function generateMetadata({
       description: p.seo?.description || p.excerpt,
       type: "article",
       publishedTime: p.date,
+      ...(p.updated && { modifiedTime: p.updated }),
       authors: [p.author],
       images: [
         {
@@ -53,13 +57,20 @@ function getArticleSchema(post: BlogFrontmatter) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
+    dateModified: post.updated || post.date,
     author: {
       "@type": "Person",
+      ...(FOUNDERS.some((f) => f.name === post.author) && {
+        "@id": personId(post.author),
+        url: `${SITE.url}/leadership`,
+      }),
       name: post.author,
       ...(post.authorRole && { jobTitle: post.authorRole }),
     },
     publisher: {
+      "@id": `${SITE.url}#organization`,
       "@type": "Organization",
+      logo: { "@type": "ImageObject", "@id": `${SITE.url}#logo`, url: `${SITE.url}/images/logo.svg` },
       name: SITE.fullName,
       url: SITE.url,
     },
@@ -139,7 +150,11 @@ export default async function BlogPostPage({
   if (!post) notFound();
 
   const allPosts = await getAllBlogPosts();
-  const { frontmatter: p, htmlContent } = post;
+  const { frontmatter: p } = post;
+  // Give each wide table its own horizontal scroll area on narrow screens.
+  const htmlContent = post.htmlContent
+    .replace(/<table>/g, '<div class="my-7 overflow-x-auto"><table>')
+    .replace(/<\/table>/g, "</table></div>");
   const articleSchema = getArticleSchema(p);
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
@@ -162,6 +177,7 @@ export default async function BlogPostPage({
 
       <div className="max-w-site mx-auto px-6 pt-8 space-y-3">
         <Breadcrumbs
+          schema={false}
           items={[
             { label: "Home", href: "/" },
             { label: "Blog", href: "/blog" },
@@ -200,12 +216,21 @@ export default async function BlogPostPage({
               </span>
               <span className="flex items-center gap-2">
                 <Calendar size={14} />
-                {new Date(p.date).toLocaleDateString("en-US", {
+                {new Date(p.date).toLocaleDateString("en-AU", {
                   year: "numeric",
                   month: "long",
                   day: "numeric",
                 })}
               </span>
+              {p.updated && p.updated !== p.date && (
+                <span className="flex items-center gap-2">
+                  Updated {new Date(p.updated).toLocaleDateString("en-AU", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </span>
+              )}
               {p.readTime && (
                 <span className="flex items-center gap-2">
                   <Clock size={14} />
@@ -233,7 +258,7 @@ export default async function BlogPostPage({
               {p.excerpt}
             </p>
 
-            {/* Key Takeaways — AEO answer block */}
+            {/* Key Takeaways: AEO answer block */}
             {p.keyTakeaways && p.keyTakeaways.length > 0 && (
               <div className="mb-10 p-6 rounded-lg border border-brand-red/20 bg-brand-red/5">
                 <p className="text-xs font-medium uppercase tracking-wider text-brand-red mb-3">
@@ -255,7 +280,7 @@ export default async function BlogPostPage({
 
             {/* Content */}
             <div
-              className="prose prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-p:leading-relaxed prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red prose-a:no-underline hover:prose-a:text-brand-white prose-h1:text-2xl prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-lg prose-blockquote:border-brand-red prose-blockquote:text-brand-grey"
+              className="prose prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-p:leading-relaxed prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red prose-a:no-underline hover:prose-a:text-brand-white prose-h1:text-2xl prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-lg prose-table:my-0 prose-blockquote:border-brand-red prose-blockquote:text-brand-grey"
               dangerouslySetInnerHTML={{ __html: htmlContent }}
             />
 
@@ -280,7 +305,7 @@ export default async function BlogPostPage({
         </div>
       </article>
 
-      {/* Newsletter capture — email conversion path */}
+      {/* Newsletter capture: email conversion path */}
       <section className="py-12 border-t border-ink/10">
         <div className="max-w-site mx-auto px-6">
           <div className="max-w-xl mx-auto text-center">
@@ -288,7 +313,7 @@ export default async function BlogPostPage({
               Get the BSTC briefing
             </h2>
             <p className="text-sm text-brand-grey mb-5">
-              The Bali tech scene, founder resources, and event invites —
+              The Bali tech scene, founder resources, and event invites,
               straight to your inbox. No spam, unsubscribe anytime.
             </p>
             <div className="max-w-md mx-auto">
@@ -313,11 +338,11 @@ export default async function BlogPostPage({
             Join the Conversation
           </h2>
           <p className="text-brand-grey mb-6">
-            {MEMBERS_PLUS} builders (Meetup, {MEETUP_CHECKED}) discussing AI, startups, and
-            technology in Southeast Asia.
+            {MEMBERS_PLUS} members on Meetup from 100+ countries ({MEETUP_CHECKED}).
+            Join conversations about AI, startups and technology in Southeast Asia.
           </p>
           <a
-            href={`/join?src=blog-${p.slug}`}
+            href={`/join?src=blog-${p.slug}-footer`}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join BSTC

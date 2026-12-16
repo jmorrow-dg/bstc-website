@@ -182,5 +182,6 @@ test("the stat boxes say the RSVP total is Meetup's alone, and a night's registr
   assert.match(proof, /The RSVP total counts Meetup alone; a night's registrations add every platform it was listed on\./);
   const llms = read("public/llms.txt");
   assert.doesNotMatch(llms, /register on Luma instead/);
-  assert.match(llms, /2,702 RSVPs on Meetup alone/);
+  assert.match(llms, /2,850\+ members on Meetup from 100\+ countries \(28 Nov 2026\)/);
+  assert.doesNotMatch(llms, /1,200\+|2,700\+|3,900\+|2,858 Meetup group members/);
 });

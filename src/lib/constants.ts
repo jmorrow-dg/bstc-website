@@ -29,7 +29,7 @@ export const SITE = {
   tagline: "Southeast Asia's Largest Tech Community",
   description:
     // Confirmed true by Lachlan, 28 Oct 2026
-    `Southeast Asia's largest founder-led tech community. Built in Bali with ${MEMBERS_PLUS} members (Meetup, ${MEETUP_CHECKED}) from 100+ countries. Funded founders, ex-FAANG engineers, and investors. Signal over noise.`,
+    `Southeast Asia's largest founder-led tech community. Built in Bali with ${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}). Funded founders, ex-FAANG engineers, and investors. Signal over noise.`,
   // The host Vercel serves: the bare domain redirects to www, so canonicals,
   // the sitemap and schema use www. If the bare domain is ever made primary in
   // Vercel, change this back in the same release.
@@ -46,7 +46,6 @@ export const SITE = {
   memberDirectory: "https://remotebuilders.io/directory/",
   linkedin: "https://www.linkedin.com/groups/14424020/",
   instagram: "https://www.instagram.com/bali_tech_community/",
-  founded: "2023",
   location: "Canggu, Bali, Indonesia",
 };
 
@@ -121,7 +120,7 @@ export const BRAND = {
 } as const;
 
 // TODO(josh): fill these in as links/keys become available.
-// All values are safe placeholders — the page renders gracefully when empty.
+// All values are safe placeholders: the page renders gracefully when empty.
 export const SPONSOR_CONFIG = {
   // Cal.com booking URL for sponsor intro calls. Leave "" to fall back to /sponsors/apply.
   // Example: "https://cal.com/josh-morrow/sponsor-intro"
@@ -135,7 +134,7 @@ export const SPONSOR_CONFIG = {
   },
 
   // Logo wall. Add objects to render. Empty until partners are confirmed.
-  // Anthropic pending global-partnership-program approval — do not add until approved.
+  // Anthropic pending global-partnership-program approval: do not add until approved.
   partners: [] as { name: string; url?: string; logoSrc?: string }[],
 
   // Sponsor contact shown on /sponsors and /sponsors/apply.
