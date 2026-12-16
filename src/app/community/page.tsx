@@ -20,7 +20,7 @@ import HeroPhoto from "@/components/ui/HeroPhoto";
 export const metadata: Metadata = withShareCard({
   title: "Community",
   description:
-    `Join ${MEMBERS_PLUS} founders, engineers, and operators (Meetup, ${MEETUP_CHECKED}) in Southeast Asia's most active tech community. Learn about our values, events, and how to get involved.`,
+    `${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}). Explore BSTC's free events, values and ways to join.`,
   openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/community" },
 });
@@ -118,7 +118,7 @@ export default function CommunityPage() {
             <StatBlock
               value={STATS.members}
               suffix="+"
-              label={`Meetup members, ${MEETUP_CHECKED}`}
+              label={`members on Meetup from 100+ countries (${MEETUP_CHECKED})`}
               icon={Users}
             />
             <StatBlock
