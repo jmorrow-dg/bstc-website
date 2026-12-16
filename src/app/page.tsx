@@ -170,8 +170,14 @@ export default async function Home() {
     getAllBlogPosts(),
     getAllEvents(),
   ]);
-  const latestPosts = allPosts.slice(0, 3);
-  const latestSignal = allPosts.find(
+  // Keep same-day cards in a stable order as the blog grows.
+  const orderedPosts = [...allPosts].sort(
+    (a, b) =>
+      new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime() ||
+      a.frontmatter.slug.localeCompare(b.frontmatter.slug)
+  );
+  const latestPosts = orderedPosts.slice(0, 3);
+  const latestSignal = orderedPosts.find(
     (p) => p.frontmatter.category === "thought-leadership"
   );
   const fixtures = getUpcomingEvents(allEvents)
@@ -182,7 +188,7 @@ export default async function Home() {
   const faqSchema = getFAQSchema(HOMEPAGE_FAQS);
 
   // Guides hub: every post, grouped by topic; unlisted posts go last.
-  const postBySlug = new Map(allPosts.map((p) => [p.frontmatter.slug, p]));
+  const postBySlug = new Map(orderedPosts.map((p) => [p.frontmatter.slug, p]));
   const listed = new Set(GUIDE_TOPICS.flatMap((t) => t.slugs));
   const guideGroups = GUIDE_TOPICS.map((topic) => ({
     title: topic.title,
@@ -190,7 +196,7 @@ export default async function Home() {
       .map((slug) => postBySlug.get(slug))
       .filter((p): p is NonNullable<typeof p> => Boolean(p)),
   }));
-  const otherPosts = allPosts.filter((p) => !listed.has(p.frontmatter.slug));
+  const otherPosts = orderedPosts.filter((p) => !listed.has(p.frontmatter.slug));
   if (otherPosts.length) guideGroups.push({ title: "More guides", posts: otherPosts });
   const cityGroup = guideGroups.find((g) => g.title === "City comparisons");
 
