@@ -5,6 +5,7 @@ date: "2026-10-26"
 updated: "2026-12-16"
 author: Lachlan McRitchie
 category: guide
+readTime: "9 min"
 excerpt: "A source-led agency guide for Bali: check the visa that matches your work, plan client time zones, compare hiring routes and test a backup connection."
 keyTakeaways:
   - "Indonesia's E33G remote worker visa is for staying in Indonesia to carry out work for a company established outside Indonesia. It needs an employment agreement with that company and income of at least US$60,000 a year (imigrasi.go.id, checked 26 Oct 2026)."
