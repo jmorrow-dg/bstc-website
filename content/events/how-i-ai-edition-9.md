@@ -11,7 +11,7 @@ rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/314360301/
 description: "Archived invitation for How I AI. The Meetup listing planned an open floor, AI Intel Drop, Builder Spotlights and dinner; this is not a verified recap."
 seo:
   title: "How I AI: Edition #9 | BSTC Bali"
-  description: "Wed June 10 at Seoul Soul Project, Canggu. The builder-focused series about profiting from AI. Free entry. Order your own dinner and drinks at the venue."
+  description: "Archived Meetup invitation for How I AI #9, 10 June 2026 at Seoul Soul Project, Canggu. The listing advertised free entry and guest-paid food and drinks."
   keywords:
     - How I AI
     - AI builder event Bali

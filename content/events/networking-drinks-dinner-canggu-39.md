@@ -14,7 +14,7 @@ coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "Our 39th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
 seo:
   title: "BSTC Networking Drinks & Dinner, Canggu #39"
-  description: "BSTC Networking Drinks & Dinner #39 at Yema Kitchen, Canggu. Free entry; guests order and pay for their own food and drinks. No hard selling."
+  description: "Archived Luma invitation for BSTC Networking Drinks & Dinner #39, 12 November 2026 at Yema Kitchen, Canggu. Free entry; guest-paid orders."
   keywords:
     - Bali networking event
     - tech meetup Bali

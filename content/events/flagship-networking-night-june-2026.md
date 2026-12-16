@@ -13,7 +13,7 @@ coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
 description: "The 37th community networking drinks and dinner was listed for 18 June 2026 at Yema Kitchen, Canggu. Entry was free; guests paid for their own orders."
 seo:
   title: "BSTC Networking Drinks & Dinner #37: June 2026"
-  description: "BSTC's free networking drinks and dinner in Canggu on 18 June 2026: founders and builders in one room, with an optional open mic."
+  description: "Archived Meetup invitation for BSTC Networking Drinks & Dinner #37, 18 June 2026 at Yema Kitchen, Canggu. Free entry; guest-paid orders."
   keywords:
     - Bali networking event
     - tech meetup Bali

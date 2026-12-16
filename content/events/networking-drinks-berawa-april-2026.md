@@ -8,10 +8,10 @@ venue: Mata Berawa, Berawa
 type: networking
 status: completed
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313501887/
-description: "The 36th edition of our relaxed networking event. Founders, engineers, and VCs over drinks and dinner. Open mic and short presentations, no rigid agenda."
+description: "Archived invitation for BSTC Networking Drinks & Dinner #36 at Mata Berawa. The listing planned an open mic and informal conversations, not a verified recap."
 seo:
   title: "Networking Drinks & Dinner: Berawa #36 | BSTC Bali"
-  description: "Thursday April 30 at Mata Berawa. Free entry for Bali tech networking and an optional open mic; guests paid for their own food and drinks."
+  description: "Archived Meetup invitation for BSTC Networking Drinks & Dinner #36, 30 April 2026 at Mata Berawa. Free entry; guest-paid orders."
   keywords:
     - Bali networking event
     - Berawa tech meetup

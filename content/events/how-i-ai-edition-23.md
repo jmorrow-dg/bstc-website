@@ -19,7 +19,7 @@ coverImageAlt: "A standing crowd watching the screen at a past Bali Startup & Te
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 23 | BSTC Bali"
-  description: "How I AI #23, 9 December 2026 at Seoul Soul Project, Canggu. Free BSTC builder night; guests pay for their own food and drinks."
+  description: "Archived Luma invitation for How I AI #23, 9 December 2026 at Seoul Soul Project, Canggu. Free entry and guest-paid orders were listed."
   keywords:
     - How I AI
     - AI builder event Bali
