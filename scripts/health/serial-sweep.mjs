@@ -7,7 +7,8 @@ import { resolve } from 'node:path';
 import { attrs, inspect, decode, isFutureLastmod, sitemapEntries, witaDate } from './crawl.mjs';
 
 const base = (process.argv[2] ?? 'https://www.balistartupandtech.com').replace(/\/$/, '');
-const output = resolve(process.argv[3] ?? `${homedir()}/orca/evidence/bstc/health-${witaDate()}`);
+const runId = new Date().toISOString().replace(/[:.]/g, '-');
+const output = resolve(process.argv[3] ?? `${homedir()}/orca/evidence/bstc/health-${witaDate()}/serial-${runId}`);
 const removed = [
   '/events/builder-session-ai-automation-march-2026',
   '/events/flagship-networking-night-may-2026',
