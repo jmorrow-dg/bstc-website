@@ -1,7 +1,7 @@
 ---
 title: "Canggu for Founders: Coworking and Community"
 slug: canggu-founders-neighbourhood-guide
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-03-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -79,7 +79,7 @@ For a group buyer call, the [BWork Canggu plan page](https://bwork.id/membership
 ### Other Options
 - **BWork:** publishes Canggu day, non-peak and unlimited passes; [check the current terms](https://bwork.id/membership/canggu/). Source needed for the older quietness comparison.
 - **PUCO Rooftop:** publishes shorter and monthly options; [check the current coworking page](https://pucorooftop.com/coworking-space/). Both pages were read 14 December 2026.
-- **Tropical Nomad:** source needed for current availability, rate and connection quality; verify before visiting.
+- **Tropical Nomad:** its [Canggu site](https://tropicalnomad.id/), checked 16 December 2026, lists 24-hour access and a meeting room. Confirm which pass includes those facilities and whether a desk or room is available; its internet-speed claim is not an independent test.
 - **Private villas with work rooms:** check a particular property's connection, power and terms. Source needed for the old monthly price range.
 
 For a fuller source table, read the [Canggu and Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026).
