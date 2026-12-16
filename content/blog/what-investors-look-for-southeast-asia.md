@@ -1,7 +1,7 @@
 ---
 title: "What Investors Look for in Southeast Asian Startups"
 slug: what-investors-look-for-southeast-asia
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-03-18"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
@@ -117,6 +117,8 @@ For an invited investor conversation, draft a two-minute introduction that cover
 - Discuss legal, tax and financing structure with qualified advisers before agreeing terms.
 
 No fixed deck length, success rate or meeting conversion is asserted. Those figures in the older edition were **source needed**. The purpose of this checklist is to make a real investor conversation more useful, whatever the outcome.
+
+## Frequently asked questions
 
 ### What do Southeast Asian angel networks look for?
 Check each network's own current criteria. BANSEA lists stage, geography, business model, governance and team; AngelCentral describes geography, sector, stage and a review process. These are two published examples, not a rule for every investor.

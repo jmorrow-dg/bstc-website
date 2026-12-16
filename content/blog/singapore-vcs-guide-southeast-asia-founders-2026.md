@@ -102,6 +102,8 @@ If travel is needed for a meeting, the investor can tell you. The old guide's fi
 
 Begin with the source table above. Pick a fund whose official criteria match your company, prepare the requested materials and use its current contact route. Then talk with founders who can help you test your assumptions. [BSTC's Canggu event calendar](/events) lists free gatherings for that conversation; it does not list guaranteed VC pitch slots. Attendees order and pay for their own food and drinks.
 
+## Questions about regional VC routes
+
 ### Can a founder based in Bali apply to a regional VC?
 Check the fund's current geography and company criteria. Surge says it accepts applications on a rolling basis and describes founders building for India and Southeast Asia. A Bali address alone does not establish eligibility or investment.
 
