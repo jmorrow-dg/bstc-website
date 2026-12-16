@@ -9,7 +9,7 @@ type: networking
 status: completed
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313760697/
 coverImage: /images/photos/events/undated_bstc_canggu-crowd-garden.jpg
-coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
+coverImageAlt: "People seated and standing in a garden facing a screen at a past Bali Startup & Tech night"
 description: "The 37th community networking drinks and dinner was listed for 18 June 2026 at Yema Kitchen, Canggu. Entry was free; guests paid for their own orders."
 seo:
   title: "BSTC Networking Drinks & Dinner #37: June 2026"

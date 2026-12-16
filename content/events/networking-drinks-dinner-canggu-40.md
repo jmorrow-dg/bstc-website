@@ -15,7 +15,7 @@ status: upcoming
 announced: "2026-11-02T13:01:00+08:00"
 rsvpUrl: https://luma.com/bqa10v0m?utm_source=website
 coverImage: /images/photos/events/2024-05_bstc_networking-and-mingling.jpg
-coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
+coverImageAlt: "People chatting around tables at a past Bali Startup & Tech night in Canggu"
 description: "Archived invitation for BSTC Networking Drinks & Dinner #40 on 10 December 2026 at Yema Kitchen, Canggu. The listing planned an open mic, founder talks and networking."
 seo:
   title: "BSTC Networking Drinks & Dinner, Canggu #40"
