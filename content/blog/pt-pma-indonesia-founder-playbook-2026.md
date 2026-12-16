@@ -2,7 +2,7 @@
 title: "PT PMA Indonesia: Founder Setup Guide (2026)"
 slug: pt-pma-indonesia-founder-playbook-2026
 date: "2026-04-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
@@ -92,6 +92,8 @@ The regulation's capital requirement is different from a service provider's fee.
 | Accounting and reporting | Monthly and annual work, payroll, investment reports and tax filings |
 | Immigration | Any separate application for founders or employees |
 | Changes and delays | Extra fees if ownership, activity or location changes |
+
+If the company will employ people in Indonesia, ask the payroll adviser to budget social-security contributions and any religious holiday allowance separately from setup fees. The [Labour Ministry's 2026 THR circular](https://jdih.kemnaker.go.id/peraturan/detail/2983/surat-edaran-menteri-nomor-3-tahun-2026) required qualifying employers to pay the allowance in full before the relevant holiday, with the amount depending on service length; recheck the rule for the actual employee and pay period. The [first-five-hires guide](/blog/first-five-hires-bali-solo-founder-2026) has a fuller employer-cost checklist.
 
 Do not treat an agent quote as the capital itself. Ask the provider which tasks need professional legal or accounting sign-off, and obtain references for similar actual work. No universal setup dollar price or completion time follows from the regulation.
 
