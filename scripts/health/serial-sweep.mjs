@@ -61,13 +61,19 @@ function normalise(value) {
 
 function figureFlags(text) {
   const flags = [];
+  // Follow the public-HTML figure check in #103 for older member figures:
+  // match with or without commas/plus, but exclude prices and longer numbers.
   const patterns = [
-    ['retired-2700', /2,700\+/g],
-    ['retired-3900', /3,900\+/g],
-    ['retired-1200', /1,200\+/g],
-    ['retired-2500', /2,500\+/g],
-    ['retired-1300', /1,300\+/g],
-    ['retired-audience-percent', /(?:40\s*%\s*(?:startup )?founders|25\s*%\s*engineers|10\s*%\s*investors)/gi],
+    ['retired-2700', /(?<![0-9,$])(?:2,700|2700)(?:\+|-plus)?(?![0-9])/],
+    ['retired-2734', /(?<![0-9,$])(?:2,734|2734)\+?(?![0-9])/],
+    ['retired-3900', /(?<![0-9,$])(?:3,900|3900)\+(?![0-9])/],
+    ['retired-1200', /(?<![0-9,$])(?:1,200|1200)\+(?![0-9])/],
+    ['retired-2500', /(?<![0-9,$])(?:2,500|2500)(?:\+|-plus|(?=\s+members?\b))(?![0-9])/],
+    ['retired-1300', /(?<![0-9,$])(?:1,300|1300)\+(?![0-9])/],
+    ['retired-4400-attendees', /(?<![0-9,$])(?:4,400|4400)\+\s+attendees\b/i],
+    ['retired-3400-attendees', /(?<![0-9,$])(?:3,400|3400)\+\s+attendees\b/i],
+    ['retired-60-events', /(?<![0-9,$])60\+\s+events\b/i],
+    ['retired-audience-percent', /(?:40\s*%\s*(?:startup )?founders|25\s*%\s*engineers|10\s*%\s*investors)/i],
   ];
   for (const [name, pattern] of patterns) if (pattern.test(text)) flags.push(name);
   return flags;
