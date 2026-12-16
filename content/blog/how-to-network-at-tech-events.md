@@ -11,7 +11,7 @@ keyTakeaways:
   - "Ask what someone is building before explaining your own project."
   - "Make a specific, relevant offer only if the other person wants it."
   - "Check the current event calendar and join BSTC through the owned signup."
-readTime: "7 min"
+readTime: "9 min"
 tags:
   - networking
   - tech events
