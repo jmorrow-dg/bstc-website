@@ -153,25 +153,13 @@ function FixtureRow({ fixture, isNext }: { fixture: Fixture; isNext: boolean }) 
         <GoingPill going={fixture.going} variant="board" />
       </div>
       <div className="gl-fx-cta">
-        {fixture.rsvpUrl ? (
-          <a
-            className="gl-btn gl-btn-line"
-            href={fixture.rsvpUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`RSVP for ${label}, ${fixture.longDate} (opens in a new tab)`}
-          >
-            RSVP
-          </a>
-        ) : (
-          <Link
-            className="gl-btn gl-btn-line"
-            href={`/events/${fixture.slug}`}
-            aria-label={`Details for ${label}, ${fixture.longDate}`}
-          >
-            Details
-          </Link>
-        )}
+        <Link
+          className="gl-btn gl-btn-line"
+          href={`/events/${fixture.slug}`}
+          aria-label={`Event details for ${label}, ${fixture.longDate}`}
+        >
+          Event details
+        </Link>
       </div>
     </li>
   );
@@ -279,15 +267,9 @@ export default async function Home() {
                 <p>
                   <strong>{fixtureLabel(next)}</strong> {fixtureWhen(next)}
                 </p>
-                {next.rsvpUrl ? (
-                  <a className="gl-link" href={next.rsvpUrl} target="_blank" rel="noopener noreferrer">
-                    RSVP<span className="gl-vh"> for {fixtureLabel(next)} (opens in a new tab)</span>
-                  </a>
-                ) : (
-                  <Link className="gl-link" href={`/events/${next.slug}`}>
-                    Event details
-                  </Link>
-                )}
+                <Link className="gl-link" href={`/events/${next.slug}`}>
+                  Event details<span className="gl-vh"> for {fixtureLabel(next)}</span>
+                </Link>
               </>
             ) : (
               <>
@@ -484,6 +466,9 @@ export default async function Home() {
           )}
           <div className="gl-board-foot">
             <p>Join the community to get every new event in the chat.</p>
+            <a className="gl-link" href="/join?src=home-board">
+              Join the community
+            </a>
             <Link className="gl-link" href="/events">
               All events, past and upcoming
             </Link>
