@@ -1,11 +1,12 @@
 ---
 title: "What Investors Look for in Southeast Asian Startups"
 slug: what-investors-look-for-southeast-asia
+updated: "2026-12-16"
 date: "2026-03-18"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: thought-leadership
-excerpt: "We've hosted dozens of VCs and angel investors at BSTC events. Here's what they consistently say they're looking for in SE Asian startups, and what makes them pass."
+excerpt: "A practical way to compare your startup with published Southeast Asian angel-network criteria, prepare evidence and choose the right pitch process."
 readTime: "7 min read"
 tags:
   - fundraising
@@ -14,9 +15,13 @@ tags:
   - Southeast Asia
   - startup funding
   - angel investors
+keyTakeaways:
+  - "Investor criteria vary by organisation, stage and geography; read the current primary source."
+  - "Prepare checkable evidence of the customer problem, product, team and commercial model."
+  - "BSTC events are for community conversations, not guaranteed investor meetings."
 seo:
-  title: "What Investors Look for in SE Asian Startups: VC Insights | BSTC"
-  description: "What VCs and angel investors look for in Southeast Asian startups. Insights from investor conversations at Bali's largest tech community. What makes them invest vs pass."
+  title: "What Southeast Asian Investors Look For | BSTC"
+  description: "Compare your startup with published Southeast Asian angel-network criteria, prepare evidence for a pitch and find free BSTC founder events in Bali."
   keywords:
     - VC Southeast Asia
     - raising capital SE Asia
@@ -24,100 +29,110 @@ seo:
     - what investors look for
     - angel investors Bali
     - startup fundraising Asia
+faq:
+  - question: "What do Southeast Asian angel networks look for?"
+    answer: "Check each network's own current criteria. BANSEA lists stage, geography, business model, governance and team; AngelCentral describes geography, sector, stage and a review process. These are two published examples, not a rule for every investor."
+  - question: "Do I need revenue before pitching an investor?"
+    answer: "There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. The older revenue bands in this guide were unsourced and should not be used as universal benchmarks."
+  - question: "Can I pitch investors at a BSTC event?"
+    answer: "BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review."
+  - question: "What belongs in a two-minute investor introduction?"
+    answer: "If an investor has invited an introduction, name the specific customer and problem, what the product does, the evidence you actually have, why this team can deliver, what you are seeking and why the investor's published mandate fits. Label projections as projections. Use the investor's own application instructions for the formal materials."
+  - question: "How should a founder cite a market-size claim in a pitch deck?"
+    answer: "Record the source URL, publisher, indicator or survey question, geography, population, unit, data period, retrieval date and calculation beside the slide. Separate an official total from the buyer segment the product can serve. Label projections and assumptions, and update the slide when the source or market definition changes."
 ---
 
-# What Investors Look for in Southeast Asian Startups
+To understand what investors look for in Southeast Asian startups, begin with the criteria they publish themselves. On 14 December 2026, [BANSEA's investment page](https://www.bansea.org/invest) listed stage, geography, business model, governance and team requirements; [AngelCentral's review committee](https://www.angelcentral.co/investors/arc) described geography, sector, stage and a review process. Those are examples of published screening criteria, not evidence that every investor uses the same bar.
 
-At BSTC events, we regularly host VCs and angel investors from Singapore, Jakarta, Australia, and beyond. They come for deal flow and genuine connection with founders.
+This guide turns the source checks into preparation questions. The earlier edition described dozens of investor conversations at BSTC and set fixed revenue bands, response rates and other benchmarks without a dated record. **Source needed** for those claims, so they are not used as benchmarks here. For the stage-by-stage process, see the [pre-seed to Series A playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026); for Bali-specific application routes, see [the angel-investor guide](/blog/bali-angel-investors-2026).
 
-After dozens of these conversations, clear patterns emerge about what makes investors lean in vs. pass. Here's what we've learned.
+## What makes a startup ready for an investor conversation?
 
-## What Makes Them Invest
+There is no single formula. Start with the investor's public mandate, then prepare evidence that lets them decide whether the company fits. The items below are questions to answer, not promises of funding or claims about every VC.
 
-### 1. Southeast Asian Market Insight
+### 1. Southeast Asian market insight
 
-The investors who focus on SE Asia don't want a Silicon Valley startup that happens to be based in Bali. They want founders who understand the region deeply.
+What customer problem are you solving, where is that customer, and what evidence shows the problem exists? A founder selling in Indonesia should be able to explain the local operating and regulatory context relevant to the product. A founder selling elsewhere in the region should be just as specific about that market.
 
-**What they look for:**
-- Founders who can articulate a specific SE Asian market problem
-- Understanding of local regulations, payment systems, and distribution channels
-- Team members who speak local languages or have local market experience
-- Evidence that the product works in the specific regulatory and cultural context
+- Identify the customer and the decision maker.
+- Show how customers currently solve the problem.
+- Explain any market-specific payment, distribution or compliance issue with a source relevant to your business.
+- Separate what you have verified from assumptions still being tested.
 
-### 2. Revenue Before Fundraising
+For a market-size slide, keep a source row in the deck notes: publisher and URL, indicator or survey question, geography, population, unit, data period, retrieval date, exclusions and calculation. [World Bank DataBank](https://databank.worldbank.org/source/world-development-indicators/Type/TABLE) exposes the data year and indicator metadata; an official population or GDP total still is not a count of the product's reachable buyers. Show the steps from a source population to the defined customer segment, mark assumptions and projections, and recheck the vintage before sending the deck. If the buyer subset has no defensible source, label it an estimate to test rather than an official market fact.
 
-SE Asian investors are generally more revenue-focused than their US counterparts. They want to see traction before writing cheques.
+### 2. Commercial evidence at your stage
 
-**The bar:**
-- Pre-seed: Clear problem, initial customer conversations, prototype
-- Seed: $5-20K MRR, 3-6 months of growth, clear unit economics
-- Series A: $50-100K+ MRR, proven retention, path to profitability
+Ask the investor what they expect at your stage. [BANSEA's published criteria](https://www.bansea.org/invest), checked 14 December 2026, exclude ideation-stage applications and describe seed through Series A companies with a clear business model. [AngelCentral's review committee page](https://www.angelcentral.co/investors/arc) says pre-seed applicants should have full-time founder commitment and a working entity. That is a useful comparison, but neither source creates a universal monthly-revenue threshold.
 
-The days of raising on a pitch deck alone are mostly over in SE Asia. Founders who come to the conversation with revenue have dramatically better outcomes.
+Prepare the evidence you actually have: customer interviews, use, contracts, revenue, retention or a working product. Label projections as projections. **Source needed** for the old guide's fixed pre-seed, seed and Series A revenue bands and its claim that revenue automatically changes investment outcomes.
 
-### 3. Capital Efficiency
+### 3. Capital efficiency and use of funds
 
-This is where Bali-based founders have an advantage. Investors love seeing a team that's accomplished a lot with a little.
+Explain what has been built with the resources already used, what the next milestone is and how a proposed round would support it. If you discuss runway or unit economics, show the inputs and assumptions rather than quoting a generic benchmark. The earlier edition's example revenue, burn and growth figures were illustrative but not sourced to actual companies.
 
-**What impresses them:**
-- "We built to $30K MRR with $50K of our own money"
-- "Our burn rate is $8K/month and we're growing 15% month-over-month"
-- "We have 18 months of runway and we're already cashflow positive on a unit basis"
+A clear use-of-funds plan should distinguish committed costs from choices you could defer. It should also identify the key risk that more money is intended to resolve. A qualified adviser should review proposed financing terms and the relevant company structure.
 
-Capital efficiency signals discipline, resourcefulness, and a founder who won't waste their investment.
+### 4. Founder-market fit
 
-### 4. Founder-Market Fit
+Describe why this team can learn from and serve the chosen customer. Relevant work, customer access and evidence of execution are more useful than a borrowed identity claim. The earlier edition used invented first-person examples; **source needed** if any is to be presented as a real founder quote.
 
-Investors ask: "Why are you the right person to solve this problem?"
+- What did the team learn directly from customers?
+- Which skills are already on the team, and which are missing?
+- What has changed in the product or plan because of evidence?
+- What proof can a prospective investor inspect?
 
-**Strong answers:**
-- "I spent 5 years in Indonesian logistics. I know exactly where the system breaks."
-- "I'm an ex-Grab engineer. I understand the technical infrastructure this market needs."
-- "I've been running a manual version of this service for 2 years. AI lets me scale it."
+### 5. Distribution strategy
 
-**Weak answers:**
-- "I read that SE Asia is a big market."
-- "We want to be the Uber of [category]."
+Show how the first customers are reached, what it costs to reach them and what you have actually measured. A channel that works in one Southeast Asian market may need local adaptation in another. Do not assume a named platform or a generic regional playbook fits your company.
 
-### 5. Distribution Strategy
+The earlier guide asserted a universal investor preference for certain channels. **Source needed** for that generalisation. Ask the specific investor how they evaluate distribution at your stage and show your own data.
 
-In SE Asia, distribution is often harder than building the product. WhatsApp, Tokopedia, LINE, Grab: the distribution channels are different from the US.
+## What can make an investor pass?
 
-**What investors want to hear:**
-- How you acquire customers today (specific channels, specific costs)
-- Why your distribution gets better over time (network effects, community, brand)
-- What your customer acquisition cost is and how it trends
+A pass can reflect fund fit, stage, timing, capacity or company-specific risk. It is not always a verdict on the founder. These questions help you identify avoidable mismatches before applying:
 
-## What Makes Them Pass
+1. **Does the investor's stated geography include your operating market?** Check the current mandate, not an old list.
+2. **Is your company at the stage the investor reviews?** A pre-seed or idea-stage company may not fit a seed-to-A application route.
+3. **Can you explain the customer problem and evidence clearly?** A large market slide alone does not show customer demand.
+4. **Is the team able to execute in the target market?** Explain the actual capabilities and partnerships, not a generic location claim.
+5. **Are your projections labelled and testable?** Show assumptions and a range of outcomes rather than a guaranteed trajectory.
 
-### 1. Tourist Founders
-Founders who moved to Bali last month and are "exploring the market." Investors want commitment and depth, not curiosity.
+The earlier labels such as "tourist founders" and fixed claims about why investors reject companies were opinions, not documented investor decisions. They should not be presented as universal selection rules.
 
-### 2. Copying Western Models
-"We're building the [US company] of Southeast Asia." This rarely works because the markets, regulations, and user behaviours are fundamentally different.
+## Find founder events and investor application routes
 
-### 3. No Local Team
-A fully remote team with zero presence in the target market. If you're selling to Indonesian businesses, having Indonesian team members isn't optional.
+A community event can help you meet founders, learn from their experience and find public investor criteria. It is not a substitute for an investor's formal application route. [BSTC's events calendar](/events) lists free Canggu builder and networking gatherings. Attendees order and pay for their own food and drinks; the rule is no hard selling.
 
-### 4. Unrealistic Projections
-"We'll be at $10M ARR in 18 months." SE Asian markets take time to build. Investors respect honest projections over hockey stick fantasies.
+Regional network examples with public processes are [BANSEA](https://www.bansea.org/invest) and [AngelCentral](https://www.angelcentral.co/startups/startup-faqs), both checked 14 December 2026. Their pages describe screening and possible invitations to pitch, not a guaranteed meeting or investment. For a guide to the questions behind a formal application, read [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
 
-### 5. Solution Looking for a Problem
-Building technology because it's interesting rather than because a specific customer has a specific pain. "We're using AI to..." needs to be followed by "...solve [specific problem] for [specific customer]."
+## A preparation sequence
 
-## Where to Meet Investors in SE Asia
+For an invited investor conversation, draft a two-minute introduction that covers one specific customer and problem, the product's current response, the evidence you actually have, the team's relevant work, the financing request and why the investor's published mandate fits. Keep customer numbers tied to a date and source; label projections as projections. Practise saying it without a deck, then ask what evidence the investor needs next. This is a preparation exercise, not a licence to pitch strangers at a community night or a substitute for a network's formal application instructions.
 
-- **Singapore:** The VC capital of the region. Most major funds are headquartered here.
-- **Jakarta:** Growing VC scene, especially for Indonesia-focused startups.
-- **Bali / BSTC events:** VCs visit regularly for deal flow. Our Founder Roundtable and networking nights are where genuine investor-founder connections happen.
-- **Conferences:** Tech in Asia, Echelon, and Wild Digital attract regional investors.
+- Choose an investor whose published stage, geography and sector match your company.
+- Write a short, evidence-led description of the customer, product, traction and use of funds.
+- Confirm the current application route, any deadlines and the materials requested.
+- Ask founders you trust about their experience, without treating an introduction as an endorsement.
+- Discuss legal, tax and financing structure with qualified advisers before agreeing terms.
 
-## The BSTC Advantage
+No fixed deck length, success rate or meeting conversion is asserted. Those figures in the older edition were **source needed**. The purpose of this checklist is to make a real investor conversation more useful, whatever the outcome.
 
-Many of the investor connections in Bali's ecosystem happen through community events, not cold outreach. VCs attend BSTC networking nights specifically because the audience is pre-filtered: serious founders building real things.
+## Frequently asked questions
 
-If you're fundraising, the best strategy isn't to pitch at events. It's to be known in the community as someone who's building something real. Investors notice.
+### What do Southeast Asian angel networks look for?
+Check each network's own current criteria. BANSEA lists stage, geography, business model, governance and team; AngelCentral describes geography, sector, stage and a review process. These are two published examples, not a rule for every investor.
 
----
+### Do I need revenue before pitching an investor?
+There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. The older revenue bands in this guide were unsourced and should not be used as universal benchmarks.
 
-*[Join the BSTC community](/join?src=blog-what-investors-look-for-southeast-asia-inline) to connect with founders and investors building across Southeast Asia.*
+### Can I pitch investors at a BSTC event?
+BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review.
+
+### What belongs in a two-minute investor introduction?
+If an investor has invited an introduction, name the specific customer and problem, what the product does, the evidence you actually have, why this team can deliver, what you are seeking and why the investor's published mandate fits. Label projections as projections. Use the investor's own application instructions for the formal materials.
+
+### How should a founder cite a market-size claim in a pitch deck?
+Record the source URL, publisher, indicator or survey question, geography, population, unit, data period, retrieval date and calculation beside the slide. Separate an official total from the buyer segment the product can serve. Label projections and assumptions, and update the slide when the source or market definition changes.
+
+[Join Bali Startup & Tech Community](/join?src=blog-what-investors-look-for-southeast-asia-inline) to meet founders and builders at free Canggu events. The [event calendar](/events) has the next dates.

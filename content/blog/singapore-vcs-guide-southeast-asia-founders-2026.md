@@ -1,162 +1,116 @@
 ---
-title: "The Southeast Asia Founder's Guide to Singapore VCs in 2026: Who Invests, Cheque Sizes, and How to Actually Get In"
+title: "Singapore VC Routes for Southeast Asian Founders"
 slug: singapore-vcs-guide-southeast-asia-founders-2026
+updated: "2026-12-16"
 date: "2026-04-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "12 min"
+readTime: "7 min"
 tags: ["singapore vcs", "fundraising", "southeast asia", "venture capital", "founders", "seed", "series a"]
-excerpt: "The practical 2026 playbook for Southeast Asia founders raising from Singapore-based VCs. Who is writing cheques, at what stage, and how to get a warm intro that actually converts, from BSTC operators who have raised from them."
+excerpt: "A source-led guide to checking regional VC fit, official application routes and pitch preparation from a Bali founder's perspective."
+keyTakeaways:
+  - "Check each fund's current stage, geography and application route on its own site."
+  - "Published programme terms are not a promise of investment or a typical cheque for your company."
+  - "Source needed for the older guide's VC cheque table, success rates and member deal claims."
 seo:
-  title: "Singapore VCs 2026: Who Invests, Cheque Sizes, and How to Pitch Them (Founder Guide)"
-  description: "The Southeast Asia founder's 2026 guide to Singapore VCs. Peak XV, Jungle, Monk's Hill, Openspace, Insignia, East Ventures, Wavemaker, and more. Stage, cheque sizes, thesis, and how to actually get in."
-  keywords: ["singapore vcs", "southeast asia VC list", "peak XV", "jungle ventures", "monks hill", "openspace ventures", "insignia ventures", "how to raise from singapore VCs", "SEA fundraising", "singapore venture capital"]
+  title: "Singapore VC Routes for SEA Founders | BSTC"
+  description: "Check published VC criteria and application routes for Southeast Asian startups, prepare a source-led pitch and meet founders at free BSTC events in Bali."
+  keywords: ["singapore vcs", "southeast asia VC list", "how to raise from singapore VCs", "SEA fundraising", "singapore venture capital"]
+faq:
+  - question: "Can a founder based in Bali apply to a regional VC?"
+    answer: "Check the fund's current geography and company criteria. Surge says it accepts applications on a rolling basis and describes founders building for India and Southeast Asia. A Bali address alone does not establish eligibility or investment."
+  - question: "How much will a Singapore VC invest in my startup?"
+    answer: "There is no reliable universal cheque size. Programme terms, stage and deal structure differ, and the older ranges in this guide were unsourced. Read the fund's own current terms and discuss any offer with qualified advisers."
+  - question: "Where can I pitch a startup while based in Bali?"
+    answer: "Use a fund's official application or contact route for a formal investment conversation. BSTC events in Canggu are free founder gatherings with a no-hard-selling rule, not VC pitch nights. Check the events calendar for the next community date."
 ---
 
-# The Southeast Asia Founder's Guide to Singapore VCs in 2026: Who Invests, Cheque Sizes, and How to Actually Get In
+A Bali founder looking at **Singapore VCs** should begin with fund fit and a current application route, not a generic cheque-size chart. On 16 December 2026, [Surge by Peak XV's FAQ](https://surge.peakxv.com/faqs) said applications were open on a rolling basis and described its own selection criteria. [Jungle Ventures' First Cheque page](https://jungle.vc/first-cheque) described a founder meeting and research process for second-time founders and seasoned operators. Those primary sources show how two programmes describe their own approach; neither predicts what any founder will raise.
 
-Singapore is the capital market of Southeast Asia. Not the biggest user market (Indonesia is) or the biggest engineering pool (Vietnam and the Philippines compete for that), but the place where regional and international capital sits when it deploys into SEA. If you are building in Bali, Jakarta, Bangkok, Ho Chi Minh City, Manila, or Kuala Lumpur and you want to raise institutional capital from the region, most of your coffee meetings and term sheets will still trace back to Singapore.
+The older version of this guide listed many named funds, cheque ranges, revenue bars, response rates and BSTC member deals without dated source records. **Source needed** for those claims. This version concentrates on what a founder can verify before applying. For the dated regional market picture, read the [2026 Southeast Asia VC funding guide](/blog/state-of-southeast-asia-venture-capital-2026); for angel-network routes, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
 
-This is the practical 2026 playbook. Who is actually deploying, how much at what stage, what they look for, and the real mechanics of getting in, compiled from BSTC members who have closed rounds from Singapore VCs in the last 18 months.
+## First, choose the right investor type
 
-Nothing here is legal or financial advice. Before you act on any fundraising numbers, talk to a lawyer in your incorporation jurisdiction and to founders who have recently closed rounds from the exact funds you are approaching.
+An angel network, accelerator-linked programme and VC fund can differ in process, timing, ownership expectations and legal structure. Read the organisation's own description before building a target list. A fund name appearing in a regional article is not evidence that it is currently deploying into your sector or stage.
 
-## TL;DR
+Ask these questions of each candidate:
 
-- **Deploying funds in 2026** include Peak XV, Jungle Ventures, Monk's Hill, Openspace, Insignia, East Ventures (Singapore office), Wavemaker, Golden Gate, Vertex SEA, January Capital, B Capital, Antler, Iterative, AppWorks, and 500 Southeast Asia.
-- **Pre-seed cheques** (Iterative, Antler, 500 SEA, East Ventures seed): $100K to $500K typically, often with programmatic support.
-- **Seed cheques** (Peak XV Surge, Wavemaker, Jungle seed, Openspace Early, January): $500K to $3M, often leading.
-- **Series A cheques** (Jungle core, Peak XV, Openspace core, Vertex SEA, Insignia, Monk's Hill): $3M to $15M, lead-capable.
-- **Growth cheques** (B Capital, GGV, Peak XV Growth): $15M+.
-- **What gets through the door in 2026:** clear wedge, real revenue or real traction, SEA exposure, defensible ownership of a small market before expanding, and a warm intro from a portfolio founder or known operator.
-- **What kills deals fast:** vague TAM, hand-waved SEA GTM, no insights on local regulation or payments, over-engineered AI wrappers with no moat, or raising too much too early.
+- What stage and geography does the official site say it considers?
+- Does the fund publish a submission or contact route?
+- Who reviews applications and what materials do they request?
+- Is the programme seeking companies operating in Southeast Asia, registered there, or both?
+- Which terms are public, and which require a direct discussion?
 
-## The active Singapore VCs in 2026
+## Regional VC routes with current primary sources
 
-The list below is not exhaustive. It is the set of funds BSTC members mention most often as actively deploying and responsive in 2025 and 2026. Always verify with portfolio founders before pitching, because funds rotate partners, pause deployment, or shift stage focus quickly.
+These examples have public pages that founders can check. They are **not** a ranked list or a claim that the organisations have funded Bali-based companies.
 
-### Pre-seed and accelerator-adjacent
+| Organisation | What its own site says | Source checked 16 Dec 2026 |
+| --- | --- | --- |
+| **Surge by Peak XV** | Rolling application; the form asks about company registration, customer location, team, problem, product and traction | [Application](https://surge.peakxv.com/apply) and [FAQ](https://surge.peakxv.com/faqs) |
+| **Jungle Ventures, First Cheque** | Says it partners with second-time founders and seasoned operators at idea, pre-seed or seed stage; describes founder meetings, industry research and conversations with potential customers or stakeholders | [First Cheque](https://jungle.vc/first-cheque) |
+| **East Ventures** | Its site invites founders to submit a pitch; an investment explainer describes contact through its team or website | [East Ventures](https://east.vc/) and [investment approach](https://east.vc/news/insights/east-ventures-way-of-investing) |
 
-**Antler** (global, heavy SEA activity). Venture studio model. Sources founders, helps with co-founder matching, invests ~$100K to $150K at pre-seed for a meaningful stake. Useful if you are solo, pre-team, and want a kick-start cohort. Stake terms are not cheap, so understand dilution implications.
+The older guide named many additional firms. **Source needed** for each firm's current stage, active application route, cheque size, relationship with a Bali startup and any assertion that BSTC members have raised from it. Do not treat an old directory as a live investor list.
 
-**Iterative** (SEA pre-seed accelerator). Jason Edwards, David Shen, Hsu Ken Ooi. Twice-yearly cohorts, $150K standard cheque with graduate demo day. Strong operator network. Good fit for B2B SaaS, AI, and dev-tools founders.
+## What to prepare before applying
 
-**500 Southeast Asia** (formerly 500 Global SEA). Seed-focused, cheques $100K to $1M depending on entry, portfolio includes Carousell, ShopBack, Grab. Lighter-touch than Antler, broader thesis.
+Use the fund's own form as the checklist. The [Surge application](https://surge.peakxv.com/apply), read 16 December 2026, asks about the company, founders, product, problem, customer location and traction. That does not mean every VC asks the same questions, but it gives a concrete preparation route.
 
-**East Ventures Seed** (Singapore and Jakarta offices). Often the first institutional cheque in Indonesian and regional SEA startups. Cheque sizes $250K to $2M at seed. Speed of decision is their differentiator.
+- **Company and team:** explain who is building, where the company is registered and why the team is suited to the problem.
+- **Customer and problem:** show who has the problem and what evidence you have from the market.
+- **Product:** provide a working link, demo or clear description where appropriate.
+- **Traction:** distinguish actual use or revenue from projections; the official form allows pre-launch applicants to state that traction is not yet available.
+- **Funding question:** explain what milestone you seek to reach and what help you are requesting.
 
-### Seed-focused
+The older article presented fixed revenue thresholds for each stage. **Source needed** for those bands, and they should not be used as universal criteria. [Surge's FAQ](https://surge.peakxv.com/faqs) explicitly says some founders apply at an idea stage, while a different fund may set a different bar.
 
-**Peak XV Surge** (formerly Sequoia Surge). Twice-yearly cohort plus standalone seed cheques. Cheque sizes $500K to $3M. The brand halo is large, so expect heavy founder selection. They want category-leader potential from day one.
+## How to assess the terms and a proposed cheque
 
-**Wavemaker Partners**. Deep SEA roots, deeptech and enterprise tilt, but broadly sector-agnostic in 2026. Seed to early Series A, cheques $500K to $3M.
+Do not infer your likely cheque from another company's round. The previous table of pre-seed, seed, Series A and growth ranges was unsourced, as were the individual fund amounts. **Source needed** for any figure that would appear in a current comparison.
 
-**Golden Gate Ventures**. Historic SEA tier-one, seed-to-A generalist. Cheques $500K to $2M typical seed.
+When an actual investor expresses interest, ask what instrument is proposed, how ownership and governance work, what conditions precede payment, and whether follow-on funding is an option or only a possibility. Discuss the documents with a qualified lawyer and financial adviser in the relevant jurisdiction. A public programme page can help you frame questions, but the signed documents govern your company.
 
-**Cocoon Capital, Prototype Capital, Insignia Ventures Seed**. Smaller seed specialists writing $250K to $1M cheques.
+## Warm introductions and formal applications
 
-**January Capital**. SEA-focused, seed-to-A, operator-heavy team. Cheques typically $1M to $3M.
+A useful introduction can help a founder learn whether a fund fits. It is not a required route for every fund. [Surge publishes an application form](https://surge.peakxv.com/apply), while [East Ventures invites pitch submissions](https://east.vc/). Check the current route and follow its instructions. The older guide's cold-outreach conversion rate and warm-intro percentages are **source needed** and are not repeated here.
 
-### Series A and core stage
+For an introduction, make the ask specific: company, customer, stage, why this fund's published focus fits, and what question you want answered. If a founder offers an introduction, let them choose whether to make it. Avoid treating a community directory or event attendance as an investor endorsement.
 
-**Jungle Ventures**. Long-running SEA fund, core Series A leader. Cheques $5M to $15M. Strong portfolio in commerce, fintech, and B2B SaaS. Known for high-conviction ownership positions.
+## Pitch mechanics that can be checked
 
-**Openspace Ventures**. SEA-focused, lead-capable at seed and Series A, known for deep commercial diligence and founder support post-investment. Cheques $3M to $10M at Series A.
+The strongest preparation is the fund's actual question set. For example, the [Surge form](https://surge.peakxv.com/apply) asks what the company does in one sentence, which problem it solves, what is distinctive and why the team can build it. Prepare concise, evidence-led answers. A deck or demo is a supporting document, not a substitute for the underlying proof.
 
-**Monk's Hill Ventures**. Operator-founded, SEA-focused, seed-to-A. Cheques $2M to $8M. Known for fast decisions and heavy post-investment involvement.
+The old guide specified slide counts, meeting conversion rates, standard runway and how long a raise should take. **Source needed** for treating any of those as a universal rule. Use your company's actual plan and the investor's instructions instead.
 
-**Peak XV (core)**. Series A and B cheques, typically $5M to $25M. High bar, but the quality of partner support and network is difficult to replicate elsewhere in the region.
+## Common mistakes to avoid
 
-**Insignia Ventures Partners**. SEA-focused, seed-to-A, strong in Indonesia and Vietnam. Cheques $2M to $8M.
+- **Outdated fund fit:** a firm may change stage, geography or submission route. Check the primary source again on the day you apply.
+- **Unlabelled projections:** say what is measured and what is assumed.
+- **Unclear legal structure:** get qualified advice on incorporation and financing documents; the [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) is background reading, not transaction advice.
+- **No investor diligence:** ask about decision process, references and the proposed relationship after investment.
+- **Treating proximity as a guarantee:** meeting a founder in Bali does not mean a fund will review or finance your company.
 
-**Vertex Ventures Southeast Asia**. Temasek-backed, Series A lead with operational heft. Cheques $5M to $15M.
+## The Bali location question
 
-**GGV Capital (SEA office)**. Regional and global arms. Series A and B, cheques $5M to $25M.
+A founder can live in Bali and research regional capital routes, but eligibility depends on the particular investor and the company, customer and legal structure. The older guide said BSTC members had closed rounds with named funds while based in Bali. **Source needed** for those private deal claims, so no firm is presented as a confirmed BSTC investor here.
 
-**AppWorks**. Taiwan HQ, heavy SEA investment activity. Generalist seed-to-A, cheques $500K to $5M. Strong accelerator pipeline.
+If travel is needed for a meeting, the investor can tell you. The old guide's fixed travel and fundraising timeline was an anecdotal pattern without a record; plan around your own process rather than treating it as a rule.
 
-### Growth and late stage
+## Next steps for a Bali founder
 
-**B Capital**. Later-stage growth, often leading Series B and C rounds. Cheques $10M+.
+Begin with the source table above. Pick a fund whose official criteria match your company, prepare the requested materials and use its current contact route. Then talk with founders who can help you test your assumptions. [BSTC's Canggu event calendar](/events) lists free gatherings for that conversation; it does not list guaranteed VC pitch slots. Attendees order and pay for their own food and drinks.
 
-**Peak XV Growth**. Separate growth pool, Series B and C, cheques $15M to $50M.
+## Questions about regional VC routes
 
-**Singtel Innov8, SGInnovate, Temasek-adjacent vehicles**. Corporate and government-linked capital. Strategic checks, often co-invest alongside tier-one VCs at Series A and later.
+### Can a founder based in Bali apply to a regional VC?
+Check the fund's current geography and company criteria. Surge says it accepts applications on a rolling basis and describes founders building for India and Southeast Asia. A Bali address alone does not establish eligibility or investment.
 
-## Cheque sizes and round composition
+### How much will a Singapore VC invest in my startup?
+There is no reliable universal cheque size. Programme terms, stage and deal structure differ, and the older ranges in this guide were unsourced. Read the fund's own current terms and discuss any offer with qualified advisers.
 
-Cheque sizes move with the market, but the 2025-2026 SEA pattern looks roughly like this:
+### Where can I pitch a startup while based in Bali?
+Use a fund's official application or contact route for a formal investment conversation. BSTC events in Canggu are free founder gatherings with a no-hard-selling rule, not VC pitch nights. Check the events calendar for the next community date.
 
-| Stage | Total round size | Lead cheque | Valuation range |
-|---|---|---|---|
-| Pre-seed | $500K to $1.5M | $150K to $500K | $3M to $8M post |
-| Seed | $1.5M to $4M | $500K to $3M | $8M to $20M post |
-| Seed extension | $1M to $3M | $250K to $1.5M | $10M to $30M post |
-| Series A | $6M to $15M | $3M to $10M | $25M to $75M post |
-| Series B | $15M to $35M | $10M to $25M | $75M to $250M post |
-
-These are typical ranges, not guarantees. Founders with breakout traction or strong reference founders land outliers in either direction.
-
-## What Singapore VCs actually look for in 2026
-
-Three things come up repeatedly from partners BSTC members have pitched in the last year:
-
-**1. A defensible wedge, not a total-addressable-market spreadsheet.** Singapore VCs have seen enough decks citing "$200B TAM" to have calibrated out on it. What works is founders who can articulate a specific wedge, why they win in that wedge, and the credible path from wedge to adjacent markets. A five-customer case study beats a McKinsey chart every time.
-
-**2. Real commercial signal, proportionate to stage.** At pre-seed, that means strong founder-market fit and a working MVP with paying design partners. At seed, $20K to $100K MRR is the typical bar for the best decks to get in the door. At Series A, most rounds close at $1.5M to $3M ARR with clear expansion mechanics. AI founders are currently allowed to raise earlier against usage metrics, but the bar is rising fast.
-
-**3. SEA-native GTM intelligence.** This is the single most under-weighted thing international founders miss. Indonesian payment rails, Vietnamese KYC realities, Thai licensing complexity, Philippine compliance, Malaysian tax treatment, Singapore regulatory proximity. Founders who can speak to one of these with operator credibility get meetings that AI-dashboard-pitchers do not.
-
-## How to actually get in
-
-Cold outreach works at below a 2 percent conversion rate on average. Warm intros are the dominant path. The fastest warm intro pipeline in 2026 runs through three channels:
-
-**Portfolio founders.** Every SG VC lists portfolio on their site. Find a founder two degrees from you (same vertical, same region, same stage). DM them with a tight 3-sentence ask and a 1-paragraph company summary. If they connect with what you are building, they will introduce you to their partner. Conversion rate here is 20 to 40 percent when the founder-to-VC fit is real.
-
-**Operator networks.** Ex-Grab, ex-Sea, ex-Shopee, ex-Gojek, ex-Traveloka operators who angel invest or advise are warm-intro machines. The density is high in Singapore and Jakarta, and growing fast in Bali. BSTC members raising in 2025 report the highest warm-intro yield coming from 3-to-5 angel investors they met through community events in the 12 months before their raise.
-
-**Operator-led communities.** Communities like BSTC, Iterative's alumni network, On Deck's SEA cohorts, and sector-specific communities (AI, fintech, B2B SaaS) put you in rooms with the exact people who can make the intros that matter. This is why the pre-raise work of joining and contributing to communities matters so much. For what this looks like in practice, see our guide on [how to network at tech events without being that person](/blog/how-to-network-at-tech-events).
-
-**Conferences and focused events.** Tech in Asia, SuperReturn SEA, Singapore Fintech Festival, Echelon, SEA Summit. The conversation rate is lower than warm intros but specific partners will take meetings at these events. The value is in compressing multiple conversations into a few days.
-
-## The pitch mechanics that actually work
-
-Five patterns that BSTC members have seen convert:
-
-**Short decks.** 10 to 15 slides, no appendix required in the first meeting. Partners decide within the first five slides whether they want to go deeper. Use the remaining slides to answer the questions the first five provoke.
-
-**Clear ask on slide one.** Stage, round size, minimum cheque, valuation range if you have anchored it. Partners respect founders who know what they are raising for and are confident in the number. Vague asks signal you have not done the work.
-
-**Founder-market fit narrative in the first meeting.** Why this problem, why you, why now. If you cannot tell this story in 90 seconds with genuine conviction, the rest of the deck does not matter.
-
-**Revenue, not just metrics.** Usage metrics, signups, and community size are leading indicators. VCs at seed and beyond want to see willingness-to-pay. One paying customer at $2K MRR beats 10,000 waitlist signups when the question is whether your business can exist.
-
-**Do not over-raise.** Founders who ask for $5M at seed when $1.5M would fund 18 months of runway signal lack of capital discipline. Raise for 18 to 24 months of runway, prove the next milestone, then raise again on better terms.
-
-## Common mistakes
-
-- **Raising before finding the wedge.** Founders who raise at "the idea stage" in 2026 often spend the money finding a wedge, which is what they should have done before raising. Fund your exploration with angel money or revenue, not institutional seed capital.
-- **Assuming SEA VCs are US VCs with different addresses.** They are not. Their thesis, ownership targets, and founder patterns differ materially. Read their public investment criteria and listen to their podcasts before the meeting.
-- **Pitching at fund launch or fund wind-down.** Funds deploy in cycles. Pitching mid-deployment (typically months 12 to 36 of a 10-year fund) is where you get the most attention. Pitching at the start or end is where you get polite rejections.
-- **Ignoring Southeast Asian incorporation structure.** If your cap table is a mess or you are incorporated in a jurisdiction that friction SEA VCs (certain offshore havens, US C-Corp with no reverse flip ready), you will lose weeks in the term sheet negotiation. Talk to a SEA-focused corporate lawyer before starting the raise. For the structural options, see our [PT PMA Indonesia founder playbook](/blog/pt-pma-indonesia-founder-playbook-2026) and [Bali founder tax guide](/blog/bali-founder-tax-guide-2026).
-- **Not doing reference diligence on your VC.** The best founders in the BSTC community treat VC diligence as a two-way process. Ask for 2 to 3 founder references (portfolio companies that struggled, not only the winners). How a VC behaves in hard times is the single most important data point.
-
-## The honest answer on location
-
-You do not need to be based in Singapore to raise from Singapore VCs. BSTC members have closed rounds from Peak XV, Jungle, Openspace, Monk's Hill, Insignia, Wavemaker, and East Ventures while based in Bali. What matters is being in the room when it counts. A typical 2026 raise pattern:
-
-- **12 to 18 months pre-raise:** build presence in the SEA operator community. Go to Singapore for 1 to 2 weeks a quarter. Ship real progress.
-- **Pre-raise month:** line up 10 to 15 warm intros, prepare the deck, rehearse with portfolio founders.
-- **Active raise (6 to 10 weeks):** live in Singapore for 2 to 4 weeks. Back-to-back first meetings. Move to partner meetings and data room phase. Close.
-- **Post-close:** return to base (Bali, Jakarta, Bangkok, wherever), work with investors remotely, fly quarterly for board.
-
-This pattern works. It requires willingness to travel and discipline in the pre-raise period, not a Singapore address.
-
-## Next steps
-
-If you are preparing to raise from Singapore VCs in the next 12 months, the highest-leverage work is not the deck. It is the 10-to-15 warm-intro pipeline you build in the 12 months before the raise. BSTC has 2,700+ members (Meetup, 25 Oct 2026) across Southeast Asia including founders who have raised from every fund listed above, operators who can make warm intros, and angel investors writing SEA cheques in 2026.
-
-[Join the community](/join?src=blog-singapore-vcs-guide-southeast-asia-founders-2026-inline) to get access to the weekly intel, warm-intro asks, and pre-raise prep sessions that happen across our WhatsApp groups and in-person events.
-
-If you are weighing which SEA city to base in during your raise, read our comparisons: [Bali vs Singapore](/bali-vs/singapore), [Bali vs Jakarta](/blog/bali-vs-jakarta-for-founders-2026), and [Bali vs Ho Chi Minh City](/bali-vs/ho-chi-minh-city). And if you want the investor perspective on what they are actually screening for, read our companion post [What Investors Look for in Southeast Asian Startups](/blog/what-investors-look-for-southeast-asia).
+[Join Bali Startup & Tech Community](/join?src=blog-singapore-vcs-guide-southeast-asia-founders-2026-inline) to meet founders and builders in Bali. For a complementary guide, read [what regional investors look for](/blog/what-investors-look-for-southeast-asia).

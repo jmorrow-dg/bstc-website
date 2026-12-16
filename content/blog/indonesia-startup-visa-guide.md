@@ -1,12 +1,13 @@
 ---
-title: "Bali Digital Nomad & Founder Visa Guide (2026): C1 & C2 Visit Visas, Remote Worker Visa, KITAS & Golden Visa"
+title: "Bali Visa Guide for Founders and Remote Workers (2026)"
 slug: indonesia-startup-visa-guide
+updated: "2026-12-16"
 date: "2026-03-25"
 author: Josh Morrow
-authorRole: Co-founder, BSTC
+authorRole: Founder, BSTC
 category: guide
-excerpt: "The practical 2026 guide to Bali visas for digital nomads and founders - the C1 and C2 visit visas (the ones older guides call the B211A), the Remote Worker (digital nomad) Visa, KITAS, Golden Visa, Second Home Visa and PT PMA setup, with real advice from Bali's tech community."
-readTime: "8 min read"
+excerpt: "Compare Indonesian visit, remote worker and investor routes with dated official sources, then check the permit against the work you plan to do."
+readTime: "8 min"
 tags:
   - digital nomad visa
   - Indonesia visa
@@ -14,19 +15,26 @@ tags:
   - Bali visa guide
   - remote worker visa
   - PT PMA
-  - Golden Visa Indonesia
+keyTakeaways:
+  - "Choose a visa for the activities you will actually do in Indonesia; attending meetings, remote employment and operating a local company raise different questions."
+  - "The official E33G guidance describes a one-year remote worker route tied to an employment agreement with a company outside Indonesia and a minimum annual USD 60,000 salary."
+  - "A PT PMA is a company structure, not a visa. Its current paid-up capital rule is in BKPM Regulation 7/2026, which amended the 2025 regulation."
 faq:
   - question: "Is there a digital nomad visa for Bali?"
-    answer: "Yes. Indonesia's Remote Worker Visa (E33G), often called the digital nomad visa, asks for an employment agreement with a company set up outside Indonesia and at least US$60,000 a year in salary or income, and costs IDR 7,000,000 for a year. Whether a company owner who signs their own contract qualifies is unconfirmed, so check with a licensed visa agent. Shorter stays use the C1 or C2 visit visa, which doesn't list remote work as a permitted activity. Checked on Indonesia's immigration site, 26 October 2026."
-  - question: "What visa do I need to work remotely from Bali?"
-    answer: "If you have an employment agreement with a non-Indonesian company and earn at least US$60,000 a year, the Remote Worker Visa (E33G) is the one built for it; any Indonesian income is outside that permit. Whether owner-directors of their own overseas company qualify is unconfirmed. If you own and direct an Indonesian PT PMA, guides point to the Investor KITAS (E28A) instead. The C1 and C2 visit visas don't list remote work and bar pay from anyone in Indonesia. Checked 26 October 2026; not legal advice."
-  - question: "How long can I stay in Bali on a C1 or C2 visit visa (formerly B211A)?"
-    answer: "Both start at 60 days and can be extended up to 180 days in total. The government fee is IDR 1,000,000 for the C1 (tourism, visits, attending meetings) and IDR 2,000,000 for the C2 business visit visa (meetings, negotiations, buying goods, checking goods at a factory). Neither lists remote work as a permitted activity, both bar selling goods or services or taking pay from anyone in Indonesia, and C1 holders can't appear as a speaker at an event. Older guides call these the B211A. Checked on Indonesia's immigration site, 26 October 2026."
-  - question: "Do I need a PT PMA to live and work in Bali?"
-    answer: "Only if you want to operate commercially in Indonesia, hire local staff or invoice Indonesian clients. Many founders run an offshore entity (Singapore, US, Australia) for 1-2 years and only set up a PT PMA when they have a specific local business need."
+    answer: "Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia, at least USD 60,000 in annual salary and three months of bank statements showing at least USD 2,000. Check the current eVisa conditions before applying."
+  - question: "Can I work remotely on a C1 or C2 visit visa?"
+    answer: "The C1 and C2 pages list visit activities, including specified meetings, but do not list remote work as a permitted activity. Check the current conditions with Indonesian immigration or a qualified adviser before working from Indonesia."
+  - question: "Does a founder need a PT PMA to live in Bali?"
+    answer: "A PT PMA is an Indonesian company with foreign ownership, not a general permission to live in Bali. Whether you need one depends on your activities, ownership and clients. Check your visa and company requirements separately."
+  - question: "What is the current PT PMA paid-up capital minimum?"
+    answer: "Article 26(11) of BKPM Regulation 7/2026 sets at least Rp2.5 billion in issued and paid-up capital per PT PMA unless another rule provides otherwise. Article 26 also has a separate investment-plan requirement and exceptions. Ask an Indonesian company lawyer to apply the current rules to your business code and location."
+  - question: "Is there a single Bali startup visa?"
+    answer: "The official visa list separates visit, remote worker and investor categories. A startup label alone does not establish permission to work or operate an Indonesian company. Compare the permitted activities of the current category with your plan."
+  - question: "Can I stay in Bali long-term by making visa runs?"
+    answer: "Do not rely on a short exit and re-entry as a long-term residence or work plan. Each visa has its own entry, stay, extension and permitted-activity conditions; a new entry does not turn a visit permission into work permission. Check your current permit and lawful longer-stay options with immigration before it expires."
 seo:
-  title: "Bali Digital Nomad Visa Guide 2026: Remote Worker Visa, C1 Visit Visa, KITAS & Golden Visa | BSTC"
-  description: "The complete 2026 guide to Bali visas for digital nomads and founders - the Remote Worker (digital nomad) Visa, C1 and C2 visit visas, KITAS, Golden Visa, Second Home Visa and PT PMA. Practical advice from Bali's tech community."
+  title: "Bali Founder Visa Guide (2026): C1, E33G, PT PMA | BSTC"
+  description: "Compare Bali visit, remote worker and investor routes with official sources. Check the current visa and PT PMA rules before a founder move."
   keywords:
     - bali digital nomad visa
     - digital nomad visa bali
@@ -34,211 +42,89 @@ seo:
     - bali remote work visa
     - c1 visa bali
     - bali visa for founders
-    - indonesia golden visa
     - kitas bali
-    - second home visa indonesia
 ---
 
-# Bali Visa Guide for Digital Nomads & Founders (2026)
+**Which visa fits a founder moving to Bali?** Start with the work you intend to do. Visiting for meetings, working remotely for an overseas employer and operating an Indonesian company have different permit questions. Indonesia's [official visa list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) is the starting point; this guide was updated on 16 December 2026. Obtain current advice for your application because visa pages and fees can change.
 
-One of the most common questions at BSTC events: "How do I actually set up legally here?" Whether you want a **Bali digital nomad visa**, a longer-term founder base, or simply to work remotely from Bali legally, Indonesia's visa and business landscape has improved dramatically but still requires careful navigation.
+## TL;DR
 
-This guide covers the practical options for foreign founders building from Bali in 2026. It's not legal advice: always consult a local immigration lawyer for your specific situation: but it's the framework that most founders in our community use.
+- Match the visa category to what you will actually do, who pays you and how long you will stay.
+- Check the permitted stay and extension route before booking a short trip or committing to a lease.
+- A visit permission is not a general work permission, even if it allows meetings.
+- Check company, work and personal tax questions separately from immigration status.
+- Use current official instructions and qualified Indonesian advice for the application.
 
-## Visa Options for Founders
+## Compare the activity before the visa label
 
-### C1 and C2 Visit Visas, formerly B211A (Most Common Starting Point)
+| Your intended activity | Official route to check | Question to resolve before applying |
+| --- | --- | --- |
+| Tourism or permitted business meetings | [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1) or [C2](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C2) visit visa | Does the exact activity fit the current visit conditions? |
+| Salaried work for a company outside Indonesia | [E33G remote worker](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G) | Do your employment agreement and income documents meet the current requirements? |
+| Directing or investing in an Indonesian company | [Investor categories in the official list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) | What investor or work permit matches your actual role and entity? |
 
-*Updated 26 October 2026 from Indonesia's immigration pages. Older guides still call these the B211A.*
+This is an activity checklist, not an eligibility decision. A visa label does not answer separate questions about Indonesian tax residence, company licensing or whether an owner employed by their own overseas company qualifies.
 
-**What they are:** single-entry visit visas you apply for online at evisa.imigrasi.go.id (or at an Indonesian embassy) before you travel.
-- **C1:** tourism, visiting, and attending meetings, conventions or exhibitions.
-- **C2 (Business Visit Visa):** meetings, negotiations, signing business agreements, buying goods and checking goods at an office or factory.
+### C1 and C2 visits
 
-**Duration:** 60 days, extendable online up to 180 days in total.
-**Government fee:** C1 IDR 1,000,000; C2 IDR 2,000,000. Agents charge on top.
-**Good for:** Testing the waters. Attending events, meetings, exploring the ecosystem before committing.
+The [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1) and [C2](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C2) pages describe visit activities such as tourism, meetings and negotiations. On the pages checked 26 October 2026, each started with a 60-day stay and allowed extensions up to 180 days in total. The listed government fees were Rp1 million for C1 and Rp2 million for C2. Neither page listed remote work as a permitted activity, and both barred pay from an Indonesian person or company. Check those details again before applying. The older B211A label in some guides does not replace the current category.
 
-**Key notes:**
-- Both bar you from selling goods or services or taking pay from people or companies in Indonesia
-- Neither page lists remote work as a permitted activity, so don't rely on a visit visa to work for an overseas employer long term
-- C1 holders can't appear as a speaker at an event. Coming to show something at How I AI or another event? Check your visa with an agent first
-- Can be extended online without leaving the country
+The [official eVisa C1 page](https://evisa.imigrasi.go.id/front/faq/aff9642b-0b57-443f-8de1-a51601de0ebb), checked 29 November 2026, also described financial evidence and a 90-day entry window after issue. A founder planning to speak at an event should check the exact visa conditions; that C1 page does not permit speaking at an event. The [first-week checklist](/blog/new-to-bali-first-week-checklist) covers separate arrival tasks, but its visa details need their own current check.
 
-Sources: [C1](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C1) and [C2](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C2) on Indonesia's immigration site, read 26 October 2026. For the full arrival list (visa, arrival card, tourist levy), see our [first-week checklist for new arrivals](/blog/new-to-bali-first-week-checklist).
+### E33G remote work
 
-**What the official eVisa portal adds for the C1** ([portal C1 page](https://evisa.imigrasi.go.id/front/faq/aff9642b-0b57-443f-8de1-a51601de0ebb), checked 29 November 2026): you need a personal bank statement showing at least US$2,000 (or the equivalent) for the last three months, and the visa must be used to enter Indonesia within 90 days of the date it was issued. The page lists the fee as IDR 1,000,000 and the stay as up to 60 days, extendable, and it repeats that holders can't carry out profit-making activities in any form or attend events as a speaker.
+An [official immigration office's E33G guide](https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/), checked 10 December 2026, describes a one-year remote worker route for a person employed by a company established outside Indonesia. It states an annual USD 60,000 salary requirement and directs applicants to the eVisa portal for current conditions. The [eVisa E33G page](https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923), checked 29 November 2026, asks for an employment agreement, income evidence and other application documents. It bars selling goods or services or receiving compensation from Indonesian people or companies.
 
-### Visa on Arrival (B1)
+The immigration office's [E33G guidebook](https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/panduan-visa-e33g-id.pdf), read 16 December 2026, also asks for bank statements from the previous three months showing a balance of at least USD 2,000. This is a published document requirement, not a decision that any particular founder qualifies; confirm the live application checklist before applying.
 
-*Checked 29 November 2026 on the [official eVisa portal's B1 page](https://evisa.imigrasi.go.id/front/faq/4eb7326f-ddfb-4e61-a24a-fb02adceb67f).*
+The official pages cited here do not resolve whether an owner-director's contract with their own overseas company qualifies. Ask a qualified Indonesian immigration adviser about your documents before assuming it does. Do not infer renewal rights, tax treatment or permission to invoice Indonesian clients from the one-year visa description.
 
-**Duration:** up to 30 days, extendable for another 30. **Fee:** Rp500,000.
-**What it covers:** tourism, visiting friends or family, discussing, negotiating and signing business agreements, site visits and medical treatment.
-**What it bars:** you can't sell goods or services or receive rewards or wages from individuals or companies in Indonesia. You need a passport valid for at least 6 months and an outbound ticket. If you overstay, break the conditions or break Indonesian law, the page says you may face fines, deportation or other legal charges.
+### Other categories
 
-### D1 Multiple-Entry Visitor Visa
+The [B1 visa-on-arrival eVisa page](https://evisa.imigrasi.go.id/front/faq/4eb7326f-ddfb-4e61-a24a-fb02adceb67f), checked 29 November 2026, described up to 30 days and one 30-day extension for listed visit activities. The [D1 multiple-entry visitor page](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/D1?lang=en-US), checked on the same date, described repeat visits with a stay limit per entry. Neither visitor label alone grants general work permission.
 
-*Checked 29 November 2026 on [Indonesia's immigration site](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/D1?lang=en-US).*
+For an Indonesian company role or longer-term investment, start with the [current immigration category list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) and a qualified adviser. Investor, work, second-home and Golden Visa categories have different eligibility and activity limits. We do not treat an older agent price or a category nickname as an application quote.
 
-**What it is:** a visitor visa that allows multiple entries, for founders who come and go rather than staying in one block. The initial stay is up to 60 days from the date you arrive, and it can be extended several times up to 180 days.
-**Government fee:** IDR 3,000,000 for one year, IDR 5,000,000 for two years or IDR 10,000,000 for five years.
-**You need a sponsor.** The sponsor applies for you through their own account on evisa.imigrasi.go.id, with a letter from a government agency or private institution explaining the connection to you (or a family letter if you have Indonesian family), a bank statement of at least US$2,000 over the last three months in your name or the sponsor's, a CV and a travel itinerary.
+## Why a quick exit is not a long-term plan
 
-**Key notes:**
-- The D1 can't be converted into a temporary stay permit (KITAS)
-- Holders can't sell goods or services or take salary, wages or other compensation from people or companies in Indonesia
-- The page lists a processing time of five working days after the visa payment is received
+“Visa runs are dead” is too broad to state as a current rule. Indonesia still publishes multiple-entry visitor categories and visit extensions. What a short exit cannot do is make an unsuitable activity lawful or guarantee a new admission. The [Jakarta Pusat immigration office's C1 guidance](https://jakartapusat.imigrasi.go.id/layanan/warga-negara-asing-wna/visa-republik-indonesia/c1-visa-wisata), checked 14 December 2026, identifies C1 as single-entry, with an initial stay of up to 60 days and a stated extension route up to 180 days. Its activity restrictions remain relevant throughout that stay. The [Bandung immigration category list](https://bandung.imigrasi.go.id/en/daftar-visa-republik-indonesia) distinguishes single-entry C visas from multiple-entry D visas; a multiple-entry label has its own stay conditions.
 
-### Remote Worker Visa / "Digital Nomad Visa" (E33G)
+Before the permitted stay ends, check the expiry date in your actual immigration record, the extension or status-change option for that category, required documents and realistic processing time. If the activity has changed from visiting to remote employment or operating a local business, compare the appropriate category rather than repeating a visitor pattern. A trip out and back may introduce travel cost and admission uncertainty while leaving the underlying work-permission question unresolved. Do not promise a founder or employee that a new entry will be granted.
 
-*Updated 26 October 2026 with the sources below. Not legal advice.*
+Keep a record of travel dates and permitted activities, and ask immigration or a qualified adviser about a lawful longer-stay route early enough to act. Physical presence also matters for [personal tax residence](/blog/bali-founder-tax-guide-2026); leaving briefly does not by itself answer that separate test.
 
-**What it is:** A dedicated remote-worker permit, widely called Indonesia's "digital nomad visa", for people earning from **outside** Indonesia.
-**Duration:** One year. Whether it extends is disputed (see below).
-**Good for:** Salaried remote employees of a foreign company who want a legitimate longer stay without repeated visit-visa extensions.
+## A PT PMA is a separate company decision
 
-**What Indonesia's immigration site asks for** ([E33G page](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G), read 26 October 2026): a bank account showing salary or income of at least **US$60,000 a year**, and an **employment agreement with a company set up outside Indonesia**. The fee is **IDR 7,000,000** for a one-year stay, and the page says the stay can be extended online.
+A foreign-owned Indonesian limited liability company can bring licensing, ownership, capital and reporting requirements. It is not itself a residence permit. The [BSTC PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) explains the company questions in more detail.
 
-**What the official eVisa portal adds** ([portal E33G page](https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923), checked 29 November 2026): a personal bank statement showing at least US$2,000 (or the equivalent) for the last three months, a CV and a travel itinerary, alongside the income proof and the contract with a company set up outside Indonesia. The visa must be used to enter Indonesia within 90 days of the date it was issued. The page says holders can't sell goods or services or work for compensation or wages from people or companies in Indonesia, and the portal doesn't say whether a founder employed by their own foreign company qualifies.
+The [official BKPM Regulation No. 7 of 2026](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf), promulgated 19 November 2026, amends Regulation 5/2025. Article 26(11) sets **at least Rp2.5 billion in issued and paid-up capital per PT PMA**, unless another law provides otherwise. Article 26(2) separately sets an investment plan above Rp10 billion by five-digit business code and project location, with specified exceptions in the following paragraphs. These are distinct tests; do not use the old Rp10 billion figure as a paid-up capital rule.
 
-**What the guides agree on:**
-- **Income:** at least **US$60,000 a year** (about US$5,000 a month) from sources outside Indonesia, plus a bank balance of at least US$2,000 over the last three months ([Emerhub](https://emerhub.com/bali/visas/remote-worker-visa/)).
-- **No Indonesian income:** money from any Indonesian source, or selling goods or services in Indonesia, puts you outside the permit ([Emerhub](https://emerhub.com/bali/visas/remote-worker-visa/), [Stamped Nomad](https://www.stampednomad.com/visas/indonesia-bali-digital-nomad-visa)).
+Article 27 of the 2026 amendment says paid-up capital generally cannot be moved from the company's account for at least 12 months after deposit, except for asset purchases, building construction, or procurement of machinery, facilities and equipment. A company lawyer should confirm how this rule applies to the planned business and transactions. Obtain a current professional quote for setup time and fees rather than using a generic range.
 
-**Where they disagree (check before you apply):**
-- **Founders and freelancers.** Emerhub says the position for freelancers is "unsettled" and points people who own and direct a PT PMA to the Investor KITAS (E28A). Other guides say freelancers and business owners aren't accepted at all. The official page asks for an employment agreement and doesn't say whether an owner-director who signs their own contract qualifies, so treat that as unconfirmed. If you're a founder paying yourself from your own overseas company, get a licensed agent to review your documents first.
-- **Extensions.** Indonesia's immigration page says the one-year stay can be extended online, without saying how many times. Emerhub says it doesn't extend, so you reapply. [Visa Indonesia](https://visa-indonesia.com/visas-and-regulations/extend-indonesia-remote-worker-visa-guide/) says it extends a year at a time, up to six years in total. [Quantam Nomad](https://quantamnomad.com/2025/09/06/indonesia-digital-nomad-visa/) says it's renewable once.
+## Tax and budget checks
 
-### KITAS (Limited Stay Permit)
+A visa and a company registration do not settle personal tax residence. Indonesia's tax authority considers residence, physical presence and intention to reside, including a more-than-183-days-in-12-months test. See the sourced [founder tax guide](/blog/bali-founder-tax-guide-2026), then obtain advice for your home and Indonesian positions. Keep a dated travel record and document where clients, work and management sit.
 
-**What it is:** A work/stay permit, typically sponsored by an Indonesian company (PT PMA).
-**Duration:** 1-2 years, renewable.
-**Cost:** $1,500-3,000 (including agent fees and IMTA work permit).
-**Good for:** Founders who've set up an Indonesian entity and are committing long-term.
-
-**Key notes:**
-- Requires a sponsoring Indonesian company (your PT PMA)
-- Includes IMTA (work permit): you're legally employed by your own company
-- Allows you to open Indonesian bank accounts, sign contracts, etc.
-- Annual reporting requirements
-
-### Golden Visa (Indonesia's Newest Option)
-
-**What it is:** A long-stay visa for high-value investors and talent. Launched 2024.
-**Duration:** 5-10 years.
-**Cost:** Varies based on category (investment amount or talent qualification).
-**Good for:** Funded founders or investors who want a long-term base.
-
-**Qualification paths:**
-- **Investment:** Invest in Indonesian companies or bonds (thresholds vary)
-- **Talent:** Demonstrate expertise in technology, digital economy, or other priority sectors
-- **Founders:** Some categories specifically target tech entrepreneurs
-
-**Key notes:**
-- Relatively new: processes are still being refined
-- Consult a specialist immigration lawyer for current requirements
-- Significant cost but eliminates the annual renewal headache
-
-### Second Home Visa
-
-**What it is:** A 5-year stay visa for individuals with proof of savings.
-**Duration:** 5 years.
-**Cost:** Processing fees + proof of $130,000+ in savings or income.
-**Good for:** Founders who don't want to set up an Indonesian entity but want long-term residency.
-
-**Key notes:**
-- No work permit included: you'd still work for a non-Indonesian entity
-- Good for remote founders who just need a stable legal base
-- Simpler than KITAS/PT PMA setup
-
-## Company Structures
-
-### PT PMA (Foreign-Owned Company)
-
-**What it is:** An Indonesian limited liability company with foreign ownership.
-**When you need it:** If you want to operate commercially in Indonesia, hire local staff, or invoice Indonesian clients.
-
-**Setup requirements:**
-- Minimum 2 shareholders, 1 director, 1 commissioner
-- Minimum paid-up capital of **Rp2.5 billion** (roughly US$150,000-160,000) since 2 October 2025 under BKPM Regulation No. 5 of 2025, down from Rp10 billion; the total investment plan must still exceed Rp10 billion per business code and location ([Emerhub](https://emerhub.com/news/indonesia-lowers-minimum-paid-up-capital-for-foreign-owned-companies/), [ASEAN Briefing](https://www.aseanbriefing.com/news/indonesia-lowers-paid-up-capital-for-foreign-investors-to-idr-2-5-billion/), read 26 Oct 2026)
-- Business licensing (NIB via OSS system)
-- Registered office address in Indonesia
-
-**Cost:** $2,000-5,000 for setup (through a legal/corporate service provider).
-**Timeline:** 4-8 weeks.
-
-**Key considerations:**
-- Required for KITAS sponsorship
-- Required for local invoicing and contracts
-- Annual reporting and compliance requirements
-- Some sectors have foreign ownership restrictions
-
-### Offshore Entity + Remote Work
-
-**What it is:** Keep your company registered elsewhere (Singapore, Australia, US, UK) and work remotely from Bali.
-**When to use it:** If you sell globally and don't need to invoice Indonesian customers.
-
-**Common combinations:**
-- **Singapore Pte. Ltd.**: clean corporate structure, tax treaties, VC-friendly. 1-2 weeks to set up.
-- **Australian Pty Ltd**: good for Australian founders maintaining ties.
-- **US LLC/C-Corp**: if raising US venture capital, a Delaware C-Corp is standard.
-
-**Key considerations:**
-- You still need a valid Indonesian visa
-- Indonesian tax obligations may apply if you're a tax resident (183+ days/year)
-- No ability to hire Indonesian employees directly
-- Simpler compliance than PT PMA
-
-## Tax Considerations
-
-**Important:** If you spend 183+ days per year in Indonesia, you may be considered a tax resident and subject to Indonesian personal income tax on worldwide income.
-
-**What most founders do:**
-- Consult with both an Indonesian tax advisor and their home-country tax advisor
-- Structure their affairs to be tax-efficient across jurisdictions
-- Use a PT PMA or offshore entity appropriately
-- Keep clean records of days in-country
-
-**We strongly recommend:** Engaging a local tax advisor before you reach the 183-day threshold. The BSTC community has several recommended advisors: ask at any event.
-
-## Practical Tips from the Community
-
-Based on hundreds of conversations with founders at BSTC events:
-
-1. **Start with a visit visa.** Don't over-commit before you know Bali is right for you. A C1 or C2 gives you up to 180 days with extensions to test the ecosystem, as long as no money comes from anyone in Indonesia.
-
-2. **Use a reputable visa agent.** Don't DIY your visa. A good agent costs $100-200 extra and saves you hours of confusion. Ask in the BSTC Telegram member chat for recommendations.
-
-3. **Don't set up a PT PMA until you need to.** Many founders operate with an offshore entity for 1-2 years before incorporating locally. Only set up a PT PMA when you have a specific Indonesian business need.
-
-4. **Keep clean records.** Days in-country, income sources, expenses. Indonesian tax authorities are modernising and compliance is increasingly enforced.
-
-5. **Budget for professional advice.** Spend $500-1,000 upfront on a good immigration lawyer and tax advisor. It prevents $10,000+ problems later.
-
-6. **Join the community.** The fastest way to navigate Indonesia's legal landscape is to learn from founders who've already done it. The BSTC member chat on Telegram regularly shares updated visa information, agent recommendations, and legal advisor referrals.
+Plan immigration, company and household spending separately. Use the [cost-of-living worksheet](/blog/cost-of-living-bali-founder-2026) for current rent and workspace quotes and seek an actual professional quote for permits. To meet other founders while you research, [join BSTC](/join?src=blog-indonesia-startup-visa-guide-founders); peer experience is a source of questions, not a substitute for official permit advice.
 
 ## Frequently asked questions
 
 ### Is there a digital nomad visa for Bali?
-Yes. Indonesia's Remote Worker Visa (E33G), often called the digital nomad visa, asks for an employment agreement with a company set up outside Indonesia and at least US$60,000 a year in salary or income, and costs IDR 7,000,000 for a year. Whether a company owner who signs their own contract qualifies is unconfirmed, so check with a licensed visa agent. Shorter stays use the C1 or C2 visit visa, which doesn't list remote work as a permitted activity. Checked on Indonesia's immigration site, 26 October 2026.
+Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia, at least USD 60,000 in annual salary and three months of bank statements showing at least USD 2,000. Check the current eVisa conditions before applying.
 
-### What visa do I need to work remotely from Bali?
-If you have an employment agreement with a non-Indonesian company and earn at least US$60,000 a year, the Remote Worker Visa (E33G) is the one built for it; any Indonesian income is outside that permit. Whether owner-directors of their own overseas company qualify is unconfirmed. If you own and direct an Indonesian PT PMA, guides point to the Investor KITAS (E28A) instead. The C1 and C2 visit visas don't list remote work and bar pay from anyone in Indonesia. Checked 26 October 2026; not legal advice.
+### Can I work remotely on a C1 or C2 visit visa?
+The C1 and C2 pages list visit activities, including specified meetings, but do not list remote work as a permitted activity. Check the current conditions with Indonesian immigration or a qualified adviser before working from Indonesia.
 
-### How long can I stay in Bali on a C1 or C2 visit visa (formerly B211A)?
-Both start at 60 days and can be extended up to 180 days in total. The government fee is IDR 1,000,000 for the C1 (tourism, visits, attending meetings) and IDR 2,000,000 for the C2 business visit visa (meetings, negotiations, buying goods, checking goods at a factory). Neither lists remote work as a permitted activity, both bar selling goods or services or taking pay from anyone in Indonesia, and C1 holders can't appear as a speaker at an event. Older guides call these the B211A. Checked on Indonesia's immigration site, 26 October 2026.
+### Does a founder need a PT PMA to live in Bali?
+A PT PMA is an Indonesian company with foreign ownership, not a general permission to live in Bali. Whether you need one depends on your activities, ownership and clients. Check your visa and company requirements separately.
 
-### Do I need a PT PMA to live and work in Bali?
-Only if you want to operate commercially in Indonesia, hire local staff or invoice Indonesian clients. Many founders run an offshore entity (Singapore, US, Australia) for 1-2 years and only set up a PT PMA when they have a specific local business need.
+### What is the current PT PMA paid-up capital minimum?
+Article 26(11) of BKPM Regulation 7/2026 sets at least Rp2.5 billion in issued and paid-up capital per PT PMA unless another rule provides otherwise. Article 26 also has a separate investment-plan requirement and exceptions. Ask an Indonesian company lawyer to apply the current rules to your business code and location.
 
-## Useful Resources
+### Is there a single Bali startup visa?
+The official visa list separates visit, remote worker and investor categories. A startup label alone does not establish permission to work or operate an Indonesian company. Compare the permitted activities of the current category with your plan.
 
-- **Indonesian Immigration (DGIM):** [Official list of visa types](https://www.imigrasi.go.id/wna/daftar-visa-indonesia), with fees and permitted activities
-- **OSS (Online Single Submission):** Business licensing portal
-- **BKPM (Investment Coordinating Board):** Foreign investment guidance
-- **BSTC Community:** [Join](/join?src=blog-indonesia-startup-visa-guide-inline) and ask in the community chat: founders share real-time visa and entity advice
+### Can I stay in Bali long-term by making visa runs?
+Do not rely on a short exit and re-entry as a long-term residence or work plan. Each visa has its own entry, stay, extension and permitted-activity conditions; a new entry does not turn a visit permission into work permission. Check your current permit and lawful longer-stay options with immigration before it expires.
 
----
-
-*This guide is informational, not legal advice. Always consult a qualified immigration lawyer and tax advisor for your specific situation. [Join the BSTC community](/join?src=blog-indonesia-startup-visa-guide-inline) to connect with founders who've navigated the process.*
+*Guide updated 16 December 2026 from the dated sources above. It is not legal or tax advice. Confirm current conditions with Indonesian immigration and qualified advisers before acting.*

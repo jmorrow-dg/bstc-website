@@ -1,21 +1,35 @@
 ---
-title: "Managing a Remote Team from Bali: What Actually Works"
+title: "Managing a Remote Team from Bali: A Practical System"
 slug: remote-team-management-from-bali
+updated: "2026-12-16"
 date: "2026-03-22"
 author: Josh Morrow
-authorRole: Co-founder, BSTC & David & Goliath
-category: thought-leadership
-excerpt: "You've moved to Bali. Your team is in three time zones. Your investors are in San Francisco. Here's how founders in the BSTC community actually make remote team management work: without the productivity theatre."
-readTime: "7 min read"
+authorRole: Founder, BSTC
+category: guide
+excerpt: "Set time-zone overlap, decision records and response rules for a distributed team led from Bali, with a worksheet founders can adapt."
+readTime: "8 min"
 tags:
   - remote work
   - team management
   - async work
   - Bali remote
   - distributed teams
+keyTakeaways:
+  - "Bali uses WITA, UTC+8, with no daylight saving; calculate overlap against each teammate's current zone before fixing meeting times."
+  - "Write down response times, decision ownership and escalation paths so a remote team does not rely on constant availability."
+  - "Check whether your system works through delivery, review time and team feedback rather than an assumed productivity gain."
+faq:
+  - question: "What time zone is Bali in for remote work?"
+    answer: "Bali uses Central Indonesian Time, WITA, at UTC+8 and does not observe daylight saving. Other team locations may change clocks, so recalculate overlap when their daylight-saving rules change."
+  - question: "How should a Bali-based founder schedule a distributed team?"
+    answer: "List every teammate's local hours, choose a small shared decision window and put updates in a written record. Agree on response expectations and an urgent escalation route before the schedule becomes a problem."
+  - question: "Are Bali team retreats always cheaper than an office?"
+    answer: "No universal cost comparison is supported. Price flights, accommodation, workspace, travel time and the work to be done using current quotes, then compare that with your actual alternatives."
+  - question: "What should a remote-team handoff include?"
+    answer: "Name the current state, next decision or deliverable, owner, deadline, blocker and where the relevant source record lives. Write it so the next teammate can act without waiting for a live call. Agree on an escalation route for work that truly cannot wait."
 seo:
-  title: "Managing a Remote Team from Bali: What Actually Works | BSTC"
-  description: "How founders in Bali manage distributed teams across time zones. Real strategies from BSTC's community: async communication, time zone leverage, and avoiding the traps."
+  title: "Managing a Remote Team from Bali | BSTC"
+  description: "A practical Bali remote-team system: time-zone overlap, written decisions, response rules and a simple operating worksheet for founders."
   keywords:
     - remote team management Bali
     - managing team from Bali
@@ -25,116 +39,91 @@ seo:
     - time zone management startup
 ---
 
-# Managing a Remote Team from Bali
+**Managing a remote team from Bali starts with a shared working agreement.** Bali uses [Central Indonesian Time, UTC+8, with no daylight saving](https://www.timeanddate.com/time/zone/indonesia/bali). That fixed clock makes planning possible, but colleagues elsewhere may change clocks during the year. Set overlap, decisions and response rules from the team's actual locations, then review the arrangement after it has been used. Source checked 14 December 2026.
 
-You've made the move. You're building from Bali, your team is distributed across three continents, and your investors send emails at 2am your time. How do you actually make this work?
+The earlier version of this article attributed practices to hundreds of BSTC founder conversations and included an unnamed founder quote. We have no dated interview record or permission for those claims. The suggestions below are a working template, not a report of what members typically do.
 
-After hundreds of conversations with BSTC founders who manage remote teams, here are the patterns that consistently work: and the traps that don't.
+## TL;DR
 
-## The Time Zone Advantage (It's Real)
+- Map each teammate's actual local hours and daylight-saving changes.
+- Reserve live overlap for decisions that need it; document the rest.
+- Give each handoff a state, owner, next action and escalation route.
+- Make access and device rules part of the working agreement.
+- Review delivery and workload together, then adjust the process.
 
-Bali sits at UTC+8 (WITA, no daylight saving). For a team spread across Asia-Pacific and Europe it works well; for the US it means early starts. Times below were worked out from the IANA time zone database for January and July 2026, so they include daylight saving at the other end.
+## Map overlap before setting meetings
 
-**Morning and midday (8am-3pm Bali = the same hours in Singapore, late morning to evening in Sydney and Melbourne)**
-- Full overlap with Singapore, Kuala Lumpur, Hong Kong and Perth; Sydney and Melbourne are 2 hours ahead (3 hours during Australian daylight saving)
-- Sync calls, collaborative work, real-time decisions
+Make a table with each person's city, usual local working hours and the corresponding Bali hours for the next month. Recalculate when another location enters or leaves daylight saving. [Bali's time-zone record](https://www.timeanddate.com/time/change/indonesia/bali) is stable; the other locations may not be.
 
-**Late afternoon and evening (3pm-8pm Bali = morning to lunchtime in Europe)**
-- 3pm Bali is 7am in London in winter and 8am in summer; 8pm Bali is midday to 1pm in London and an hour later in Berlin and Amsterdam
-- Client calls and standups with European teams
+| Team situation | Scheduling decision |
+| --- | --- |
+| Several people share hours with Bali | Reserve a short window for decisions that need live discussion |
+| A colleague has little overlap | Put context and a clear question in writing before their day begins |
+| A customer needs out-of-hours support | Assign a rota and escalation owner rather than relying on the founder |
 
-**Early morning (6am-9am Bali = the previous afternoon or evening in the US)**
-- 6am Bali is 2pm to 3pm the previous day in San Francisco and LA, and 5pm to 6pm in New York, Boston and Toronto
-- Investor updates and US client calls, if needed: most founders batch these into two or three early mornings a week
+Do not assume an early morning, evening or fixed number of meetings suits every team. Ask teammates to mark protected hours and adjust the rota for work, care and travel needs.
 
-**The unlock:** A Bali workday covers Asia-Pacific all day and Europe in the afternoon without working nights. The US is the one region that costs you an early morning, so plan for it rather than letting it spread across your evenings.
+## Write a working agreement
 
-## What Actually Works
+[Atlassian's working-agreements guide](https://wac-cdn.atlassian.com/team-playbook/plays/working-agreements) includes location, time zone, tools and communication preferences as decisions a team can make together. [GitLab's communication handbook](https://handbook.gitlab.com/handbook/communication/) shows how a distributed organisation uses written decisions and asynchronous updates. Adapt the method to your team rather than copying a company's meeting rule.
 
-### 1. Default to Async, Sync for Decisions
+Start with five explicit agreements:
 
-The biggest mistake remote-from-Bali founders make: trying to replicate an office schedule with wall-to-wall video calls.
+1. **Decision owner:** name who decides, who gives input and where the decision is recorded.
+2. **Response window:** say when a message needs a reply and what counts as urgent.
+3. **Handoff format:** include status, next action, blocker, owner and due date.
+4. **Meeting purpose:** reserve live time for a decision, conflict or discussion that needs it; circulate context beforehand.
+5. **Review date:** revisit the agreement after two weeks of actual work.
 
-**Instead:**
-- **Async by default.** Loom videos for updates. Written documents for proposals. Slack threads for discussion.
-- **Sync for decisions.** When you need alignment, real-time conversation, or brainstorming: schedule a call. Otherwise, don't.
-- **The 2-meeting max.** Most BSTC founders cap themselves at 2 synchronous meetings per day. Everything else is async.
+A document, task tracker or issue is enough if everyone can find it. The value is in an accessible record, not a specific brand or a large stack of tools.
 
-**Why it works from Bali:** Your best deep work hours (early morning, before the heat) are uninterrupted by calls. By the time Europe comes online, you've already done 3 hours of focused building.
+## Make a handoff another person can use
 
-### 2. Over-Document Everything
+An update such as “still working on it” creates another round of questions. Write what is complete, what remains, what decision is needed, who owns it, when it matters and where the source material lives. Link the latest design, customer note or issue rather than relying on a screenshot in a private chat. The next person should be able to act during their own day even when the founder is asleep.
 
-Remote teams fail when knowledge lives in people's heads. It works when knowledge lives in systems.
+| Handoff field | Example of a useful answer |
+|---|---|
+| State | The customer issue is reproduced; the fix is not deployed |
+| Evidence | Link to the permitted issue and test result |
+| Next action | Review the proposed fix and decide whether to release |
+| Owner | One named decision maker and a backup if absent |
+| Deadline | The customer's agreed response time, in both local zones |
+| Escalation | A contact route for an actual service outage |
 
-**What to document:**
-- **Decision logs.** Every significant decision gets a written record: what was decided, why, by whom, and what changes.
-- **Process playbooks.** How to deploy. How to handle a customer complaint. How to run a sprint. If you've explained it twice, write it down.
-- **Context, not just tasks.** Don't just tell your team what to do: tell them why. Context enables autonomous decision-making.
+The example is a template, not a BSTC or customer incident. Keep sensitive customer information in an authorised system. A clear handoff can reduce unnecessary meetings, but do not remove a live discussion when the decision is ambiguous or a person needs support. The [GitLab communication handbook](https://handbook.gitlab.com/handbook/communication/) is one public example of documenting distributed decisions; adapt its principles to your team and product.
 
-**The tool stack that works:**
-- **Notion or Linear** for project management and documentation
-- **Slack** for quick communication (with threads, not channels full of noise)
-- **Loom** for async video updates (show, don't tell)
-- **GitHub** for code (obviously), but also for technical decisions via RFCs
+## Check remote access before the team grows
 
-### 3. Build Trust Through Output, Not Activity
+Document which systems each role needs, who approves access, and how access ends when an engagement does. Use the security settings appropriate to the product and data. [NIST's telework security guide](https://www.nist.gov/publications/guide-enterprise-telework-remote-access-and-bring-your-own-device-byod-security) explains why remote access and personal devices need a threat-based policy rather than a default assumption that any laptop is acceptable. It is general guidance, not a claim that one tool is mandatory for every startup.
 
-The death of remote teams: measuring hours logged instead of outcomes produced.
+The [remote founder cybersecurity checklist](/blog/remote-founder-team-cybersecurity-basics-2026) turns that access decision into an account inventory, backup test and incident contact plan.
 
-**What to do:**
-- Set clear weekly outcomes, not daily task lists
-- Review output in async standups (written, not meetings)
-- Trust people to manage their own time
-- Judge by what was shipped, not when it was shipped
+For a team working across countries, the legal employer, customer data and work location may require separate review. The [cross-border team setup guide](/blog/cross-border-team-setup-southeast-asia-2026) compares entity and provider questions. Do not use a shared password or informal personal account to avoid deciding who owns access. When the team changes, update the working agreement and the access record together.
 
-**What not to do:**
-- Require cameras on for every call
-- Check Slack status as a proxy for "working"
-- Micromanage task order or hourly schedules
-- Guilt people for being offline during your working hours
+## Review output and workload together
 
-**From a BSTC founder:** "I stopped asking my team for daily standups and started asking for weekly demos. Output went up. Stress went down. They're adults: treat them like it."
+For each project, define a deliverable and how it will be accepted. Review whether work reached that standard, how much clarification it took and whether the schedule is sustainable. If a teammate is regularly working outside agreed hours, change the handoff or coverage plan. Presence indicators and meeting counts do not by themselves show whether the work is good.
 
-### 4. Protect Your Bali Advantage
+A short weekly review can ask: What shipped? Which decision waited too long? Where did a handoff fail? Did anyone lose protected time? Change one rule and test it the following week. This is a proposed operating rhythm, not a measured BSTC-wide result.
 
-You moved to Bali for a reason. Don't recreate a worse version of an SF office.
+## Plan in-person time against a goal and a quote
 
-**Protect your mornings.** The hours before 10am in Bali: when it's cool, quiet, and no one is pinging you: are the most productive hours you'll ever have. Guard them aggressively.
+An offsite can be useful for a specific decision, onboarding or relationship building. Define the outcome before booking travel. Compare current quotes for flights, accommodation, workspace and local transport with other ways of doing the work; there is no verified general claim that a Bali retreat costs less than an office. The [Bali villa offsite guide](/blog/best-bali-villas-founder-retreats-team-offsites-2026) provides a group-property checklist, the [Canggu workspace guide](/blog/best-coworking-spaces-bali-founders-2026) helps gather venue options, and the [founder neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) helps plan a local base.
 
-**Use the environment.** Walking meetings (call someone while walking through rice fields). Working sessions at a beachfront cafe. A quick surf before an afternoon of client calls. This isn't slacking: it's using the environment to sustain performance over years, not just months.
+To meet other builders outside your team, see [BSTC events](/events) or [join the community](/join?src=blog-remote-team-management-from-bali-inline). Events are free to attend; participants pay for their own food and drinks.
 
-**Set boundaries with your team.** "I'm available 9am-5pm Bali time. Urgent matters only outside those hours." If you don't set boundaries, your team will assume you're always on.
+## Frequently asked questions
 
-### 5. Invest in In-Person Rituals
+### What time zone is Bali in for remote work?
+Bali uses Central Indonesian Time, WITA, at UTC+8 and does not observe daylight saving. Other team locations may change clocks, so recalculate overlap when their daylight-saving rules change.
 
-The best remote teams from Bali aren't fully remote: they build in regular in-person moments:
+### How should a Bali-based founder schedule a distributed team?
+List every teammate's local hours, choose a small shared decision window and put updates in a written record. Agree on response expectations and an urgent escalation route before the schedule becomes a problem.
 
-- **Quarterly team retreats in Bali.** Bring the team here. The cost of flights + a week of co-working is cheaper than a month of SF office rent.
-- **Annual strategy offsites.** Full team, 3-5 days, mix of work and bonding.
-- **Bali as a team perk.** "Work from Bali for a month" is a powerful recruiting tool for global talent.
+### Are Bali team retreats always cheaper than an office?
+No universal cost comparison is supported. Price flights, accommodation, workspace, travel time and the work to be done using current quotes, then compare that with your actual alternatives.
 
-Several BSTC founders have turned Bali into a team retreat destination. The combination of quality co-working, affordable accommodation, and excellent food makes it ideal.
+### What should a remote-team handoff include?
+Name the current state, next decision or deliverable, owner, deadline, blocker and where the relevant source record lives. Write it so the next teammate can act without waiting for a live call. Agree on an escalation route for work that truly cannot wait.
 
-## Common Traps
-
-### The Always-On Trap
-You're 14 hours ahead of SF. If you take calls at night to accommodate US clients *and* work during the day, you'll burn out in 3 months. Set a schedule. Stick to it.
-
-### The Isolation Trap
-Working remotely from paradise sounds great until it's Thursday afternoon and you haven't spoken to another human about work in three days. This is why communities like BSTC exist: regular in-person connection with other builders keeps you sharp and accountable.
-
-### The Tool Trap
-Adopting 15 tools because each one is "the best." Pick 4-5 core tools, get everyone aligned, and stop switching. The tool matters less than the discipline of using it consistently.
-
-### The Perfection Trap
-"We need to be 100% async" or "We need daily standups." Neither extreme works. Find the rhythm that works for your team, your time zones, and your product: and evolve it over time.
-
-## The Bottom Line
-
-Managing a remote team from Bali isn't harder than managing one from San Francisco. It's different. The time zone is an advantage. The environment is an advantage. The cost is an advantage. But only if you design your systems to leverage those advantages instead of fighting them.
-
-The founders who make it work share one trait: they think of remote management as a *system design problem*, not a people problem. Design the system right, hire adults, and get out of their way.
-
----
-
-*BSTC connects founders managing remote teams from Bali and across Southeast Asia. [Join the community](/join?src=blog-remote-team-management-from-bali-inline) for events, connections, and shared wisdom from builders who've figured it out.*
+*Time-zone and working-agreement sources checked 14 to 16 December 2026.*

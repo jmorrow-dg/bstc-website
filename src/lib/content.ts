@@ -20,7 +20,8 @@ export interface EventFrontmatter {
   venue: string;
   type: "networking" | "roundtable" | "builder-session" | "how-i-build-with-ai";
   status: "upcoming" | "completed";
-  capacity: number;
+  // Show a spot count only when the current event listing supports it.
+  capacity?: number;
   rsvpUrl: string;
   // Other registration links for the same night, when it is also listed on
   // Meetup, Luma, BaliSquad or Nomeo. Only real listing URLs; they feed the
