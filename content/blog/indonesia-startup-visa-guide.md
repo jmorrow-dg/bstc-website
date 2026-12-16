@@ -1,7 +1,7 @@
 ---
 title: "Bali Visa Guide for Founders and Remote Workers (2026)"
 slug: indonesia-startup-visa-guide
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-03-25"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -21,7 +21,7 @@ keyTakeaways:
   - "A PT PMA is a company structure, not a visa. Its current paid-up capital rule is in BKPM Regulation 7/2026, which amended the 2025 regulation."
 faq:
   - question: "Is there a digital nomad visa for Bali?"
-    answer: "Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia and at least USD 60,000 in annual salary. Check the current eVisa conditions before applying."
+    answer: "Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia, at least USD 60,000 in annual salary and three months of bank statements showing at least USD 2,000. Check the current eVisa conditions before applying."
   - question: "Can I work remotely on a C1 or C2 visit visa?"
     answer: "The C1 and C2 pages list visit activities, including specified meetings, but do not list remote work as a permitted activity. Check the current conditions with Indonesian immigration or a qualified adviser before working from Indonesia."
   - question: "Does a founder need a PT PMA to live in Bali?"
@@ -75,6 +75,8 @@ The [official eVisa C1 page](https://evisa.imigrasi.go.id/front/faq/aff9642b-0b5
 
 An [official immigration office's E33G guide](https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/), checked 10 December 2026, describes a one-year remote worker route for a person employed by a company established outside Indonesia. It states an annual USD 60,000 salary requirement and directs applicants to the eVisa portal for current conditions. The [eVisa E33G page](https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923), checked 29 November 2026, asks for an employment agreement, income evidence and other application documents. It bars selling goods or services or receiving compensation from Indonesian people or companies.
 
+The immigration office's [E33G guidebook](https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/panduan-visa-e33g-id.pdf), read 16 December 2026, also asks for bank statements from the previous three months showing a balance of at least USD 2,000. This is a published document requirement, not a decision that any particular founder qualifies; confirm the live application checklist before applying.
+
 The official pages cited here do not resolve whether an owner-director's contract with their own overseas company qualifies. Ask a qualified Indonesian immigration adviser about your documents before assuming it does. Do not infer renewal rights, tax treatment or permission to invoice Indonesian clients from the one-year visa description.
 
 ### Other categories
@@ -108,7 +110,7 @@ Plan immigration, company and household spending separately. Use the [cost-of-li
 ## Frequently asked questions
 
 ### Is there a digital nomad visa for Bali?
-Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia and at least USD 60,000 in annual salary. Check the current eVisa conditions before applying.
+Indonesia's E33G remote worker category is the relevant official route to check. The immigration guidance describes a one-year stay, an employment agreement with a company established outside Indonesia, at least USD 60,000 in annual salary and three months of bank statements showing at least USD 2,000. Check the current eVisa conditions before applying.
 
 ### Can I work remotely on a C1 or C2 visit visa?
 The C1 and C2 pages list visit activities, including specified meetings, but do not list remote work as a permitted activity. Check the current conditions with Indonesian immigration or a qualified adviser before working from Indonesia.
