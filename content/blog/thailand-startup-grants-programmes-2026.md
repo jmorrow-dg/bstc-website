@@ -2,7 +2,7 @@
 title: "Thailand Startup Grants and Programmes in 2026"
 slug: thailand-startup-grants-programmes-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -26,14 +26,14 @@ faq:
   - question: "Is the NIA international Corporate SPARK 2026 call still open?"
     answer: "No. NIA's 2026 announcement listed a 12 March deadline for that intake. Its grant ceiling and international-startup invitation describe a past round, not a live December application."
   - question: "Does a Thai startup grant pay the full project budget?"
-    answer: "Not necessarily. The current NIA target-sector notice describes matching support with programme-specific percentages and ceilings. Build a budget showing the applicant's contribution and eligible costs; the announced maximum is not an award."
+    answer: "Not necessarily. NIA's closed 2026 target-sector notice describes matching support with programme-specific percentages and ceilings. Build a budget showing the applicant's contribution and eligible costs; the announced maximum is not an award."
   - question: "Does joining a Thai accelerator grant a founder work permission?"
     answer: "No programme listing alone answers immigration, company licensing or work-authorisation questions. Confirm the founder's activities and the current Thai requirements with programme organisers and qualified local advisers."
   - question: "Is Thai BOI digital promotion the same as an NIA or depa startup grant?"
     answer: "No. BOI investment promotion assesses a specific eligible activity and project for a promotion certificate and its stated privileges. NIA and depa publish separate funding calls with their own applicants, deadlines and award terms. Check each route independently and do not add incentive ceilings together."
 ---
 
-**Thailand has several startup-support routes, each with its own clock and applicant rules.** On 14 December 2026, the [National Innovation Agency's target-sector round](https://www.nia.or.th/event/detail/18224) lists a **15 December 2026** deadline and a **51% Thai-shareholding** requirement for the applicant entity. The [digital economy agency's fiscal-2027 Digital Startup Fund call](https://depa.or.th/th/article-view/70-00186) lists a first window through **25 December 2026** and says submissions close at **noon on the final day**. Earlier NIA international programmes closed in March. A founder should check the live notice and programme office before treating any of these as available funding.
+**Thailand has several startup-support routes, each with its own clock and applicant rules.** The [National Innovation Agency's target-sector round](https://www.nia.or.th/event/detail/18224) closed on **15 December 2026** and required **51% Thai shareholding** in the applicant entity. The [digital economy agency's fiscal-2027 Digital Startup Fund call](https://depa.or.th/th/article-view/70-00186) lists a first window through **25 December 2026** and says submissions close at **noon on the final day**. Earlier NIA international programmes closed in March. A founder should check the live notice and programme office before treating any of these as available funding.
 
 This is a dated screening worksheet for a founder comparing Thai opportunities with Bali and other Southeast Asian bases. It is not a visa, incorporation or grant approval. For the location decision, see the [Bangkok founder guide](/blog/bangkok-for-tech-founders-2026). For choosing an employing entity across countries, see the [cross-border team guide](/blog/cross-border-team-setup-southeast-asia-2026).
 
@@ -49,9 +49,9 @@ This is a dated screening worksheet for a founder comparing Thai opportunities w
 
 Thailand's fiscal year 2570 began in 2026. That can make a current call look like a “2027” programme even while its first application window is in December 2026. Use the dates on the agency notice, not the year in a marketing title. Record the source language, publication date, closing time and time zone, applicant entity, Thai shareholding, sector, technology rights, co-funding and contact point.
 
-| Route | What the official page showed on 14 December 2026 | First eligibility check |
+| Route | Status checked 16 December 2026 | First eligibility check |
 | --- | --- | --- |
-| NIA target-sector platform, fiscal 2570 | First round closes 15 December 2026 | Thai legal entity, at least 51% Thai shareholders and sector fit |
+| NIA target-sector platform, fiscal 2570 | First round closed 15 December 2026 | Thai legal entity, at least 51% Thai shareholders and sector fit |
 | depa Digital Startup Fund, fiscal 2570 | First round 1 to 25 December 2026; noon final-day cutoff | Digital-industry activity, stage and legal-entity age |
 | NIA Thailand Safe City call | Listed 2 to 25 December 2026 | Road safety, crime technology or health technology solution and call terms |
 | NIA Global Startup Hub 2026 | Application closed 15 March 2026 | Wait for a new round; past 2026 fit required entity, traction and scale plan |
@@ -61,7 +61,7 @@ The [NIA funding portal](https://fininno.nia.or.th/) shows both current and past
 
 ## NIA target-sector round: ownership and matching funds
 
-The [NIA fiscal-2570 first-round announcement](https://www.nia.or.th/event/detail/18224) covers seven target areas including high-value food, circular and low-carbon work, clean energy, digital AI/robotics/immersive/IoT technology and next-generation vehicles. Its listed application window is **16 October to 15 December 2026** through the [NIA MIS portal](https://mis.nia.or.th/). A founder reading this later should treat that deadline as historical and look for the next official call.
+The [NIA fiscal-2570 first-round announcement](https://www.nia.or.th/event/detail/18224) covers seven target areas including high-value food, circular and low-carbon work, clean energy, digital AI/robotics/immersive/IoT technology and next-generation vehicles. Its application window was **16 October to 15 December 2026** through the [NIA MIS portal](https://mis.nia.or.th/). As of 16 December, this round is closed; look for the next official call.
 
 The announcement says the applicant must be a legally registered entity with at least **51% Thai shareholders**, own or license the core technology, have a business model and plan, and meet a sector-experience requirement. The ownership condition is material for an overseas founder. A Thai office address or partnership conversation cannot replace the actual shareholder and technology-rights evidence. Ask the NIA programme team how it calculates ownership and whether the entity and proposed project qualify.
 
@@ -129,7 +129,7 @@ No. NIA's 2026 announcement listed a 12 March deadline for that intake. Its gran
 
 ### Does a Thai startup grant pay the full project budget?
 
-Not necessarily. The current NIA target-sector notice describes matching support with programme-specific percentages and ceilings. Build a budget showing the applicant's contribution and eligible costs; the announced maximum is not an award.
+Not necessarily. NIA's closed 2026 target-sector notice describes matching support with programme-specific percentages and ceilings. Build a budget showing the applicant's contribution and eligible costs; the announced maximum is not an award.
 
 ### Does joining a Thai accelerator grant a founder work permission?
 
