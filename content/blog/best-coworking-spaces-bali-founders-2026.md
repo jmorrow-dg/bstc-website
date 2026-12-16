@@ -68,8 +68,8 @@ Prices are as each space publishes them, in IDR. Check before you go: they chang
 
 - **Dojo Bali (Canggu):** closed in December 2022. Its old site still carries pre-closure copy under the "officially closed Dec '22" banner.
 - **Outpost Canggu:** not on [Outpost's current coworking list](https://destinationoutpost.co/cowork/), checked 14 December 2026. The list shows two Bali workspaces in Ubud and a separate Weligama location in Sri Lanka; absence from the list does not establish when a Canggu site closed.
-- **Genesis (Canggu):** coworking appeared discontinued in the 25 October 2026 check: its coworking page returned "not found" and its booking portal was suspended. Recheck before visiting.
-- **Karya Coworking (Berawa):** its own site showed a pause and no reopening date on 25 October 2026. Current status needs a new check.
+- **Genesis (former coworking offer):** its [current home page](https://www.inspireatgenesis.com/), checked 16 December 2026, advertises creative studios at a Pererenan address, with no current coworking pass shown. Its old coworking articles describe a Berawa offer; confirm any desk service directly before visiting.
+- **Karya Coworking (Berawa):** its [own site](https://karyacoworking.com/), checked 16 December 2026, says the business is temporarily closed for improvements and maintenance. Older desk prices and opening hours remain on that page; do not treat them as a current offer.
 - **Kinship Studio (Berawa):** a third-party listing marked it permanently closed on 25 October 2026; its own site did not confirm that status. Check directly before travelling.
 
 ## Match the space to your work style
@@ -123,9 +123,9 @@ A Canggu space in Tibubeneng with an eatery on site. It's open 24 hours Monday t
 - **Dedicated desk:** IDR 2,500K a month, or IDR 2,900K for the version with an adjustable desk and ergonomic chair.
 - **Hour bundles for 30 days:** 30 hours for IDR 800K, 50 hours for IDR 1,000K and 100 hours for IDR 1,500K.
 
-### Genesis (coworking discontinued)
+### Genesis (historical coworking offer)
 
-*Coworking appears discontinued: its coworking page returned "not found" and its booking portal was suspended on 25 October 2026. It remains here as a historical note. The old wifi and founder-density ratings lack source records; verify any current use directly.*
+*On 16 December 2026, [Genesis's home page](https://www.inspireatgenesis.com/) advertised creative studios at a Pererenan address but no coworking pass. Its older coworking articles described a Berawa desk offer. It remains here as a historical note; ask the venue directly before relying on any current desk service. The old wifi and founder-density ratings lack source records.*
 
 ### Dojo Bali (closed)
 
