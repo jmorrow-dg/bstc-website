@@ -15,8 +15,6 @@ seo:
   keywords: ["bali villas team offsite", "founder retreat bali", "company offsite bali", "best bali villas for groups", "uluwatu villa retreat", "canggu villa team", "ubud villa offsite", "bali corporate retreat"]
 ---
 
-# Bali Villas for Founder Retreats and Team Offsites
-
 **Checked 16 December 2026:** Bali villa operator [Elite Havens lists properties for corporate groups](https://www.elitehavens.com/bali-rental-eh_corporate-holiday-villas/) in several regions, including Pandawa Cliff Estate in the Bukit, Seseh Beach Villas near Canggu and Dea Villas in Canggu. These are examples to compare, not BSTC endorsements. Capacity and rates vary by the combination of villas booked; request a dated, written proposal for your group.
 
 A useful retreat brief starts with the work your team needs to do, the number of separate bedrooms and a transport plan. A villa's marketing photos cannot confirm meeting-room suitability, connection quality or the final cost.
