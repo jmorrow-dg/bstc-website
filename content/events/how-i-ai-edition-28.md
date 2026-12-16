@@ -12,7 +12,6 @@ registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 
   balisquad: https://balisquad.com/event/bali-startup-tech-community-cQpn3a
   nomeo: https://nomeo.io/m/5GsUL
 status: upcoming
-capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/5fuzbiyd
 coverImage: /images/photos/events/undated_bstc_canggu-crowd-garden.jpg
