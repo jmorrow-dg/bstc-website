@@ -2,7 +2,7 @@
 title: "Philippine Company Options for Overseas Founders"
 slug: philippine-company-options-overseas-founders-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide

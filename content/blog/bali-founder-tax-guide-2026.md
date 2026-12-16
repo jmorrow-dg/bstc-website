@@ -2,7 +2,7 @@
 title: "Bali Founder Tax Guide: Residency Questions (2026)"
 slug: bali-founder-tax-guide-2026
 date: "2026-04-09"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide

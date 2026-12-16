@@ -1,7 +1,7 @@
 ---
 title: "How I AI Editions: Event History and Listed Dates"
 slug: how-i-ai-editions-history
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-10-30"
 author: Bali Startup & Tech Community
 authorRole: Event organiser
