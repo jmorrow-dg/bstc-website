@@ -1,7 +1,7 @@
 ---
 title: "Bali Angel Investors: How Founders Find a Pitch Route"
 slug: bali-angel-investors-2026
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-06-08"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -98,6 +98,8 @@ Two Singapore-based network sites show public routes that a Southeast Asia found
 | **AngelCentral** | Application review and selection for member pitch days; its pitch-day page describes technology startups with Southeast Asian operations or plans | [Pitch days](https://www.angelcentral.co/events/pitch-days) and [startup FAQs](https://www.angelcentral.co/startups/startup-faqs) |
 
 Read eligibility and dates on those pages before applying. A public pitch-day schedule does not guarantee selection, investment or an amount. The older guide's network aggregation ranges and referral rule are **source needed**. AngelCentral's own startup FAQ describes review and possible invitation, including interviews for applicants outside Singapore; it does not say that every founder needs a member referral.
+
+AngelCentral's [startup FAQ](https://www.angelcentral.co/startups/startup-faqs), checked 16 December 2026, says a founder selected for a pitch day must sign an agreement and place a refundable S$1,000 deposit. It also describes video and photo consent and says the deposit is returned after the founder closes the fundraising round and updates the organiser. Ask the organiser how the refund works if the round does not close, and review the agreement and image-use terms before accepting a slot.
 
 ## Source 3: Syndicates and rolling funds
 
