@@ -1,12 +1,12 @@
 ---
 title: "Living in Bali: Founder Relocation Guide (2026)"
 slug: living-in-bali
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-06-08"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
-readTime: "12 min read"
+readTime: "7 min"
 tags: ["living in bali", "bali", "digital nomad", "remote work", "expat", "relocation", "canggu", "ubud"]
 excerpt: "A source-led relocation guide for founders in Bali: check current costs, visa activities, safety advice, workspaces and free BSTC events."
 keyTakeaways:

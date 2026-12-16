@@ -1,12 +1,12 @@
 ---
 title: "Singapore VC Routes for Southeast Asian Founders"
 slug: singapore-vcs-guide-southeast-asia-founders-2026
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-04-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "10 min"
+readTime: "7 min"
 tags: ["singapore vcs", "fundraising", "southeast asia", "venture capital", "founders", "seed", "series a"]
 excerpt: "A source-led guide to checking regional VC fit, official application routes and pitch preparation from a Bali founder's perspective."
 keyTakeaways:
