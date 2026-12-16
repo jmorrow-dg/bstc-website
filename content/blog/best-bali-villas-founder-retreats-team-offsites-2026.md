@@ -55,13 +55,13 @@ Send the same requirements to each property so you can compare like with like:
 
 Compare properties here if the team wants to spend most of the programme together on site. Build meals and transfers into the brief because the proposed agenda may require driving between venues.
 
-[Pandawa Cliff Estate](https://www.elitehavens.com/bali-rental-villas/bali-villas/) appears on Elite Havens' Bali listings with different multi-villa configurations. The operator's listed sleeping capacity depends on the configuration; confirm the exact bedrooms and event permissions for your dates. The listing is evidence that a group option exists, not that it suits your working setup.
+[Pandawa Cliff Estate](https://www.elitehavens.com/pandawacliffestate-estate/) appears on Elite Havens' Bali listings with different multi-villa configurations. The operator's listed sleeping capacity depends on the configuration; confirm the exact bedrooms and event permissions for your dates. The listing is evidence that a group option exists, not that it suits your working setup.
 
 ### Canggu, Berawa and Seseh: work and local activity
 
 Compare this area if participants will split between shared sessions and individual meetings. Check the real travel route from each shortlisted villa to the coworking space, dinner venue and any [BSTC event](/events) the group might attend.
 
-Elite Havens currently lists [Dea Villas in Canggu](https://www.elitehavens.com/bali-rental-villas/bali-villas/) and [Seseh Beach Villas](https://www.elitehavens.com/bali-rental-villas/bali-villas/) in group configurations. Ask which buildings, rooms and facilities a particular quote includes. For independent work sessions, compare the [Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before committing to a villa location.
+Elite Havens currently lists [Dea Villas in Canggu](https://www.elitehavens.com/dea%20villas-estate/) and [Seseh Beach Villas](https://www.elitehavens.com/sesehbeachvillas-estate/) in group configurations. Ask which buildings, rooms and facilities a particular quote includes. For independent work sessions, compare the [Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before committing to a villa location.
 
 ### Ubud: a retreat centred on the property
 
