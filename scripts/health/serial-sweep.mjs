@@ -4,7 +4,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { resolve } from 'node:path';
-import { inspect, decode, isFutureLastmod, sitemapEntries, witaDate } from './crawl.mjs';
+import { attrs, inspect, decode, isFutureLastmod, sitemapEntries, witaDate } from './crawl.mjs';
 
 const base = (process.argv[2] ?? 'https://www.balistartupandtech.com').replace(/\/$/, '');
 const output = resolve(process.argv[3] ?? `${homedir()}/orca/evidence/bstc/health-${witaDate()}`);
@@ -90,6 +90,14 @@ for (let i = 0; i < urls.length; i++) {
     const answers = faqAnswers(html);
     const faqAbsent = answers.filter(a => !visible.includes(normalise(a)));
     const canonicals = [...html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*>/gi)];
+    const joinLinks = [...html.matchAll(/<a\b[^>]*>/gi)]
+      .map(match => attrs(match[0]).href)
+      .filter(href => {
+        if (!href) return false;
+        try { const target = new URL(href, response.url); return target.origin === new URL(base).origin && target.pathname === '/join'; }
+        catch { return false; }
+      });
+    const joinWithoutSrc = joinLinks.filter(href => !new URL(href, response.url).searchParams.get('src')?.trim());
     rows.push({ url, path: new URL(url).pathname, sampledAt: new Date().toISOString(), status: response.status,
       finalUrl: response.url, title: data.title, titleLength: data.titleLength,
       descriptionLength: data.descriptionLength, canonical: data.canonical,
@@ -97,7 +105,8 @@ for (let i = 0; i < urls.length; i++) {
       breadcrumbCount: data.breadcrumbCount, jsonldParseErrors: data.jsonldParseErrors,
       faqAnswers: answers.length, faqAbsent: faqAbsent.length, htmlKiB: data.htmlKiB,
       imgNoAlt: data.imgNoAlt, unnamedLinks: data.unnamedLinks, unnamedButtons: data.unnamedButtons,
-      headingSkips: data.headingSkips, figureFlags: figureFlags(visible),
+      headingSkips: data.headingSkips, joinLinkCount: joinLinks.length, joinWithoutSrc,
+      figureFlags: figureFlags(visible),
       memberCount: new URL(url).pathname === '/members' ? visible.match(/\b(\d+) members? in Bali\b/i)?.[1] ?? null : undefined });
   } catch (error) {
     rows.push({ url, path: new URL(url).pathname, sampledAt: new Date().toISOString(), status: 0, error: error.message });
@@ -121,14 +130,15 @@ const summary = [
   `Sitemap: HTTP ${sitemapResponse.status}, ${urls.length} URLs, ${futureLastmods.length} future lastmod values.`, '',
   `HTTP 200: ${count(r => r.status === 200)}. Non-200 or request error: ${count(r => r.status !== 200)}.`,
   `Missing or multiple canonicals: ${count(r => r.canonicalCount !== 1)}. Non-self canonical: ${count(r => r.canonical && r.canonical !== r.url)}. Noindex URLs in sitemap: ${count(r => r.noindex)}.`,
+  `Pages without an owned join link: ${count(r => r.status === 200 && r.joinLinkCount === 0)}. Pages with a join link lacking src: ${count(r => r.joinWithoutSrc?.length)}.`,
   `Title over 60: ${count(r => r.titleLength > 60)}. Description over 155: ${count(r => r.descriptionLength > 155)}. H1 count other than one: ${count(r => r.h1Count !== 1)}.`,
   `Duplicate BreadcrumbList: ${count(r => r.breadcrumbCount > 1)}. JSON-LD parse error pages: ${count(r => r.jsonldParseErrors?.length)}. FAQ answer absent pages: ${count(r => r.faqAbsent > 0)}.`,
   `Pages flagged with retired figures: ${count(r => r.figureFlags?.length)}.`, '',
   '## Pages requiring review', '',
-  '| Path | Status | Title length | Description length | H1 | Canonicals | Breadcrumbs | FAQ absent | Figure flags |',
-  '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
-  ...rows.filter(r => r.status !== 200 || r.titleLength > 60 || r.descriptionLength > 155 || r.h1Count !== 1 || r.canonicalCount !== 1 || r.breadcrumbCount > 1 || r.faqAbsent > 0 || r.figureFlags?.length)
-    .map(r => `| ${r.path} | ${r.status} | ${r.titleLength ?? ''} | ${r.descriptionLength ?? ''} | ${r.h1Count ?? ''} | ${r.canonicalCount ?? ''} | ${r.breadcrumbCount ?? ''} | ${r.faqAbsent ?? ''} | ${(r.figureFlags ?? []).join(', ')} |`),
+  '| Path | Status | Title length | Description length | H1 | Canonicals | Breadcrumbs | FAQ absent | Join without src | Figure flags |',
+  '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
+  ...rows.filter(r => r.status !== 200 || r.titleLength > 60 || r.descriptionLength > 155 || r.h1Count !== 1 || r.canonicalCount !== 1 || r.breadcrumbCount > 1 || r.faqAbsent > 0 || r.joinLinkCount === 0 || r.joinWithoutSrc?.length || r.figureFlags?.length)
+    .map(r => `| ${r.path} | ${r.status} | ${r.titleLength ?? ''} | ${r.descriptionLength ?? ''} | ${r.h1Count ?? ''} | ${r.canonicalCount ?? ''} | ${r.breadcrumbCount ?? ''} | ${r.faqAbsent ?? ''} | ${r.joinWithoutSrc?.length ?? ''} | ${(r.figureFlags ?? []).join(', ')} |`),
   '', '## Future sitemap lastmod values', '',
   ...futureLastmods.map(entry => `- ${entry.loc}: ${entry.lastmod}`),
   ...(futureLastmods.length ? [] : ['None.']),
@@ -138,4 +148,4 @@ const summary = [
   'This reads server HTML only. It does not measure browser layout, CSS visibility, Lighthouse or Search Console.', ''
 ].join('\n');
 await writeFile(`${output}/serial-sweep.md`, summary);
-console.log(JSON.stringify({ output, sitemapCount: urls.length, status200: count(r => r.status === 200), futureLastmods: futureLastmods.length, flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
+console.log(JSON.stringify({ output, sitemapCount: urls.length, status200: count(r => r.status === 200), futureLastmods: futureLastmods.length, pagesWithJoinWithoutSrc: count(r => r.joinWithoutSrc?.length), flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
