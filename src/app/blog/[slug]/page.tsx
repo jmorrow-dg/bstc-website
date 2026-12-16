@@ -339,6 +339,7 @@ export default async function BlogPostPage({
           </h2>
           <p className="text-brand-grey mb-6">
             {MEMBERS_PLUS} members on Meetup from 100+ countries ({MEETUP_CHECKED}).
+            Join conversations about AI, startups and technology in Southeast Asia.
           </p>
           <a
             href={`/join?src=blog-${p.slug}-footer`}
