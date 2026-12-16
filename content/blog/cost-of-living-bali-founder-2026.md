@@ -2,7 +2,7 @@
 title: "Cost of Living in Bali for Founders (2026)"
 slug: cost-of-living-bali-founder-2026
 date: "2026-04-08"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
@@ -11,7 +11,7 @@ tags: ["bali", "cost of living", "founders", "remote work", "canggu", "ubud", "b
 excerpt: "Build a Bali founder budget from dated rent and workspace prices, then add your own food, transport, insurance, visa and business costs."
 keyTakeaways:
   - "There is no verified single monthly cost for every founder in Bali; budget for the housing and work routine you will actually use."
-  - "A crowdsourced Bali price page updated 13 December 2026 listed one-bedroom rent outside the city centre at about Rp10.67 million a month; it is an indicative apartment figure, not a villa quote."
+  - "A crowdsourced Bali price page updated 14 December 2026 listed one-bedroom rent outside the city centre at about Rp10.67 million a month; it is an indicative apartment figure, not a villa quote."
   - "BWork's Canggu membership page listed a Rp299,000 day pass and Rp3.85 million unlimited month on 14 December 2026; confirm current terms before paying."
   - "Add deposits, insurance, visa and company costs separately instead of hiding them in an average monthly figure."
 faq:
@@ -24,9 +24,9 @@ faq:
   - question: "What is a realistic monthly budget for a founder living in Bali?"
     answer: "Use a worksheet with recurring rent, utilities, food, transport, workspace and insurance. Add one-off deposits and any business, tax or visa costs separately, then check the total against your income and runway."
   - question: "What is the average monthly cost of living in Bali?"
-    answer: "An average is not a reliable personal budget. A crowdsourced Bali price page updated 13 December 2026 listed one-bedroom apartment rent outside the city centre at about Rp10.67 million a month, before other costs. Get a quote for your own stay."
+    answer: "An average is not a reliable personal budget. A crowdsourced Bali price page updated 14 December 2026 listed one-bedroom apartment rent outside the city centre at about Rp10.67 million a month, before other costs. Get a quote for your own stay."
   - question: "How much is a can of coke in Bali?"
-    answer: "The crowdsourced Bali price page updated 13 December 2026 listed a small restaurant soft drink at about Rp22,871. That is an indicative bottle price in a restaurant, not a fixed price for a can in a shop."
+    answer: "The crowdsourced Bali price page updated 14 December 2026 listed a small restaurant soft drink at about Rp22,844. That is an indicative bottle price in a restaurant, not a fixed price for a can in a shop."
   - question: "How far does $100 USD go in Indonesia?"
     answer: "There is no reliable number of days without a current exchange rate and a spending plan. Convert at the rate you can actually get, then compare your accommodation, food and transport quotes in rupiah."
   - question: "Can I live in Bali permanently?"
@@ -37,7 +37,7 @@ seo:
   keywords: ["cost of living in bali", "cost of living bali", "cost of living in bali 2026", "living in bali cost", "bali cost of living", "cost of living bali per month", "bali monthly budget", "canggu cost of living"]
 ---
 
-**What does living in Bali cost a founder?** There is no verified single monthly amount: start with current quotes for your accommodation and work setup, then add the rest of your spending. A [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali), updated 13 December 2026 and checked 14 December, listed a one-bedroom apartment outside the city centre at **Rp10,672,179.72 per month**. The page reported 517 entries from 24 contributors in the preceding 12 months. That figure is an indicative apartment entry, not a villa quote or a complete founder budget.
+**What does living in Bali cost a founder?** There is no verified single monthly amount: start with current quotes for your accommodation and work setup, then add the rest of your spending. A [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali), updated 14 December 2026 and checked 16 December, listed a one-bedroom apartment outside the city centre at **Rp10,666,433.69 per month**. The page reported 611 entries from 24 contributors in the preceding 12 months. That figure is an indicative apartment entry, not a villa quote or a complete founder budget.
 
 Use the categories below and replace every price with a quote for your own dates and needs. Keep business setup, tax and immigration decisions separate from living expenses.
 
@@ -47,7 +47,7 @@ Use the categories below and replace every price with a quote for your own dates
 
 | Item | Published price | Meaning and source |
 |---|---:|---|
-| One-bedroom apartment outside centre | Rp10,672,179.72 per month | Crowdsourced indicator, not a rental offer. [Numbeo Bali](https://www.numbeo.com/cost-of-living/in/Bali), updated 13 Dec 2026. |
+| One-bedroom apartment outside centre | Rp10,666,433.69 per month | Crowdsourced indicator, not a rental offer. [Numbeo Bali](https://www.numbeo.com/cost-of-living/in/Bali), updated 14 Dec 2026. |
 | Canggu coworking day pass | Rp299,000 | Check access hours and room terms. [BWork Canggu](https://bwork.id/membership/canggu/). |
 | Canggu unlimited month | Rp3,850,000 | Separate membership option, not a required expense. [BWork Canggu](https://bwork.id/membership/canggu/). |
 
@@ -134,11 +134,11 @@ Use a worksheet with recurring rent, utilities, food, transport, workspace and i
 
 ### What is the average monthly cost of living in Bali?
 
-An average is not a reliable personal budget. A [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) updated 13 December 2026 listed one-bedroom apartment rent outside the city centre at about Rp10.67 million a month, before other costs. Get a quote for your own stay.
+An average is not a reliable personal budget. A [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) updated 14 December 2026 listed one-bedroom apartment rent outside the city centre at about Rp10.67 million a month, before other costs. Get a quote for your own stay.
 
 ### How much is a can of coke in Bali?
 
-The [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) updated 13 December 2026 listed a small restaurant soft drink at about Rp22,871. That is an indicative bottle price in a restaurant, not a fixed price for a can in a shop.
+The [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) updated 14 December 2026 listed a small restaurant soft drink at about Rp22,844. That is an indicative bottle price in a restaurant, not a fixed price for a can in a shop.
 
 ### How far does $100 USD go in Indonesia?
 

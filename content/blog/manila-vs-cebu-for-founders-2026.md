@@ -2,7 +2,7 @@
 title: "Manila vs Cebu for Founders: Work, Costs and Community"
 slug: manila-vs-cebu-for-founders-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -19,7 +19,7 @@ seo:
   keywords: ["manila vs cebu founders", "cebu startup ecosystem", "manila startup ecosystem", "philippines digital nomad visa founders", "where to build philippines", "cebu vs manila startups"]
 faq:
   - question: "Is Cebu cheaper than Manila for a founder?"
-    answer: "A city-wide answer is not supported by one price page. In December 2026, Numbeo's crowdsourced one-bedroom outside-centre entries were PHP 18,883.33 for Manila and PHP 24,123.08 for Cebu, from different contributor sets and update dates. Get comparable rental offers for the exact areas and terms you would use."
+    answer: "A city-wide answer is not supported by one price page. In December 2026, Numbeo's crowdsourced one-bedroom outside-centre entries were PHP 18,883.33 for Manila and PHP 25,764.71 for Cebu, from different contributor sets. Get comparable rental offers for the exact areas and terms you would use."
   - question: "Is Manila or Cebu better for startup networking?"
     answer: "Check the current event and programme calendar for your sector. The official Philippine Startup Week site records a 2026 event in Quezon City, while the government startup portal records a 2026 Central Visayas reverse-pitch initiative. Neither past listing guarantees a current event or useful introduction."
   - question: "Can a foreign founder work remotely from the Philippines?"
@@ -55,12 +55,12 @@ The [Philippine standard-time agency](https://www.pagasa.dost.gov.ph/astronomy) 
 
 ## Compare costs without a false city ranking
 
-The table uses one apartment category in the same currency. These are crowd-contributed price entries, not rental listings. The sources had different update dates and contributor sets, so the figures cannot prove which city is cheaper for your chosen neighbourhood.
+The table uses one apartment category in the same currency. These are crowd-contributed price entries, not rental listings. The sources have different contributor sets even at the same update date, so the figures cannot prove which city is cheaper for your chosen neighbourhood.
 
 | City | One bedroom outside centre | Source and limit |
 |---|---:|---|
-| Manila | PHP 18,883.33 per month | [Numbeo Manila](https://www.numbeo.com/cost-of-living/in/Manila), updated 12 Dec 2026; 683 entries from 41 contributors in the preceding year across all categories. |
-| Cebu | PHP 24,123.08 per month | [Numbeo Cebu](https://www.numbeo.com/cost-of-living/in/Cebu?displayCurrency=PHP), updated 5 Dec 2026; 577 entries from 19 contributors in the preceding year across all categories. |
+| Manila | PHP 18,883.33 per month | [Numbeo Manila](https://www.numbeo.com/cost-of-living/in/Manila), updated 14 Dec 2026; 787 entries from 41 contributors in the preceding year across all categories. |
+| Cebu | PHP 25,764.71 per month | [Numbeo Cebu](https://www.numbeo.com/cost-of-living/in/Cebu?displayCurrency=PHP), updated 14 Dec 2026; 741 entries from 24 contributors in the preceding year across all categories. |
 
 The entry is not a founder budget or a promise that a suitable apartment is available at that price. Get written offers for comparable dates, room sizes, internet, utilities, deposit and commute. Add a desk or meeting room, health cover, transport, food and trips to customers or family. If the comparison includes Bali, use the same categories from the [Bali cost guide](/blog/cost-of-living-bali-founder-2026) and date every quote.
 
@@ -91,7 +91,7 @@ If you are also testing Bali, [BSTC's upcoming founder and builder events](/even
 ## Frequently asked questions
 
 ### Is Cebu cheaper than Manila for a founder?
-A city-wide answer is not supported by one price page. In December 2026, Numbeo's crowdsourced one-bedroom outside-centre entries were PHP 18,883.33 for Manila and PHP 24,123.08 for Cebu, from different contributor sets and update dates. Get comparable rental offers for the exact areas and terms you would use.
+A city-wide answer is not supported by one price page. In December 2026, Numbeo's crowdsourced one-bedroom outside-centre entries were PHP 18,883.33 for Manila and PHP 25,764.71 for Cebu, from different contributor sets. Get comparable rental offers for the exact areas and terms you would use.
 
 ### Is Manila or Cebu better for startup networking?
 Check the current event and programme calendar for your sector. The official Philippine Startup Week site records a 2026 event in Quezon City, while the government startup portal records a 2026 Central Visayas reverse-pitch initiative. Neither past listing guarantees a current event or useful introduction.

@@ -2,7 +2,7 @@
 title: "Bangkok for Tech Founders: Costs, Visas and Work"
 slug: bangkok-for-tech-founders-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -21,7 +21,7 @@ faq:
   - question: "Is Bangkok a good base for a tech founder?"
     answer: "It depends on your customers, permitted work, budget and need for in-person meetings. Check current Thai visa conditions, get quotes for the neighbourhood and workspace you would use, and attend a dated event before committing to a long stay."
   - question: "What does it cost a founder to live and work in Bangkok?"
-    answer: "There is no verified universal founder budget. On 13 December 2026, Numbeo's crowdsourced Bangkok page listed a one-bedroom apartment outside the centre at THB 11,820 per month. A workspace provider listed a THB 750 day pass on 14 December. Both are indicators to replace with quotes for your dates and needs."
+    answer: "There is no verified universal founder budget. On 15 December 2026, Numbeo's crowdsourced Bangkok page listed a one-bedroom apartment outside the centre at THB 11,820 per month. A workspace provider listed a THB 750 day pass on 14 December. Both are indicators to replace with quotes for your dates and needs."
   - question: "Can a remote founder use Thailand's DTV?"
     answer: "Thailand's official e-Visa site lists a DTV workcation route for digital nomads, remote workers, foreign talent and freelancers. It lists evidence requirements and tells applicants to check their embassy or consulate for specific documents. Confirm permitted work and eligibility for your own case before applying."
   - question: "Is Thailand's Smart S visa the same as the DTV?"
@@ -57,11 +57,11 @@ There is no reliable single monthly cost for every founder. The table gives two 
 
 | Cost item | Published figure | Source and limit |
 |---|---:|---|
-| One-bedroom apartment outside Bangkok's centre | THB 11,820 per month | [Numbeo Bangkok](https://www.numbeo.com/cost-of-living/in/Bangkok), updated 13 Dec 2026. Crowdsourced entry, not a rental offer. |
+| One-bedroom apartment outside Bangkok's centre | THB 11,820 per month | [Numbeo Bangkok](https://www.numbeo.com/cost-of-living/in/Bangkok), updated 15 Dec 2026. Crowdsourced entry, not a rental offer. |
 | Hot-desk day pass | THB 750 | [Workspace provider's Bangkok page](https://www.justcoglobal.com/en-th/solutions/coworking/), checked 14 Dec 2026. Confirm site, access and current price before booking. |
 | Hot-desk monthly plan | THB 5,500 | [Same provider](https://www.justcoglobal.com/en-th/solutions/coworking/), checked 14 Dec 2026. A different product from a day pass. |
 
-Numbeo reported 1,467 Bangkok price entries from 160 contributors in the preceding 12 months at its 13 December update. That self-selected sample can suggest questions to ask; it cannot set a market rent for your chosen street or a complete founder budget. The workspace figures are one provider's published products, not a city-wide average. Ask whether calls, meeting rooms, weekends and other locations are included.
+Numbeo reported 1,551 Bangkok price entries from 162 contributors in the preceding 12 months at its 15 December update. That self-selected sample can suggest questions to ask; it cannot set a market rent for your chosen street or a complete founder budget. The workspace figures are one provider's published products, not a city-wide average. Ask whether calls, meeting rooms, weekends and other locations are included.
 
 Build your own total in baht: rent and deposit, electricity and internet, desk or meeting room, food, local transport, health cover, visa and tax advice, and travel to customers or family. The [Bali cost guide](/blog/cost-of-living-bali-founder-2026) uses the same category method so you can compare like with like.
 
@@ -93,7 +93,7 @@ If you are spending time in Bali, [join Bali Startup & Tech Community for free](
 It depends on your customers, permitted work, budget and need for in-person meetings. Check current Thai visa conditions, get quotes for the neighbourhood and workspace you would use, and attend a dated event before committing to a long stay.
 
 ### What does it cost a founder to live and work in Bangkok?
-There is no verified universal founder budget. On 13 December 2026, Numbeo's crowdsourced Bangkok page listed a one-bedroom apartment outside the centre at THB 11,820 per month. A workspace provider listed a THB 750 day pass on 14 December. Both are indicators to replace with quotes for your dates and needs.
+There is no verified universal founder budget. On 15 December 2026, Numbeo's crowdsourced Bangkok page listed a one-bedroom apartment outside the centre at THB 11,820 per month. A workspace provider listed a THB 750 day pass on 14 December. Both are indicators to replace with quotes for your dates and needs.
 
 ### Can a remote founder use Thailand's DTV?
 Thailand's official e-Visa site lists a DTV workcation route for digital nomads, remote workers, foreign talent and freelancers. It lists evidence requirements and tells applicants to check their embassy or consulate for specific documents. Confirm permitted work and eligibility for your own case before applying.
