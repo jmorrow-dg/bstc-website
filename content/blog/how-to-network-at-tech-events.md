@@ -6,7 +6,7 @@ author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
 excerpt: "A practical guide to meeting builders at a free BSTC event: ask about their work, offer a useful connection and follow up only when invited."
-updated: "2026-12-14"
+updated: "2026-12-16"
 keyTakeaways:
   - "Ask what someone is building before explaining your own project."
   - "Make a specific, relevant offer only if the other person wants it."
@@ -57,7 +57,7 @@ This is a practical conversation guide. Source needed for the previous claims ab
 - Ask permission before sharing a person's contact or sending a follow-up.
 - Keep community conversation separate from a sales sequence.
 
-## The 60-Second Intro
+## A short introduction
 
 If a BSTC night includes an open mic, keep your introduction short and follow the host's timing. The exact format can change between events; the [current BSTC event calendar](/events) is the source for the next listing.
 
@@ -90,14 +90,14 @@ An offer is useful only if the other person wants it and the resource is relevan
 
 ### 2. Ask Good Questions
 
-The best networkers ask questions that make the other person think. Not "what do you do?" but:
+Ask questions that let the other person describe the work they care about. For example:
 
 - "What's the hardest problem you're working on right now?"
 - "What changed your mind recently?"
 - "What would you build if you had unlimited engineering resources?"
 - "What's one thing you wish more founders understood about [their industry]?"
 
-These questions signal that you're interested in the person, not just their title.
+Listen to the answer before deciding whether your own work or an introduction is relevant.
 
 ### 3. Follow Up With Context
 
@@ -135,16 +135,16 @@ BSTC measures an owned signup only when someone completes the [community signup]
 ## What Doesn't Work
 
 ### The Pitch Assault
-Walking up to someone, interrupting their conversation, and launching into your company pitch. This is the fastest way to be remembered: negatively.
+Interrupting a conversation to launch into a company pitch leaves no room to learn what the other person is doing. Wait for an opening and ask whether they want to hear about your work.
 
 ### The Card Pusher
-Handing out business cards to everyone in the room. Nobody wants a stack of cards from people they didn't connect with. Exchange details only when there's a real reason to stay in touch.
+Handing out business cards to everyone in the room can turn a conversation into a distribution task. Exchange details only when both people have a reason to stay in touch.
 
 ### The Name Dropper
-"I was just talking to the CEO of [Company]..." Nobody is impressed. Build your own reputation through what you build, not who you know.
+"I was just talking to the CEO of [Company]..." Share your own work and the question you came with instead of invoking someone else's title.
 
 ### The Follow-Up Spammer
-Adding everyone you met to your newsletter, CRM, or sales sequence. This is the fastest way to burn the trust you just built.
+Adding people you met to a newsletter, CRM or sales sequence without their consent misuses the conversation. Ask before any follow-up or contact-list entry.
 
 ## What a BSTC event listing tells you
 
