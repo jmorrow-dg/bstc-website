@@ -2,7 +2,7 @@
 title: "QRIS Payments for Indonesian SaaS Founders"
 slug: indonesia-saas-qris-merchant-payments-guide-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -70,6 +70,8 @@ If the SaaS business is a PT PMA or uses another entity structure, bring the cur
 ## Model the current merchant discount rate
 
 Bank Indonesia's [merchant-rate update effective 1 October 2026](https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-qris.aspx) varies the merchant discount rate by merchant category and transaction amount. The published regular-merchant table shows a 0% rate for eligible micro-business transactions up to Rp500,000 and 0.3% above that amount; for small, medium and large regular merchants it shows 0% up to Rp100,000 and 0.7% above. Those thresholds are not a statement about the startup's category. Confirm its classification and the current official table with the chosen provider before using a figure in a price plan.
+
+The same [Bank Indonesia explanation](https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-qris.aspx) says the merchant bears the QRIS discount rate and must not pass that charge to the customer. Include it in the merchant's own pricing model and get provider advice on any separate charge before publishing a checkout total.
 
 A simple worksheet can use realistic invoice amounts without guessing category: list expected ticket sizes, the provider's written classification, the applicable published rate, any separate provider charges, settlement date and the amount actually received. Run it for a small first invoice, a normal subscription invoice and a refund. If an invoice crosses a published threshold, use the rate for that transaction according to the provider's terms; do not apply a one-size percentage to every customer.
 
