@@ -4,7 +4,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { resolve } from 'node:path';
-import { inspect, decode, sitemapEntries, witaDate } from './crawl.mjs';
+import { inspect, decode, isFutureLastmod, sitemapEntries, witaDate } from './crawl.mjs';
 
 const base = (process.argv[2] ?? 'https://www.balistartupandtech.com').replace(/\/$/, '');
 const output = resolve(process.argv[3] ?? `${homedir()}/orca/evidence/bstc/health-${witaDate()}`);
@@ -78,6 +78,7 @@ const startedAt = new Date().toISOString();
 const { response: sitemapResponse, html: xml } = await request(`${base}/sitemap.xml`);
 if (!sitemapResponse.ok) throw new Error(`Sitemap HTTP ${sitemapResponse.status}`);
 const entries = sitemapEntries(xml);
+const futureLastmods = entries.filter(entry => isFutureLastmod(entry.lastmod));
 const urls = entries.map(e => e.loc);
 const rows = [];
 for (let i = 0; i < urls.length; i++) {
@@ -111,15 +112,15 @@ for (const path of removed) {
   } catch (error) { removedResults.push({ path, status: 0, error: error.message }); }
 }
 const result = { startedAt, finishedAt: new Date().toISOString(), sitemapStatus: sitemapResponse.status,
-  sitemapCount: urls.length, rows, removedResults };
+  sitemapCount: urls.length, futureLastmods, rows, removedResults };
 await writeFile(`${output}/serial-sweep.json`, JSON.stringify(result, null, 2));
 const count = predicate => rows.filter(predicate).length;
 const summary = [
   '# Live sitemap sweep, 16 Dec 2026', '',
   `Started: ${startedAt}. Finished: ${result.finishedAt}. At least 1.1 seconds between request starts.`,
-  `Sitemap: HTTP ${sitemapResponse.status}, ${urls.length} URLs.`, '',
+  `Sitemap: HTTP ${sitemapResponse.status}, ${urls.length} URLs, ${futureLastmods.length} future lastmod values.`, '',
   `HTTP 200: ${count(r => r.status === 200)}. Non-200 or request error: ${count(r => r.status !== 200)}.`,
-  `Missing or multiple canonicals: ${count(r => r.canonicalCount !== 1)}. Non-self canonical: ${count(r => r.canonical && r.canonical !== r.url)}.`,
+  `Missing or multiple canonicals: ${count(r => r.canonicalCount !== 1)}. Non-self canonical: ${count(r => r.canonical && r.canonical !== r.url)}. Noindex URLs in sitemap: ${count(r => r.noindex)}.`,
   `Title over 60: ${count(r => r.titleLength > 60)}. Description over 155: ${count(r => r.descriptionLength > 155)}. H1 count other than one: ${count(r => r.h1Count !== 1)}.`,
   `Duplicate BreadcrumbList: ${count(r => r.breadcrumbCount > 1)}. JSON-LD parse error pages: ${count(r => r.jsonldParseErrors?.length)}. FAQ answer absent pages: ${count(r => r.faqAbsent > 0)}.`,
   `Pages flagged with retired figures: ${count(r => r.figureFlags?.length)}.`, '',
@@ -128,10 +129,13 @@ const summary = [
   '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
   ...rows.filter(r => r.status !== 200 || r.titleLength > 60 || r.descriptionLength > 155 || r.h1Count !== 1 || r.canonicalCount !== 1 || r.breadcrumbCount > 1 || r.faqAbsent > 0 || r.figureFlags?.length)
     .map(r => `| ${r.path} | ${r.status} | ${r.titleLength ?? ''} | ${r.descriptionLength ?? ''} | ${r.h1Count ?? ''} | ${r.canonicalCount ?? ''} | ${r.breadcrumbCount ?? ''} | ${r.faqAbsent ?? ''} | ${(r.figureFlags ?? []).join(', ')} |`),
+  '', '## Future sitemap lastmod values', '',
+  ...futureLastmods.map(entry => `- ${entry.loc}: ${entry.lastmod}`),
+  ...(futureLastmods.length ? [] : ['None.']),
   '', '## Removed URL probes', '',
   '| Path | Status | Location | In sitemap |', '| --- | ---: | --- | --- |',
   ...removedResults.map(r => `| ${r.path} | ${r.status} | ${r.location ?? ''} | ${r.inSitemap ? 'yes' : 'no'} |`), '',
   'This reads server HTML only. It does not measure browser layout, CSS visibility, Lighthouse or Search Console.', ''
 ].join('\n');
 await writeFile(`${output}/serial-sweep.md`, summary);
-console.log(JSON.stringify({ output, sitemapCount: urls.length, status200: count(r => r.status === 200), flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
+console.log(JSON.stringify({ output, sitemapCount: urls.length, status200: count(r => r.status === 200), futureLastmods: futureLastmods.length, flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
