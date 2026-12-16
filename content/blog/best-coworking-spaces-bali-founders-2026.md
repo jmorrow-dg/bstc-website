@@ -6,7 +6,7 @@ date: "2026-04-08"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "9 min"
+readTime: "11 min"
 tags: ["coworking", "bali", "founders", "remote work", "canggu", "ubud"]
 excerpt: "A founder's guide to coworking in Canggu and Bali, with dated venue prices, opening checks and ways to meet builders beyond your desk."
 keyTakeaways:
