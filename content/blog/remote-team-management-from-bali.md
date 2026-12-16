@@ -108,7 +108,7 @@ A short weekly review can ask: What shipped? Which decision waited too long? Whe
 
 ## Plan in-person time against a goal and a quote
 
-An offsite can be useful for a specific decision, onboarding or relationship building. Define the outcome before booking travel. Compare current quotes for flights, accommodation, workspace and local transport with other ways of doing the work; there is no verified general claim that a Bali retreat costs less than an office. The [Canggu workspace guide](/blog/best-coworking-spaces-bali-founders-2026) helps gather venue options, and the [founder neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) helps plan a local base.
+An offsite can be useful for a specific decision, onboarding or relationship building. Define the outcome before booking travel. Compare current quotes for flights, accommodation, workspace and local transport with other ways of doing the work; there is no verified general claim that a Bali retreat costs less than an office. The [Bali villa offsite guide](/blog/best-bali-villas-founder-retreats-team-offsites-2026) provides a group-property checklist, the [Canggu workspace guide](/blog/best-coworking-spaces-bali-founders-2026) helps gather venue options, and the [founder neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) helps plan a local base.
 
 To meet other builders outside your team, see [BSTC events](/events) or [join the community](/join?src=blog-remote-team-management-from-bali-inline). Events are free to attend; participants pay for their own food and drinks.
 
