@@ -19,7 +19,7 @@ coverImageAlt: "A speaker presenting to the room at a past Bali Startup & Tech n
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 24 | BSTC Bali"
-  description: "How I AI #24 is listed for 16 December 2026 in Canggu. An old Meetup entry was cancelled; a replacement and Luma now offer registration."
+  description: "How I AI #24 was listed for 16 December 2026 in Canggu. The original Meetup entry was cancelled; replacement listings carried the invitation."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -27,9 +27,9 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI, Edition 24.** BSTC's builder series at Seoul Soul Project. Check the [current BSTC event calendar](/events) for the next confirmed date.
+**How I AI, Edition 24.** This page records the published 16 December plan at Seoul Soul Project. Check the [current BSTC event calendar](/events) for the next listed date.
 
-**Status check, 16 December 2026:** the [original Meetup entry](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) now lists a [replacement for this edition](https://www.meetup.com/bali-start-ups-tech-community/events/317836231/). [Luma](https://luma.com/n966ij43) also offers registration. Check the live listing before travelling. The format below is the published plan; a listing does not verify what happened later.
+**Listing check, 16 December 2026:** the [original Meetup entry](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) listed a [replacement for this edition](https://www.meetup.com/bali-start-ups-tech-community/events/317836231/). [Luma](https://luma.com/n966ij43) carried the same dated invitation. The format below is the published plan; a listing does not verify what happened on the night. Check the [current calendar](/events) before travelling to a future event.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
@@ -51,4 +51,4 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-Free entry. Please order and pay for your own dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/n966ij43), then [join BSTC through its website](/join?src=event-how-i-ai-edition-24-inline) if you want to connect with the community.
+The published invitation offered free entry and asked guests to order and pay for their own dinner and/or drinks. See [upcoming BSTC events](/events) for a current RSVP, or [join BSTC through its website](/join?src=event-how-i-ai-edition-24-archive) to connect with the community.
