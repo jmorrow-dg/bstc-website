@@ -75,6 +75,8 @@ Do not rely on a broad USD table for “Indonesian engineers.” A fair offer de
 
 Compare the *total employer cost* of each engagement route, including provider fees and equipment, not just the number in a salary field. Leave room to revise the range if the qualified candidate pool differs from your assumptions.
 
+For employees who qualify, budget religious holiday allowance (THR) as well as regular pay. The [Labour Ministry's 2026 circular](https://jdih.kemnaker.go.id/peraturan/detail/2983/surat-edaran-menteri-nomor-3-tahun-2026) covers workers with at least one month of service and sets one month's wage after 12 months of service or a proportionate amount below 12 months. Check the current rule and the person's employment terms with Indonesian counsel before making an offer (checked 16 December 2026).
+
 ## Find candidates through several channels
 
 A current [BSTC event](/events) can start conversations with builders in Bali. Joining and attendance are free; guests pay for food and drinks. An event is not a guaranteed recruitment funnel. Use relevant job listings, technical communities and professional networks as well, then track how many qualified candidates each channel actually produces. Ask for referrals without promising a response count or assuming that members are looking for work.
