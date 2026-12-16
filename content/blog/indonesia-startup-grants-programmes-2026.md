@@ -2,7 +2,7 @@
 title: "Indonesia Startup Grants and Programmes in 2026"
 slug: indonesia-startup-grants-programmes-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -40,7 +40,7 @@ This guide is for a Bali-based or Southeast Asia founder looking for a credible 
 - BRIN's RIIM Startup route concerns commercialisation of research results; check the current call and funding system.
 - P2MW is for eligible university student teams; its 2026 proposal deadline has passed.
 - Garuda Spark is a network and programme hub, not a blanket cash grant.
-- Startup Studio Indonesia shows cohort criteria and past dates; verify a new application window before preparing a pitch.
+- Startup Studio Indonesia's published 2026 main programme ended in August; verify a new application window before preparing a pitch.
 - An overseas founder must check applicant and company rules separately from immigration and local business permission.
 
 ## Classify the support before applying
@@ -49,12 +49,12 @@ Make four columns: cash grant or research funding, equity investment, cohort men
 
 Then record the exact applicant: individual, student group, university, Indonesian legal entity, research collaborator or existing startup. Add the call year, submission date, language, work location and evidence required. A 2024 “open throughout the year” description is useful background, but it does not prove an unchanged December 2026 window. Use the live programme portal and written organiser response for a real filing decision.
 
-| Route | Applicant and work to check | Status shown by the source checked 14 December 2026 |
+| Route | Applicant and work to check | Status from sources checked 14 to 16 December 2026 |
 | --- | --- | --- |
 | BRIN RIIM Startup | Research-derived venture and current BRIN call conditions | BRIN describes the scheme; confirm the live funding-system window |
 | P2MW | Eligible active university student business group through a university | The 2026 proposal deadline was 7 April; 2026 round is in reporting |
 | Garuda Spark | Digital startup or talent seeking hub programmes, partners and investors | Ministry reports an operating 2026 hub network; ask a hub for its current intake |
-| Startup Studio Indonesia | Traction-stage Indonesian technology company fitting cohort criteria | Own site shows 2026 programme material; its registration route may show an older batch, so verify a new call |
+| Startup Studio Indonesia | Traction-stage Indonesian technology company fitting cohort criteria | Own timeline says the 2026 main programme ended in August; verify a new call before applying |
 
 ## BRIN RIIM Startup: research to commercial venture
 
@@ -82,7 +82,7 @@ The ministry's [Startup Digital overview](https://www.komdigi.go.id/transformasi
 
 ## Startup Studio Indonesia: verify the cohort window
 
-The [Startup Studio Indonesia site](https://startupstudio.id/) describes coaching and co-creation for Indonesian technology startups. Its stated criteria include an Indonesian tech-based company, traction and user validation, a legal entity and full-time founders. The visible site contains 2026 programme material, but a separate [registration page](https://startupstudio.id/app/register) still displays an older Batch 9 window from 2024. That discrepancy means the page should not be used as evidence that a new application is open.
+The [Startup Studio Indonesia site](https://startupstudio.id/), checked 16 December 2026, describes coaching and co-creation for Indonesian technology startups. Its stated criteria include an Indonesian tech-based company, traction and user validation, a legal entity and full-time founders. Its 2026 timeline says the main programme ended at Milestone Day on 13 to 14 August; alumni support continues afterwards. A separate [registration page](https://startupstudio.id/app/register) still displays an older Batch 9 window from 2024. Neither the past main-programme dates nor a generic registration link establishes that a new cohort is accepting applications.
 
 If the programme fits, ask the organiser for the next batch's official call, current application form and sector criteria. Prepare a product demonstration, user retention or other traction evidence, founder commitment and the specific coaching problem to solve. If the next batch is closed, use the criteria as a readiness checklist and spend the time on customers instead of filling an outdated form.
 
