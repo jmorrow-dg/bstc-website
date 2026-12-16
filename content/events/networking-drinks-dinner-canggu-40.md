@@ -12,7 +12,6 @@ registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 
   balisquad: https://balisquad.com/event/bali-startup-tech-community-OmyQoo
   nomeo: https://nomeo.io/m/WFmEw
 status: upcoming
-capacity: 80
 announced: "2026-11-02T13:01:00+08:00"
 rsvpUrl: https://luma.com/bqa10v0m?utm_source=website
 coverImage: /images/photos/events/2024-05_bstc_networking-and-mingling.jpg

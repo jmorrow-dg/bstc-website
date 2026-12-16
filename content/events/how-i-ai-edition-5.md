@@ -7,7 +7,6 @@ endTime: "21:00" # from the Meetup 314360295 listing, read 11 Nov 2026
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
 status: completed
-capacity: 60
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/314360295/
 description: "Archived invitation for How I AI. The Meetup listing planned an open floor, AI Intel Drop, Builder Spotlights and dinner; this is not a verified recap."
 seo:

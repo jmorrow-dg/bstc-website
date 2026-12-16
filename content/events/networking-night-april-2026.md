@@ -7,7 +7,6 @@ endTime: "20:30" # from the Meetup 312639794 listing, read 14 December 2026
 venue: Yema Kitchen, Canggu
 type: networking
 status: completed
-capacity: 80
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/312639794/
 description: "Archived invitation for BSTC Drinks & Dinner #35 on 16 April 2026. The Meetup listing planned a quick open mic and short presentations before relaxed networking."
 seo:

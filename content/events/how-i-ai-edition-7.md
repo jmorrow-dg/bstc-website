@@ -6,7 +6,6 @@ time: "18:00"
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
 status: completed
-capacity: 60
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/314360296/
 description: "Archived How I AI invitation. The series format planned an open floor, AI Intel Drop and Builder Spotlights; edition-specific proceedings are not verified here."
 seo:

@@ -12,7 +12,6 @@ registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 
   balisquad: https://balisquad.com/event/bali-startup-tech-community-jvc55O
   nomeo: https://nomeo.io/m/HSDEa
 status: upcoming
-capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/irlzzq3t
 coverImage: /images/photos/events/undated_bstc_crowd-at-the-screen.jpg

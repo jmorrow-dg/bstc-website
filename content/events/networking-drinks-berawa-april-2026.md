@@ -7,7 +7,6 @@ endTime: "21:30" # from the Meetup 313501887 listing, read 11 Nov 2026
 venue: Mata Berawa, Berawa
 type: networking
 status: completed
-capacity: 80
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313501887/
 description: "The 36th edition of our relaxed networking event. Founders, engineers, and VCs over drinks and dinner. Open mic and short presentations, no rigid agenda."
 seo:

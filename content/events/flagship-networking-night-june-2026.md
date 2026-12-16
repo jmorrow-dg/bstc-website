@@ -7,7 +7,6 @@ endTime: "20:30" # from the Meetup 313760697 listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
 status: completed
-capacity: 80
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313760697/
 coverImage: /images/photos/events/undated_bstc_canggu-crowd-garden.jpg
 coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
