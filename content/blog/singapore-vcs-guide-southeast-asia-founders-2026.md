@@ -26,7 +26,7 @@ faq:
     answer: "Use a fund's official application or contact route for a formal investment conversation. BSTC events in Canggu are free founder gatherings with a no-hard-selling rule, not VC pitch nights. Check the events calendar for the next community date."
 ---
 
-A Bali founder looking at **Singapore VCs** should begin with fund fit and a current application route, not a generic cheque-size chart. On 14 December 2026, [Surge by Peak XV's FAQ](https://surge.peakxv.com/faqs) said applications were open on a rolling basis and described its own selection criteria. [Jungle Ventures' First Cheque page](https://jungle.vc/first-cheque) described a founder meeting and research process. Those primary sources show how two programmes describe their own approach; neither predicts what any founder will raise.
+A Bali founder looking at **Singapore VCs** should begin with fund fit and a current application route, not a generic cheque-size chart. On 16 December 2026, [Surge by Peak XV's FAQ](https://surge.peakxv.com/faqs) said applications were open on a rolling basis and described its own selection criteria. [Jungle Ventures' First Cheque page](https://jungle.vc/first-cheque) described a founder meeting and research process for second-time founders and seasoned operators. Those primary sources show how two programmes describe their own approach; neither predicts what any founder will raise.
 
 The older version of this guide listed many named funds, cheque ranges, revenue bars, response rates and BSTC member deals without dated source records. **Source needed** for those claims. This version concentrates on what a founder can verify before applying. For the dated regional market picture, read the [2026 Southeast Asia VC funding guide](/blog/state-of-southeast-asia-venture-capital-2026); for angel-network routes, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
 
@@ -46,17 +46,17 @@ Ask these questions of each candidate:
 
 These examples have public pages that founders can check. They are **not** a ranked list or a claim that the organisations have funded Bali-based companies.
 
-| Organisation | What its own site says | Source checked 14 Dec 2026 |
+| Organisation | What its own site says | Source checked 16 Dec 2026 |
 | --- | --- | --- |
 | **Surge by Peak XV** | Rolling application; the form asks about company registration, customer location, team, problem, product and traction | [Application](https://surge.peakxv.com/apply) and [FAQ](https://surge.peakxv.com/faqs) |
-| **Jungle Ventures, First Cheque** | Describes a process of founder meetings, industry research and conversations with potential customers or stakeholders | [First Cheque](https://jungle.vc/first-cheque) |
+| **Jungle Ventures, First Cheque** | Says it partners with second-time founders and seasoned operators at idea, pre-seed or seed stage; describes founder meetings, industry research and conversations with potential customers or stakeholders | [First Cheque](https://jungle.vc/first-cheque) |
 | **East Ventures** | Its site invites founders to submit a pitch; an investment explainer describes contact through its team or website | [East Ventures](https://east.vc/) and [investment approach](https://east.vc/news/insights/east-ventures-way-of-investing) |
 
 The older guide named many additional firms. **Source needed** for each firm's current stage, active application route, cheque size, relationship with a Bali startup and any assertion that BSTC members have raised from it. Do not treat an old directory as a live investor list.
 
 ## What to prepare before applying
 
-Use the fund's own form as the checklist. The [Surge application](https://surge.peakxv.com/apply), read 14 December 2026, asks about the company, founders, product, problem, customer location and traction. That does not mean every VC asks the same questions, but it gives a concrete preparation route.
+Use the fund's own form as the checklist. The [Surge application](https://surge.peakxv.com/apply), read 16 December 2026, asks about the company, founders, product, problem, customer location and traction. That does not mean every VC asks the same questions, but it gives a concrete preparation route.
 
 - **Company and team:** explain who is building, where the company is registered and why the team is suited to the problem.
 - **Customer and problem:** show who has the problem and what evidence you have from the market.
