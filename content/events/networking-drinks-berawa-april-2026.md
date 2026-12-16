@@ -21,6 +21,8 @@ seo:
 
 The [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/313501887/), checked 14 December 2026, advertised the 36th BSTC networking drinks and dinner for 30 April 2026, 6:30 to 9:30 PM, at Mata Berawa.
 
+Locally hosted by Mata Berawa · Moderated by Bali Startup & Tech Community.
+
 It described a relaxed event with a quick open mic, short presentations and time for informal conversations. This page records the invitation; it does not claim what happened or how many people attended.
 
 **Advertised format:**

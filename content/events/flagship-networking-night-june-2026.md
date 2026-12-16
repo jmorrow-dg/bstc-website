@@ -24,6 +24,8 @@ seo:
 
 The 37th BSTC networking drinks and dinner was listed for **18 June 2026, 6:30 to 8:30 PM**, at Yema Kitchen, Canggu. Entry was free; guests paid for their own food and drinks. The published listing describes the planned format, not a verified account of attendance or proceedings.
 
+Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
+
 ## Advertised format
 
 The [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/313760697/), checked 14 December 2026, advertised a quick open mic, a couple of short founder talks and informal networking. It did not report how many people attended or publish a post-event recap.

@@ -23,6 +23,8 @@ The third edition of **How I AI**: BSTC's builder-focused series about profiting
 
 This page preserves the [published Meetup invitation](https://www.meetup.com/bali-start-ups-tech-community/events/314360277/), checked 14 December 2026. Its programme was planned, and a verified recap of the talks, attendance and photos is not yet available.
 
+Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
+
 Intimate tech dinner meets live demo night. No theory. No hype. No "AI will change everything" keynotes.
 
 **Published invitation format (not a recap):**
