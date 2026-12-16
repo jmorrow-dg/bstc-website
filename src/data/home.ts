@@ -7,33 +7,24 @@ export const FORMATS = [
   {
     title: "Networking Night",
     // Confirmed true by Lachlan, 28 Oct 2026
-    // ("40-80" and "Every 3rd Thursday")
-    desc: "40-80 founders, engineers, and VCs. Open mic intros. Host-facilitated connections. Every 3rd Thursday.",
-    image: "/images/events/networking-night.png",
-    alt: "Illustrated poster for a BSTC Networking Night",
-    href: "/events/flagship-networking-night-may-2026",
-    linkLabel: "About Networking Night",
+    // ("40-80"). 2nd Thursday of the month: Meetup's dinner series, read 4 Nov 2026
+    desc: "40-80 founders, engineers, and VCs. Open mic intros. Host-facilitated connections. 2nd Thursday of every month.",
+    image: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg",
+    alt: "A packed room at a Bali Startup & Tech night in Canggu",
+    href: "/events",
+    linkLabel: "See upcoming dinners",
     badge: "Monthly",
     imagePosition: "50% 50%",
   },
   {
     title: "How I AI",
     desc: "Live AI builds by real practitioners. Intel Drop. Builder Spotlights. The Money Round. Real tools, real revenue.",
-    image: "/images/events/how-i-ai-edition-1.png",
-    alt: "Illustrated poster for How I AI",
+    // A real photo of a talk at a past night (6 Dec 2026): an event's picture is a photo, never artwork.
+    image: "/images/photos/events/undated_bstc_speaker-and-packed-garden.jpg",
+    alt: "A speaker talking to a packed garden of founders at a Bali Startup & Tech night",
     href: "/how-i-build-with-ai",
     linkLabel: "About How I AI",
-    badge: "New series",
-    imagePosition: "50% 60%",
-  },
-  {
-    title: "Hackathon",
-    desc: "Build something real in one day. Teams compete to ship products, demo in 3 minutes, and win prizes.",
-    image: "/images/events/hackathon-edition-1.png",
-    alt: "Illustrated poster for the BSTC Hackathon",
-    href: "/events/hackathon-edition-1",
-    linkLabel: "About the Hackathon",
-    badge: "Coming soon",
+    badge: "Every Wednesday",
     imagePosition: "50% 50%",
   },
 ] as const;

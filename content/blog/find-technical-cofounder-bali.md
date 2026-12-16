@@ -47,13 +47,13 @@ The key word is consistently. Dropping in for one day and scanning the room for 
 
 ### 3. Niche online groups
 
-BSTC has 2,700+ members and a Telegram member chat. There are also smaller, higher-signal groups on Telegram and Discord focused on specific stacks (AI/ML, Web3, SaaS infra). These groups are where engineers share what they are working on and occasionally signal openness to new projects.
+BSTC has 2,700+ members on Meetup (25 Oct 2026) and a Telegram member chat. There are also smaller, higher-signal groups on Telegram and Discord focused on specific stacks (AI/ML, Web3, SaaS infra). These groups are where engineers share what they are working on and occasionally signal openness to new projects.
 
 **How to find them:** Ask at BSTC events. The people who know about these groups are the people who attend in person.
 
 ### 4. Open source and hackathons
 
-Engineers who contribute to open source or show up to hackathons are self-selecting for the "I like building things" trait. The BSTC Hackathon (first edition June 2026) is designed specifically for this. Hackathons compress a month of co-founder chemistry testing into a single weekend.
+Engineers who contribute to open source or show up to hackathons are self-selecting for the "I like building things" trait. Hackathons compress a month of co-founder chemistry testing into a single weekend.
 
 ### Where they are NOT
 

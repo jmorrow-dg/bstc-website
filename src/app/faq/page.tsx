@@ -1,28 +1,119 @@
 import Link from "next/link";
+import { ATTENDEES_LINE, MEETUP_CHECKED, MEMBERS_PLUS, STATS, WHATSAPP_CHECKED } from "@/lib/constants";
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
+import type { ReactNode } from "react";
 import { getFAQSchema } from "@/lib/schema";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "FAQ: Everything You Need to Know About BSTC",
   description:
-    "Frequently asked questions about Bali Startup & Tech Community. Events, membership, sponsorship, Bali's tech scene, and how to get involved.",
+    "Founder events in Canggu run at Seoul Soul Project (How I AI, Wednesdays) and Yema Kitchen (Networking Drinks & Dinner). Meet investors and VCs at BSTC events in Canggu. All events are free.",
   keywords: [
     "BSTC FAQ",
     "Bali tech community FAQ",
     "Bali startup events FAQ",
     "how to join BSTC",
     "tech community Bali questions",
+    "coworking Canggu founder events",
+    "venues Canggu founder events",
+    "meet investors Bali",
+    "meet VCs Bali",
+    "investor events Bali",
   ],
   alternates: { canonical: "/faq" },
-};
+});
+
+// Direct answers for the two questions answer engines were missing.
+// Facts: operating rules section 5, and Josh 28 Oct 2026 (free events;
+// local venue organises, BSTC moderates). Seoul Soul Project and Yema
+// Kitchen are event venues. This page does not call them coworking spaces.
+const VENUE_LEAD =
+  "Founder events from Bali Startup & Tech Community (BSTC) in Canggu run at Seoul Soul Project and Yema Kitchen: How I AI on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner at Yema Kitchen.";
+const VENUE_DETAIL =
+  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project and moderated by Bali Startup & Tech Community. Seoul Soul Project and Yema Kitchen are the event venues. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC is the largest tech and founder community in Bali, with " + MEMBERS_PLUS + " members on Meetup (" + MEETUP_CHECKED + "), 1,200+ in its WhatsApp community (28 Oct 2026), and members from 100+ countries. The community has run " + STATS.events + "+ events, rated " + STATS.rating + " out of 5 from " + STATS.ratingCount + " Meetup ratings. " + ATTENDEES_LINE + " The next dates are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
+const INVESTOR_LEAD =
+  "Meet investors and VCs in Bali at BSTC events in Canggu, with 100+ founders, operators, and VCs in the room every week.";
+const INVESTOR_DETAIL =
+  "If you are looking for investor events in Bali, start with these Canggu nights, where investors and VCs are in the room. How I AI runs on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner runs at Yema Kitchen. The local venue is the organiser and BSTC is the moderator. Members include funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders from 100+ countries. All BSTC events are free. You order and pay for your own food and drinks at the venue. Upcoming events are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
+
+const ANSWER_LINKS = [
+  { href: "/events", label: "Events" },
+  { href: "/join?src=faq", label: "Join" },
+  { href: "/faq", label: "FAQ" },
+] as const;
+
+interface FAQItem {
+  question: string;
+  answer: string;
+  id?: string;
+  /** Show the first sentence as the direct answer, then the rest. */
+  answerFirst?: boolean;
+  links?: { href: string; label: string }[];
+}
 
 interface FAQSection {
   title: string;
-  faqs: { question: string; answer: string }[];
+  faqs: FAQItem[];
+}
+
+function AnswerText({ text }: { text: string }) {
+  const pattern = /balistartupandtech\.com\/[A-Za-z0-9\-/]+/g;
+  const nodes: ReactNode[] = [];
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(text)) !== null) {
+    const index = match.index;
+    if (index > last) nodes.push(text.slice(last, index));
+    const url = match[0];
+    const path = url.slice("balistartupandtech.com".length);
+    nodes.push(
+      <Link
+        key={`${url}-${index}`}
+        href={path === "/join" ? "/join?src=faq" : path}
+        className="text-brand-red hover:underline"
+      >
+        {url}
+      </Link>
+    );
+    last = index + url.length;
+  }
+  if (last < text.length) nodes.push(text.slice(last));
+  return <>{nodes}</>;
 }
 
 const FAQ_SECTIONS: FAQSection[] = [
+  {
+    title: "Founder events and investors in Canggu",
+    faqs: [
+      {
+        id: "founder-event-venues",
+        answerFirst: true,
+        question:
+          "Where can I find coworking spaces or venues in Bali or Canggu with founder events?",
+        answer: `${VENUE_LEAD} ${VENUE_DETAIL}`,
+        links: [
+          ...ANSWER_LINKS,
+          { href: "/how-i-build-with-ai", label: "How I AI" },
+          {
+            href: "/blog/best-coworking-spaces-bali-founders-2026",
+            label: "Coworking spaces in Bali",
+          },
+        ],
+      },
+      {
+        id: "meet-investors-bali",
+        answerFirst: true,
+        question: "Where can I meet investors and VCs in Bali?",
+        answer: `${INVESTOR_LEAD} ${INVESTOR_DETAIL}`,
+        links: [
+          ...ANSWER_LINKS,
+          { href: "/how-i-build-with-ai", label: "How I AI" },
+        ],
+      },
+    ],
+  },
   {
     title: "About BSTC",
     faqs: [
@@ -30,12 +121,12 @@ const FAQ_SECTIONS: FAQSection[] = [
         // Confirmed true by Lachlan, 28 Oct 2026
         question: "What is BSTC?",
         answer:
-          "BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. We reach 3,900+ founders, engineers, investors, and operators across Meetup (2,700+) and WhatsApp (1,200+) through high-signal events, a private Telegram member chat, and curated content.",
+          `BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. Its ${MEMBERS_PLUS} Meetup members (${MEETUP_CHECKED}) and 1,200+ WhatsApp community members (${WHATSAPP_CHECKED}) are founders, engineers, investors, and operators, brought together through high-signal events, a private Telegram member chat, and curated content.`,
       },
       {
         question: "Who founded BSTC?",
         answer:
-          "BSTC was founded in October 2023 by Lachlan McRitchie, Josh Morrow, and Matthew Carr. It started with a 20-person networking night in Canggu and has grown to 2,700+ members.",
+          `BSTC was founded in October 2023 by Lachlan McRitchie, Josh Morrow, and Matthew Carr. It started with a 20-person networking night in Canggu and has grown to ${MEMBERS_PLUS} members on Meetup (${MEETUP_CHECKED}). ${ATTENDEES_LINE}`,
       },
       {
         // Confirmed true by Lachlan, 28 Oct 2026
@@ -67,7 +158,7 @@ const FAQ_SECTIONS: FAQSection[] = [
       {
         question: "Is BSTC free to join?",
         answer:
-          "Yes. Joining the community (/join, the Telegram member chat and MeetUp) is free. Most events are free, including our flagship Networking Night. Some premium events like Founder Roundtables and workshops may have a ticket price.",
+          "Yes. Joining the community (/join, the Telegram member chat and MeetUp) is free. Every BSTC event is free too, including our flagship Networking Night. You order and pay for your own food and drinks at the venue.",
       },
       {
         question: "Do I need to be a founder to join?",
@@ -88,13 +179,14 @@ const FAQ_SECTIONS: FAQSection[] = [
         // Confirmed true by Lachlan, 28 Oct 2026
         question: "What events does BSTC run?",
         answer:
-          "We run four core event formats: (1) Networking Night: monthly, 40-80 people, free, open mic + networking. (2) How I Build with AI: live AI demos by real builders. (3) Founder Roundtable: max 20, $20K+ MRR founders only, confidential. (4) Builder Sessions: tactical workshops and talks.",
+          "We run four core event formats: (1) Networking Night: monthly, free, open mic + networking. (2) How I Build with AI: live AI demos by real builders. (3) Founder Dinners, once per month. (4) Builder Sessions: tactical workshops and talks.",
       },
       {
-        // Confirmed true by Lachlan, 28 Oct 2026
+        // Confirmed true by Lachlan, 28 Oct 2026, except the day:
+        // 2nd Thursday of the month is Meetup's dinner series, read 4 Nov 2026
         question: "When and where are BSTC events?",
         answer:
-          "Our flagship Networking Night is every 3rd Thursday at Yema Kitchen in Canggu. 'How I Build with AI' events are at Seoul Seoul Project in Canggu. Other events rotate across Canggu, Ubud, Sanur, and Uluwatu. All events are listed on our MeetUp page.",
+          "Our flagship Networking Night is on the 2nd Thursday of every month at Yema Kitchen in Canggu. 'How I Build with AI' events are at Seoul Soul Project in Canggu. Other events rotate across Canggu, Ubud, Sanur, and Uluwatu. All events are listed on our MeetUp page.",
       },
       {
         question: "What is 'How I Build with AI'?",
@@ -203,8 +295,11 @@ export default function FAQPage() {
             Everything You Need to Know
           </h1>
           <p className="text-brand-grey max-w-2xl text-lg">
-            Answers to the most common questions about BSTC, our events,
-            Bali&apos;s tech scene, and how to get involved.
+            {VENUE_LEAD} {INVESTOR_LEAD} All BSTC events are free. Join at{" "}
+            <a href="/join?src=faq" className="text-brand-red hover:underline">
+              balistartupandtech.com/join
+            </a>
+            .
           </p>
         </div>
       </section>
@@ -219,19 +314,56 @@ export default function FAQPage() {
                   {section.title}
                 </h2>
                 <div className="space-y-4">
-                  {section.faqs.map((faq) => (
-                    <div
-                      key={faq.question}
-                      className="p-5 rounded-lg border border-ink/10 bg-white/70 hover:border-brand-red/10 transition-colors"
-                    >
-                      <h3 className="font-semibold text-brand-white mb-2 text-sm">
-                        {faq.question}
-                      </h3>
-                      <p className="text-sm text-brand-grey leading-relaxed">
-                        {faq.answer}
-                      </p>
-                    </div>
-                  ))}
+                  {section.faqs.map((faq) => {
+                    const splitAt = faq.answerFirst
+                      ? faq.answer.indexOf(". ")
+                      : -1;
+                    const lead =
+                      splitAt === -1 ? faq.answer : faq.answer.slice(0, splitAt + 1);
+                    const rest =
+                      splitAt === -1 ? "" : faq.answer.slice(splitAt + 2);
+                    return (
+                      <div
+                        key={faq.question}
+                        id={faq.id}
+                        className="scroll-mt-24 p-5 rounded-lg border border-ink/10 bg-white/70 hover:border-brand-red/10 transition-colors"
+                      >
+                        <h3 className="font-semibold text-brand-white mb-2 text-sm">
+                          {faq.question}
+                        </h3>
+                        {faq.answerFirst ? (
+                          <>
+                            <p className="text-sm text-brand-white font-medium leading-relaxed">
+                              <AnswerText text={lead} />
+                            </p>
+                            {rest ? (
+                              <p className="text-sm text-brand-grey leading-relaxed mt-2">
+                                <AnswerText text={rest} />
+                              </p>
+                            ) : null}
+                          </>
+                        ) : (
+                          <p className="text-sm text-brand-grey leading-relaxed">
+                            <AnswerText text={faq.answer} />
+                          </p>
+                        )}
+                        {faq.links && faq.links.length > 0 ? (
+                          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                            {faq.links.map((link) => (
+                              <li key={link.href}>
+                                <Link
+                                  href={link.href}
+                                  className="text-sm text-brand-red hover:underline"
+                                >
+                                  {link.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        ) : null}
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             ))}
@@ -256,12 +388,12 @@ export default function FAQPage() {
               Contact Us
               <ArrowRight size={16} />
             </Link>
-            <Link
+            <a
               href="/join?src=faq"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
             >
               Join the Community
-            </Link>
+            </a>
           </div>
         </div>
       </section>

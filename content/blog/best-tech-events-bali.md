@@ -35,7 +35,7 @@ Here's the honest guide to what's worth your time.
 
 ## BSTC Networking Night
 
-**Frequency:** Monthly (3rd Thursday)
+**Frequency:** Monthly (2nd Thursday)
 **Location:** Yema Kitchen, Canggu
 **Capacity:** 40-80
 **Cost:** Free
@@ -110,4 +110,4 @@ The signal-to-noise ratio matters. Your time is valuable. Choose events where th
 
 ---
 
-*BSTC runs the highest-signal tech events in Bali. [See our event calendar](/events) or [join the community](/join?src=blog-best-tech-events-bali-inline): 2,700+ founders and builders across Southeast Asia.*
+*BSTC runs the highest-signal tech events in Bali. [See our event calendar](/events) or [join the community](/join?src=blog-best-tech-events-bali-inline): 2,700+ founders and builders (Meetup, 25 Oct 2026) across Southeast Asia.*

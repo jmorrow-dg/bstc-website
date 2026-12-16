@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MEETUP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
 import { Metadata } from "next";
 import {
   ArrowRight,
@@ -10,11 +11,12 @@ import {
   Megaphone,
   Wrench,
 } from "lucide-react";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Resources: Tools & Stack Used by BSTC Founders",
   description:
-    "The tools, platforms, and resources used by 2,700+ founders in the BSTC community. AI, development, automation, sales, design: curated from real builder workflows.",
+    `The tools, platforms, and resources used by ${MEMBERS_PLUS} founders in the BSTC community (Meetup, ${MEETUP_CHECKED}). AI, development, automation, sales, design: curated from real builder workflows.`,
   keywords: [
     "founder tools",
     "startup tools 2026",
@@ -24,7 +26,7 @@ export const metadata: Metadata = {
     "tech stack founders",
   ],
   alternates: { canonical: "/resources" },
-};
+});
 
 interface Tool {
   name: string;
@@ -165,7 +167,7 @@ const TOOL_CATEGORIES = [
       {
         name: "DALL-E",
         description:
-          "AI image generation. BSTC uses it for our GTA-style event cover art. Great for social media visuals.",
+          "AI image generation. Great for social media visuals.",
         url: "https://openai.com/dall-e",
       },
       {
@@ -191,7 +193,7 @@ const TOOL_CATEGORIES = [
       {
         name: "WhatsApp",
         description:
-          "Primary community communication. 2,700+ members across community and leader channels.",
+          "Primary community communication, across community and leader channels.",
         url: "https://whatsapp.com",
         tag: "We use this",
       },
@@ -249,8 +251,8 @@ export default function ResourcesPage() {
             The Builder&apos;s Toolkit
           </h1>
           <p className="text-brand-grey max-w-2xl text-lg">
-            The tools, platforms, and resources used by 2,700+ founders in the
-            BSTC community. Curated from real workflows: not sponsored lists.
+            The tools, platforms, and resources used by {MEMBERS_PLUS} founders in the
+            BSTC community (Meetup, {MEETUP_CHECKED}). Curated from real workflows: not sponsored lists.
           </p>
         </div>
       </section>

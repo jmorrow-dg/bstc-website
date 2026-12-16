@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/constants";
+import { MEMBERS_APP_URL, signInLink } from "@/lib/members-app.mjs";
 
 // Mobile menu keeps the two extra links the old mobile menu carried.
 const MOBILE_LINKS = [
@@ -12,6 +13,10 @@ const MOBILE_LINKS = [
   { label: "About", href: "/about" },
   { label: "FAQ", href: "/faq" },
 ];
+
+// Sign in to the members' area. Null, so no link anywhere in the header,
+// until MEMBERS_APP_URL is set in src/lib/members-app.mjs.
+const SIGN_IN = signInLink(MEMBERS_APP_URL);
 
 function isActive(pathname: string, href: string) {
   if (href.includes("#")) return false;
@@ -29,11 +34,11 @@ export default function Navbar() {
 
   return (
     <header className="gl-top">
-      <div className="gl-wrap gl-top-row">
+      <div className={SIGN_IN ? "gl-wrap gl-top-row gl-top-row--signin" : "gl-wrap gl-top-row"}>
         <Link
           href="/"
           className="gl-brand"
-          aria-label="Bali Startup and Tech, home"
+          aria-label="Bali Startup &amp; Tech, home"
         >
           <span className="gl-crest" aria-hidden="true" />
           <span className="gl-brand-name">Bali Startup &amp; Tech</span>
@@ -51,9 +56,15 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <Link href="/join?src=nav" className="gl-btn gl-btn-red gl-top-join">
+        {SIGN_IN && (
+          <a href={SIGN_IN.href} className="gl-top-signin">
+            {SIGN_IN.label}
+          </a>
+        )}
+
+        <a href="/join?src=nav" className="gl-btn gl-btn-red gl-top-join">
           Join the community
-        </Link>
+        </a>
 
         <button
           type="button"
@@ -86,13 +97,22 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <Link
+          <a
             href="/join?src=nav-mobile"
             className="gl-btn gl-btn-red"
             onClick={() => setMobileOpen(false)}
           >
             Join the community
-          </Link>
+          </a>
+          {SIGN_IN && (
+            <a
+              href={SIGN_IN.href}
+              className="gl-btn gl-btn-line"
+              onClick={() => setMobileOpen(false)}
+            >
+              {SIGN_IN.label}
+            </a>
+          )}
         </nav>
       )}
     </header>

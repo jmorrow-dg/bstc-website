@@ -11,7 +11,7 @@ keyTakeaways:
   - "The E33G remote worker visa is the one built for working for an overseas company: one year, IDR 7,000,000, proof of at least US$60,000 a year in income, and no payment from anyone in Indonesia."
   - "A local SIM in a foreign phone needs its IMEI registered: at an operator outlet if you're staying 90 days or less, or with customs (best done in the arrivals hall) if you're staying longer."
   - "Riding without a valid licence can mean up to four months' jail or a fine of up to IDR 1 million, and Australia's NRMA says riding abroad needs a motorcycle licence from home plus an International Driving Permit, or your travel insurance could be void."
-  - "Most newcomers meet people fastest by going to the same weekly event several times; in Canggu that's BSTC's free How I AI night every Wednesday from 4 November to 9 December 2026."
+  - "Most newcomers meet people fastest by going to the same weekly event several times; in Canggu that's BSTC's free How I AI night every Wednesday from 4 November 2026."
 seo:
   title: "Moving to Bali Checklist 2026: Your First Week as a Remote Entrepreneur"
   description: "First week in Bali, step by step: visa, All Indonesia arrival card, IDR 150,000 tourist levy, customs, SIM and IMEI, scooter licence, money, coworking and where founders meet. Sourced and checked 26 Oct 2026."
@@ -19,7 +19,7 @@ faq:
   - question: "What do I need to do before flying to Bali?"
     answer: "Check your passport has at least six months left and blank pages, choose and apply for your visa (an e-VOA, a C1 visit visa or the E33G remote worker visa), fill in the free All Indonesia arrival card in the three days before you land, and pay the IDR 150,000 Bali tourist levy on the Love Bali website. Sign up at /join too, so you're in the community chat when you land."
   - question: "How much is the Bali tourist levy in 2026?"
-    answer: "IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card."
+    answer: "IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card. Golden Visa and other non-tourist visa holders must apply for an exemption through Love Bali at least 5 days before arrival (checked 29 November 2026)."
   - question: "Can I work remotely in Bali on a visa on arrival?"
     answer: "The visa on arrival and C1 visit visa pages don't list remote work as a permitted activity, and both bar you from selling goods or services or taking pay from anyone in Indonesia. The E33G remote worker visa is the one designed for working for an overseas company. Get advice from a visa agent or lawyer for your situation."
   - question: "Do I need to register my phone's IMEI in Indonesia?"
@@ -27,7 +27,7 @@ faq:
   - question: "Can I ride a scooter in Bali with my car licence?"
     answer: "Don't count on it. Bali's 2025 rules for foreign tourists require a valid international or national driving licence, and Australia's NRMA warns that without an International Driving Permit and a valid motorcycle licence from home, your travel insurance could be void."
   - question: "Where do remote entrepreneurs meet people in Bali?"
-    answer: "In Canggu, BSTC runs How I AI every Wednesday from 4 November to 9 December 2026 at Seoul Soul Project, 6 to 9pm, free, and Networking Drinks & Dinner #39 on Thursday 12 November 2026 at Yema Kitchen. Coworking spaces are where the follow-up coffees happen."
+    answer: "In Canggu, BSTC runs How I AI every Wednesday from 4 November 2026 at Seoul Soul Project, 6 to 9pm, free, and Networking Drinks & Dinner #39 on Thursday 12 November 2026 at Yema Kitchen. Coworking spaces are where the follow-up coffees happen."
 ---
 
 # New to Bali? The first-week checklist for remote entrepreneurs (2026)
@@ -86,6 +86,13 @@ Since 1 October 2025, every international arrival has had to complete one declar
 Bali charges foreign tourists **IDR 150,000 per person, once per trip**, under the Love Bali scheme ([official Love Bali FAQ](https://lovebali.baliprov.go.id/faq), checked 26 Oct 2026). Pay online before you fly, at the payment counters at Bali's airport and port, or through registered hotels and travel agents. Cards, bank transfer, virtual account, UnionPay and QRIS are accepted, and the QR voucher arrives by email.
 
 KITAS and KITAP holders are exempt by showing their card. Golden Visa holders and holders of some other visas have to apply for the exemption through the Love Bali site.
+
+The exemptions in full, from the [Love Bali FAQ](https://lovebali.baliprov.go.id/faq) and [terms](https://lovebali.baliprov.go.id/terms) (checked 29 Nov 2026):
+
+- **Show the card or visa at the gate:** holders of diplomatic and official visas, crew members on transport vehicles, KITAS and KITAP holders, family unification visa holders and student visa holders.
+- **Apply through Love Bali first:** Golden Visa holders and holders of other visas issued for non-tourist purposes. The terms say to apply at least 5 days before you reach Bali's arrival gates. Apply later than that and you pay the levy.
+- **Paid levies aren't refundable,** according to the terms, so check whether you're exempt before you pay.
+- **Where it comes from:** the FAQ lists Bali Provincial Regulation No. 6 of 2023 as amended by Regulation No. 2 of 2025. Pay through the Love Bali site or a hotel, travel agent or attraction registered with it.
 
 ### Customs basics
 
@@ -162,7 +169,7 @@ The fastest way to know people is to go to the same weekly event two or three ti
 
 | When | What | Where | Cost |
 |---|---|---|---|
-| Every Wednesday, 4 Nov to 9 Dec 2026, 6 to 9pm | How I AI, Season 2 (BSTC) | Seoul Soul Project, Canggu | Free |
+| Every Wednesday from 4 Nov 2026, 6 to 9pm | How I AI (BSTC) | Seoul Soul Project, Canggu | Free |
 | Thursday 12 Nov 2026, 6:30pm | Networking Drinks & Dinner #39 (BSTC) | Yema Kitchen, Canggu | Free entry |
 
 Bali Startup & Tech (BSTC) is a founder-led community for startup founders, builders and tech people in Bali, with 2,700+ on Meetup (25 Oct 2026). RSVP on the [events page](/events), and [sign up](/join?src=blog-new-to-bali-first-week-checklist-inline) before you land so you can say hello in the community chat. For a day-by-day plan see [how to meet founders in Bali](/blog/meet-founders-in-bali), and for every other group, [startup and tech communities in Bali](/blog/tech-communities-in-bali).
@@ -190,7 +197,7 @@ Check your passport has at least six months left and blank pages, choose and app
 
 ### How much is the Bali tourist levy in 2026?
 
-IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card.
+IDR 150,000 per foreign tourist, paid once per trip, according to the official Love Bali FAQ checked on 26 October 2026. Pay it on lovebali.baliprov.go.id before you fly, or at the counters at Bali's airport. KITAS and KITAP holders are exempt by showing their card. Golden Visa and other non-tourist visa holders must apply for an exemption through Love Bali at least 5 days before arrival (checked 29 November 2026).
 
 ### Can I work remotely in Bali on a visa on arrival?
 
@@ -206,7 +213,7 @@ Don't count on it. Bali's 2025 rules for foreign tourists require a valid intern
 
 ### Where do remote entrepreneurs meet people in Bali?
 
-In Canggu, BSTC runs How I AI every Wednesday from 4 November to 9 December 2026 at Seoul Soul Project, 6 to 9pm, free, and Networking Drinks & Dinner #39 on Thursday 12 November 2026 at Yema Kitchen. Coworking spaces are where the follow-up coffees happen.
+In Canggu, BSTC runs How I AI every Wednesday from 4 November 2026 at Seoul Soul Project, 6 to 9pm, free, and Networking Drinks & Dinner #39 on Thursday 12 November 2026 at Yema Kitchen. Coworking spaces are where the follow-up coffees happen.
 
 ## Join BSTC before you land
 

@@ -1,10 +1,10 @@
-import Link from "next/link";
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import { getPersonSchema } from "@/lib/schema";
 import { FOUNDERS, initials } from "@/data/founders";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Leadership",
   description:
     "Meet the leaders behind BSTC: Lachlan McRitchie, Josh Morrow, and Matthew Carr. Our tiered leadership model recognises contribution and consistency, not titles.",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Bali tech community organisers",
   ],
   alternates: { canonical: "/leadership" },
-};
+});
 
 const TIERS = [
   {
@@ -154,13 +154,13 @@ export default function LeadershipPage() {
             Attend 5+ events. Add value. Express interest. Co-host a trial
             event. Get approved by founders. It starts with showing up.
           </p>
-          <Link
+          <a
             href="/join?src=leadership"
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join the Community First
             <ArrowRight size={16} />
-          </Link>
+          </a>
         </div>
       </section>
     </>

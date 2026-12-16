@@ -173,6 +173,10 @@ A few line items the public "cost of living in Bali" articles always skip:
 - **Annual setup amortisation.** Visas, scooter deposits, villa deposits, furniture: factor in roughly $2,000 to $5,000 in year-one setup costs that don't show up in monthly numbers.
 - **Currency risk.** Rent and visa fees are often quoted in USD or pegged to it. Local food and transport are in IDR. A 5 to 10 percent IDR move year over year is normal.
 
+## A crowd-sourced cross-check from Numbeo
+
+For a second opinion that isn't from our community, [Numbeo's Bali page](https://www.numbeo.com/cost-of-living/in/Bali) (last updated 25 November 2026, checked 29 November 2026) estimates a single person's monthly costs at about Rp10,415,799, not counting rent. It lists a one-bedroom apartment at Rp17,129,325 a month in the city centre and Rp10,533,870 outside it. The page says it draws on 437 entries from the past 12 months from 16 contributors, so treat it as a rough guide. Its single-person figure leaves out rent and doesn't map onto the three budgets above, which include a villa, coworking, health and travel.
+
 ## How Bali compares to other founder hubs
 
 Rough monthly comparisons for a comfortable founder lifestyle in 2026:

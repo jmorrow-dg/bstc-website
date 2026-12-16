@@ -1,11 +1,11 @@
 import { pageTitle } from "@/lib/seo";
+import { eventShareImage, withShareCard } from "@/lib/og";
 import { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
   Calendar,
-  MapPin,
   Users,
   Clock,
   ArrowLeft,
@@ -20,12 +20,27 @@ import {
   formatEventDate,
   formatEventType,
 } from "@/lib/content";
-import { getEventSchema } from "@/lib/schema";
+import { getEventOrganizer, getEventSchema } from "@/lib/schema";
 import { SITE } from "@/lib/constants";
-import { canRsvpToEvent, getEventState } from "@/lib/event-status";
+import { goingKeyFor, eventRegistrationUrls } from "@/lib/going-key";
+import { GoingPanel } from "@/components/events/Going";
+import { canRsvpToEvent, getEventState, rsvpPlatform } from "@/lib/event-status";
+import {
+  EventPageProof,
+  EventVenueLine,
+  RegistrationsOpen,
+  eventSchemaPhoto,
+  eventTimeRange,
+} from "@/components/events/EventPageExtras";
+import { PastNightRegistrations } from "@/components/events/PastNightRegistrations";
+import { tagEventHtml, withEventSource } from "@/lib/event-links";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
+
+// Only the event files are pages: any other slug is a real 404, not a 200
+// "not found" page (the loading boundary used to stream a 200 first).
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const events = await getAllEvents();
@@ -41,7 +56,7 @@ export async function generateMetadata({
   if (!event) return { title: "Event Not Found" };
 
   const { frontmatter: e } = event;
-  return {
+  return withShareCard({
     title: pageTitle(e.seo?.title || e.title),
     description: e.seo?.description || e.description,
     alternates: { canonical: `/events/${e.slug}` },
@@ -49,15 +64,16 @@ export async function generateMetadata({
       title: e.seo?.title || e.title,
       description: e.seo?.description || e.description,
       type: "article",
+      // The cover cut to a light 1200x630 JPEG (scripts/og-cards/event-covers.mjs), not the full-size photo.
       images: [
-        {
+        eventShareImage(e.coverImage, e.coverImageAlt) ?? {
           url: e.coverImage || `/api/og?title=${encodeURIComponent(e.title)}&subtitle=${encodeURIComponent(e.description.slice(0, 100))}&type=event`,
           width: 1200,
           height: 630,
         },
       ],
     },
-  };
+  });
 }
 
 export default async function EventPage({
@@ -85,7 +101,10 @@ export default async function EventPage({
     image: e.coverImage,
     status: e.status,
     rsvpUrl: e.rsvpUrl,
-    organizer: e.organizer,
+    announced: e.announced,
+    organizer: getEventOrganizer(e),
+    endTime: e.endTime,
+    photo: eventSchemaPhoto(e.type),
   }, now);
 
   return (
@@ -103,7 +122,7 @@ export default async function EventPage({
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden border border-ink/15">
             <Image
               src={e.coverImage}
-              alt={e.title}
+              alt={e.coverImageAlt || e.title}
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 1200px"
@@ -164,12 +183,9 @@ export default async function EventPage({
               </span>
               <span className="flex items-center gap-2">
                 <Clock size={16} className="text-brand-red" />
-                {e.time} WITA
+                {eventTimeRange(e)}
               </span>
-              <span className="flex items-center gap-2">
-                <MapPin size={16} className="text-brand-red" />
-                {e.venue}
-              </span>
+              <EventVenueLine venue={e.venue} />
               {(hasRecap || isUpcoming) && (
                 <span className="flex items-center gap-2">
                   <Users size={16} className="text-brand-red" />
@@ -178,19 +194,23 @@ export default async function EventPage({
                    : `${e.capacity} spots`}
                 </span>
               )}
+              <PastNightRegistrations event={e} eventState={eventState} hasRecap={!!hasRecap} />
             </div>
 
             {/* RSVP Button */}
             {canRsvp && (
               <a
-                href={e.rsvpUrl}
+                href={withEventSource(e.rsvpUrl)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors glow-red"
               >
-                RSVP on MeetUp
+                {rsvpPlatform(e.rsvpUrl) ? `RSVP on ${rsvpPlatform(e.rsvpUrl)}` : "RSVP"}
                 <ExternalLink size={16} />
               </a>
+            )}
+            {isUpcoming && (
+              <GoingPanel going={goingKeyFor(e)} openLine={<RegistrationsOpen urls={eventRegistrationUrls(e)} />} />
             )}
           </div>
         </div>
@@ -347,6 +367,8 @@ export default async function EventPage({
         </section>
       )}
 
+      <EventPageProof type={e.type} />
+
       {/* Content Body */}
       <section className="pb-16 md:pb-24">
         <div className="max-w-site mx-auto px-6">
@@ -359,7 +381,7 @@ export default async function EventPage({
           )}
           <div
             className="max-w-3xl prose prose-sm prose-headings:font-display prose-headings:text-brand-white prose-p:text-brand-grey prose-strong:text-brand-white prose-li:text-brand-grey prose-a:text-brand-red"
-            dangerouslySetInnerHTML={{ __html: htmlContent }}
+            dangerouslySetInnerHTML={{ __html: tagEventHtml(htmlContent) }}
           />
         </div>
       </section>
@@ -372,11 +394,11 @@ export default async function EventPage({
           </h2>
           <p className="text-brand-grey mb-6">
             {canRsvp
-              ? "RSVP on MeetUp to secure your spot."
+              ? `RSVP${rsvpPlatform(e.rsvpUrl) ? ` on ${rsvpPlatform(e.rsvpUrl)}` : ""} to secure your spot.`
              : "Don't miss the next BSTC event."}
           </p>
           <Link
-            href={canRsvp ? e.rsvpUrl : "/events"}
+            href={canRsvp ? withEventSource(e.rsvpUrl) : "/events"}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             {canRsvp ? "RSVP Now": "See Upcoming Events"}

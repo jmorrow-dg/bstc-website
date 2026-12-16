@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Metadata } from "next";
 import {
   ArrowRight,
@@ -11,15 +12,19 @@ import {
   Utensils,
   ExternalLink,
 } from "lucide-react";
-import { STATS, SPONSOR_CONFIG } from "@/lib/constants";
+import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, WHATSAPP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/ui/AnimatedSection";
+import { roomShareImage, withShareCard } from "@/lib/og";
+import { HERO_PHOTOS, SPONSOR_STRIP, photosByName } from "@/lib/event-photos";
+import HeroPhoto from "@/components/ui/HeroPhoto";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Sponsor BSTC: Reach Southeast Asia's Top Founder Community",
   description:
-    "Weekly How I AI nights, monthly networking dinners and 2,700+ Meetup members in Bali. Event, quarterly and annual sponsor packages from US$2,000.",
+    `Weekly How I AI nights, monthly networking dinners and ${MEMBERS_PLUS} Meetup members in Bali (${MEETUP_CHECKED}). Event, quarterly and annual sponsor packages from US$2,000.`,
+  openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/sponsors" },
-};
+});
 
 const TIERS = [
   {
@@ -92,7 +97,7 @@ const CHANNELS = [
   {
     icon: MessageCircle,
     title: "WhatsApp Community",
-    metric: "1,200+ members",
+    metric: `1,200+ members (${WHATSAPP_CHECKED})`,
     body: "Daily-active group of SEA-based founders, engineers, and investors.",
   },
   {
@@ -130,7 +135,7 @@ const TESTIMONIALS = [
   },
   {
     quote:
-      "Thank you very much Bali Startup and Tech for being one of the best tech communities in Bali. Super social and community vibe — so needed especially when everyone is scaling with AI.",
+      "Thank you very much Bali Startup and Tech for being one of the best tech communities in Bali. Super social and community vibe, so needed especially when everyone is scaling with AI.",
     name: "Mia",
     role: "Founder / CEO",
   },
@@ -208,7 +213,7 @@ export default function SponsorsPage() {
 
       {/* Hero */}
       <section className="py-16 md:py-24">
-        <div className="max-w-site mx-auto px-6">
+        <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
           <FadeIn className="max-w-3xl">
             <p className="text-brand-red text-sm font-medium uppercase tracking-widest mb-4">
               Partnerships
@@ -220,7 +225,8 @@ export default function SponsorsPage() {
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
               How I AI every Wednesday and a monthly networking dinner.{" "}
-              {STATS.members.toLocaleString()}+ Meetup members. 1,200+ on WhatsApp.
+              {STATS.members.toLocaleString()}+ Meetup members ({MEETUP_CHECKED}). 1,200+ on
+              WhatsApp ({WHATSAPP_CHECKED}).
               BSTC Weekly launches in November 2026 and the Remote Builders podcast
               is coming soon. Founders, engineers and investors building in Bali
               and across SEA.
@@ -253,6 +259,7 @@ export default function SponsorsPage() {
               <span>{STATS.countries}+ countries represented</span>
             </div>
           </FadeIn>
+          <HeroPhoto name={HERO_PHOTOS.sponsors} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
@@ -261,8 +268,8 @@ export default function SponsorsPage() {
         <div className="max-w-site mx-auto px-6">
           <FadeInStagger className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { num: `${STATS.members.toLocaleString()}+`, label: "Meetup Members" },
-              { num: "1,200+", label: "WhatsApp Members" },
+              { num: `${STATS.members.toLocaleString()}+`, label: `Meetup Members, ${MEETUP_CHECKED}` },
+              { num: "1,200+", label: `WhatsApp Members, ${WHATSAPP_CHECKED}` },
               { num: "100+", label: "Per-Week Attendance" },
               { num: `${STATS.rating}★`, label: `from ${STATS.ratingCount} Meetup Ratings` },
             ].map((s) => (
@@ -276,10 +283,30 @@ export default function SponsorsPage() {
               </FadeInItem>
             ))}
           </FadeInStagger>
+          {/* The room a sponsor reaches: real nights beside the figures above (no new figures). */}
+          <figure className="m-0 mt-4">
+            <ul className="grid grid-cols-2 md:grid-cols-4 gap-4 list-none p-0 m-0">
+              {photosByName(SPONSOR_STRIP).map((photo) => (
+                <li
+                  key={photo.src}
+                  className="relative aspect-[4/3] min-w-0 overflow-hidden rounded-lg border border-ink/10 bg-ink/5"
+                >
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 767px) 50vw, 290px"
+                  />
+                </li>
+              ))}
+            </ul>
+            <figcaption className="mt-2 text-xs text-brand-grey">Bali Startup &amp; Tech nights.</figcaption>
+          </figure>
         </div>
       </section>
 
-      {/* As featured in (press) — only renders if configured */}
+      {/* As featured in (press): only renders if configured */}
       {press.title && (
         <section className="pb-16">
           <div className="max-w-site mx-auto px-6">
@@ -444,7 +471,7 @@ export default function SponsorsPage() {
         </div>
       </section>
 
-      {/* Why BSTC — kept from prior page, reframed */}
+      {/* Why BSTC: kept from prior page, reframed */}
       <section className="py-16 md:py-24 border-y border-ink/10 bg-white/40">
         <div className="max-w-site mx-auto px-6 text-center">
           <FadeIn>
@@ -571,7 +598,7 @@ export default function SponsorsPage() {
         </div>
       </section>
 
-      {/* HIWA Series Sponsor — premium spotlight */}
+      {/* HIWA Series Sponsor: premium spotlight */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6">
           <FadeIn>

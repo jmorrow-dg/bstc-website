@@ -1,11 +1,12 @@
 import { Metadata } from "next";
 import { CONTACT_EMAIL, SITE } from "@/lib/constants";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Privacy Policy",
   description: `Privacy policy for ${SITE.fullName}. How we collect, use, and protect your data.`,
   alternates: { canonical: "/privacy" },
-};
+});
 
 export default function PrivacyPage() {
   return (
@@ -33,7 +34,7 @@ export default function PrivacyPage() {
               </p>
               <ul className="list-disc pl-5 space-y-1">
                 <li>
-                  <strong className="text-brand-white">Name and email</strong> — 
+                  <strong className="text-brand-white">Name and email</strong>: 
                   via MeetUp, event registration, and website forms
                 </li>
                 <li>

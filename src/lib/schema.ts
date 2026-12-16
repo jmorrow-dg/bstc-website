@@ -1,5 +1,7 @@
 import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE, STATS } from "./constants";
 import { canRsvpToEvent, isValidEventDate } from "./event-status";
+import { getVenue, organizerWebsite } from "./venues";
+import { OG_IMAGE_PATH } from "./og";
 
 export function getOrganizationSchema() {
   return {
@@ -15,7 +17,7 @@ export function getOrganizationSchema() {
       width: 512,
       height: 512,
     },
-    image: `${SITE.url}/og-image.png`,
+    image: `${SITE.url}${OG_IMAGE_PATH}`,
     description: SITE.description,
     slogan: "Signal over noise. Builders first.",
     foundingDate: SITE.founded,
@@ -49,7 +51,7 @@ export function getOrganizationSchema() {
       "Bali founder taxation",
       "Hiring developers in Indonesia",
       "AI-native company building",
-      "Founder events and hackathons",
+      "Founder events in Bali",
       "Remote team management",
       "Coworking spaces in Bali",
       "Venture capital in Southeast Asia",
@@ -95,6 +97,57 @@ export function getWebSiteSchema() {
   };
 }
 
+// ISO 8601 date-time with an explicit offset, as schema.org validFrom expects.
+export function isIsoDateTimeWithZone(value?: string): value is string {
+  return (
+    typeof value === "string" &&
+    /^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d(:[0-5]\d(\.\d+)?)?(Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(value) &&
+    !Number.isNaN(Date.parse(value))
+  );
+}
+
+// Josh, 10 Nov 2026: the venue is the organiser of every event. Take the event's
+// own `organizer` frontmatter (string or { name, url }) when present, otherwise
+// the venue name (the text before the first comma of `venue`, e.g.
+// "Yema Kitchen, Canggu" gives "Yema Kitchen"). A venue still marked TBA, or an
+// empty one, gives undefined: no organiser is invented and BSTC is never named.
+// When the event does not give a url, use the organiser's official site from
+// organizerWebsite(). An explicit url wins. Nothing is invented, and the
+// community homepage is not used as a stand-in.
+export function getEventOrganizer(event: {
+  organizer?: string | { name: string; url?: string };
+  venue?: string;
+}): { name: string; url?: string } | undefined {
+  const own = typeof event.organizer === "string" ? { name: event.organizer } : event.organizer;
+  let name = own?.name?.trim() ?? "";
+  let url = typeof own?.url === "string" ? own.url.trim() : "";
+  if (!name) {
+    name = event.venue?.split(",")[0].trim() ?? "";
+    url = "";
+    if (!name || /^(tba|tbc|tbd)$/i.test(name)) return undefined;
+  }
+  if (!url) url = organizerWebsite(name) ?? "";
+  return url ? { name, url } : { name };
+}
+
+// The BSTC team moderates every event. schema.org has no `moderator` property,
+// so it is a plain `contributor` Organization. (A Role with roleName
+// "Moderator" was not used: it could not be checked in the Rich Results Test or
+// the schema.org validator from here, and the visible credit line already says
+// "Moderated by".)
+// Typed as optional so it can be spread into the Event node even where another
+// branch (#42) sets a bare `contributor` reference; the full Organization wins.
+export function getEventModeratorContributor(): {
+  contributor?: { "@type": "Organization"; "@id": string; name: string; url: string };
+} {
+  return { contributor: {
+    "@type": "Organization",
+    "@id": `${SITE.url}#organization`,
+    name: SITE.fullName,
+    url: SITE.url,
+  } };
+}
+
 export function getEventSchema(event: {
   title: string;
   description: string;
@@ -104,38 +157,74 @@ export function getEventSchema(event: {
   url: string;
   image?: string;
   status?: string;
+  announced?: string;
   rsvpUrl?: string;
   organizer?: { name: string; url?: string };
+  // Finish time (HH:MM, Bali time) from the night's own RSVP listing. Left out
+  // when the listing has none: endDate is then omitted, never guessed.
+  endTime?: string;
+  // A real photo from a BSTC night, listed in `image` before the cover graphic.
+  photo?: string;
 }, now: Date = new Date()) {
   if (!isValidEventDate(event.date)) return null;
 
-  const organizer = event.organizer?.name ? event.organizer : EVENT_ORGANIZER;
+  const named = event.organizer?.name ? event.organizer : EVENT_ORGANIZER;
+  // Same lookup as getEventOrganizer, so a caller that passes only a name
+  // still gets the official site. An explicit url wins.
+  const organizerUrl = (named.url && named.url.trim()) || (named.name ? organizerWebsite(named.name) : "") || "";
+  const organizer = { name: named.name, ...(organizerUrl && { url: organizerUrl }) };
   const statusMap: Record<string, string> = {
     upcoming: "https://schema.org/EventScheduled",
     completed: "https://schema.org/EventScheduled",
     cancelled: "https://schema.org/EventCancelled",
     postponed: "https://schema.org/EventPostponed",
   };
+  const hhmm = /^([01]\d|2[0-3]):[0-5]\d$/;
+  const hasStart = hhmm.test(event.time);
+  // Same Bali day, finishing after the start. Anything else is left out.
+  const hasEnd = hasStart && hhmm.test(event.endTime ?? "") && event.endTime! > event.time;
+  const venue = getVenue(event.venue);
+  const images = [event.photo, event.image]
+    .filter((src): src is string => Boolean(src))
+    .map((src) => (src.startsWith("http") ? src : `${SITE.url}${src}`));
   return {
     "@context": "https://schema.org",
     "@type": "Event",
     name: event.title,
     description: event.description,
-    startDate: /^([01]\d|2[0-3]):[0-5]\d$/.test(event.time)
-      ? `${event.date}T${event.time}:00+08:00`
-      : event.date,
+    startDate: hasStart ? `${event.date}T${event.time}:00+08:00` : event.date,
+    ...(hasEnd && { endDate: `${event.date}T${event.endTime}:00+08:00` }),
     eventStatus: statusMap[event.status || "upcoming"] || statusMap.upcoming,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-    location: {
-      "@type": "Place",
-      name: event.venue,
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Canggu",
-        addressRegion: "Bali",
-        addressCountry: "ID",
-      },
-    },
+    isAccessibleForFree: true,
+    location: venue
+      ? {
+          "@type": "Place",
+          name: venue.name,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: venue.streetAddress,
+            addressLocality: venue.addressLocality,
+            addressRegion: venue.addressRegion,
+            postalCode: venue.postalCode,
+            addressCountry: venue.addressCountry,
+          },
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: venue.latitude,
+            longitude: venue.longitude,
+          },
+        }
+      : {
+          "@type": "Place",
+          name: event.venue,
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Canggu",
+            addressRegion: "Bali",
+            addressCountry: "ID",
+          },
+        },
     ...(organizer.name && {
       organizer: {
         "@type": "Organization",
@@ -143,18 +232,111 @@ export function getEventSchema(event: {
         ...(organizer.url && { url: organizer.url }),
       },
     }),
-    image: event.image ? `${SITE.url}${event.image}` : undefined,
+    ...getEventModeratorContributor(),
+    image: images.length ? images : undefined,
     url: event.url,
     // Only open, future events advertise an available (free) ticket.
     ...(canRsvpToEvent(event, now) && {
       offers: {
         "@type": "Offer",
+        ...(isIsoDateTimeWithZone(event.announced) && { validFrom: event.announced }),
         url: event.rsvpUrl,
         price: "0",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
       },
     }),
+  };
+}
+
+// Upcoming nights for a hub page. Soonest first. Each ListItem carries the
+// full Event, so the next real night is the one a machine cites. Dates, venues
+// and prices come from the event files. Nothing is added here.
+export function getEventItemListSchema(
+  params: {
+    name: string;
+    description?: string;
+    events: Parameters<typeof getEventSchema>[0][];
+  },
+  now: Date = new Date()
+) {
+  const events = params.events
+    .map((event) => getEventSchema(event, now))
+    .filter((event): event is NonNullable<ReturnType<typeof getEventSchema>> => event !== null);
+  if (events.length === 0) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: params.name,
+    ...(params.description && { description: params.description }),
+    numberOfItems: events.length,
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    itemListElement: events.map((event, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: event.name,
+      url: event.url,
+      item: event,
+    })),
+  };
+}
+
+// The series page's EventSeries. Organiser and location are copied from the
+// next real night (the venue), and that night is subEvent.
+export function getEventSeriesSchema(params: {
+  name: string;
+  description: string;
+  url: string;
+  next: NonNullable<ReturnType<typeof getEventSchema>>;
+}) {
+  if (!params.next.organizer?.url) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "EventSeries",
+    name: params.name,
+    description: params.description,
+    url: params.url,
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    isAccessibleForFree: true,
+    organizer: params.next.organizer,
+    ...(params.next.contributor && { contributor: params.next.contributor }),
+    location: params.next.location,
+    subEvent: params.next,
+  };
+}
+
+// One Event input for a listing page. The URL is the canonical /events page.
+export function schemaEventFromListing(
+  event: {
+    title: string;
+    description: string;
+    date: string;
+    time: string;
+    endTime?: string;
+    venue: string;
+    slug: string;
+    coverImage?: string;
+    status?: string;
+    rsvpUrl?: string;
+    announced?: string;
+    organizer?: string | { name: string; url?: string };
+  },
+  photo?: string
+) {
+  return {
+    title: event.title,
+    description: event.description,
+    date: event.date,
+    time: event.time,
+    endTime: event.endTime,
+    venue: event.venue,
+    url: `${SITE.url}/events/${event.slug}`,
+    image: event.coverImage,
+    status: event.status,
+    rsvpUrl: event.rsvpUrl,
+    announced: event.announced,
+    organizer: getEventOrganizer(event),
+    photo,
   };
 }
 

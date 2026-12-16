@@ -2,8 +2,9 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { Calendar, ArrowRight, Clock } from "lucide-react";
 import { getAllBlogPosts, ContentItem, BlogFrontmatter } from "@/lib/content";
+import { withShareCard } from "@/lib/og";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShareCard({
   title: "Blog: Insights on Bali's Tech Scene, AI, and Startup Culture",
   description:
     // Confirmed true by Lachlan, 28 Oct 2026
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "/blog",
     types: { "application/rss+xml": "/feed.xml" },
   },
-};
+});
 
 function formatDate(dateStr: string): string {
   return new Date(dateStr).toLocaleDateString("en-US", {
@@ -172,13 +173,13 @@ export default async function BlogPage() {
             Get the latest on Bali&apos;s tech scene, AI insights, and
             community updates. No spam: just signal.
           </p>
-          <Link
+          <a
             href="/join?src=blog-index"
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join the Community
             <ArrowRight size={16} />
-          </Link>
+          </a>
         </div>
       </section>
     </>
