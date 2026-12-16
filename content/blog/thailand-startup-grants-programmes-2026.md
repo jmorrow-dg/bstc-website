@@ -67,7 +67,7 @@ The announcement says the applicant must be a legally registered entity with at 
 
 The page lists different mechanisms and maximums, including a target innovation matching grant of up to **75%** of the project cost and up to **THB 5 million** for that mechanism. Other mechanisms concern advice, standards, market expansion or interest support and have different limits. Do not add the maximums together or represent them as a guaranteed award. Prepare an eligible-cost budget, the applicant's own contribution, technology evidence, project milestones, customer validation and sector experience for the chosen mechanism only.
 
-NIA's [general financial-support page](https://www.nia.or.th/index.php/service/financial-support) describes using its MIS portal to submit an innovation concept and then presenting to staff. The current round notice controls the deadline and detailed conditions. The [NIA portal calendar](https://fininno.nia.or.th/) also lists a Thailand Safe City call through 25 December 2026; read its own brief and target areas rather than assuming it shares the target-sector round's rules.
+NIA's [general financial-support page](https://www.nia.or.th/service/financial-support) describes using its MIS portal to submit an innovation concept and then presenting to staff. The current round notice controls the deadline and detailed conditions. The [NIA portal calendar](https://fininno.nia.or.th/) also lists a Thailand Safe City call through 25 December 2026; read its own brief and target areas rather than assuming it shares the target-sector round's rules.
 
 ## depa Digital Startup Fund: stage and 2027 fiscal windows
 

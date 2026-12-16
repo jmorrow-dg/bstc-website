@@ -50,7 +50,7 @@ Ask an adviser when the relevant period begins for your facts, how residence and
 
 The official guidance counts more than 183 days in a 12-month period and says a part-day counts as a full day for this test. A calendar-year total alone may therefore miss the relevant window. Keep a dated travel log with arrivals, departures and the documents that support them, such as passport stamps, tickets and accommodation records. Ask your adviser how to treat a disputed or incomplete record; do not guess a date to make the total fit a preferred outcome.
 
-Add a note about facts that may bear on residence or intention, such as a long lease, family move or the location of normal work. The [tax authority's explanatory material](https://www.pajak.go.id/sites/default/files/2026-11/Penentuan%20Subjek%20Pajak%20Dalam%20Negeri%20%28SPDN%29%20dan%20Subjek%20Pajak%20Luar%20Negeri%20%28SPLN%29%20%28PER%2023%20Tahun%202025%29.pdf) gives examples of presence and intention evidence. Those examples help frame questions for an adviser; they do not resolve a founder's case by themselves.
+Add a note about facts that may bear on residence or intention, such as a long lease, family move or the location of normal work. The [tax authority's current regulation page](https://www.pajak.go.id/id/peraturan/Ar1PvQwleX-per-23-pj-2025) sets out the residence, presence and intention criteria. Use those criteria to frame questions for an adviser; they do not resolve a founder's case by themselves.
 
 Review the log before a long stay, a company change or a return trip. If another country may also claim you as a resident, ask advisers to examine both systems and any treaty in the right order. The number of days is evidence, not a universal “tax-free Bali” rule.
 
