@@ -1,0 +1,137 @@
+// Read-only, one request at a time, with at least 1.1 seconds between starts.
+// Usage: node scripts/health/serial-sweep.mjs [site base] [evidence directory]
+// The /join app is deliberately outside this sweep.
+import { mkdir, writeFile } from 'node:fs/promises';
+import { homedir } from 'node:os';
+import { resolve } from 'node:path';
+import { inspect, decode, sitemapEntries, witaDate } from './crawl.mjs';
+
+const base = (process.argv[2] ?? 'https://www.balistartupandtech.com').replace(/\/$/, '');
+const output = resolve(process.argv[3] ?? `${homedir()}/orca/evidence/bstc/health-${witaDate()}`);
+const removed = [
+  '/events/builder-session-ai-automation-march-2026',
+  '/events/flagship-networking-night-may-2026',
+  '/events/how-i-ai-edition-19',
+  '/events/how-i-ai-edition-6',
+  '/events/how-i-build-with-ai-edition-1',
+  '/events/networking-night-february-2026',
+  '/events/networking-night-january-2026',
+  '/events/networking-night-march-2026',
+  '/events/hackathon-edition-1',
+];
+let lastStart = 0;
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+async function request(url, redirect = 'follow') {
+  const wait = Math.max(0, 1100 - (Date.now() - lastStart));
+  if (wait) await pause(wait);
+  lastStart = Date.now();
+  const response = await fetch(url, {
+    redirect,
+    signal: AbortSignal.timeout(25000),
+    headers: { 'user-agent': 'BSTC-Site-Health/1.0' },
+  });
+  return { response, html: await response.text() };
+}
+
+function faqAnswers(html) {
+  const values = [];
+  const visit = node => {
+    if (!node || typeof node !== 'object') return;
+    if ([node['@type']].flat().includes('FAQPage')) {
+      for (const question of [node.mainEntity].flat()) {
+        const answer = question?.acceptedAnswer?.text;
+        if (typeof answer === 'string') values.push(answer);
+      }
+    }
+    for (const value of Object.values(node)) {
+      if (Array.isArray(value)) value.forEach(visit);
+      else if (typeof value === 'object') visit(value);
+    }
+  };
+  for (const match of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { visit(JSON.parse(match[1])); } catch { /* parse errors appear in inspect */ }
+  }
+  return values;
+}
+
+function normalise(value) {
+  return decode(value.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+
+function figureFlags(text) {
+  const flags = [];
+  const patterns = [
+    ['retired-2700', /2,700\+/g],
+    ['retired-3900', /3,900\+/g],
+    ['retired-1200', /1,200\+/g],
+    ['retired-2500', /2,500\+/g],
+    ['retired-1300', /1,300\+/g],
+    ['retired-audience-percent', /(?:40\s*%\s*(?:startup )?founders|25\s*%\s*engineers|10\s*%\s*investors)/gi],
+  ];
+  for (const [name, pattern] of patterns) if (pattern.test(text)) flags.push(name);
+  return flags;
+}
+
+await mkdir(output, { recursive: true });
+const startedAt = new Date().toISOString();
+const { response: sitemapResponse, html: xml } = await request(`${base}/sitemap.xml`);
+if (!sitemapResponse.ok) throw new Error(`Sitemap HTTP ${sitemapResponse.status}`);
+const entries = sitemapEntries(xml);
+const urls = entries.map(e => e.loc);
+const rows = [];
+for (let i = 0; i < urls.length; i++) {
+  const url = urls[i];
+  try {
+    const { response, html } = await request(url);
+    const data = inspect(html, response.url, Object.fromEntries(response.headers));
+    const visible = data.visibleText;
+    const answers = faqAnswers(html);
+    const faqAbsent = answers.filter(a => !visible.includes(normalise(a)));
+    const canonicals = [...html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*>/gi)];
+    rows.push({ url, path: new URL(url).pathname, sampledAt: new Date().toISOString(), status: response.status,
+      finalUrl: response.url, title: data.title, titleLength: data.titleLength,
+      descriptionLength: data.descriptionLength, canonical: data.canonical,
+      canonicalCount: canonicals.length, noindex: data.noindex, h1Count: data.h1Count,
+      breadcrumbCount: data.breadcrumbCount, jsonldParseErrors: data.jsonldParseErrors,
+      faqAnswers: answers.length, faqAbsent: faqAbsent.length, htmlKiB: data.htmlKiB,
+      imgNoAlt: data.imgNoAlt, unnamedLinks: data.unnamedLinks, unnamedButtons: data.unnamedButtons,
+      headingSkips: data.headingSkips, figureFlags: figureFlags(visible),
+      memberCount: new URL(url).pathname === '/members' ? visible.match(/\b(\d+) members? in Bali\b/i)?.[1] ?? null : undefined });
+  } catch (error) {
+    rows.push({ url, path: new URL(url).pathname, sampledAt: new Date().toISOString(), status: 0, error: error.message });
+  }
+  if ((i + 1) % 20 === 0 || i + 1 === urls.length) console.log(`Checked ${i + 1}/${urls.length}`);
+}
+const removedResults = [];
+for (const path of removed) {
+  try {
+    const { response } = await request(`${base}${path}`, 'manual');
+    removedResults.push({ path, status: response.status, location: response.headers.get('location'), inSitemap: urls.includes(`${base}${path}`) });
+  } catch (error) { removedResults.push({ path, status: 0, error: error.message }); }
+}
+const result = { startedAt, finishedAt: new Date().toISOString(), sitemapStatus: sitemapResponse.status,
+  sitemapCount: urls.length, rows, removedResults };
+await writeFile(`${output}/serial-sweep.json`, JSON.stringify(result, null, 2));
+const count = predicate => rows.filter(predicate).length;
+const summary = [
+  '# Live sitemap sweep, 16 Dec 2026', '',
+  `Started: ${startedAt}. Finished: ${result.finishedAt}. At least 1.1 seconds between request starts.`,
+  `Sitemap: HTTP ${sitemapResponse.status}, ${urls.length} URLs.`, '',
+  `HTTP 200: ${count(r => r.status === 200)}. Non-200 or request error: ${count(r => r.status !== 200)}.`,
+  `Missing or multiple canonicals: ${count(r => r.canonicalCount !== 1)}. Non-self canonical: ${count(r => r.canonical && r.canonical !== r.url)}.`,
+  `Title over 60: ${count(r => r.titleLength > 60)}. Description over 155: ${count(r => r.descriptionLength > 155)}. H1 count other than one: ${count(r => r.h1Count !== 1)}.`,
+  `Duplicate BreadcrumbList: ${count(r => r.breadcrumbCount > 1)}. JSON-LD parse error pages: ${count(r => r.jsonldParseErrors?.length)}. FAQ answer absent pages: ${count(r => r.faqAbsent > 0)}.`,
+  `Pages flagged with retired figures: ${count(r => r.figureFlags?.length)}.`, '',
+  '## Pages requiring review', '',
+  '| Path | Status | Title length | Description length | H1 | Canonicals | Breadcrumbs | FAQ absent | Figure flags |',
+  '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
+  ...rows.filter(r => r.status !== 200 || r.titleLength > 60 || r.descriptionLength > 155 || r.h1Count !== 1 || r.canonicalCount !== 1 || r.breadcrumbCount > 1 || r.faqAbsent > 0 || r.figureFlags?.length)
+    .map(r => `| ${r.path} | ${r.status} | ${r.titleLength ?? ''} | ${r.descriptionLength ?? ''} | ${r.h1Count ?? ''} | ${r.canonicalCount ?? ''} | ${r.breadcrumbCount ?? ''} | ${r.faqAbsent ?? ''} | ${(r.figureFlags ?? []).join(', ')} |`),
+  '', '## Removed URL probes', '',
+  '| Path | Status | Location | In sitemap |', '| --- | ---: | --- | --- |',
+  ...removedResults.map(r => `| ${r.path} | ${r.status} | ${r.location ?? ''} | ${r.inSitemap ? 'yes' : 'no'} |`), '',
+  'This reads server HTML only. It does not measure browser layout, CSS visibility, Lighthouse or Search Console.', ''
+].join('\n');
+await writeFile(`${output}/serial-sweep.md`, summary);
+console.log(JSON.stringify({ output, sitemapCount: urls.length, status200: count(r => r.status === 200), flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
