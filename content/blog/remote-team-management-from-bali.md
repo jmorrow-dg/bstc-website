@@ -1,7 +1,7 @@
 ---
 title: "Managing a Remote Team from Bali: A Practical System"
 slug: remote-team-management-from-bali
-updated: "2026-12-14"
+updated: "2026-12-16"
 date: "2026-03-22"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -65,7 +65,7 @@ Do not assume an early morning, evening or fixed number of meetings suits every 
 
 ## Write a working agreement
 
-[Atlassian's working-agreements guide](https://wac-cdn.atlassian.com/team-playbook/plays/working-agreements) includes location, time zone, tools and communication preferences as decisions a team can make together. [GitLab's remote communication handbook](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/handbook/communication) shows how a distributed organisation uses written decisions and asynchronous updates. Adapt the method to your team rather than copying a company's meeting rule.
+[Atlassian's working-agreements guide](https://wac-cdn.atlassian.com/team-playbook/plays/working-agreements) includes location, time zone, tools and communication preferences as decisions a team can make together. [GitLab's communication handbook](https://handbook.gitlab.com/handbook/communication/) shows how a distributed organisation uses written decisions and asynchronous updates. Adapt the method to your team rather than copying a company's meeting rule.
 
 Start with five explicit agreements:
 
@@ -126,4 +126,4 @@ No universal cost comparison is supported. Price flights, accommodation, workspa
 ### What should a remote-team handoff include?
 Name the current state, next decision or deliverable, owner, deadline, blocker and where the relevant source record lives. Write it so the next teammate can act without waiting for a live call. Agree on an escalation route for work that truly cannot wait.
 
-*Time-zone and working-agreement sources checked 14 December 2026.*
+*Time-zone and working-agreement sources checked 14 to 16 December 2026.*
