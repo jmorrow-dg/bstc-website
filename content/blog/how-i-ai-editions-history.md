@@ -6,12 +6,12 @@ date: "2026-10-30"
 author: Bali Startup & Tech Community
 authorRole: Event organiser
 category: guide
-excerpt: "Browse How I AI and How I Build with AI event pages by date and venue, including editions listed ahead at the 14 December 2026 check."
+excerpt: "Browse dated How I AI event pages and the 16 December check of Edition 24's replacement listing."
 readTime: "4 min read"
 tags: ["How I AI", "How I Build with AI", "Bali builder events", "event history"]
 seo:
   title: "How I AI Editions: Event History | BSTC"
-  description: "Find How I AI and How I Build with AI editions by date and venue. Explore the event history and dated Canggu listings checked 14 December 2026."
+  description: "Find How I AI editions by date and venue, with an archived listing index and a 16 December check of Edition 24's replacement."
   keywords:
     - How I AI editions
     - Bali AI event history
@@ -20,14 +20,14 @@ seo:
     - BSTC event archive
     - Canggu AI meetup
 keyTakeaways:
-  - "This index covers BSTC event pages with a verified date and venue, checked 14 December 2026."
+  - "The edition index was checked 14 December 2026; Edition 24's replacement listing was checked 16 December."
   - "The 27 May 2026 Meetup listing calls that night Edition 6, although the older site URL ends in edition-7."
   - "Edition 19 on 11 November 2026 was cancelled and is not counted as a past night."
 faq:
   - question: "What is How I AI in Canggu?"
     answer: "How I AI is BSTC's free builder event series in Canggu about using AI in real work. Individual event pages list the planned format, date and venue; guests order and pay for their own food and drinks. Check the current calendar before attending."
   - question: "Where can I find the next How I AI event?"
-    answer: "Use the current BSTC events calendar for the next listed date because event details can change after this 14 December 2026 source check."
+    answer: "Use the current BSTC events calendar for the next listed date because event details can change after the 14 December index check and the 16 December Edition 24 update."
   - question: "Why does the 27 May 2026 URL say Edition 7?"
     answer: "The original Meetup listing labels the 27 May 2026 night Edition 6, while the older site URL retains an Edition 7 slug."
   - question: "Was Edition 19 held on 11 November 2026?"
@@ -104,7 +104,7 @@ The [Edition 24 listing](/events/how-i-ai-edition-24) describes one dated format
 
 ### Where can I find the next How I AI event?
 
-Use the current BSTC events calendar for the next listed date because event details can change after this 14 December 2026 source check.
+Use the current BSTC events calendar for the next listed date because event details can change after the 14 December index check and the 16 December Edition 24 update.
 
 See the [current BSTC events calendar](/events) before making plans.
 
