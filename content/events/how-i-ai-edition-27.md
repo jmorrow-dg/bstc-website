@@ -15,7 +15,7 @@ status: upcoming
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/3tvjjfse
 coverImage: /images/photos/events/undated_bstc_tables-facing-screen.jpg
-coverImageAlt: "Founders at tables watching a talk at a past Bali Startup & Tech night"
+coverImageAlt: "People at tables and standing to watch a talk at a past Bali Startup & Tech night"
 description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
 seo:
   title: "How I AI | Edition 27 | BSTC Bali"
