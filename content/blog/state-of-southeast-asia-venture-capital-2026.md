@@ -32,7 +32,7 @@ faq:
 
 **Southeast Asia's 2026 venture funding headline is stronger than its deal-count picture.** [DealStreetAsia's H1 report, published 25 September](https://media.dealstreetasia.com/reports/southeast-asia-startup-funding-report-h1-2026), recorded **US$7.25 billion across 217 equity transactions**. It says a single **US$4.5 billion Series C round** lifted the total and that transaction count was the lowest since at least 2018. Its [Q3 report, published 24 November](https://media.dealstreetasia.com/reports/southeast-asia-deal-review-q3-2026), recorded **US$2.15 billion across 91 equity deals**, the first quarter below 100 in its dataset beginning in 2019. The data describes completed deals, not how much capital is available to your company.
 
-For a founder, the useful question is: **which investor's current stage, geography and thesis match a specific company milestone?** This guide uses dated market reports and the funds' own descriptions. The H1 and Q3 reports and investor pages were checked 14 December 2026; the November funding note was added 16 December. It does not rank investors, predict a cheque, or claim that a particular fund backs Bali companies. For a fund-contact checklist, see the [Singapore VC routes guide](/blog/singapore-vcs-guide-southeast-asia-founders-2026); for a community-first path to formal applications, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
+For a founder, the useful question is: **which investor's current stage, geography and thesis match a specific company milestone?** This guide uses dated market reports and the funds' own descriptions. The H1 and Q3 reports and investor pages were checked 14 December 2026; Jungle First Cheque was rechecked and the November funding note was added 16 December. It does not rank investors, predict a cheque, or claim that a particular fund backs Bali companies. For a fund-contact checklist, see the [Singapore VC routes guide](/blog/singapore-vcs-guide-southeast-asia-founders-2026); for a community-first path to formal applications, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
 
 ## TL;DR
 
@@ -60,10 +60,10 @@ The [e-Conomy SEA 2026 release by Temasek](https://www.temasek.com.sg/en/news-an
 
 The examples below show how different investors describe their own mandate. Their websites are useful first-party evidence of stated scope. They do not show that a fund has unused capital, has approved a new investment, or will accept every company in a country.
 
-| Investor or programme | Published fit signal, checked 14 Dec 2026 | Founder action |
+| Investor or programme | Published fit signal, checked 14-16 Dec 2026 | Founder action |
 |---|---|---|
 | [Antler Indonesia](https://www.antler.co/blog/build-and-launch-your-startup-with-antler-in-indonesia) | Describes a day-zero founder-building route and possible pre-seed funding. | Check its current programme dates, eligibility and proposed terms. |
-| [Jungle Ventures First Cheque](https://www.jungle.vc/first-cheque) | Says it evaluates tech and tech-enabled ventures across India and Southeast Asia and prefers an early first-cheque role. | Read its process and test whether the company's customer, market and stage fit. |
+| [Jungle Ventures First Cheque](https://www.jungle.vc/first-cheque) | Says it evaluates tech and tech-enabled ventures across India and Southeast Asia, prefers an early first-cheque role, and highlights second-time founders and seasoned operators. | Read its process and test whether the founders' experience, company's customer, market and stage fit. |
 | [500 Global Southeast Asia](https://500.co/southeast-asia) | Says its regional early-stage funds typically invest US$250,000 to US$500,000 in founders based in or serving Southeast Asia; it publishes a [pitch route](https://500.co/get-in-touch/pitch-for-investment). | Treat its published typical range as programme context, not your expected offer. Confirm current terms and fit. |
 | [Vertex Ventures Southeast Asia and India](https://www.vertexventures.sg/) | Describes itself as early-stage and sector-agnostic, with seed and Series A/B portfolio investments. | Check which team and stage suit the company before contacting it. |
 
