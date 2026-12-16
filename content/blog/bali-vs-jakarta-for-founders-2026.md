@@ -97,7 +97,7 @@ A move between Bali and Jakarta is still a move within Indonesia, but your visa 
 
 Write down the decision and what would change it: a new customer concentration, a local hire, a recurring government meeting or a cost increase. That makes a later move a response to evidence rather than a verdict on which city is “better” for every startup.
 
-If Bali is on your shortlist, [join BSTC](/join?src=blog-bali-vs-jakarta-for-founders-2026-inline) and choose a current [BSTC event](/events) during your test stay. For other comparisons, see [Bali vs Singapore](/bali-vs/singapore), [Bali vs Ho Chi Minh City](/bali-vs/ho-chi-minh-city) and [Bali vs Bangkok](/bali-vs/bangkok).
+If Bali is on your shortlist, [join BSTC](/join?src=blog-bali-vs-jakarta-for-founders-2026-inline) and choose a current [BSTC event](/events) during your test stay. For other location decisions, see the [Bali, Chiang Mai and Lisbon comparison](/blog/bali-vs-chiang-mai-vs-lisbon-founders-2026) and [Bangkok founder guide](/blog/bangkok-for-tech-founders-2026).
 
 ## Frequently asked questions
 

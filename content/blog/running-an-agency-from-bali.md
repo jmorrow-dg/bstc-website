@@ -83,7 +83,7 @@ The table shows each city's 9am to 5pm in Bali time. Clock change dates are from
 
 What that means in practice:
 
-- **Singapore and Australian clients** fit a normal day (if you're weighing a Singapore base instead, see [Bali vs Singapore](/bali-vs/singapore)). In Australian summer, protect your mornings, because Sydney's working day ends at 2pm your time.
+- **Singapore and Australian clients** fit a normal day. In Australian summer, protect your mornings, because Sydney's working day ends at 2pm your time.
 - **UK and European clients** get your late afternoon. A 4pm to 7pm Bali window is 8 to 11am in London in winter and 9am to noon in summer.
 - **US East Coast clients** mean a 7 to 9am Bali slot (the previous evening in New York) or a 9 to 11pm Bali slot (their morning).
 - **US West Coast clients** get your early morning: 7 to 9am Bali is 3 to 5pm the previous day in San Francisco in winter, and 4 to 6pm in summer.
