@@ -2,7 +2,7 @@
 title: "Cross-border B2B Contract Questions for Founders"
 slug: cross-border-b2b-contract-questions-sea-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -35,7 +35,7 @@ faq:
     answer: "Confirm invoice and settlement currencies, who bears conversion and bank charges, the exchange-rate source and date, payment due date, failed-payment process, renewal notice, price-change notice and cancellation route. Test the actual provider flow and have counsel review the clauses for the parties involved."
 ---
 
-**A cross-border B2B contract should answer who is responsible for what work, where customer data goes and how payment actually arrives.** The [UNCITRAL notes on cloud computing contracts](https://uncitral.un.org/en/cloud/drafting%20a%20contract), checked 14 December 2026, identify service description, performance, data, confidentiality and dispute questions that matter in a SaaS arrangement. The [ASEAN model data clauses guide](https://asean.org/book/joint-guide-to-asean-model-contractual-clauses-and-eu-standard-contractual-clauses/) treats cross-border personal-data safeguards as a specific contractual topic. Neither source turns a generic template into advice for every company.
+**A cross-border B2B contract should answer who is responsible for what work, where customer data goes and how payment actually arrives.** The [UNCITRAL notes on cloud computing contracts](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/19-09103_eng.pdf), checked 16 December 2026, identify service description, performance, data, confidentiality and dispute questions that matter in a SaaS arrangement. The [ASEAN model data clauses guide](https://asean.org/book/joint-guide-to-asean-model-contractual-clauses-and-eu-standard-contractual-clauses/) treats cross-border personal-data safeguards as a specific contractual topic. Neither source turns a generic template into advice for every company.
 
 This article is a list of questions to take to qualified legal, tax, privacy and accounting advisers. It is not a contract form or a conclusion about Indonesian, Singaporean, Philippine or other law. Start with the real entities, countries, product and customer data. For a bounded first sale, the [enterprise pilot guide](/blog/first-enterprise-pilot-southeast-asia-founder-guide) helps define the buyer and test before a full service agreement.
 
@@ -67,7 +67,7 @@ Describe the service in the terms a customer can observe. For a SaaS product: us
 | What is excluded? | Integrations, migration, custom reports or other work not priced |
 | How does scope change? | Written request, estimate, approver and start date |
 
-The [UNCITRAL cloud contract notes](https://uncitral.un.org/en/cloud/drafting%20a%20contract) discuss service characteristics, quality and performance as contract design questions. Do not copy a service-level figure from another provider or promise an uptime the product has not measured. If a buyer asks for a guarantee, check the architecture, support coverage, remedies and exclusions before agreeing. A measurable, narrower promise is easier to operate than a broad marketing phrase.
+The [UNCITRAL cloud contract notes](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/19-09103_eng.pdf) discuss service characteristics, quality and performance as contract design questions. Do not copy a service-level figure from another provider or promise an uptime the product has not measured. If a buyer asks for a guarantee, check the architecture, support coverage, remedies and exclusions before agreeing. A measurable, narrower promise is easier to operate than a broad marketing phrase.
 
 Specify the end of a pilot or project. Who decides whether the work is accepted, extended, paused or stopped? What happens to unused access, work in progress and customer data? The [first enterprise pilot guide](/blog/first-enterprise-pilot-southeast-asia-founder-guide) gives an end-decision worksheet. A demo success or verbal compliment should not silently become a production commitment.
 
@@ -105,7 +105,7 @@ These sources were checked 14 December 2026. They describe distinct regimes, not
 
 ## Decide how disagreements and exits are handled
 
-Ask which law governs the contract and separately where and how disputes would be heard. The [UNCITRAL guide on applicable law](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/20-04607_guide_commercial_contr_ebook.pdf) explains that a choice of forum is not necessarily the same as a choice of governing law. The [UNCITRAL cloud contract notes](https://uncitral.un.org/en/cloud/drafting%20a%20contract) list negotiation, mediation, arbitration and court proceedings as possible dispute routes. Which route is suitable depends on parties, value, enforcement and local advice.
+Ask which law governs the contract and separately where and how disputes would be heard. The [UNCITRAL guide on applicable law](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/20-04607_guide_commercial_contr_ebook.pdf) explains that a choice of forum is not necessarily the same as a choice of governing law. The [UNCITRAL cloud contract notes](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/19-09103_eng.pdf) list negotiation, mediation, arbitration and court proceedings as possible dispute routes. Which route is suitable depends on parties, value, enforcement and local advice.
 
 Review liability, remedies and termination together. A low fee cap may be unacceptable to a buyer handling sensitive data; an unlimited promise may be impossible for a small supplier to finance. Identify the realistic harm scenarios, available insurance, service controls and any mandatory rules. Ask counsel to test whether the clauses fit the product and the countries. Avoid copying a large customer's paper unchanged simply because the deal feels urgent.
 

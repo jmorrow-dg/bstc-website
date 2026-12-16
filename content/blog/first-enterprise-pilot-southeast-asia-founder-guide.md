@@ -2,7 +2,7 @@
 title: "First Enterprise Pilot in Southeast Asia: Founder Guide"
 slug: first-enterprise-pilot-southeast-asia-founder-guide
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -37,7 +37,7 @@ faq:
     answer: "Write the staffed hours and time zone, supported channels and issue types, named owner, escalation route, buyer dependencies and end date in the pilot brief. Test the response process with a practice case and price the actual coverage. Keep any unmeasured uptime or response guarantee out of the proposal."
 ---
 
-**A first enterprise pilot in Southeast Asia should be a small, paid test with a named buyer, a defined workflow and an agreed end decision.** Ask the buyer how its organisation approves vendors before promising a start date. [NIST's supplier-risk quick-start guide](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-cybersecurity-supply-chain-risk) describes due diligence and supplier requirements as part of technology purchasing; the exact process belongs to the buyer. A founder should prepare evidence for the real product and data, not assume every company in a country follows one checklist.
+**A first enterprise pilot in Southeast Asia should be a bounded test with a named buyer, a defined workflow, clear commercial terms and an agreed end decision.** Ask the buyer how its organisation approves vendors before promising a start date. [NIST's supplier-risk quick-start guide](https://www.nist.gov/publications/nist-cybersecurity-framework-20-quick-start-guide-cybersecurity-supply-chain-risk) describes due diligence and supplier requirements as part of technology purchasing; the exact process belongs to the buyer. A founder should prepare evidence for the real product and data, not assume every company in a country follows one checklist.
 
 This guide covers a commercial pilot, not a government procurement route or legal template. It complements the [BSTC B2B SaaS pricing guide](/blog/b2b-saas-pricing-emerging-markets-founder-guide-2026), which focuses on value metrics and billing, and the [customer-discovery guide](/blog/customer-discovery-southeast-asia-founders), which helps identify the task before a sale.
 
@@ -81,7 +81,7 @@ Treat the brief as a discussion aid. A qualified adviser should review the actua
 
 ### Define the support boundary before procurement
 
-Put staffed hours, time zone, channels, covered issues, owner, buyer dependencies, urgent escalation, exclusions and end date in the pilot brief. Ask procurement which terms belong in the order form. Run a practice case and time support and specialist effort before promising a response. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) compares resolution and staff effort; the [contract worksheet](/blog/cross-border-b2b-contract-questions-sea-2026) covers service terms. [UNCITRAL's cloud contract notes](https://uncitral.un.org/en/cloud/drafting%20a%20contract) address service performance. Leave unmeasured uptime and after-hours coverage out of the proposal, then review actual support load before expansion.
+Put staffed hours, time zone, channels, covered issues, owner, buyer dependencies, urgent escalation, exclusions and end date in the pilot brief. Ask procurement which terms belong in the order form. Run a practice case and time support and specialist effort before promising a response. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) compares resolution and staff effort; the [contract worksheet](/blog/cross-border-b2b-contract-questions-sea-2026) covers service terms. [UNCITRAL's cloud contract notes](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/19-09103_eng.pdf) address service performance. Leave unmeasured uptime and after-hours coverage out of the proposal, then review actual support load before expansion.
 
 ## Prepare a small vendor evidence pack
 
