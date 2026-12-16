@@ -2,11 +2,11 @@
 title: "Pre-Seed to Series A in SEA: Founder Playbook"
 slug: pre-seed-to-series-a-southeast-asia-founder-playbook-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "8 min"
+readTime: "11 min"
 tags: ["pre-seed", "seed", "series a", "fundraising", "southeast asia", "founders"]
 excerpt: "A stage-by-stage Southeast Asia fundraising workflow built from current investor criteria, with milestone, diligence and cross-border questions."
 keyTakeaways:
