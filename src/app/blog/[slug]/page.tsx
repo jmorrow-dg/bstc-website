@@ -216,7 +216,7 @@ export default async function BlogPostPage({
               </span>
               <span className="flex items-center gap-2">
                 <Calendar size={14} />
-                {new Date(p.date).toLocaleDateString("en-US", {
+                {new Date(p.date).toLocaleDateString("en-AU", {
                   year: "numeric",
                   month: "long",
                   day: "numeric",
