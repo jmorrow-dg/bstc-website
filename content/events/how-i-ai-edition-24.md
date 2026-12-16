@@ -29,7 +29,7 @@ seo:
 
 **How I AI, Edition 24.** BSTC's builder series at Seoul Soul Project. Check the [current BSTC event calendar](/events) for the next confirmed date.
 
-**Status check, 16 December 2026:** the [original Meetup entry](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) now lists a [replacement for this edition](https://www.meetup.com/bali-start-ups-tech-community/events/317836231/). [Luma](https://luma.com/n966ij43) also offers registration. Check the live listing before travelling. The format below is the published plan, not a recap of an event that has already taken place.
+**Status check, 16 December 2026:** the [original Meetup entry](https://www.meetup.com/bali-start-ups-tech-community/events/317409507/) was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) now lists a [replacement for this edition](https://www.meetup.com/bali-start-ups-tech-community/events/317836231/). [Luma](https://luma.com/n966ij43) also offers registration. Check the live listing before travelling. The format below is the published plan; a listing does not verify what happened later.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
