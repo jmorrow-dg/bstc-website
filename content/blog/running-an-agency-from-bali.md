@@ -2,7 +2,7 @@
 title: "Running an Agency from Bali: Founder Guide (2026)"
 slug: running-an-agency-from-bali
 date: "2026-10-26"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Lachlan McRitchie
 category: guide
 excerpt: "A source-led agency guide for Bali: check the visa that matches your work, plan client time zones, compare hiring routes and test a backup connection."
@@ -107,11 +107,11 @@ For hiring people outside Indonesia, check the worker's location, employment sta
 
 For pitches and workshops with a client in the room, book a coworking space that lists meeting rooms.
 
-- **BWork, Canggu and Uluwatu.** Its own site lists "Private Meeting Rooms" and says access to other areas needs booking or extra fees. It doesn't publish meeting room prices ([bwork.id](https://bwork.id), checked 26 Oct 2026).
-- **Tropical Nomad, Canggu.** Finns' coworking guide, updated 21 July 2026, lists air-conditioned meeting rooms ([Finns](https://finnsbeachclub.com/guides/best-coworking-in-canggu/), checked 26 Oct 2026). We couldn't load its own website on 26 Oct 2026.
-- **Others in the same Finns guide** with meeting or conference rooms listed: Setter, Nebula (a conference room for up to 20), Camp 308 and Ducat Space. Check directly before you book a client in.
+- **BWork, Canggu.** Its [current membership page](https://bwork.id/membership/canggu/) lists meeting-room sizes and hourly prices as well as focus-room allowances by pass (checked 16 Dec 2026). Ask which room is available for your meeting time before paying.
+- **Tropical Nomad, Canggu.** Its [own site](https://tropicalnomad.id/) lists a meeting room and 24-hour access (checked 16 Dec 2026). Confirm room size, booking terms and current price directly.
+- **Other workspaces.** Use the [source-led coworking comparison](/blog/best-coworking-spaces-bali-founders-2026) to make a shortlist, then obtain a room quote from the operator for your date and client needs.
 
-Dojo Bali and Outpost Canggu's coworking floor have closed, though older guides still list them. Our [coworking guide](/blog/best-coworking-spaces-bali-founders-2026) has the fuller comparison, and [how to meet founders in Bali](/blog/meet-founders-in-bali) lists the spaces we've confirmed open.
+[Dojo Bali says it closed in December 2022](https://dojobali.org/contact/). [Outpost's current coworking list](https://destinationoutpost.co/cowork/), checked 16 December 2026, shows two Ubud locations and no Canggu location; that absence does not establish when a Canggu floor stopped operating. Check the operator's current location list before booking a client meeting.
 
 ## Internet reliability and backups
 
