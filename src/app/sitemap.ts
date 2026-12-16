@@ -14,7 +14,8 @@ export const revalidate = 86400;
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const today = getBaliDate(now);
-  // A future event date is not a modification, so it gets no lastmod.
+  // Only a verified edit date can be a modification date. The event date is
+  // when the gathering starts, and announced is not necessarily the last edit.
   const eventLastModified = (date: string) =>
     today && isValidEventDate(date) && date <= today ? date : undefined;
   const events = await getAllEvents();
@@ -47,7 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const eventPages: MetadataRoute.Sitemap = events.filter((event) => event.frontmatter.pastList !== false).map((event) => ({
     url: `${BASE_URL}/events/${event.frontmatter.slug}`,
-    lastModified: eventLastModified(event.frontmatter.updated || event.frontmatter.date),
+    lastModified: event.frontmatter.updated ? eventLastModified(event.frontmatter.updated) : undefined,
     changeFrequency: getEventState(event.frontmatter, now) === "upcoming" ? "weekly" as const : "monthly" as const,
     priority: 0.7,
   }));
