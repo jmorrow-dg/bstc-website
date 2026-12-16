@@ -2,7 +2,7 @@
 title: "Philippine Startup Grants and Programmes in 2026"
 slug: philippines-startup-grants-programmes-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -10,7 +10,7 @@ readTime: "9 min"
 tags: ["philippines", "startup grants", "DICT", "DOST", "founders", "southeast asia"]
 excerpt: "Use the revised DICT Startup Grant Fund rules and dated DOST sector calls to screen Philippine startup support without assuming eligibility."
 keyTakeaways:
-  - "The revised DICT grant has three product-stage tracks and a November 2026 application announcement."
+  - "The revised DICT grant has three product-stage tracks; its agency call lists a 4 January 2027 application deadline."
   - "DICT's track eligibility requires a Filipino individual or a qualifying Philippine-national entity; a foreign founder must check the actual applicant."
   - "The DOST agriculture-sector 2026 call closed in April; health research support has its own conditions."
   - "Grant ceilings are maximums, with milestone tranches and reporting, not cash on application."
@@ -33,9 +33,9 @@ faq:
     answer: "Identify the specific host agency and benefit, then read its current call, applicant criteria, budget, selection route and written award terms. The Startup Philippines portal says verification may open eligibility, but registration or verification does not guarantee a grant or another individual benefit."
 ---
 
-**Start with the revised DICT Startup Grant Fund rules, then check sector-specific DOST calls.** The [Philippine Startup portal](https://startup.gov.ph/) announced a DICT call on 23 November 2026 after the [new DICT circular](https://resources.startup.gov.ph/startup-resources-production/uploads/Department_Circular_No__RMDC-001_s__2026_2dd48467-d163-46b5-bd0e-ebd78c64ff14.pdf) set three product-stage tracks. A separate [DOST agriculture and natural-resources 2026 call](https://pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/dost-pcaarrd-opens-call-for-2026-startup-grant-fund-program) closed in April. The programmes differ in applicant nationality, sector, readiness and timing. A portal headline is not a grant award.
+**Start with the revised DICT Startup Grant Fund rules, then check sector-specific DOST calls.** The [ICT Industry Development Bureau's public call](https://ph.linkedin.com/company/dict-iidb), checked 16 December 2026, lists an application window from **23 November 2026 to 4 January 2027**. The [new DICT circular](https://resources.startup.gov.ph/startup-resources-production/uploads/Department_Circular_No__RMDC-001_s__2026_2dd48467-d163-46b5-bd0e-ebd78c64ff14.pdf) sets three product-stage tracks. A separate [DOST agriculture and natural-resources 2026 call](https://pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/dost-pcaarrd-opens-call-for-2026-startup-grant-fund-program) closed in April. The programmes differ in applicant nationality, sector, readiness and timing. A call announcement is not a grant award.
 
-This guide is a dated screening worksheet, checked 14 December 2026. It does not establish that a specific application window remains open after the November announcement. Check the live call notice, its deadline and the agency's submission channel before applying. If a founder also needs a local operating structure, read the [Philippine company-options guide](/blog/philippine-company-options-overseas-founders-2026); company eligibility and a person's work permission remain separate.
+This guide is a dated screening worksheet, checked 16 December 2026. The announced DICT window closes on 4 January 2027; check the live call notice, any later change and the agency's submission channel before applying. If a founder also needs a local operating structure, read the [Philippine company-options guide](/blog/philippine-company-options-overseas-founders-2026); company eligibility and a person's work permission remain separate.
 
 ## TL;DR
 
@@ -47,13 +47,13 @@ This guide is a dated screening worksheet, checked 14 December 2026. It does not
 
 ## Find the current call, not just a programme listing
 
-The [Startup Philippines site](https://startup.gov.ph/) carries government announcements and a startup registration route. Its November 2026 DICT announcement said applications opened. The DICT circular says each Call for Applications must give the opening and closing dates, available tracks, ceilings, required documents, review windows and submission channel. It also says applications may be processed on a rolling basis during application periods, subject to funds. That does not mean a founder may send an application at any time without checking the live call.
+The [Startup Philippines site](https://startup.gov.ph/) carries government announcements and a startup registration route. The [ICT Industry Development Bureau's public call](https://ph.linkedin.com/company/dict-iidb) lists **4 January 2027** as the current closing date, with scheduled review windows. The DICT circular says each Call for Applications must give the opening and closing dates, available tracks, ceilings, required documents, review windows and submission channel. It also says applications may be processed on a rolling basis during application periods, subject to funds. That does not mean a founder may send an application at any time without checking the live call.
 
 Before drafting a proposal, save the latest call notice and circular, note the check date, identify the submission link and confirm whether the next review window has space and budget. Some programme directory entries show old start dates beside an “Open” label. A dated agency call and response from the programme office are stronger evidence than an undated badge.
 
 | Programme | Best initial fit | Status or limit to verify |
 | --- | --- | --- |
-| DICT Startup Grant Fund | Filipino applicant or qualifying Philippine-national entity with a staged digital product | November 2026 call and current window; track, documents and milestones |
+| DICT Startup Grant Fund | Filipino applicant or qualifying Philippine-national entity with a staged digital product | Agency call lists 4 January 2027 deadline; verify current notice, track, documents and milestones |
 | DOST-PCAARRD Startup Grant Fund | Agriculture, aquatic or natural-resource technology commercialisation | 2026 proposal window closed 15 April; await a new official call |
 | DOST-PCHRD health startup support | Eligible Filipino-owned health startup with R&D work | Health research, operational history and current council call |
 | Startup Philippines portal | Discovery, startup registration and programme updates | A listing does not confer funding or approval |
