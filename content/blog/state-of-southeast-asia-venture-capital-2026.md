@@ -2,7 +2,7 @@
 title: "Southeast Asia VC in 2026: Funding and Fund Fit"
 slug: state-of-southeast-asia-venture-capital-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -48,8 +48,9 @@ For a founder, the useful question is: **which investor's current stage, geograp
 |---|---|---|
 | DealStreetAsia and Kickstart Ventures, H1 2026 | US$7.25 billion, 217 transactions | A US$4.5 billion Series C round was a major part of value; transaction count fell to a multi-year low. |
 | DealStreetAsia DATA VANTAGE, Q3 2026 | US$2.15 billion, 91 deals | First quarter below 100 deals in its 2019-onward dataset; funding value fell 51% from Q2. |
+| DealStreetAsia DATA VANTAGE, November 2026 | US$84.56 million, 19 deals | A single month, reported 13 December; nine deals did not disclose size. It is not a full-year total or a like-for-like comparison with H1 or Q3. |
 
-Both rows come from [DealStreetAsia's H1 report page](https://media.dealstreetasia.com/reports/southeast-asia-startup-funding-report-h1-2026) and [Q3 report page](https://media.dealstreetasia.com/reports/southeast-asia-deal-review-q3-2026). These are different periods from the same publisher. Neither measures the chance that a new founder will raise. A quoted regional total can shift with one large disclosed round, and a low transaction count is especially relevant to founders who are comparing the breadth of activity.
+The H1 and Q3 rows come from [DealStreetAsia's H1 report page](https://media.dealstreetasia.com/reports/southeast-asia-startup-funding-report-h1-2026) and [Q3 report page](https://media.dealstreetasia.com/reports/southeast-asia-deal-review-q3-2026). The newer November row comes from its [13 December editor's note](https://media.dealstreetasia.com/stories/editors-take-the-week-that-was-dec-7-12-503770). These are different periods from the same publisher. None measures the chance that a new founder will raise. A quoted regional total can shift with one large disclosed round, and a low transaction count is especially relevant to founders who are comparing the breadth of activity.
 
 The [H1 report's accompanying DealStreetAsia analysis](https://media.dealstreetasia.com/stories/se-asia-vc-follow-on-funding-496161) says that, excluding the large Series C transaction, H1 funding was US$2.75 billion and fell 21% from H2 2025. It also reports a follow-on funding gap. These are the publisher's analysis and classifications, not a universal rule that Series A funding is unavailable. Use them to stress-test a plan that depends on an automatic next round.
 
