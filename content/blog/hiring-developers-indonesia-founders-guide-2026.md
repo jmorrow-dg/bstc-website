@@ -2,7 +2,7 @@
 title: "Hiring Developers in Indonesia: Founder Guide"
 slug: hiring-developers-indonesia-founders-guide-2026
 date: "2026-04-08"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
