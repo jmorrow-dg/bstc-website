@@ -45,7 +45,7 @@ seo:
     - kitas bali
 ---
 
-**Which visa fits a founder moving to Bali?** Start with the work you intend to do. Visiting for meetings, working remotely for an overseas employer and operating an Indonesian company have different permit questions. Indonesia's [official visa list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) is the starting point; this guide was checked on 14 December 2026. Obtain current advice for your application because visa pages and fees can change.
+**Which visa fits a founder moving to Bali?** Start with the work you intend to do. Visiting for meetings, working remotely for an overseas employer and operating an Indonesian company have different permit questions. Indonesia's [official visa list](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) is the starting point; this guide was updated on 16 December 2026. Obtain current advice for your application because visa pages and fees can change.
 
 ## TL;DR
 
@@ -127,4 +127,4 @@ The official visa list separates visit, remote worker and investor categories. A
 ### Can I stay in Bali long-term by making visa runs?
 Do not rely on a short exit and re-entry as a long-term residence or work plan. Each visa has its own entry, stay, extension and permitted-activity conditions; a new entry does not turn a visit permission into work permission. Check your current permit and lawful longer-stay options with immigration before it expires.
 
-*Information checked 14 December 2026 from the dated sources above. It is not legal or tax advice. Confirm current conditions with Indonesian immigration and qualified advisers before acting.*
+*Guide updated 16 December 2026 from the dated sources above. It is not legal or tax advice. Confirm current conditions with Indonesian immigration and qualified advisers before acting.*
