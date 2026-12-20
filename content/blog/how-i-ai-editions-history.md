@@ -72,7 +72,7 @@ These links preserve published dates, venues and planned formats. Without an org
 
 At the 20 December check, [Luma labelled Edition 24 a past event](https://luma.com/n966ij43). That label confirms the listing has elapsed, not what happened on the night.
 
-## Editions listed ahead on 14 December 2026
+## Later editions from the 14 December 2026 check
 
 The dated listings below are for Wednesdays, 6:00 to 9:00 PM WITA at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu. Free entry; order and pay for your own food and drinks. A listed date becomes an archive after it passes; use the current event page to check any change.
 
