@@ -1,7 +1,7 @@
 ---
 title: "How I AI Editions: Event History and Listed Dates"
 slug: how-i-ai-editions-history
-updated: "2026-12-16"
+updated: "2026-12-20"
 date: "2026-10-30"
 author: Bali Startup & Tech Community
 authorRole: Event organiser
@@ -64,10 +64,13 @@ Dates and venues below come from the linked event pages. This is an index of ela
 | [How I AI, Edition 21](/events/how-i-ai-edition-21) | 2026-11-25 | Seoul Soul Project, Canggu |
 | [How I AI, Edition 22](/events/how-i-ai-edition-22) | 2026-12-02 | Seoul Soul Project, Canggu |
 | [How I AI, Edition 23](/events/how-i-ai-edition-23) | 2026-12-09 | Seoul Soul Project, Canggu |
+| [How I AI, Edition 24](/events/how-i-ai-edition-24) | 2026-12-16 | Seoul Soul Project, Canggu |
 
 The [original 27 May Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/314360296/) calls that night Edition 6. Its site URL retains an older Edition 7 slug. A distinct 20 May Edition 6 or 27 May Edition 7 is not verified. The earlier How I Build with AI Edition 1 entry also needs a verified event record before inclusion. Edition 19 on 11 November was cancelled, so it is not counted as a past night.
 
 These links preserve published dates, venues and planned formats. Without an organiser record of proceedings, an attendee count or photo permission, they are listing archives rather than recaps. Add an actual outcome only when its source and permission can be checked.
+
+At the 20 December check, [Luma labelled Edition 24 a past event](https://luma.com/n966ij43). That label confirms the listing has elapsed, not what happened on the night.
 
 ## Editions listed ahead on 14 December 2026
 
@@ -75,7 +78,6 @@ The dated listings below are for Wednesdays, 6:00 to 9:00 PM WITA at Seoul Soul 
 
 | Edition | Date | Venue |
 |---|---|---|
-| [How I AI, Edition 24](/events/how-i-ai-edition-24) | 2026-12-16 | Seoul Soul Project, Canggu |
 | [How I AI, Edition 25](/events/how-i-ai-edition-25) | 2027-01-06 | Seoul Soul Project, Canggu |
 | [How I AI, Edition 26](/events/how-i-ai-edition-26) | 2027-01-13 | Seoul Soul Project, Canggu |
 | [How I AI, Edition 27](/events/how-i-ai-edition-27) | 2027-01-20 | Seoul Soul Project, Canggu |
