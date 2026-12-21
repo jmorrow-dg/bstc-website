@@ -67,7 +67,10 @@ const { response: sitemapResponse, html: xml } = await request(`${base}/sitemap.
 if (!sitemapResponse.ok) throw new Error(`Sitemap HTTP ${sitemapResponse.status}`);
 const entries = sitemapEntries(xml);
 const futureLastmods = entries.filter(entry => isFutureLastmod(entry.lastmod));
-const urls = entries.map(e => e.loc);
+const sitemapUrls = entries.map(e => e.loc);
+const isJoinUrl = url => new URL(url, base).pathname.replace(/\/+$/, '') === '/join';
+const skippedJoinUrls = sitemapUrls.filter(isJoinUrl);
+const urls = sitemapUrls.filter(url => !isJoinUrl(url));
 const rows = [];
 for (let i = 0; i < urls.length; i++) {
   const url = urls[i];
@@ -109,13 +112,13 @@ for (const path of removed) {
   } catch (error) { removedResults.push({ path, status: 0, error: error.message }); }
 }
 const result = { startedAt, finishedAt: new Date().toISOString(), sitemapStatus: sitemapResponse.status,
-  sitemapCount: urls.length, futureLastmods, rows, removedResults };
+  sitemapCount: sitemapUrls.length, skippedJoinUrls, futureLastmods, rows, removedResults };
 await writeFile(`${output}/serial-sweep.json`, JSON.stringify(result, null, 2));
 const count = predicate => rows.filter(predicate).length;
 const summary = [
   `# Live sitemap sweep, ${witaDate(new Date(startedAt))} (WITA)`, '',
   `Started: ${startedAt}. Finished: ${result.finishedAt}. At least 1.1 seconds between request starts.`,
-  `Sitemap: HTTP ${sitemapResponse.status}, ${urls.length} URLs, ${futureLastmods.length} future lastmod values.`, '',
+  `Sitemap: HTTP ${sitemapResponse.status}, ${sitemapUrls.length} URLs, ${urls.length} checked, ${skippedJoinUrls.length} /join entries skipped, ${futureLastmods.length} future lastmod values.`, '',
   `HTTP 200: ${count(r => r.status === 200)}. Non-200 or request error: ${count(r => r.status !== 200)}.`,
   `Missing or multiple canonicals: ${count(r => r.canonicalCount !== 1)}. Non-self canonical: ${count(r => r.canonical && r.canonical !== r.url)}. Noindex URLs in sitemap: ${count(r => r.noindex)}.`,
   `Pages without an owned join link: ${count(r => r.status === 200 && r.joinLinkCount === 0)}. Pages with a join link lacking src: ${count(r => r.joinWithoutSrc?.length)}.`,
@@ -136,4 +139,4 @@ const summary = [
   'This reads server HTML only. It does not measure browser layout, CSS visibility, Lighthouse or Search Console.', ''
 ].join('\n');
 await writeFile(`${output}/serial-sweep.md`, summary);
-console.log(JSON.stringify({ output, sitemapCount: urls.length, status200: count(r => r.status === 200), futureLastmods: futureLastmods.length, pagesWithJoinWithoutSrc: count(r => r.joinWithoutSrc?.length), flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
+console.log(JSON.stringify({ output, sitemapCount: sitemapUrls.length, checkedCount: urls.length, skippedJoinUrls, status200: count(r => r.status === 200), futureLastmods: futureLastmods.length, pagesWithJoinWithoutSrc: count(r => r.joinWithoutSrc?.length), flaggedPages: count(r => r.figureFlags?.length), removedResults }, null, 2));
