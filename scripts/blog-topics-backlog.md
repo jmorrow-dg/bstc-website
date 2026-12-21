@@ -202,3 +202,44 @@ Candidate signals (top runs next when the trigger fires):
 ## Recently published signals (auto-appended)
 
 - 2026-04-23 - end-of-subsidised-ai-claude-code-pricing-sea-founders-2026
+
+## Held tracked-question answers, 21 December 2026 (needs-josh)
+
+These are editorial drafts for existing owner pages, not topics for the scheduled writer and not approved site copy. Josh's typed SHIP in the main Grok Bot chat is required before any visible copy merge. Keep frontmatter FAQ answers identical to the visible answers if applied, and give each new `/join` placement a distinct `src` token. Do not create a second page for these questions.
+
+The source snapshot is `origin/main` at `bc0bee7193524ff241eda4accf9b45d1794758a8` and draft #39 at `3ce39d9f140241943b4d3b2a91dc465d186d5927`. Main's #113 cancelled How I AI Editions 25 to 28 and Drinks & Dinner #41 on 21 December, redirecting their routes; its next scheduled pages are Edition 29 on 3 February 2027 and dinner #42 on 11 February. Draft #39 still contains the cancelled January files and is conflicting with main. The 20 December B4 candidate that names Edition 25 on 6 January is superseded for event dates. This was checked from source and the merged PR record only; no live listing was opened under the static-only machine guard.
+
+### B4 owner: `/blog/digital-nomad-community-bali` after #102 and #51 release it
+
+Place the direct answer near the top, then include the same answer in frontmatter FAQ and a visible FAQ section. These exact questions are missing from both the main source and #39. Wording below is **needs-josh** and date-neutral until the next first-party listing check.
+
+| Tracked question | Held direct answer draft |
+| --- | --- |
+| Q09: Where do digital nomads network in Bali? | Digital nomads building a business can meet founders at BSTC's free Canggu builder nights and networking dinners. Check the current `/events` calendar for a dated gathering and its RSVP route before travelling. A coworking desk is a place to work, not a reservation for a founder event. Guests order and pay for their own food and drinks. |
+| Q10: I'm a remote founder moving to Bali. How do I meet other founders? | Choose a dated BSTC event in Canggu, follow its current RSVP instructions, say what you are building without a hard pitch, and follow up with people who want to stay in touch. Join through `/join` for the community chat. Check immigration and work conditions separately for your own activities. |
+| Q11: Which coworking spaces in Canggu have founder events? | At the 14 December 2026 source check, BWork's calendar showed a founder mastermind for 2 December, already past. That listing does not establish a future event at BWork or any other workspace. Check each space's current calendar for a dated session. BSTC's free Canggu builder gatherings have their own listings on `/events`; a desk pass is not an event RSVP. |
+| Q12: What's the best community for remote entrepreneurs in Bali? | No verified comparison establishes one best community for every remote entrepreneur. If you are building a business and want in-person founder conversations in Canggu, check BSTC's dated, free event listings and its community format. Compare those with other groups' current calendars and your own goals before choosing where to return. |
+
+### B5 owner: `/blog/bali-angel-investors-2026`
+
+Draft #39 already contains the three exact questions below in frontmatter FAQ and visible H2 answer sections. The blog template emits FAQPage from that frontmatter; the answers match the visible wording in the static source check. Main has no FAQ entries on this page. Keep these entries as the **needs-josh** draft, and bring Q13 closer to the top: its visible question starts about 339 body words in, while Q15 and Q14 start about 127 and 242 words in. No claim of a verified Bali angel directory, guaranteed investor attendance or a current BSTC pitch slot should be added.
+
+| Tracked question | Held FAQ answer already in #39 |
+| --- | --- |
+| Q13: How can I meet angel investors in Bali? | Start with founder conversations at a current event, then verify any investor's identity, mandate and interest before sharing a deck. BSTC does not publish a verified directory of Bali-based angels or promise investor attendance at a given night. |
+| Q14: Are there VCs or investor events in Bali? | Check current event listings and the organiser's published programme for a named investor or a pitch slot. BSTC's Canggu events are community gatherings, not investment meetings. A regional investor network may offer a separate application process. |
+| Q15: Where can I pitch my startup in Bali? | BSTC events in Canggu are for conversations, not formal pitch slots, and the rule is no hard selling. Check the BSTC events calendar for the next free gathering. For a formal pitch process, check a network's own application and selection criteria. |
+
+### Source-only integration queue after main #113 (held for integrator)
+
+The following is a per-file decision record, not permission for this lane to delete, merge or edit another owner's file. #39 is now `DIRTY` against main. Resolve the combined tree before any release and run the exact-head route gate when swap permits.
+
+| File or owner path | Proposed resolution |
+| --- | --- |
+| `content/events/how-i-ai-edition-25.md` through `how-i-ai-edition-28.md` | Preserve main #113's cancellation and redirect for each January date; do not restore #39's open RSVP pages. The four source files still exist on #39 because it has not integrated main. |
+| `content/events/networking-drinks-dinner-canggu-41.md` | Preserve main #113's cancelled January dinner and redirect to `/drinks-and-dinner`; do not restore #39's RSVP page. |
+| `content/blog/how-i-ai-editions-history.md` | #39's future-date table still links Editions 25 to 28 as scheduled. Move those dates out of upcoming language and record cancellation only with the 21 December organiser decision; keep any elapsed invitation distinct from an attendance recap. Lane 3 owns the file, but this order permits docs only. |
+| `content/events/networking-drinks-dinner-canggu-40.md` | Its closing line calls cancelled #41 the next listed dinner. Point readers to the current calendar or the next verified dinner after the cancellation is reconciled. Lane 3 owns the file, but this order permits docs only. |
+| `content/blog/digital-nomad-community-bali.md` | The saved B4 owner candidate mentions Edition 25 on 6 January. That example is superseded; use current dated listings after #102/#51 set the merge order and a source recheck is allowed. |
+| `content/blog/best-tech-events-bali.md`, `meet-founders-in-bali.md`, `tech-communities-in-bali.md` | #102 owns overlapping date language. Replace fixed Wednesday or expired December examples with a date-bound current calendar path; resolve #102's seven content conflicts without copying retired counts. |
+| `src/app/events/page.tsx`, `src/app/how-i-build-with-ai/page.tsx` | Lane 2 schema owner: the static `every Wednesday` text is inaccurate during the announced January break. Preserve dynamic next-event selection, and update metadata and answer wording through that owner. |
