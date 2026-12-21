@@ -172,8 +172,8 @@ export default async function HIWAPage() {
     {
       question: "What is How I AI in Canggu?",
       answer: next
-        ? `How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. The next night is ${next.title} on ${when}. Free entry. You order and pay for your own food and drinks at the venue.`
-        : "How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. Free entry. You order and pay for your own food and drinks at the venue.",
+        ? `How I AI is BSTC's free builder night at Seoul Soul Project in Canggu. The next listed night is ${next.title} on ${when}. Free entry. You order and pay for your own food and drinks at the venue.`
+        : "How I AI is BSTC's free builder night at Seoul Soul Project in Canggu. Check this page for the next listed date. Free entry. You order and pay for your own food and drinks at the venue.",
     },
     ...HIWA_FAQS,
   ];
@@ -182,7 +182,7 @@ export default async function HIWAPage() {
       getEventSeriesSchema({
         name: "How I AI",
         description:
-          "BSTC's free weekly AI builder night at Seoul Soul Project, Canggu, every Wednesday. Free entry.",
+          "BSTC's free AI builder nights at Seoul Soul Project, Canggu. Check the listed dates for the next edition. Free entry.",
         url: `${SITE.url}/how-i-build-with-ai`,
         next: nextSchema,
       }),
