@@ -71,6 +71,12 @@ const UNPUBLISHED = {
   "how-i-build-with-ai-edition-1": "/how-i-build-with-ai",
   "how-i-ai-edition-6": "/how-i-build-with-ai",
   "how-i-ai-edition-19": "/how-i-build-with-ai",
+  // Cancelled 21 Dec 2026: BSTC takes January 2027 off.
+  "how-i-ai-edition-25": "/how-i-build-with-ai",
+  "how-i-ai-edition-26": "/how-i-build-with-ai",
+  "how-i-ai-edition-27": "/how-i-build-with-ai",
+  "how-i-ai-edition-28": "/how-i-build-with-ai",
+  "networking-drinks-dinner-canggu-41": "/drinks-and-dinner",
 };
 
 test("no event carries a recap figure: no attended count, rating or takeaways", () => {
@@ -129,7 +135,7 @@ test("the cancelled Edition 19 (Wed 11 Nov 2026) counts as a held night nowhere"
 
 test("every upcoming night lists Meetup, Luma, BaliSquad and Nomeo, as Remote Builders does", () => {
   const upcoming = events.filter((e) => getEventState(e, NOW) === "upcoming");
-  assert.ok(upcoming.length >= 25, `only ${upcoming.length} upcoming nights`);
+  assert.ok(upcoming.length >= 20, `only ${upcoming.length} upcoming nights`);
   for (const e of upcoming) {
     const open = going.openPlatforms(eventRegistrationUrls(e));
     assert.deepEqual(open.map((p) => p.label), ["Meetup", "Luma", "BaliSquad", "Nomeo"], e.slug);

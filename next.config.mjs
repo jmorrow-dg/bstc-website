@@ -37,6 +37,20 @@ const nextConfig = {
         ? [{ source: `/how-i-build-with-ai/${slug}`, destination: hub, permanent: true }]
         : []),
     ]),
+    // BSTC takes January 2027 off: these five nights were cancelled on 21 Dec 2026.
+    // How I AI is back on Wed 3 Feb and the dinner on Thu 11 Feb 2027.
+    ...[
+      ["how-i-ai-edition-25", "/how-i-build-with-ai"],
+      ["how-i-ai-edition-26", "/how-i-build-with-ai"],
+      ["how-i-ai-edition-27", "/how-i-build-with-ai"],
+      ["how-i-ai-edition-28", "/how-i-build-with-ai"],
+      ["networking-drinks-dinner-canggu-41", "/drinks-and-dinner"],
+    ].flatMap(([slug, hub]) => [
+      { source: `/events/${slug}`, destination: hub, permanent: true },
+      ...(hub === "/how-i-build-with-ai"
+        ? [{ source: `/how-i-build-with-ai/${slug}`, destination: hub, permanent: true }]
+        : []),
+    ]),
     // Hackathon Edition #1 (14 Jun 2026) never ran, so its page came down on
     // 29 Nov 2026 (Lachlan). Old links land on the events list.
     {
