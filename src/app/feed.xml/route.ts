@@ -48,7 +48,7 @@ export async function GET() {
   });
 
   const allItems = [...postItems, ...eventItems].join("\n");
-  const feedTitle = xmlText(`${SITE.fullName} - BSTC Weekly`);
+  const feedTitle = xmlText(`${SITE.fullName} - Blog and Events`);
 
   // Confirmed true by Lachlan, 28 Oct 2026
   const feed = `<?xml version="1.0" encoding="UTF-8"?>

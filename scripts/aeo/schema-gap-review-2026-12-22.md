@@ -181,6 +181,8 @@ The strict JSON-LD checker already reported Event organiser and organiser-URL co
 
 The later strict-gate audit checked whether missing offers should fail. `getEventSchema` intentionally omits offers for past events, including archived editions nested in EventSeries, while advertising a zero-price offer for open future nights with valid RSVP URLs. The initial blanket missing-offer gate was reverted immediately after that source check. The strict checker requires free entry and a zero price for any present offer; offer presence on future listings remains a separate exact-head rendered check, NOT RUN under the Mac rule.
 
+The RSS channel title still said `BSTC Weekly` despite the approved January 2027 event break. This draft now calls it `Blog and Events`, which describes both item types without promising a weekly publishing or event cadence. The existing XML escaping still applies. This is public feed copy held for Josh's typed SHIP; a rendered feed parse remains NOT RUN under the static-only rule.
+
 ### FAQ parity gate coverage
 
 The draft FAQ parity checker previously enumerated blog and event Markdown routes plus only four main pages. It omitted FAQ-bearing `/how-i-build-with-ai`, `/community`, `/drinks-and-dinner` and all 14 city comparisons. Its source route list now includes those pages, deriving the city slugs from the existing comparison data and requiring at least two FAQ answers per city and one on each of the three added hubs. On the current source set it would check 93 routes: 35 blog, 37 event, 14 city and seven main routes. `node --check` and a 14-unique-slug source scan passed. The checker itself was NOT RUN against rendered pages under Josh's static-only Mac rule, so this is coverage preparation, not a FAQ parity pass.
