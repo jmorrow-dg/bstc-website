@@ -44,9 +44,9 @@ static-only instruction prevents browser collection in this session.
 
 The 9 Dec DataForSEO Indonesia desktop SERP pack sampled 38 different queries:
 BSTC appeared in organic results for 13 and as an AI Overview source for 14.
-Its query-by-query owner routing remains in `coverage-board-2026-12-18.md` in
-the lane's untracked measurement kit. The pack did not preserve the ranking
-BSTC URL, so its domain positions cannot be assigned to a page. The 18 Dec
+The assigned B1 to B5 target and query summary is in
+`baseline-2026-12-22.md`. The pack did not preserve the ranking BSTC URL,
+so its domain positions cannot be assigned to a page. The 18 Dec
 DataForSEO LLM Mentions aggregate used another query set and found zero BSTC
 domain mentions and 13 Meetup mentions. Neither product updates the 23 Nov
 manual Q01 to Q18 outcomes, and no provider call was made today.
