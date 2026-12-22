@@ -4,6 +4,15 @@ import { isIsoDateTimeWithZone } from "@/lib/schema";
 
 export const revalidate = 3600;
 
+function xmlText(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
 export async function GET() {
   const posts = await getAllBlogPosts();
   const events = await getAllEvents();
@@ -17,8 +26,8 @@ export async function GET() {
       <guid isPermaLink="true">${SITE.url}/blog/${p.slug}</guid>
       <pubDate>${new Date(p.date).toUTCString()}</pubDate>
       <description><![CDATA[${p.excerpt}]]></description>
-      <author>${p.author}</author>
-      <category>${p.category}</category>
+      <author>${xmlText(p.author)}</author>
+      <category>${xmlText(p.category)}</category>
     </item>`;
   });
 
@@ -39,12 +48,13 @@ export async function GET() {
   });
 
   const allItems = [...postItems, ...eventItems].join("\n");
+  const feedTitle = xmlText(`${SITE.fullName} - BSTC Weekly`);
 
   // Confirmed true by Lachlan, 28 Oct 2026
   const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${SITE.fullName} - BSTC Weekly</title>
+    <title>${feedTitle}</title>
     <link>${SITE.url}</link>
     <description>Blog posts, event updates and founder insights from Bali Startup &amp; Tech Community. ${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}).</description>
     <language>en</language>
@@ -52,7 +62,7 @@ export async function GET() {
     <atom:link href="${SITE.url}/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>${SITE.url}/images/logo.png</url>
-      <title>${SITE.fullName}</title>
+      <title>${xmlText(SITE.fullName)}</title>
       <link>${SITE.url}</link>
     </image>
 ${allItems}
