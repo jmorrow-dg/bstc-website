@@ -12,7 +12,7 @@ import {
   Utensils,
   ExternalLink,
 } from "lucide-react";
-import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, WHATSAPP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
+import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, MEMBERS_PLUS } from "@/lib/constants";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/ui/AnimatedSection";
 import { roomShareImage, withShareCard } from "@/lib/og";
 import { HERO_PHOTOS, SPONSOR_STRIP, photosByName } from "@/lib/event-photos";
@@ -97,7 +97,7 @@ const CHANNELS = [
   {
     icon: MessageCircle,
     title: "WhatsApp Community",
-    metric: `1,200+ members (${WHATSAPP_CHECKED})`,
+    metric: "Member chat",
     body: "Daily-active group of SEA-based founders, engineers, and investors.",
   },
   {
@@ -225,8 +225,7 @@ export default function SponsorsPage() {
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
               How I AI every Wednesday and a monthly networking dinner.{" "}
-              {STATS.members.toLocaleString()}+ Meetup members ({MEETUP_CHECKED}). 1,200+ on
-              WhatsApp ({WHATSAPP_CHECKED}).
+              {STATS.members.toLocaleString()}+ Meetup members ({MEETUP_CHECKED}).
               BSTC Weekly launches in November 2026 and the Remote Builders podcast
               is coming soon. Founders, engineers and investors building in Bali
               and across SEA.
@@ -269,7 +268,7 @@ export default function SponsorsPage() {
           <FadeInStagger className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
               { num: `${STATS.members.toLocaleString()}+`, label: `Meetup Members, ${MEETUP_CHECKED}` },
-              { num: "1,200+", label: `WhatsApp Members, ${WHATSAPP_CHECKED}` },
+              { num: "Member chat", label: "WhatsApp Community" },
               { num: "100+", label: "Per-Week Attendance" },
               { num: `${STATS.rating}★`, label: `from ${STATS.ratingCount} Meetup Ratings` },
             ].map((s) => (
