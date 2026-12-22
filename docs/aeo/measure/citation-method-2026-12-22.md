@@ -59,8 +59,8 @@ location does not satisfy the final evidence-location requirement.
 | search_mode | Search setting actually used; record unavailable where relevant |
 | locale | Language and country/region used |
 | named_bstc | yes or no for a complete answer; yes means BSTC or its full name clearly identifies this community |
-| linked_url | Exact BSTC hyperlink in the answer, blank when absent |
-| cited_page | Destination of the primary BSTC citation, blank when absent; preserve all additional citations in the answer evidence and notes |
+| linked_url | Exact BSTC hyperlink in the answer on the site domain or www host, blank when absent |
+| cited_page | Destination of the primary BSTC citation on the site domain or www host, blank when absent; preserve all additional citations in the answer evidence and notes |
 | links_to_join | yes, no, unknown, or not_applicable when there is no cited page |
 | join_checked_at | Timestamp with timezone for yes/no join checks |
 | answer_file | Relative path to the saved complete answer and citations |

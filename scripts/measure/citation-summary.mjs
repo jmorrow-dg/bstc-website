@@ -39,7 +39,13 @@ export function validDate(value) {
   return /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
 }
 function timestamp(value) { return /T.*(?:Z|[+-]\d\d:\d\d)$/.test(value) && !Number.isNaN(Date.parse(value)); }
-function url(value) { try { return ['http:', 'https:'].includes(new URL(value).protocol); } catch { return false; } }
+function bstcUrl(value) {
+  try {
+    const parsed = new URL(value);
+    return ['http:', 'https:'].includes(parsed.protocol) &&
+      ['balistartupandtech.com', 'www.balistartupandtech.com'].includes(parsed.hostname);
+  } catch { return false; }
+}
 export function summarise(log, runDate) {
   if (!validDate(runDate)) throw new Error('Use a valid run date: YYYY-MM-DD');
   for (const column of COLUMNS) if (!log.header.includes(column)) throw new Error(`Missing header: ${column}`);
@@ -59,7 +65,7 @@ export function summarise(log, runDate) {
     }
     if (!['yes', 'no'].includes(row.named_bstc)) throw new Error(`named_bstc must be yes or no: ${key}`);
     if (!row.answer_file || !row.search_mode || !row.locale || !row.model) throw new Error(`Missing answer evidence or environment: ${key}`);
-    if ([row.linked_url, row.cited_page].some(v => v && !url(v))) throw new Error(`Invalid HTTP URL: ${key}`);
+    if ([row.linked_url, row.cited_page].some(v => v && !bstcUrl(v))) throw new Error(`Linked URL and cited page must be BSTC URLs: ${key}`);
     if (!['yes', 'no', 'unknown', 'not_applicable'].includes(row.links_to_join)) throw new Error(`Invalid join observation: ${key}`);
     if (row.cited_page && row.links_to_join === 'not_applicable') throw new Error(`Cited page requires join check or unknown: ${key}`);
     if (!row.cited_page && row.links_to_join !== 'not_applicable') throw new Error(`No cited page: use not_applicable for join check: ${key}`);

@@ -38,7 +38,7 @@ test('unavailable answers are not scored as negative', () => {
 });
 test('rejects unverified join claims, bad IDs and incomplete answer evidence', () => {
   const row = observation();
-  for (const change of [{join_checked_at: ''}, {question_id: 'Q19'}, {engine: 'Other'}, {answer_file: ''}, {observed_at: '2026-11-02'}, {links_to_join: 'not_applicable'}, {linked_url: 'javascript:void(0)'}]) {
+  for (const change of [{join_checked_at: ''}, {question_id: 'Q19'}, {engine: 'Other'}, {answer_file: ''}, {observed_at: '2026-11-02'}, {links_to_join: 'not_applicable'}, {linked_url: 'javascript:void(0)'}, {linked_url: 'https://example.com/faq'}, {cited_page: 'https://other.balistartupandtech.com/faq'}]) {
     assert.throws(() => summarise(log([{ ...row, ...change }]), row.run_date));
   }
 });
