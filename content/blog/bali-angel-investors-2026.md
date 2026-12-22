@@ -46,6 +46,8 @@ BSTC events in Canggu are for conversations, not formal pitch slots, and the rul
 
 See the [next How I AI night and Networking Drinks & Dinner](/events). These are free community events, not guaranteed investor meetings or pitch slots. Attendees order and pay for their own food and drinks. Source needed for the old weekly attendance claim.
 
+If you are choosing a community gathering before applying to an investor network, compare the [dated Bali tech event formats](/blog/best-tech-events-bali). The event calendar remains the source for the current RSVP.
+
 ## Who invests in Bali startups?
 
 **Source needed** for a verified list of Bali-based angels, a named Bali startup investment, the amount invested and the date. A regional network's stated focus on Southeast Asia is evidence of its application scope, not proof that it has funded a company based in Bali. The examples below are routes to check, not a directory of confirmed Bali investors.

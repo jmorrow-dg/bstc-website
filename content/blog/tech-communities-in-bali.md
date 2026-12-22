@@ -150,7 +150,7 @@ Other-group rows last checked 25 October 2026; BSTC's February event dates check
 - **You want a structured accelerator:** Founder Institute, knowing it runs online.
 - **You want deep technical AI demos:** AI Tinkerers is the format to watch for, but confirm a Canggu date is actually listed first.
 
-Then read [how to meet founders and tech people in Bali](/blog/meet-founders-in-bali) for a first-week plan, and the [Bali tech events list](/events) for what's on.
+Then read [how to meet founders and tech people in Bali](/blog/meet-founders-in-bali) for a first-week plan, the [Bali tech events guide](/blog/best-tech-events-bali) to compare dated formats, and [what BSTC is](/blog/what-is-bstc) for the community ground rules. Use the [current event list](/events) for what's on.
 
 ## FAQ
 

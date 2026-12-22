@@ -44,6 +44,8 @@ The dated member snapshot is useful for understanding the scale of the Meetup gr
 
 Past event pages preserve what was advertised. Do not use an old invitation as a current RSVP or as proof of attendance, a talk or a specific outcome. The [events calendar](/events) is the route to the next dated listing.
 
+The [Bali tech events guide](/blog/best-tech-events-bali) compares the current builder and networking formats before you choose a night.
+
 ## How to take part
 
 1. [Join BSTC through the website](/join?src=blog-what-is-bstc-steps) for the owned community route. Joining is free.
