@@ -29,6 +29,15 @@ test("retired member figures are found without treating rupiah prices as members
   assert.match(auditPublicHtml("/events", html("<p>3,900+ across the two.</p>"))[0], /retired member figure 3,900/);
 });
 
+test("FAQ answers match visible text and rating schemas are refused", () => {
+  const schema = (value) => `<script type="application/ld+json">${JSON.stringify(value)}</script>`;
+  const faq = { "@type": "FAQPage", mainEntity: [{ acceptedAnswer: { text: "Join & meet founders." } }] };
+  assert.deepEqual(auditPublicHtml("/events", html("<p>Join &amp; meet founders.</p>" + schema(faq))), []);
+  assert.match(auditPublicHtml("/events", html("<p>Join later.</p>" + schema(faq)))[0], /FAQPage answer absent/);
+  assert.match(auditPublicHtml("/events", html(schema({ "@type": "Review" })))[0], /prohibited Review/);
+  assert.match(auditPublicHtml("/events", html(schema({ "@type": "AggregateRating" })))[0], /prohibited AggregateRating/);
+});
+
 test("join CTAs keep approved legacy tags and require page and position on new tags", () => {
   assert.deepEqual(auditJoinCtas("/community", '<a href="/join?src=community-hero">Join</a>'), []);
   assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example-inline">Join</a>'), []);

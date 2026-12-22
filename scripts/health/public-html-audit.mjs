@@ -4,13 +4,22 @@ import { pathToFileURL } from "node:url";
 export const ORIGIN = "https://www.balistartupandtech.com";
 const RETIRED = /(?<![\d,])(?:2,700|2,858|3,900|4,500|1,200)(?![\d,])/g;
 
+function decodeEntities(value) {
+  return value.replace(/&#(x[\da-f]+|\d+);|&(amp|quot|apos|lt|gt|nbsp);/gi, (match, code, name) => {
+    if (code) {
+      const point = code[0].toLowerCase() === "x" ? parseInt(code.slice(1), 16) : Number(code);
+      return point > 0 && point <= 0x10ffff ? String.fromCodePoint(point) : match;
+    }
+    return { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " " }[name.toLowerCase()];
+  });
+}
+
 function textOf(html) {
-  return html
+  return decodeEntities(html
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
     .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&nbsp;|&#160;/gi, " ")
-    .replace(/\s+/g, " ");
+    .replace(/<[^>]+>/g, " "))
+    .replace(/\s+/g, " ").trim();
 }
 
 function isSiteUrl(value) {
@@ -54,6 +63,19 @@ export function auditPublicHtml(route, html, canonicalRoute = route) {
 
   const blocks = jsonLd(html);
   if (blocks.includes(null)) issues.push(`${route}: invalid JSON-LD`);
+  const visible = textOf(html);
+  for (const type of ["AggregateRating", "Review"]) {
+    const count = blocks.flatMap((block) => objectsOfType(block, type)).length;
+    if (count) issues.push(`${route}: prohibited ${type} schema (${count})`);
+  }
+  for (const faq of blocks.flatMap((block) => objectsOfType(block, "FAQPage"))) {
+    for (const question of [faq.mainEntity].flat()) {
+      const answer = question?.acceptedAnswer?.text;
+      if (typeof answer !== "string" || !visible.includes(textOf(answer))) {
+        issues.push(`${route}: FAQPage answer absent from visible text: ${String(answer ?? "none").slice(0, 80)}`);
+      }
+    }
+  }
   const breadcrumbs = blocks.flatMap((block) => objectsOfType(block, "BreadcrumbList"));
   if (breadcrumbs.length > 1) issues.push(`${route}: ${breadcrumbs.length} BreadcrumbList blocks`);
   for (const breadcrumb of breadcrumbs) {
@@ -72,7 +94,7 @@ export function auditPublicHtml(route, html, canonicalRoute = route) {
 
   const metadata = [...html.matchAll(/<meta\b[^>]*\bcontent=["']([^"']+)["'][^>]*>/gi)]
     .map((match) => match[1]).join(" ");
-  for (const [where, content] of [["visible text", textOf(html)], ["metadata", metadata], ["JSON-LD", JSON.stringify(blocks)]]) {
+  for (const [where, content] of [["visible text", visible], ["metadata", metadata], ["JSON-LD", JSON.stringify(blocks)]]) {
     for (const match of content.matchAll(RETIRED)) {
       const around = content.slice(Math.max(0, match.index - 8), match.index + match[0].length + 55);
       if (/(?:\bRp\s*|[$€])$/i.test(content.slice(Math.max(0, match.index - 8), match.index))) continue;
