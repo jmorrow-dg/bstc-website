@@ -90,6 +90,7 @@ test('crawler fetches the selected local base while reporting canonical sitemap 
 test('reads sitemap lastmod and flags dates after today in WITA', () => {
   const entries = sitemapEntries('<urlset><url><loc>https://example.com/a</loc><lastmod>2027-01-14</lastmod></url><url><loc>https://example.com/b</loc></url></urlset>');
   assert.deepEqual(entries, [{ loc: 'https://example.com/a', lastmod: '2027-01-14' }, { loc: 'https://example.com/b', lastmod: '' }]);
+  assert.throws(() => sitemapEntries('<urlset><url><lastmod>2027-01-14</lastmod></url></urlset>'), /no loc/);
   const now = new Date('2026-11-05T17:00:00Z'); // 6 Nov, 1am WITA
   assert.equal(witaDate(now), '2026-11-06');
   assert.equal(isFutureLastmod('2026-11-06', now), false);

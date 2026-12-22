@@ -76,10 +76,11 @@ export function witaDate(date = new Date()) {
   return new Date(date.getTime() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 }
 export function sitemapEntries(xml) {
-  return [...xml.matchAll(/<url\b[^>]*>([\s\S]*?)<\/url>/gi)].map(m => ({
-    loc: decode(m[1].match(/<loc\b[^>]*>([\s\S]*?)<\/loc>/i)?.[1].trim() ?? ''),
-    lastmod: m[1].match(/<lastmod\b[^>]*>([\s\S]*?)<\/lastmod>/i)?.[1].trim() ?? '',
-  }));
+  return [...xml.matchAll(/<url\b[^>]*>([\s\S]*?)<\/url>/gi)].map(m => {
+    const loc = m[1].match(/<loc\b[^>]*>([\s\S]*?)<\/loc>/i)?.[1]?.trim();
+    if (!loc) throw new Error('Sitemap URL entry has no loc');
+    return { loc: decode(loc), lastmod: m[1].match(/<lastmod\b[^>]*>([\s\S]*?)<\/lastmod>/i)?.[1]?.trim() ?? '' };
+  });
 }
 export function requestUrlForSitemapLoc(loc, base) {
   const canonical = new URL(loc);
