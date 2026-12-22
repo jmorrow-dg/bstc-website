@@ -57,7 +57,7 @@ The previous nine-file conflict table predates #113. The initial 22 Dec merge-tr
 |---|---|
 | `public/llms.txt` | Keep #42's current event dates, approved member wording and owned join paths; review any new guide links separately. |
 | `public/robots.txt` | Keep #42's crawler groups and public share-image exception. |
-| `scripts/aeo/check-jsonld.mjs` | #39 deletes this file in the recursive merge preview while #42 has strengthened its Event organiser checks. Keep #42's checker and run it on the resolved exact head when runtime QA is allowed. |
+| `scripts/aeo/check-jsonld.mjs` | #39 deletes this file in the recursive merge preview while #42 has strengthened its Event organiser checks. Keep #42's checker: `scripts/aeo/check-faq-parity.mjs` imports its `visibleText` export, so dropping it also breaks the FAQ gate. Run both on the resolved exact head when runtime QA is allowed. |
 | `src/app/bali-vs/[city]/page.tsx` | Keep #42's single breadcrumb, visible FAQ, canonical and join attribution. |
 | `src/app/blog/[slug]/page.tsx` | Keep #42's single breadcrumb, update date, table scroll and join attribution; #39's guide text belongs in Markdown. |
 | `src/app/blog/page.tsx` | Added at the later #39 recheck: keep #42's shorter approved title/meta, visible-card ItemList, Australian date order and owned join source. The conflict comes from the branches' merge history; #39's final file matches main here. |
