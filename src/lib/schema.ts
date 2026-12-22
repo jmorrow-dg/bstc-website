@@ -19,9 +19,9 @@ export function getOrganizationSchema() {
     logo: {
       "@type": "ImageObject",
       "@id": `${SITE.url}#logo`,
-      url: `${SITE.url}/images/logo.svg`,
-      width: 512,
-      height: 512,
+      url: `${SITE.url}/images/logo.png`,
+      width: 248,
+      height: 216,
     },
     image: `${SITE.url}${OG_IMAGE_PATH}`,
     description: SITE.description,

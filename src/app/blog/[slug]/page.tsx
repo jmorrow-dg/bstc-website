@@ -70,7 +70,7 @@ function getArticleSchema(post: BlogFrontmatter) {
     publisher: {
       "@id": `${SITE.url}#organization`,
       "@type": "Organization",
-      logo: { "@type": "ImageObject", "@id": `${SITE.url}#logo`, url: `${SITE.url}/images/logo.svg` },
+      logo: { "@type": "ImageObject", "@id": `${SITE.url}#logo`, url: `${SITE.url}/images/logo.png` },
       name: SITE.fullName,
       url: SITE.url,
     },
