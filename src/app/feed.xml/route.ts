@@ -20,7 +20,9 @@ export async function GET() {
 
   const postItems = posts.map((post) => {
     const p = post.frontmatter;
-    return `    <item>
+    return {
+      publishedAt: Date.parse(p.date),
+      xml: `    <item>
       <title><![CDATA[${p.title}]]></title>
       <link>${SITE.url}/blog/${p.slug}</link>
       <guid isPermaLink="true">${SITE.url}/blog/${p.slug}</guid>
@@ -28,26 +30,36 @@ export async function GET() {
       <description><![CDATA[${p.excerpt}]]></description>
       <author>${xmlText(p.author)}</author>
       <category>${xmlText(p.category)}</category>
-    </item>`;
+    </item>`,
+    };
   });
 
   const eventItems = upcomingEvents.map((event) => {
     const e = event.frontmatter;
     // The event date is when the night starts, not when the listing was
     // published. Only a sourced announcement timestamp can be an RSS pubDate.
-    const pubDateLine = isIsoDateTimeWithZone(e.announced)
-      ? `\n      <pubDate>${new Date(e.announced).toUTCString()}</pubDate>`
+    const announcement = isIsoDateTimeWithZone(e.announced)
+      ? new Date(e.announced)
+      : null;
+    const pubDateLine = announcement
+      ? `\n      <pubDate>${announcement.toUTCString()}</pubDate>`
       : "";
-    return `    <item>
+    return {
+      publishedAt: announcement?.getTime() ?? 0,
+      xml: `    <item>
       <title><![CDATA[Event: ${e.title}]]></title>
       <link>${SITE.url}/events/${e.slug}</link>
       <guid isPermaLink="true">${SITE.url}/events/${e.slug}</guid>${pubDateLine}
       <description><![CDATA[${e.description}]]></description>
       <category>event</category>
-    </item>`;
+    </item>`,
+    };
   });
 
-  const allItems = [...postItems, ...eventItems].join("\n");
+  const allItems = [...postItems, ...eventItems]
+    .sort((a, b) => b.publishedAt - a.publishedAt)
+    .map((item) => item.xml)
+    .join("\n");
   const feedTitle = xmlText(`${SITE.fullName} - Blog and Events`);
 
   // Confirmed true by Lachlan, 28 Oct 2026
