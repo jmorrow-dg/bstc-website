@@ -96,7 +96,7 @@ const HOMEPAGE_FAQS: {
   {
     question: "Where does BSTC operate?",
     answer:
-      "BSTC meets in Canggu, Bali, Indonesia. Its Meetup community has 2,850+ members on Meetup from 100+ countries (28 Nov 2026).",
+      `BSTC meets in Canggu, Bali, Indonesia. It has ${MEMBER_FIGURE}.`,
   },
   {
     question: "What events does BSTC run?",
