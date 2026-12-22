@@ -347,6 +347,12 @@ export default async function Home() {
             {HOME_COUNTS.ratingCount} ratings. Nights held come from the Meetup
             event history, checked {MEETUP_CHECKED}.
           </p>
+          <p className="gl-score-note">
+            Start with our <Link className="gl-link" href="/blog/tech-communities-in-bali">guide to Bali startup and tech communities</Link>,{" "}
+            <Link className="gl-link" href="/blog/what-is-bstc">what BSTC is</Link>, or{" "}
+            <Link className="gl-link" href="/blog/meet-founders-in-bali">how to meet founders in Bali</Link>.{" "}
+            <a className="gl-link" href="/join?src=home-community-links">Join the community</a>.
+          </p>
           {growth && (
             <p className="gl-score-note gl-growth">
               <b>+{growth.count.toLocaleString("en-US")} new members</b> in the
