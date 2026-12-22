@@ -65,3 +65,28 @@ access, and owned `/join?src=` signups 14 calendar days later. Until then the
 check date is `source needed (merge date + 14 days)`. GSC and GA4 are
 `source needed`; the bstc-hub scoreboard path and Q-to-P map are
 `TODO(lachlan)`. No scoreboard figure yet.
+
+## 23 Dec status and owner routing
+
+No new Q01 to Q18 answer was collected on 23 Dec. The table above remains the
+dated 23 Nov Google sample plus the pending 21 Dec five-engine slots; it is
+not a current mention rate. The 28 Dec sheet is prepared with 90 pending
+slots and no inferred outcomes. The 9 Dec 38-query Indonesia SERP sample is
+at the inclusive end of its 14-day cache window today; the 18 Dec aggregate
+still reports zero BSTC-domain mentions on its separate query set. Neither
+source changes an individual Q row.
+
+Open owner work after the 22 Dec branch clean-up: B1 #40 and #116 must be
+folded under Josh's approved default, with #69's homepage overlap reviewed;
+B2 #42 and #39 need their event/template overlap resolved; B3 to B5 #39,
+#51, #71, #80 and #115 need owner and copy review. #49, #102 and #110 were
+closed unmerged, so they are not release inputs. Q14's proposed comparison
+line and investor-events FAQ were not approved and must stay out of page copy.
+The source audit's 31 exact inherited member-figure findings are accepted
+only for #117 tooling; they remain public content issues for the owners.
+
+| Measurement row | 23 Dec status | Next check |
+| --- | --- | --- |
+| Q01 to Q18 manual five-engine answers | 21 Dec: 90 pending; 28 Dec: 90 prepared and pending | Collect complete answers with dates and citation URLs; do not score pending as absent. |
+| B1 to B5 owner-page clicks and impressions | GSC source needed | 14 calendar days after each actual owner-page merge, if Josh grants read access. |
+| B1 to B5 owned `/join?src=` signups | No scoreboard figure yet; TODO(lachlan) bstc-hub path and Q-to-P map | Same post-merge date, using the owned signup definition and `src` attribution. |
