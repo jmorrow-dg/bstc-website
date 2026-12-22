@@ -90,3 +90,5 @@ The wider owned-page scan found a raw `STATS.members` JoinAction counter in Orga
 ### Machine-readable event resource correction
 
 The draft's `public/llms.txt` addition still listed Edition 24 as upcoming and cancelled January Edition 25 and dinner #41 as future nights. It also used blanket weekly wording through the break and repeated an unsupported weekly room-size figure from `/faq`. The resource now points to the approved source's next confirmed event, How I AI Edition 29 on 3 February 2027 at 18:00 Bali time, and sends date checks to `/events`. It retains the owned `/join?src=llms-events` path. This is public wording in a file also touched by #69 and #80; retain the `needs-josh` hold and reconcile the final resource line by line with those PRs. No cancelled event file was restored.
+
+The schedule block is explicitly dated 22 Dec 2026 so that its Edition 29 claim remains a historical source snapshot after that night passes. At merge, re-check the event files and update or remove the block if the date is no longer useful; `/events` remains the current schedule owner.
