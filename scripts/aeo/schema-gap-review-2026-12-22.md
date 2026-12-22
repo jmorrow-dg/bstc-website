@@ -28,6 +28,8 @@ Lever: acquisition through a dated, answerable `/events` page and its owned `/jo
 
 At the start of this evening pass the branch head was `10b008845cff75f159cd4978d12fd4214e13ac00`; main was its merge base. PR #42 is open and draft. PR #49 is an older draft stacked on an earlier #42 head, and PR #39 is a separate content draft. The initial merge-tree simulation found four content conflicts with #49, and eleven content conflicts plus five modify/delete conflicts with #39 before #39 incorporated main #113. The five deleted paths are the January 2027 event files removed by approved main PR #113; they must remain deleted. The simulated merge changed no worktree files. A later #39 recheck is below.
 
+At 23:23 AEDT, read-only GitHub checks found #49 and #110 CLOSED without merging; main was still `bc0bee7193524ff241eda4accf9b45d1794758a8`. #39 remains OPEN and draft at `e35069b9263409cec0cbddce5992b6add43837fa`; #80 remains OPEN and draft. #39's current diff to main no longer includes `/events` index, but the exact `git merge-tree --write-tree` against #42 still reports a content conflict there because of the branches' two-base history. The held January/Q05-Q08 copy remains outside the branch pending that resolution and Josh's typed SHIP. #49's previous integration choices are retained as historical evidence, not as an active branch merge request.
+
 ### SERP gap from the supplied data pack
 
 Source: DataForSEO Google organic and AI Overview SERPs, Indonesia, desktop, English, 9 Dec 2026, as transcribed in the 22 Dec brief. No competing page was opened under the static-only machine rule. The SERP pack establishes results and sometimes snippets, but not the full pages' answers or proof. The named teardown is kept in the handoff only.
