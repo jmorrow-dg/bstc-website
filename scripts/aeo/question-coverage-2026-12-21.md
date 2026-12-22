@@ -1,5 +1,7 @@
 # BSTC question coverage, static review, 21 Dec 2026
 
+**22 Dec 2026 source update:** This table is a historical 21 Dec snapshot. Draft #42 now includes approved main #113, so the cancelled January 2027 event files are absent. The next listed free night is How I AI Edition 29 on 3 February 2027. The 21 Dec rows below that say #42 still contains January files or instruct a future #113 merge are superseded by `schema-gap-review-2026-12-22.md`. Exact Q05 to Q08 answers and FAQPage remain held outside the repo while #49 overlaps `/events`.
+
 **1 - AEO SCHEMA (handover BSTC-2).** This is a source and draft review for the frozen Q01 to Q18 questions in `~/orca/evidence/bstc/citations/kit/prompt-map.csv`. The live site, rendered HTML and JSON-LD were **not checked** under the high-swap static-only guard. `origin/main` source was inspected as a live-source proxy, not as proof of the deployed page. Draft means this lane's open PR #42 at `713b2dca8b1e7b8f0dd3f53b18367045df70c1bc`. The exact-question result is the same on main source and #42 for all 18 questions. An answer on another page does not make the assigned owner page complete.
 
 The 21 Dec citation log has 90 pending rows and no observed answers. The latest completed sample is **Google AI Overview on 23 Nov 2026**, in a signed-in local search profile. Other engines were unavailable. The last-result column below describes only that historical sample; it is not a 21 Dec result. Source: `~/orca/evidence/bstc/citations/citation-log-2026-11-23.csv` and `citations/2026-12-21/weekly-note-2026-12-21.md`.
