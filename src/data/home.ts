@@ -52,12 +52,12 @@ export const HOME_GUIDE_LINKS: { href: string; label: string }[] = [
 export const FORMATS = [
   {
     title: "Networking Night",
-    desc: "Founders, engineers and investors meet for introductions and conversations over drinks and dinner each month.",
+    desc: "Founders, engineers and investors meet for introductions and conversations over drinks and dinner. Check the event calendar for the next date.",
     image: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg",
     alt: "A packed room at a Bali Startup & Tech night in Canggu",
     href: "/events",
     linkLabel: "See upcoming dinners",
-    badge: "Monthly",
+    badge: "See dates",
     imagePosition: "50% 50%",
   },
   {
@@ -68,7 +68,7 @@ export const FORMATS = [
     alt: "A speaker talking to a packed garden of founders at a Bali Startup & Tech night",
     href: "/how-i-build-with-ai",
     linkLabel: "About How I AI",
-    badge: "Every Wednesday",
+    badge: "See dates",
     imagePosition: "50% 50%",
   },
 ] as const;

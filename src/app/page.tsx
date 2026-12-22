@@ -7,6 +7,7 @@ import { getFAQSchema } from "@/lib/schema";
 import {
   fixtureLabel,
   fixtureWhen,
+  formatBaliDate,
   formatLongDate,
   formatReadTime,
   toFixture,
@@ -100,7 +101,7 @@ const HOMEPAGE_FAQS: {
   {
     question: "What events does BSTC run?",
     answer:
-      `BSTC runs weekly How I AI builder nights and monthly networking drinks and dinner in Canggu. Every BSTC event is free; you order and pay for your own food and drinks. See upcoming nights at ${EVENTS_URL}.`,
+      `BSTC runs How I AI builder nights and networking drinks and dinner in Canggu. Every BSTC event is free; you order and pay for your own food and drinks. See upcoming dates at ${EVENTS_URL}.`,
     links: [{ href: "/events", label: "Upcoming events" }],
   },
   {
@@ -204,11 +205,16 @@ export default async function Home() {
   const latestSignal = orderedPosts.find(
     (p) => p.frontmatter.category === "thought-leadership"
   );
-  const fixtures = getUpcomingEvents(allEvents)
+  const upcomingFixtures = getUpcomingEvents(allEvents)
     .map(toFixture)
-    .filter((f): f is Fixture => f !== null)
-    .slice(0, 4);
+    .filter((f): f is Fixture => f !== null);
+  const fixtures = upcomingFixtures.slice(0, 4);
   const next = fixtures[0];
+  const nextHowIAI = upcomingFixtures.find((f) => f.slug.startsWith("how-i-ai-edition-"));
+  const nextDinner = upcomingFixtures.find((f) => f.isDinner);
+  const januaryPauseReturn = nextHowIAI?.slug === "how-i-ai-edition-29"
+    ? formatBaliDate(nextHowIAI.isoStart)
+    : null;
   const faqSchema = getFAQSchema(HOMEPAGE_FAQS);
 
   // Guides hub: every post, grouped by topic; unlisted posts go last.
@@ -257,9 +263,19 @@ export default async function Home() {
               <a className="gl-link" href="/join?src=home-biggest">join the community</a>.
             </p>
             <p className="gl-hero-ai">
-              <b>How I AI runs every Wednesday</b> at Seoul Soul Project in
-              Canggu. Builders show the AI tools, workflows and revenue behind
-              what they ship. Free to come.{" "}
+              {januaryPauseReturn ? (
+                <>
+                  <b>How I AI is paused in January 2027.</b> The next confirmed
+                  builder night is Edition 29 on {januaryPauseReturn} at Seoul Soul
+                  Project in Canggu. Free to attend.{" "}
+                </>
+              ) : (
+                <>
+                  <b>How I AI builder nights</b> bring people together in Canggu
+                  to share the tools and workflows behind what they ship. Check
+                  the next listed date.{" "}
+                </>
+              )}
               <Link className="gl-link" href="/how-i-build-with-ai">
                 See How I AI
               </Link>
@@ -362,12 +378,12 @@ export default async function Home() {
               <dd>Free</dd>
             </div>
             <div>
-              <dt>How I AI builder nights</dt>
-              <dd className="gl-red">Weekly</dd>
+              <dt>Next How I AI builder night</dt>
+              <dd className="gl-score-figure gl-red">{nextHowIAI?.shortDate ?? "See events"}</dd>
             </div>
             <div>
-              <dt>networking drinks and dinner</dt>
-              <dd>Monthly</dd>
+              <dt>Next networking drinks and dinner</dt>
+              <dd className="gl-score-figure">{nextDinner?.shortDate ?? "See events"}</dd>
             </div>
           </dl>
           <p className="gl-score-note">
@@ -517,8 +533,9 @@ export default async function Home() {
               <h2 id="hg-title">Two ways to connect</h2>
             </div>
             <p>
-              Monthly networking nights. Live AI builds every Wednesday. Every format
-              designed for signal over noise.
+              Builder nights and networking drinks and dinner. Check the
+              calendar for the next dates. Every format is designed for signal
+              over noise.
             </p>
           </div>
           <div className="gl-rooms">
@@ -530,8 +547,8 @@ export default async function Home() {
                 sizes="(max-width: 760px) 100vw, 66vw"
               />
               <figcaption className="gl-stat">
-                <b>Weekly</b>
-                <span>How I AI builder nights</span>
+                <b>{nextHowIAI?.shortDate.replace(/^\w{3} /, "") ?? "Dates"}</b>
+                <span>Next How I AI builder night</span>
               </figcaption>
             </figure>
             <figure className="gl-room gl-room-b">
@@ -542,8 +559,8 @@ export default async function Home() {
                 sizes="(max-width: 760px) 100vw, 33vw"
               />
               <figcaption className="gl-stat">
-                <b>Monthly</b>
-                <span>networking drinks and dinner</span>
+                <b>{nextDinner?.shortDate.replace(/^\w{3} /, "") ?? "Dates"}</b>
+                <span>Next networking drinks and dinner</span>
               </figcaption>
             </figure>
           </div>
