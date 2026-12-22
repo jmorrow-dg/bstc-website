@@ -1,7 +1,7 @@
 ---
 title: "Bali Angel Investors: How Founders Find a Pitch Route"
 slug: bali-angel-investors-2026
-updated: "2026-12-16"
+updated: "2026-12-22"
 date: "2026-06-08"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -30,31 +30,29 @@ faq:
 
 For a Bali founder seeking **angel investors**, separate community introductions from a formal pitch process. On 14 December 2026, [BANSEA's published investment criteria](https://www.bansea.org/invest) accepted startups with a Singapore or Southeast Asia strategy and described submission, review and invitation to pitch as separate steps. That does not prove it has funded a Bali startup. Meet builders at [BSTC's free Canggu events](/events), then check an investor network's own current criteria before applying. [Join Bali Startup & Tech Community for free](/join?src=blog-bali-angel-investors-2026-answer).
 
-## Meet founders before approaching investors
+## How can I meet angel investors in Bali?
 
-See the [next How I AI night and Networking Drinks & Dinner](/events). These are free community events, not guaranteed investor meetings or pitch slots. Attendees order and pay for their own food and drinks. Source needed for the old weekly attendance claim.
-
-## Where can I pitch my startup in Bali?
-
-BSTC events in Canggu are for conversations, not formal pitch slots, and the rule is no hard selling. Check the BSTC events calendar for the next free gathering. For a formal pitch process, check a network's own application and selection criteria.
-
-## Who invests in Bali startups?
-
-**Source needed** for a verified list of Bali-based angels, a named Bali startup investment, the amount invested and the date. A regional network's stated focus on Southeast Asia is evidence of its application scope, not proof that it has funded a company based in Bali. The examples below are routes to check, not a directory of confirmed Bali investors.
+Start with founder conversations at a current event, then verify any investor's identity, mandate and interest before sharing a deck. BSTC does not publish a verified directory of Bali-based angels or promise investor attendance at a given night.
 
 ## Are there VCs or investor events in Bali?
 
 Check current event listings and the organiser's published programme for a named investor or a pitch slot. BSTC's Canggu events are community gatherings, not investment meetings. A regional investor network may offer a separate application process.
 
+## Where can I pitch my startup in Bali?
+
+BSTC events in Canggu are for conversations, not formal pitch slots, and the rule is no hard selling. Check the BSTC events calendar for the next free gathering. For a formal pitch process, check a network's own application and selection criteria.
+
+## Meet founders before approaching investors
+
+See the [next How I AI night and Networking Drinks & Dinner](/events). These are free community events, not guaranteed investor meetings or pitch slots. Attendees order and pay for their own food and drinks. Source needed for the old weekly attendance claim.
+
+## Who invests in Bali startups?
+
+**Source needed** for a verified list of Bali-based angels, a named Bali startup investment, the amount invested and the date. A regional network's stated focus on Southeast Asia is evidence of its application scope, not proof that it has funded a company based in Bali. The examples below are routes to check, not a directory of confirmed Bali investors.
+
 ## Is there a pitch night in Bali for startups?
 
 We have not verified a currently scheduled Bali pitch night with a named organiser and application route. BSTC's free builder nights are not pitch nights. Check the events calendar for community gatherings and each investor network's own site for formal pitch days.
-
-## How can I meet angel investors in Bali?
-
-Start with founder conversations at a current event, then verify any investor's identity, mandate and interest before sharing a deck. BSTC does not publish a verified directory of Bali-based angels or promise investor attendance at a given night.
-
-
 
 Founders building from Bali may consider angels, networks, accelerators or venture funds, depending on their business and stage. Source needed for the earlier example raise amount and the claim that angels are almost always the answer.
 
