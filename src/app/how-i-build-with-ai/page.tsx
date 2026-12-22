@@ -255,6 +255,9 @@ export default async function HIWAPage() {
             <a href="/join?src=how-i-ai-hero" className="inline-flex items-center gap-2 text-brand-red font-medium mt-6">
               Join the community <ArrowRight size={16} aria-hidden="true" />
             </a>
+            <Link href="/events" className="block text-sm text-brand-grey hover:text-brand-red mt-3">
+              Explore all BSTC events in Bali
+            </Link>
           </div>
           <HeroPhoto name={HERO_PHOTOS.howIBuildWithAi} className="max-w-xl lg:max-w-none" />
         </div>
