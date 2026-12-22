@@ -58,15 +58,22 @@ function getArticleSchema(post: BlogFrontmatter) {
     description: post.excerpt,
     datePublished: post.date,
     dateModified: post.updated || post.date,
-    author: {
-      "@type": "Person",
-      ...(FOUNDERS.some((f) => f.name === post.author) && {
-        "@id": personId(post.author),
-        url: `${SITE.url}/leadership`,
-      }),
-      name: post.author,
-      ...(post.authorRole && { jobTitle: post.authorRole }),
-    },
+    author: post.author === SITE.fullName
+      ? {
+          "@type": "Organization",
+          "@id": `${SITE.url}#organization`,
+          name: SITE.fullName,
+          url: SITE.url,
+        }
+      : {
+          "@type": "Person",
+          ...(FOUNDERS.some((f) => f.name === post.author) && {
+            "@id": personId(post.author),
+            url: `${SITE.url}/leadership`,
+          }),
+          name: post.author,
+          ...(post.authorRole && { jobTitle: post.authorRole }),
+        },
     publisher: {
       "@id": `${SITE.url}#organization`,
       "@type": "Organization",
