@@ -106,7 +106,7 @@ export default async function EventPage({
     description: e.description,
     date: e.date,
     time: e.time,
-    series: e.series,
+    series: e.type === "how-i-build-with-ai" ? "how-i-ai" : e.series,
     venue: e.venue,
     url: `${SITE.url}/events/${e.slug}`,
     image: e.coverImage,
@@ -153,6 +153,11 @@ export default async function EventPage({
             { label: e.title },
           ]}
         />
+        {e.type === "how-i-build-with-ai" && (
+          <Link href="/how-i-build-with-ai" className="text-sm text-brand-grey hover:text-brand-white transition-colors">
+            How I AI series
+          </Link>
+        )}
         <Link
           href="/events"
           className="inline-flex items-center gap-2 text-sm text-brand-grey hover:text-brand-white transition-colors"

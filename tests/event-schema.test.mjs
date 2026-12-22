@@ -59,7 +59,7 @@ function schemaFor(e, now = NOW) {
       time: e.time,
       endTime: e.endTime,
       venueAddress: e.venueAddress,
-      series: e.series,
+      series: e.type === "how-i-build-with-ai" ? "how-i-ai" : e.series,
       venue: e.venue,
       url: `${SITE.url}/events/${e.slug}`,
       image: e.coverImage,
@@ -181,6 +181,19 @@ test("How I AI edition 22 schema is Wednesday 2 December 2026, free, at Seoul So
   assert.equal(s.organizer.name, "Seoul Soul Project");
 });
 
+test("next listed How I AI night is Edition 29 on 3 February 2027, with a series back-link", () => {
+  const e = events.find((event) => event.slug === "how-i-ai-edition-29");
+  assert.ok(e, "Edition 29 markdown is missing");
+  const s = schemaFor(e, new Date("2026-12-22T08:00:00+08:00"));
+  assert.equal(s.startDate, "2027-02-03T18:00:00+08:00");
+  assert.equal(s.eventStatus, "https://schema.org/EventScheduled");
+  assert.equal(s.superEvent?.["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
+  assert.equal(s.url, `${SITE.url}/events/how-i-ai-edition-29`);
+  for (const slug of ["how-i-ai-edition-25", "how-i-ai-edition-26", "how-i-ai-edition-27", "how-i-ai-edition-28", "networking-drinks-dinner-canggu-41"]) {
+    assert.ok(!events.some((event) => event.slug === slug), `${slug}: cancelled January file returned`);
+  }
+});
+
 test("on 1 Dec 2026 the next How I AI is edition 22 and the next dinner is Canggu #40", () => {
   const today = "2026-12-01";
   const upcoming = events
@@ -217,6 +230,8 @@ test("the How I AI EventSeries organiser is the venue with its url, so the built
   assert.ok(series);
   assert.equal(series.organizer.name, "Seoul Soul Project");
   assert.equal(series.organizer.url, ORGANIZER_URLS["Seoul Soul Project"]);
+  assert.equal(series["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
+  assert.deepEqual(series.subEvent, [next]);
   assert.deepEqual(organizerProblems(series, { requireName: true }), []);
 });
 

@@ -38,6 +38,16 @@ export function getOrganizationSchema() {
       addressRegion: "Bali",
       addressCountry: "ID",
     },
+    location: {
+      "@type": "Place",
+      name: SITE.location,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Canggu",
+        addressRegion: "Bali",
+        addressCountry: "ID",
+      },
+    },
     areaServed: [
       { "@type": "Country", name: "Indonesia" },
       { "@type": "Country", name: "Singapore" },
@@ -287,18 +297,21 @@ export function getEventItemListSchema(
   };
 }
 
-// The series page's EventSeries. Organiser and location are copied from the
-// next real night (the venue), and that night is subEvent.
+// The series page's EventSeries keeps its identity as editions change.
+// Organiser and location come from the next listed night; archived editions
+// retain their own dates and canonical URLs in subEvent.
 export function getEventSeriesSchema(params: {
   name: string;
   description: string;
   url: string;
   next: NonNullable<ReturnType<typeof getEventSchema>>;
+  archived?: NonNullable<ReturnType<typeof getEventSchema>>[];
 }) {
   if (!params.next.organizer?.url) return null;
   return {
     "@context": "https://schema.org",
     "@type": "EventSeries",
+    "@id": HOW_I_AI_SERIES_ID,
     name: params.name,
     description: params.description,
     url: params.url,
@@ -307,7 +320,7 @@ export function getEventSeriesSchema(params: {
     organizer: params.next.organizer,
     ...(params.next.contributor && { contributor: params.next.contributor }),
     location: params.next.location,
-    subEvent: params.next,
+    subEvent: [params.next, ...(params.archived ?? [])],
   };
 }
 
@@ -326,6 +339,7 @@ export function schemaEventFromListing(
     rsvpUrl?: string;
     announced?: string;
     organizer?: string | { name: string; url?: string };
+    type?: string;
   },
   photo?: string
 ) {
@@ -342,6 +356,7 @@ export function schemaEventFromListing(
     rsvpUrl: event.rsvpUrl,
     announced: event.announced,
     organizer: getEventOrganizer(event),
+    series: event.type === "how-i-build-with-ai" ? "how-i-ai" : undefined,
     photo,
   };
 }
