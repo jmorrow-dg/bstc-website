@@ -81,6 +81,10 @@ export function sitemapEntries(xml) {
     lastmod: m[1].match(/<lastmod\b[^>]*>([\s\S]*?)<\/lastmod>/i)?.[1].trim() ?? '',
   }));
 }
+export function requestUrlForSitemapLoc(loc, base) {
+  const canonical = new URL(loc);
+  return new URL(`${canonical.pathname}${canonical.search}`, `${base.replace(/\/$/, '')}/`).href;
+}
 export function isFutureLastmod(lastmod, now = new Date()) {
   return Boolean(lastmod) && !Number.isNaN(Date.parse(lastmod)) && witaDate(new Date(lastmod)) > witaDate(now);
 }

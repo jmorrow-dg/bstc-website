@@ -3,7 +3,12 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { crawl, inspect, isFutureLastmod, sitemapEntries, staticA11y, witaDate } from './crawl.mjs';
+import { crawl, inspect, isFutureLastmod, requestUrlForSitemapLoc, sitemapEntries, staticA11y, witaDate } from './crawl.mjs';
+
+test('sitemap routes use the selected target origin during a local sweep', () => {
+  assert.equal(requestUrlForSitemapLoc('https://www.balistartupandtech.com/events?q=1', 'http://localhost:3000'), 'http://localhost:3000/events?q=1');
+  assert.equal(requestUrlForSitemapLoc('https://www.balistartupandtech.com/', 'https://www.balistartupandtech.com'), 'https://www.balistartupandtech.com/');
+});
 
 test('extracts SEO, structured data and normalised outlinks', () => {
   const row = inspect(`<title>A &amp; B</title><meta content='A &quot;description&quot;' name='description'><meta name="robots" content="noindex"><link rel="canonical" href="https://example.com/"><body><h1>Heading</h1><script type="application/ld+json">{"@graph":[{"@type":"BreadcrumbList"},{"@type":["Article","Thing"]}]}</script><script>invisible \u2014</script><p>Visible &ndash; text</p><a href="/target?q=1#part">Target</a><a href="/target">Duplicate</a></body>`, 'https://example.com/');

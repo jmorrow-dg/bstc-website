@@ -4,7 +4,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { resolve } from 'node:path';
-import { attrs, inspect, decode, isFutureLastmod, sitemapEntries, witaDate } from './crawl.mjs';
+import { attrs, inspect, decode, isFutureLastmod, requestUrlForSitemapLoc, sitemapEntries, witaDate } from './crawl.mjs';
 import { figureFlags } from './figure-flags.mjs';
 
 const base = (process.argv[2] ?? 'https://www.balistartupandtech.com').replace(/\/$/, '');
@@ -75,7 +75,10 @@ const rows = [];
 for (let i = 0; i < urls.length; i++) {
   const url = urls[i];
   try {
-    const { response, html } = await request(url);
+    // Sitemap locations are canonical production URLs. Read the same paths
+    // from the requested base so a localhost sweep tests the built head.
+    const requestUrl = requestUrlForSitemapLoc(url, base);
+    const { response, html } = await request(requestUrl);
     const data = inspect(html, response.url, Object.fromEntries(response.headers));
     const visible = data.visibleText;
     const answers = faqAnswers(html);
@@ -111,13 +114,13 @@ for (const path of removed) {
     removedResults.push({ path, status: response.status, location: response.headers.get('location'), inSitemap: urls.includes(`${base}${path}`) });
   } catch (error) { removedResults.push({ path, status: 0, error: error.message }); }
 }
-const result = { startedAt, finishedAt: new Date().toISOString(), sitemapStatus: sitemapResponse.status,
+const result = { startedAt, finishedAt: new Date().toISOString(), targetBase: base, sitemapStatus: sitemapResponse.status,
   sitemapCount: sitemapUrls.length, skippedJoinUrls, futureLastmods, rows, removedResults };
 await writeFile(`${output}/serial-sweep.json`, JSON.stringify(result, null, 2));
 const count = predicate => rows.filter(predicate).length;
 const summary = [
   `# Live sitemap sweep, ${witaDate(new Date(startedAt))} (WITA)`, '',
-  `Started: ${startedAt}. Finished: ${result.finishedAt}. At least 1.1 seconds between request starts.`,
+  `Started: ${startedAt}. Finished: ${result.finishedAt}. Request target: ${base}. At least 1.1 seconds between request starts.`,
   `Sitemap: HTTP ${sitemapResponse.status}, ${sitemapUrls.length} URLs, ${urls.length} checked, ${skippedJoinUrls.length} /join entries skipped, ${futureLastmods.length} future lastmod values.`, '',
   `HTTP 200: ${count(r => r.status === 200)}. Non-200 or request error: ${count(r => r.status !== 200)}.`,
   `Missing or multiple canonicals: ${count(r => r.canonicalCount !== 1)}. Non-self canonical: ${count(r => r.canonical && r.canonical !== r.url)}. Noindex URLs in sitemap: ${count(r => r.noindex)}.`,
