@@ -34,6 +34,8 @@ faq:
     answer: "No. Edition 19 on 11 November 2026 was cancelled and is not counted as a past night in this index."
   - question: "Can a listed past event be called a recap without attendance records?"
     answer: "No. An elapsed listing can state its published date, venue and planned format, with the source. A recap of what happened, an attendee count or a photo claim needs a separate event record and permission where relevant."
+  - question: "What if Meetup and Luma show different statuses for a BSTC event?"
+    answer: "Compare the exact date, venue and listing IDs, then check the current BSTC event page and ask the organiser which listing is active before travelling or RSVPing. A cancelled original link can coexist with a replacement invitation; neither listing proves that a past event took place."
 ---
 
 How I AI is Bali Startup & Tech Community's builder night in Canggu. This index links editions with verified pages on this site and separates elapsed dates from those still ahead at the source check. The [BSTC Meetup history](https://www.meetup.com/bali-start-ups-tech-community/events/?type=past) and linked event pages were checked 14 December 2026. A separate 16 December check found that the original Edition 24 Meetup entry was cancelled, but the [BSTC Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) listed a [replacement for 16 December](https://www.meetup.com/bali-start-ups-tech-community/events/317836231/) and [Luma](https://luma.com/n966ij43) carried the dated invitation. The January 2027 BSTC nights were cancelled on 21 December; [Edition 29 on 3 February](/events/how-i-ai-edition-29) is the next confirmed How I AI listing at the 22 December source check. Check the [current events calendar](/events) before travelling.
@@ -71,6 +73,10 @@ The [original 27 May Meetup listing](https://www.meetup.com/bali-start-ups-tech-
 These links preserve published dates, venues and planned formats. Without an organiser record of proceedings, an attendee count or photo permission, they are listing archives rather than recaps. Add an actual outcome only when its source and permission can be checked.
 
 At the 20 December check, [Luma labelled Edition 24 a past event](https://luma.com/n966ij43). That label confirms the listing has elapsed, not what happened on the night.
+
+## When two event listings disagree
+
+The original Edition 24 Meetup listing was cancelled, while a replacement Meetup invitation and Luma listing carried the same 16 December plan at the 16 December source check. Compare the actual event date, venue and listing IDs before treating a changed link as a new event or a cancelled night as active. Use the [current BSTC event page](/events/how-i-ai-edition-24) and [calendar](/events) for the latest site record, then ask the organiser to confirm any remaining mismatch. An old platform status is not a verified recap or a future RSVP.
 
 ## January 2027 cancellations and later editions
 
@@ -128,5 +134,9 @@ No. Edition 19 on 11 November 2026 was cancelled and is not counted as a past ni
 ### Can a listed past event be called a recap without attendance records?
 
 No. An elapsed listing can state its published date, venue and planned format, with the source. A recap of what happened, an attendee count or a photo claim needs a separate event record and permission where relevant.
+
+### What if Meetup and Luma show different statuses for a BSTC event?
+
+Compare the exact date, venue and listing IDs, then check the current BSTC event page and ask the organiser which listing is active before travelling or RSVPing. A cancelled original link can coexist with a replacement invitation; neither listing proves that a past event took place.
 
 [Join BSTC for free](/join?src=blog-how-i-ai-editions-history-footer) and check the [current event calendar](/events) for the next dated gathering.
