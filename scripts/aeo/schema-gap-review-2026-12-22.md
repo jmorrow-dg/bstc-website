@@ -134,6 +134,8 @@ The `/drinks-and-dinner` source title resolved to 65 characters after the layout
 
 Organization JSON-LD no longer emits the raw `STATS.members` value as a `JoinAction` InteractionCounter. A Meetup member statement does not establish a count of actions through the owned join path. No replacement count was invented. Keep this omission when reconciling the overlapping schema drafts; the public description retains Josh's exact dated member wording. Rendered Organization JSON-LD remains NOT RUN.
 
+The three visible `/leadership` founder names match the three Organization Person `@id` inputs, and all 35 blog author fields name one of those founders. The blog Article helper links those authors to the same `personId` scheme. No additional Person `sameAs` was added. The leadership tier count and feedback thresholds still need an approved source. Evidence: `~/orca/evidence/bstc/aeo-schema-person-identity-source-2026-12-22.md`; rendered identity nodes remain NOT RUN.
+
 ### Current sitemap and guide answer fields
 
 The current source has 37 event files, 35 blog files and 14 city variants, with unique Markdown slugs matching their filenames. `sitemap.ts` maps these to canonical paths alongside 16 fixed routes and an optional `/members` entry. With the current source inputs it would emit 102 URLs, or 103 if `/members` meets its indexability condition. The How I AI edition alias and noindex `/join` are intentionally omitted. The cancelled January slugs exist only in redirects after approved main #113, not in event content. This is a source count; generated sitemap, route status and redirects are NOT RUN. Evidence: `~/orca/evidence/bstc/aeo-schema-sitemap-source-audit-2026-12-22.md`.
