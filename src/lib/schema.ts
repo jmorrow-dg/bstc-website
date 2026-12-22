@@ -299,6 +299,7 @@ export function getEventSeriesSchema(params: {
   description: string;
   url: string;
   next: NonNullable<ReturnType<typeof getEventSchema>>;
+  following?: NonNullable<ReturnType<typeof getEventSchema>>[];
   archived?: NonNullable<ReturnType<typeof getEventSchema>>[];
 }) {
   if (!params.next.organizer?.url) return null;
@@ -314,7 +315,7 @@ export function getEventSeriesSchema(params: {
     organizer: params.next.organizer,
     ...(params.next.contributor && { contributor: params.next.contributor }),
     location: params.next.location,
-    subEvent: [params.next, ...(params.archived ?? [])],
+    subEvent: [params.next, ...(params.following ?? []), ...(params.archived ?? [])],
   };
 }
 

@@ -165,6 +165,9 @@ export default async function HIWAPage() {
     schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
   );
   const nextSchema = schemaEvents[0] ? getEventSchema(schemaEvents[0], now) : null;
+  const followingSchema = schemaEvents.slice(1)
+    .map((event) => getEventSchema(event, now))
+    .filter((event): event is NonNullable<ReturnType<typeof getEventSchema>> => event !== null);
   const archivedSchema = pastHiwa
     .filter((event) => event.frontmatter.schema !== false)
     .map((event) => getEventSchema(
@@ -192,6 +195,7 @@ export default async function HIWAPage() {
           "BSTC's free AI builder nights at Seoul Soul Project, Canggu. Check the listed dates for the next edition. Free entry.",
         url: `${SITE.url}/how-i-build-with-ai`,
         next: nextSchema,
+        following: followingSchema,
         archived: archivedSchema,
       }),
     nextSchema,
