@@ -102,3 +102,7 @@ The RSS route previously assigned an upcoming event's start date to `<pubDate>`,
 ### Blog metadata length audit
 
 `pageTitle` makes a title containing `BSTC` absolute; otherwise the root layout adds ` | BSTC`. A static pass over all 35 blog frontmatter files found 32 resolved titles over 60 characters and 32 source SEO descriptions over 155. The blog index title itself is 60 before the layout suffix and 67 after it; its description is 152. The per-file lengths are in `~/orca/evidence/bstc/aeo-schema-blog-metadata-audit-2026-12-22.md`. The content lane owns the Markdown and has overlapping drafts; it should rewrite source metadata with factual review. Main-page title changes, including `/blog`, remain held for Josh. Rendered metadata was not checked.
+
+### Owned-template link source audit
+
+A static scan of lane-2 templates found thirteen distinct literal internal destinations. Twelve resolve to a local page, a source-backed blog route or the protected `/join` rewrite. `/community` links to `/chapters`, which intentionally redirects off-site through `next.config.mjs`; this fails the no-redirect source criterion unless the owner approves that exception. All eight literal `/join` occurrences carry lower-case `src` tags. The blog and city detail templates build source-tagged joins dynamically; event details still lack a template-owned join, as noted above. The complete source trace is `~/orca/evidence/bstc/aeo-schema-link-source-audit-2026-12-22.md`. No live link status or redirect was checked under the machine rule.
