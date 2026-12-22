@@ -2,7 +2,7 @@
 title: "Bali Tech Ecosystem 2026: Events, Workspaces, Funding"
 slug: bali-tech-ecosystem-2026-guide
 date: "2026-04-05"
-updated: "2026-12-14"
+updated: "2026-12-23"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: bali-tech-scene
@@ -52,7 +52,7 @@ If your product involves digital assets, the [Bali Web3 guide](/blog/crypto-web3
 
 ## Start with dated founder events
 
-BSTC lists How I AI sessions and networking dinners with dates, venues and RSVP routes on the [events calendar](/events). Joining BSTC and attending its events are free; guests pay for the food and drinks they order. Read the individual listing before travelling because schedules and venues can change. A past event page is an invitation record unless a verified recap says what happened.
+BSTC lists How I AI sessions and networking dinners with dates, venues and RSVP routes on the [events calendar](/events). At the 23 December 2026 check, the January 2027 nights were cancelled; the next listed [How I AI night is 3 February](/events/how-i-ai-edition-29) and the next [networking dinner is 11 February](/events/networking-drinks-dinner-canggu-42). Joining BSTC and attending its events are free; guests pay for the food and drinks they order. Read the individual listing before travelling because schedules and venues can change. A past event page is an invitation record unless a verified recap says what happened.
 
 To meet a potential collaborator, bring a short description of your work and ask what others are building. An event is a chance for a conversation, not a guarantee of an investor, hire or customer. See the [networking guide](/blog/how-to-network-at-tech-events) for a practical follow-up plan.
 
