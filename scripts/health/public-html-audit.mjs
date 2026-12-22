@@ -69,12 +69,15 @@ export function auditPublicHtml(route, html, canonicalRoute = route) {
     });
   }
 
-  const visible = textOf(html);
-  for (const match of visible.matchAll(RETIRED)) {
-    const around = visible.slice(Math.max(0, match.index - 8), match.index + match[0].length + 55);
-    if (/\bRp\s*$/i.test(visible.slice(Math.max(0, match.index - 8), match.index))) continue;
-    if (/\b(?:members?|founders?|builders?|people|WhatsApp)\b/i.test(around)) {
-      issues.push(`${route}: retired member figure ${match[0]} in ${around.trim()}`);
+  const metadata = [...html.matchAll(/<meta\b[^>]*\bcontent=["']([^"']+)["'][^>]*>/gi)]
+    .map((match) => match[1]).join(" ");
+  for (const [where, content] of [["visible text", textOf(html)], ["metadata", metadata], ["JSON-LD", JSON.stringify(blocks)]]) {
+    for (const match of content.matchAll(RETIRED)) {
+      const around = content.slice(Math.max(0, match.index - 8), match.index + match[0].length + 55);
+      if (/\bRp\s*$/i.test(content.slice(Math.max(0, match.index - 8), match.index))) continue;
+      if (/\b(?:members?|founders?|builders?|people|WhatsApp)\b/i.test(around)) {
+        issues.push(`${route}: retired member figure ${match[0]} in ${where}: ${around.trim()}`);
+      }
     }
   }
   return issues;

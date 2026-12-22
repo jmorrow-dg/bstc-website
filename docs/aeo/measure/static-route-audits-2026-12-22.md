@@ -14,7 +14,8 @@ owned by other lanes; they do not change visitor copy or attribution.
 
 The HTML audit verifies what each captured route actually emits: one absolute
 canonical on `https://www.balistartupandtech.com`, valid `BreadcrumbList`
-positions and URLs, no duplicate lists, zero retired member figures in visible text, and valid
+positions and URLs, no duplicate lists, zero retired member figures in visible
+text, metadata and JSON-LD, and valid
 `?src=<page>-<position>` tags for `/join` CTAs on the four requested route
 families. It also requires a saved sitemap and reports any sitemap route absent
 from the capture. The `/join` rewrite and redirects are outside this HTML

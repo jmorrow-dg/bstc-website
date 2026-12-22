@@ -24,6 +24,7 @@ test("retired member figures are found without treating rupiah prices as members
   const issues = auditPublicHtml("/events", html("<p>Join 2,700+ founders.</p><p>Rp2,700,000 for a venue.</p>"));
   assert.equal(issues.length, 1);
   assert.match(issues[0], /retired member figure 2,700/);
+  assert.match(auditPublicHtml("/events", html('<meta name="description" content="Join 3,900 members">'))[0], /metadata/);
 });
 
 test("join CTAs need one page and position src tag", () => {
