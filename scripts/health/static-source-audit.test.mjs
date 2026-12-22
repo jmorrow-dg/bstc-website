@@ -77,8 +77,9 @@ test("public page sources and blog articles contain no retired member figures", 
     read(file).split("\n").forEach((line, index) => {
       if (line.trimStart().startsWith("//")) return;
       for (const match of line.matchAll(retired)) {
-        const context = line.slice(Math.max(0, match.index - 8), match.index + match[0].length + 60);
-        if (/\b(?:members?|founders?|builders?|people|WhatsApp)\b/i.test(context)) {
+        if (/(?:\bRp\s*|[$€])$/i.test(line.slice(Math.max(0, match.index - 8), match.index))) continue;
+        const after = line.slice(match.index + match[0].length, match.index + match[0].length + 45).split(/[.!?]/)[0];
+        if (/\b(?:members?|founders?|builders?|WhatsApp|Meetup|across)\b/i.test(after)) {
           errors.push(`${file}:${index + 1}: ${match[0]}`);
         }
       }

@@ -21,10 +21,11 @@ test("public HTML requires one absolute www canonical and valid breadcrumb URLs"
 });
 
 test("retired member figures are found without treating rupiah prices as membership", () => {
-  const issues = auditPublicHtml("/events", html("<p>Join 2,700+ founders.</p><p>Rp2,700,000 for a venue.</p>"));
+  const issues = auditPublicHtml("/events", html("<p>Join 2,700+ founders.</p><p>Rp2,700,000 for a venue.</p><p>About 4,500 people at our nights.</p><p>$4,500/month for a founder lifestyle.</p>"));
   assert.equal(issues.length, 1);
   assert.match(issues[0], /retired member figure 2,700/);
   assert.match(auditPublicHtml("/events", html('<meta name="description" content="Join 3,900 members">'))[0], /metadata/);
+  assert.match(auditPublicHtml("/events", html("<p>3,900+ across the two.</p>"))[0], /retired member figure 3,900/);
 });
 
 test("join CTAs need one page and position src tag", () => {
