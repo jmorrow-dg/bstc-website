@@ -162,6 +162,8 @@ A source search of `src/`, `content/` and `public/` found no internal links to t
 
 All 18 future event venue names also match the local venue registry, split equally between Seoul Soul Project and Yema Kitchen. The registry has an official site URL for each, and no future source file overrides its organiser. By source wiring, Event `organizer` is the venue with its URL and BSTC is `contributor`. This is not a rendered rich-result check or a fresh external URL verification.
 
+Extending the same source trace to all 37 current event files found 23 Seoul Soul Project, 13 Yema Kitchen and one Mata Berawa venue line. All three names have local registry Place and official-site fields, and no event file overrides `organizer`. The content detail, Event ItemList and alias templates use the shared helper. This covers source wiring for all current Event nodes; rendered organiser URLs, rich-result eligibility and external destination status remain NOT RUN.
+
 ### FAQ parity gate coverage
 
 The draft FAQ parity checker previously enumerated blog and event Markdown routes plus only four main pages. It omitted FAQ-bearing `/how-i-build-with-ai`, `/community`, `/drinks-and-dinner` and all 14 city comparisons. Its source route list now includes those pages, deriving the city slugs from the existing comparison data and requiring at least two FAQ answers per city and one on each of the three added hubs. On the current source set it would check 93 routes: 35 blog, 37 event, 14 city and seven main routes. `node --check` and a 14-unique-slug source scan passed. The checker itself was NOT RUN against rendered pages under Josh's static-only Mac rule, so this is coverage preparation, not a FAQ parity pass.
