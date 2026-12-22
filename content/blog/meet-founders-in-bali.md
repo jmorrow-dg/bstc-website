@@ -134,4 +134,4 @@ Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. How I
 
 ## Join BSTC
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-meet-founders-in-bali-inline). The Telegram link arrives straight after you sign up, so you can say hello before your first Wednesday.
+Sign up at [balistartupandtech.com/join](/join?src=blog-meet-founders-in-bali-closing). The Telegram link arrives straight after you sign up, so you can say hello before your first Wednesday.

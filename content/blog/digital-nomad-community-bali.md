@@ -108,4 +108,4 @@ Canggu has the weekly builder events, and Finns' guide (updated 21 July 2026) li
 
 ## Join BSTC
 
-If you're building a business from Bali, sign up at [balistartupandtech.com/join](/join?src=blog-digital-nomad-community-bali-inline). The Telegram link arrives straight after you sign up, and you'll get the next event dates with it.
+If you're building a business from Bali, sign up at [balistartupandtech.com/join](/join?src=blog-digital-nomad-community-bali-closing). The Telegram link arrives straight after you sign up, and you'll get the next event dates with it.

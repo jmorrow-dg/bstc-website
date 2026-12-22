@@ -168,4 +168,4 @@ BSTC's free events in Canggu: How I AI every Wednesday from 4 November 2026, 6 t
 
 ## Join BSTC
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-ecommerce-business-from-bali-inline). The Telegram community link arrives straight after you sign up, so you can ask other operators about suppliers, forwarders and payments before you land. Our [events](/events) are free.
+Sign up at [balistartupandtech.com/join](/join?src=blog-ecommerce-business-from-bali-closing). The Telegram community link arrives straight after you sign up, so you can ask other operators about suppliers, forwarders and payments before you land. Our [events](/events) are free.

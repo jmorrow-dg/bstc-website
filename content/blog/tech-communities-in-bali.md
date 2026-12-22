@@ -170,4 +170,4 @@ Every group shows its "last checked" date. If you run a Bali tech group and some
 
 ## Join BSTC
 
-If you're building something in Bali, sign up at [balistartupandtech.com/join](/join?src=blog-tech-communities-in-bali-inline). It takes a minute, and the Telegram link arrives straight after you sign up, along with the next event dates.
+If you're building something in Bali, sign up at [balistartupandtech.com/join](/join?src=blog-tech-communities-in-bali-closing). It takes a minute, and the Telegram link arrives straight after you sign up, along with the next event dates.

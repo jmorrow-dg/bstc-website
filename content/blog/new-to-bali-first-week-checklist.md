@@ -215,4 +215,4 @@ In Canggu, BSTC runs How I AI every Wednesday from 4 November 2026 at Seoul Soul
 
 ## Join BSTC before you land
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-new-to-bali-first-week-checklist-inline). The Telegram community link arrives straight after you sign up, so you can ask your first-week questions before your first Wednesday. Free events are on the [events page](/events).
+Sign up at [balistartupandtech.com/join](/join?src=blog-new-to-bali-first-week-checklist-closing). The Telegram community link arrives straight after you sign up, so you can ask your first-week questions before your first Wednesday. Free events are on the [events page](/events).
