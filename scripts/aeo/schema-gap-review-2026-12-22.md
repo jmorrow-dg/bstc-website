@@ -57,6 +57,7 @@ The previous nine-file conflict table predates #113. The initial 22 Dec merge-tr
 |---|---|
 | `public/llms.txt` | Keep #42's current event dates, approved member wording and owned join paths; review any new guide links separately. |
 | `public/robots.txt` | Keep #42's crawler groups and public share-image exception. |
+| `scripts/aeo/check-jsonld.mjs` | #39 deletes this file in the recursive merge preview while #42 has strengthened its Event organiser checks. Keep #42's checker and run it on the resolved exact head when runtime QA is allowed. |
 | `src/app/bali-vs/[city]/page.tsx` | Keep #42's single breadcrumb, visible FAQ, canonical and join attribution. |
 | `src/app/blog/[slug]/page.tsx` | Keep #42's single breadcrumb, update date, table scroll and join attribution; #39's guide text belongs in Markdown. |
 | `src/app/blog/page.tsx` | Added at the later #39 recheck: keep #42's shorter approved title/meta, visible-card ItemList, Australian date order and owned join source. The conflict comes from the branches' merge history; #39's final file matches main here. |
@@ -68,7 +69,7 @@ The previous nine-file conflict table predates #113. The initial 22 Dec merge-tr
 | `src/lib/schema.ts` | Keep #42's organiser, contributor, date, offer and series identity helpers. |
 | `tests/event-schema.test.mjs` | Keep #42's schema assertions, then run on the resolved exact head. |
 
-At the latest #39 head `e35069b9263409cec0cbddce5992b6add43837fa`, #39 has merged main #113 and GitHub reports it clean against main. A read-only merge-tree of that head with #42 at `b54afb56fc8adf44e0b87096058a2801b3b995d3` now reports twelve content conflicts, the eleven routes/helpers above plus `/blog`, and zero modify/delete conflicts. The five January event files are absent from both trees; keep them deleted. The merge-tree's stage-one virtual ancestor can contain conflict markers because of branch history, even when a final #39 file matches main, so resolve by the reviewed file content rather than treating every stage-one blob as main. Blog and event Markdown from #39 are lane 3 content and need their own fact review. Neither branch worktree was changed by this simulation.
+At the latest #39 head `e35069b9263409cec0cbddce5992b6add43837fa`, #39 has merged main #113 and GitHub reports it clean against main. A read-only `git merge-tree --write-tree` of that head with #42 at `4a6f1beaab00d91e97c673268662239fd33144e1` reports twelve content conflicts, the eleven routes/helpers above plus `/blog`, and one modify/delete conflict: #39 deletes `scripts/aeo/check-jsonld.mjs` while #42 modifies it. Keep #42's checker. The five January event files are absent from both trees; keep them deleted. Git uses two merge bases for these branches, so the virtual ancestor can contain conflict markers even when a final #39 file matches main; resolve by reviewed file content rather than treating every stage-one blob as main. Blog and event Markdown from #39 are lane 3 content and need their own fact review. Neither branch worktree was changed by this simulation.
 
 ### Held visitor notice and answer block
 
