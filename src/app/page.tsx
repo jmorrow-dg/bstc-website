@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { HOME_COUNTS, HOME_COUNTS_CHECKED, MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
+import { HOME_COUNTS, MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
 import { getAllBlogPosts, getUpcomingEvents, getAllEvents } from "@/lib/content";
 import { getFAQSchema } from "@/lib/schema";
 import {
@@ -108,6 +108,30 @@ const HOMEPAGE_FAQS: {
       `Three steps. (1) Sign up at ${JOIN_URL} and you get the Telegram member chat straight after, where events are announced. (2) RSVP to your first Networking Night on Meetup. (3) Show up, introduce yourself, and add value. There is no application process and no membership fee.`,
     links: [{ href: "/join?src=home-faq-join", label: "Join BSTC" }],
   },
+  {
+    question: "Is there a startup community in Bali?",
+    answer:
+      `Yes. Bali Startup & Tech Community (BSTC) brings founders, engineers, operators and investors together at free events in Canggu. It has ${MEMBER_FIGURE}.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "Where can startup founders meet in Bali?",
+    answer:
+      `Startup founders can meet other builders at BSTC's How I AI nights and networking drinks and dinner in Canggu. Check ${EVENTS_URL} for the next listed date.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "Are startup events in Bali free?",
+    answer:
+      "Every BSTC event is free to attend. You order and pay for your own food and drinks at the venue.",
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "How do I join a startup community in Bali?",
+    answer:
+      `Join BSTC at ${JOIN_URL}. Signing up is free, and the member chat link arrives after signup. Check ${EVENTS_URL} for upcoming gatherings in Canggu.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
 ];
 
 
@@ -210,15 +234,14 @@ export default async function Home() {
         <div className="gl-hero-grid">
           <div className="gl-hero-copy">
             <p className="gl-est">Est. October 2023 in Canggu, Bali</p>
-            <h1 id="hero-title">Home ground in Bali. Members everywhere.</h1>
+            <h1 id="hero-title">Bali Startup &amp; Tech Community</h1>
             <p className="gl-hero-lede">
               <strong>
-                Bali Startup &amp; Tech is the community for founders,
-                entrepreneurs and remote builders in Bali, and wherever you build
-                from next.
+                Free weekly AI builder nights and founder events in Canggu for
+                Bali&apos;s startup and tech community.
               </strong>{" "}
-              Meet at our events in Canggu, join the chat, and keep your place in
-              it when you move on. High-signal events. Zero noise.
+              See the next listed date, meet other builders, and join the
+              community to stay connected. High-signal events. Zero noise.
             </p>
             <p className="gl-hero-lede">
               <strong>BSTC is the biggest startup community in Bali.</strong>{" "}
@@ -290,7 +313,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 2. Stats bar, as a scoreboard */}
+      {/* 2. Community facts */}
       <section className="gl-score-sec" aria-labelledby="score-title">
         <div className="gl-wrap">
           <h2 className="gl-vh" id="score-title">
@@ -298,12 +321,12 @@ export default async function Home() {
           </h2>
           <dl className="gl-score">
             <div>
-              <dt>people at our nights since October 2023</dt>
-              <dd>{HOME_COUNTS.attendees.toLocaleString("en-US")}</dd>
+              <dt>join and attend BSTC events</dt>
+              <dd>Free</dd>
             </div>
             <div>
               <dt>members on Meetup</dt>
-              <dd>{HOME_COUNTS.members.toLocaleString("en-US")}</dd>
+              <dd>{MEMBERS_PLUS}</dd>
             </div>
             <div>
               <dt>nights held since October 2023</dt>
@@ -320,12 +343,9 @@ export default async function Home() {
             </div>
           </dl>
           <p className="gl-score-note">
-            Meetup figures checked {HOME_COUNTS_CHECKED}:{" "}
-            {HOME_COUNTS.members.toLocaleString("en-US")} members, rated{" "}
-            {HOME_COUNTS.rating} from {HOME_COUNTS.ratingCount} ratings. Nights
-            held come from the Meetup event history, checked {HOME_COUNTS_CHECKED}.
-            People at our nights is the organisers&apos; approximate count,{" "}
-            {HOME_COUNTS_CHECKED}.
+            {MEMBER_FIGURE}. Meetup rating: {HOME_COUNTS.rating} from{" "}
+            {HOME_COUNTS.ratingCount} ratings. Nights held come from the Meetup
+            event history, checked {MEETUP_CHECKED}.
           </p>
           {growth && (
             <p className="gl-score-note gl-growth">
@@ -998,8 +1018,8 @@ export default async function Home() {
           <p className="gl-pre">Join from anywhere</p>
           <h2 id="final-title">Ready to join?</h2>
           <p>
-            Join {HOME_COUNTS.members.toLocaleString("en-US")} founders, engineers, and operators (Meetup, {HOME_COUNTS_CHECKED})
-            building the future from Southeast Asia.
+            Join Bali Startup &amp; Tech Community with {MEMBER_FIGURE}.
+            Meet founders, engineers and operators building from Bali.
           </p>
           <div className="gl-final-ctas">
             <a className="gl-btn gl-btn-paper" href="/join?src=home-final">
