@@ -19,3 +19,36 @@ The existing sitewide Organization already has a Canggu/Bali postal address and 
 The Q01 to Q18 source table remains in `question-coverage-2026-12-21.md`; the 22 Dec handover records the full refreshed table. The exact questions and FAQ gaps are unchanged in source. Main's January cancellation merge updates the date check for Q05 to Q08 and Q18 to Edition 29 on 3 February. Read-only HTML checks returned `/events` HTTP 200 with no FAQPage or exact Q05 to Q08 question and `/blog/digital-nomad-community-bali` HTTP 200 with FAQPage but no exact Q09 to Q12 question. The other four owner-page requests timed out, so their live HTML is unavailable. The Q05 to Q08 and holiday wording patches under `~/orca/evidence/bstc/` each still pass `git apply --check` but remain unapplied while #49 edits `/events` and visible answer wording waits for Josh.
 
 Full test, typecheck, lint, build, rendered route and browser validation: **NOT RUN**, high-swap static-only guard. Read-only HTTP checks and source inspection are partial evidence, not a release gate.
+
+## Evening source review, 22 Dec 2026
+
+Lever: acquisition through a dated, answerable `/events` page and its owned `/join` path; measurement through the Q05 to Q08 baseline and a merge-date-plus-14-day check. This is a static review. The exact-head rendered gate remains not run.
+
+The branch head is `10b008845cff75f159cd4978d12fd4214e13ac00`; main is its merge base. PR #42 is open and draft. PR #49 is an older draft stacked on an earlier #42 head, and PR #39 is a separate content draft. A merge-tree simulation found four content conflicts with #49. It also found eleven content conflicts and five modify/delete conflicts with #39. The five deleted paths are the January 2027 event files removed by approved main PR #113; they must remain deleted. The simulated merge changed no worktree files.
+
+### SERP gap from the supplied data pack
+
+Source: DataForSEO Google organic and AI Overview SERPs, Indonesia, desktop, English, 9 Dec 2026, as transcribed in the 22 Dec brief. No competing page was opened under the static-only machine rule. The SERP pack establishes results and sometimes snippets, but not the full pages' answers or proof. The named teardown is kept in the handoff only.
+
+The target already has a dated next-event line, visible event cards, series links and a source-tagged `/join?src=events-cta` link. Missing in its first screen are the exact Q05 to Q08 answers, a no-event-this-week case and the approved January cancellation. The source still says How I AI runs every Wednesday in the hero, metadata and series card, despite the January break. The held answer and holiday patches address those gaps, but both edit a template also changed by #49. Competing pages' questions, evidence, entities and depth remain `source needed` because the pack contains no page bodies.
+
+### #49 to #42 file-by-file reconciliation for the integrator
+
+| File | Preserve from #42 and approved main | Selective #49 idea or decision |
+|---|---|---|
+| `src/app/events/[slug]/page.tsx` | Canonical URL, source cover alt, validated start and end times, venue line and credit, RSVP attribution, Going panel, proof and photos, visible series hub link, and `dynamicParams = false` | #49's `getEventPageSchema` wrapper duplicates the existing `getEventSchema` call and removes those page features. Keep #42; do not restore cancelled January pages. |
+| `src/app/events/page.tsx` | Upcoming Event ItemList, dated next-night line, source cover alt, Going pill, proof and photos, history links, owned join CTA | #49 proposes an all-event ItemList. Review only if every item matches a visible card and keeps past events distinct; its current file removes most of the target answer and proof. Apply the held holiday and Q05 to Q08 patches only after this resolution. |
+| `src/app/how-i-build-with-ai/[slug]/page.tsx` | Canonical `/events/<slug>` identity, image alt text, validated event times, RSVP attribution, Going/proof content and link to the series | #49's wrapper is redundant with the existing Event helper and drops those page features. Keep #42's page. |
+| `src/lib/schema.ts` | Venue organiser lookup, BSTC contributor, source venue address, valid `endDate`, offer `validFrom`, event photos, stable EventSeries `@id`, `subEvent`/`superEvent` links | #49's `venueAddress` and embedded ItemList approach need review against the existing venue registry and visible list. Its global organiser fallback can assert the wrong host, and its weekly EventSeries schedule contradicts the January break. Currency differs (USD in #42, IDR in #49): TODO(josh) if a currency code is retained for zero-price offers. |
+
+`src/lib/content.ts` auto-merges in the simulation but still needs a frontmatter-type review. Both branches must use the current main event set: Editions 25 to 28 and the January dinner stay removed; Edition 29 on 3 February 2027 is next. No #49 branch file was edited.
+
+### #39 conflict decision update
+
+The previous nine-file conflict table predates #113 and #39's current head. The current merge-tree found content conflicts in `public/llms.txt`, `public/robots.txt`, `src/app/bali-vs/[city]/page.tsx`, `src/app/blog/[slug]/page.tsx`, `src/app/events/[slug]/page.tsx`, `src/app/events/page.tsx`, `src/app/how-i-build-with-ai/[slug]/page.tsx`, `src/app/how-i-build-with-ai/page.tsx`, `src/app/sitemap.ts`, `src/lib/schema.ts` and `tests/event-schema.test.mjs`. Keep #42's schema and template features in those files; inspect any #39 content addition against the combined result. Keep main's deletions of `content/events/how-i-ai-edition-25.md` through `-28.md` and `content/events/networking-drinks-dinner-canggu-41.md`. Do not recreate a cancelled January session to resolve the conflict. Blog and event Markdown from #39 are lane 3 content and need their own fact review.
+
+### Held visitor notice and answer block
+
+The content lane's 22 Dec handover proposes a short January notice for `/events`. Use the approved source fact: January 2027 BSTC nights were cancelled, and the next confirmed How I AI Edition 29 is Wednesday 3 February 2027 at 6pm Bali time in Canggu. The old Edition 25 route redirects to `/how-i-build-with-ai` under #113; retain that redirect and place a concise notice on the destination for those visitors. Do not restore Edition 25 or offer a January RSVP. Draft wording and placement are in `~/orca/evidence/bstc/aeo-schema-january-notice-2026-12-22.md`. Both notices are visible copy and need Josh's typed SHIP before merge.
+
+The held `aeo-schema-events-q05-q08-2026-12-21.patch` derives this-week answers from Bali time and the sourced event files, and sends the same strings to visible text and FAQPage. Its next free night is Edition 29 on 3 February after #113. Apply it with the holiday wording patch only after the #49 resolution, then run rendered FAQ parity, canonical, breadcrumb and date checks. Neither held patch is part of this commit.
