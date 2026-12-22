@@ -33,6 +33,13 @@ test("each public page template has a canonical resolved against the www metadat
 
 test("the source link audit covers every blog markdown file and the shared CTAs", () => {
   const errors = [];
+  const legacyTags = new Map([
+    ["src/app/community/page.tsx", new Set(["community"])],
+    ["src/app/blog/[slug]/page.tsx", new Set(["blog-${p.slug}"])],
+    ["src/components/layout/Navbar.tsx", new Set(["nav", "nav-mobile"])],
+    ["src/components/layout/Footer.tsx", new Set(["footer"])],
+    ["src/components/ui/WhatsAppCTA.tsx", new Set(["site-float"])],
+  ]);
   const checked = [
     ["src/app/page.tsx", "home"],
     ["src/app/events/page.tsx", "events"],
@@ -48,15 +55,19 @@ test("the source link audit covers every blog markdown file and the shared CTAs"
   ];
   for (const [file, page] of checked) {
     const source = read(file);
-    for (const match of source.matchAll(/(?:\]\(|href\s*=\s*(?:\{|))["`]?\/join(?:\?src=([^\s"`)}>)]*))?/g)) {
+    for (const match of source.matchAll(/(?:\]\(|href\s*=\s*(?:\{|))["`]?\/join(?:\?src=([^\s"`)>)]*))?/g)) {
       const tag = match[1];
-      if (!tag || !tag.startsWith(`${page}-`) || !/^[a-z0-9${}.]+(?:-[a-z0-9${}.]+)+$/.test(tag)) {
+      const legacy = legacyTags.get(file)?.has(tag);
+      if (!tag || !/^[a-z0-9${}.]+(?:-[a-z0-9${}.]+)*$/.test(tag) ||
+          !(tag.startsWith(`${page}-`) || legacy)) {
         errors.push(`${file}: ${match[0]}`);
       }
     }
     // SITE.joinForm is a /join CTA too.
     for (const match of source.matchAll(/SITE\.joinForm\}\?src=([a-z0-9-]+)/g)) {
-      if (!match[1].startsWith(`${page}-`)) errors.push(`${file}: ${match[0]}`);
+      if (!match[1].startsWith(`${page}-`) && !legacyTags.get(file)?.has(match[1])) {
+        errors.push(`${file}: ${match[0]}`);
+      }
     }
   }
   assert.deepEqual(errors, []);

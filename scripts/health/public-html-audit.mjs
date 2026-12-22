@@ -87,6 +87,9 @@ export function auditPublicHtml(route, html, canonicalRoute = route) {
 export function auditJoinCtas(route, html) {
   const issues = [];
   const page = route === "/" ? "home" : route.slice(1).replaceAll("/", "-");
+  const sharedLegacyTags = new Set(["nav", "nav-mobile", "footer", "site-float"]);
+  const pageLegacyTag = route === "/community" ? "community" :
+    route.startsWith("/blog/") ? `blog-${route.slice("/blog/".length)}` : null;
   for (const match of html.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>/gi)) {
     const href = match[1].replaceAll("&amp;", "&");
     let url;
@@ -94,8 +97,10 @@ export function auditJoinCtas(route, html) {
     if (url.origin !== ORIGIN || url.pathname !== "/join") continue;
     const values = url.searchParams.getAll("src");
     const tag = values[0];
-    if (values.length !== 1 || !tag || !/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(tag) ||
-        !(tag.startsWith(`${page}-`) || tag.startsWith("site-"))) {
+    const pagePosition = tag?.startsWith(`${page}-`) && tag.length > page.length + 1;
+    const legacy = sharedLegacyTags.has(tag) || tag === pageLegacyTag;
+    if (values.length !== 1 || !tag || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tag) ||
+        !(pagePosition || legacy)) {
       issues.push(`${route}: /join CTA has invalid src: ${href}`);
     }
   }
@@ -124,7 +129,7 @@ export function auditCapture(manifestPath) {
     seen.add(entry.route);
     const html = readFileSync(new URL(entry.file, pathToFileURL(manifestPath)), "utf8");
     issues.push(...auditPublicHtml(entry.route, html, entry.canonicalRoute));
-    if (["/", "/events", "/community"].includes(entry.route) || entry.route.startsWith("/blog/")) {
+    if (["/", "/events", "/community", "/blog"].includes(entry.route) || entry.route.startsWith("/blog/")) {
       issues.push(...auditJoinCtas(entry.route, html));
     }
   }

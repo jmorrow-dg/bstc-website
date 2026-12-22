@@ -28,10 +28,13 @@ test("retired member figures are found without treating rupiah prices as members
   assert.match(auditPublicHtml("/events", html("<p>3,900+ across the two.</p>"))[0], /retired member figure 3,900/);
 });
 
-test("join CTAs need one page and position src tag", () => {
+test("join CTAs keep approved legacy tags and require page and position on new tags", () => {
   assert.deepEqual(auditJoinCtas("/community", '<a href="/join?src=community-hero">Join</a>'), []);
   assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example-inline">Join</a>'), []);
-  assert.match(auditJoinCtas("/community", '<a href="/join?src=community">Join</a>')[0], /invalid src/);
-  assert.match(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example">Join</a>')[0], /invalid src/);
+  assert.deepEqual(auditJoinCtas("/community", '<a href="/join?src=community">Join</a>'), []);
+  assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example">Join</a>'), []);
+  assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=nav">Join</a><a href="/join?src=nav-mobile">Join</a><a href="/join?src=footer">Join</a><a href="/join?src=site-float">Join</a>'), []);
+  assert.match(auditJoinCtas("/events", '<a href="/join?src=community">Join</a>')[0], /invalid src/);
+  assert.match(auditJoinCtas("/blog/example", '<a href="/join?src=blog-other">Join</a>')[0], /invalid src/);
   assert.match(auditJoinCtas("/events", '<a href="/join">Join</a>')[0], /invalid src/);
 });
