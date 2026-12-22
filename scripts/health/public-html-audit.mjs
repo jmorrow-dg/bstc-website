@@ -47,7 +47,8 @@ export function auditPublicHtml(route, html, canonicalRoute = route) {
   const canonicals = [...html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*>/gi)]
     .map(([tag]) => tag.match(/\bhref=["']([^"']+)["']/i)?.[1]);
   const expected = `${ORIGIN}${canonicalRoute}`;
-  if (canonicals.length !== 1 || canonicals[0] !== expected || !isSiteUrl(canonicals[0])) {
+  const actualUrl = canonicals[0] && isSiteUrl(canonicals[0]) ? new URL(canonicals[0]).href : null;
+  if (canonicals.length !== 1 || actualUrl !== new URL(expected).href) {
     issues.push(`${route}: expected one canonical ${expected}, found ${canonicals.join(", ") || "none"}`);
   }
 

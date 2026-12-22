@@ -15,6 +15,7 @@ const html = (body, canonical = `${ORIGIN}/events`) => `
 test("public HTML requires one absolute www canonical and valid breadcrumb URLs", () => {
   assert.deepEqual(auditPublicHtml("/events", html("<p>Welcome</p>")), []);
   assert.deepEqual(auditPublicHtml("/", '<link rel="canonical" href="https://www.balistartupandtech.com/">'), []);
+  assert.deepEqual(auditPublicHtml("/", '<link rel="canonical" href="https://www.balistartupandtech.com">'), []);
   assert.match(auditPublicHtml("/events", html("", "/events"))[0], /expected one canonical/);
   assert.match(auditPublicHtml("/events", html("").replace(`"item":"${ORIGIN}/events"`, '"item":"https://balistartupandtech.com/events"'))[0], /BreadcrumbList/);
   assert.ok(auditPublicHtml("/events", html("") + html("")).some((issue) => /2 BreadcrumbList blocks/.test(issue)));
