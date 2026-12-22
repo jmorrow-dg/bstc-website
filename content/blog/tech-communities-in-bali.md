@@ -26,9 +26,9 @@ faq:
   - question: "Are there AI meetups in Bali?"
     answer: "Yes. BSTC has a confirmed How I AI listing for 3 February 2027 in Canggu; its January nights were cancelled. GDG Bali has historical AI-focused developer listings in Denpasar, last checked here on 25 October 2026. Check both current calendars before attending."
   - question: "Is Startup Grind still active in Bali?"
-    answer: "Its chapter page is live and describes monthly fireside chats with BWork, but the most recent event we found was a virtual catch-up on 24 February 2026 and no upcoming Bali events were listed on 25 October 2026."
+    answer: "At the 25 October 2026 check, its chapter page described monthly fireside chats with BWork, but the most recent dated event we found was a virtual catch-up on 24 February 2026; no upcoming Bali event was listed then. Check the current chapter calendar for a new date."
   - question: "Are there tech meetups in Ubud?"
-    answer: "The Ubud Tech Meetup meets on the last Tuesday of each month. Its most recent listed event was on 30 June 2026 at Outpost Ubud Penestanan, and its calendar showed nothing newer when we checked."
+    answer: "Its 30 June 2026 Luma invitation described a last-Tuesday monthly rhythm, but its calendar showed no newer event at the 25 October 2026 check. That historical listing does not confirm a current meetup. Check the organiser's calendar for a new dated event."
   - question: "Do I have to pay to join a Bali tech community?"
     answer: "Joining BSTC and attending its events are free; guests order and pay for their own food and drinks. Other groups and programmes set their own terms, so check the current listing before joining."
   - question: "How often is this page updated?"
@@ -177,11 +177,11 @@ Yes. BSTC has a confirmed How I AI listing for 3 February 2027 in Canggu; its Ja
 
 ### Is Startup Grind still active in Bali?
 
-Its chapter page is live and describes monthly fireside chats with BWork, but the most recent event we found was a virtual catch-up on 24 February 2026 and no upcoming Bali events were listed on 25 October 2026.
+At the 25 October 2026 check, its chapter page described monthly fireside chats with BWork, but the most recent dated event we found was a virtual catch-up on 24 February 2026; no upcoming Bali event was listed then. Check the current chapter calendar for a new date.
 
 ### Are there tech meetups in Ubud?
 
-The Ubud Tech Meetup meets on the last Tuesday of each month. Its most recent listed event was on 30 June 2026 at Outpost Ubud Penestanan, and its calendar showed nothing newer when we checked.
+Its 30 June 2026 Luma invitation described a last-Tuesday monthly rhythm, but its calendar showed no newer event at the 25 October 2026 check. That historical listing does not confirm a current meetup. Check the organiser's calendar for a new dated event.
 
 ### Do I have to pay to join a Bali tech community?
 
