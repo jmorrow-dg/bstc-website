@@ -55,11 +55,12 @@ test("the source link audit covers every blog markdown file and the shared CTAs"
   ];
   for (const [file, page] of checked) {
     const source = read(file);
+    const allowedPages = file.startsWith("content/blog/") ? [page, page.slice("blog-".length)] : [page];
     for (const match of source.matchAll(/(?:\]\(|href\s*=\s*(?:\{|))["`]?\/join(?:\?src=([^\s"`)>)]*))?/g)) {
       const tag = match[1];
       const legacy = legacyTags.get(file)?.has(tag);
       if (!tag || !/^[a-z0-9${}.]+(?:-[a-z0-9${}.]+)*$/.test(tag) ||
-          !(tag.startsWith(`${page}-`) || legacy)) {
+          !(allowedPages.some((name) => tag.startsWith(`${name}-`)) || legacy)) {
         errors.push(`${file}: ${match[0]}`);
       }
     }

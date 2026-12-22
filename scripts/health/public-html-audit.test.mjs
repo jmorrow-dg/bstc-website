@@ -41,6 +41,7 @@ test("FAQ answers match visible text and rating schemas are refused", () => {
 test("join CTAs keep approved legacy tags and require page and position on new tags", () => {
   assert.deepEqual(auditJoinCtas("/community", '<a href="/join?src=community-hero">Join</a>'), []);
   assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example-inline">Join</a>'), []);
+  assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=example-bottom">Join</a>'), []);
   assert.deepEqual(auditJoinCtas("/community", '<a href="/join?src=community">Join</a>'), []);
   assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example">Join</a>'), []);
   assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=nav">Join</a><a href="/join?src=nav-mobile">Join</a><a href="/join?src=footer">Join</a><a href="/join?src=site-float">Join</a>'), []);

@@ -113,6 +113,7 @@ export function auditJoinCtas(route, html) {
   const sharedLegacyTags = new Set(["nav", "nav-mobile", "footer", "site-float"]);
   const pageLegacyTag = route === "/community" ? "community" :
     route.startsWith("/blog/") ? `blog-${route.slice("/blog/".length)}` : null;
+  const blogSlug = route.startsWith("/blog/") ? route.slice("/blog/".length) : null;
   for (const match of html.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>/gi)) {
     const href = match[1].replaceAll("&amp;", "&");
     let url;
@@ -121,9 +122,10 @@ export function auditJoinCtas(route, html) {
     const values = url.searchParams.getAll("src");
     const tag = values[0];
     const pagePosition = tag?.startsWith(`${page}-`) && tag.length > page.length + 1;
+    const fullSlugPosition = blogSlug && tag?.startsWith(`${blogSlug}-`) && tag.length > blogSlug.length + 1;
     const legacy = sharedLegacyTags.has(tag) || tag === pageLegacyTag;
     if (values.length !== 1 || !tag || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tag) ||
-        !(pagePosition || legacy)) {
+        !(pagePosition || fullSlugPosition || legacy)) {
       issues.push(`${route}: /join CTA has invalid src: ${href}`);
     }
   }

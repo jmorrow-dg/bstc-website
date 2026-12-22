@@ -11,8 +11,10 @@ retired member figures in page sources and all blog Markdown, and `/join`
 attribution on the home, events, community, blog index, every blog article,
 and the shared navigation and footer. Existing source tags are accepted only
 at their current shared or page-specific placement. New links require a page
-and position tag. The source checks report known failures owned by other
-lanes; they do not change visitor copy or attribution.
+and position tag. A blog article may use its full slug with or without the
+`blog-` prefix, followed by a position; a shortened page alias still needs
+owner review to keep attribution unambiguous. The source checks report known
+failures owned by other lanes; they do not change visitor copy or attribution.
 
 The HTML audit verifies what each captured route actually emits: one absolute
 canonical on `https://www.balistartupandtech.com`, valid `BreadcrumbList`
