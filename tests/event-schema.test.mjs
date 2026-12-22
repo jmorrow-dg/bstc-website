@@ -28,9 +28,28 @@ for (const name of ["schema", "constants", "event-status", "venues", "og"]) {
   out = out.replace(/require\("(?:\.\.|@)\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }
-const { getEventSchema, getEventOrganizer, getEventSeriesSchema, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
+const { getArticleSchema, getEventSchema, getEventOrganizer, getEventSeriesSchema, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
 const { SITE } = require(path.join(tmp, "constants.cjs"));
 const { organizerWebsite } = require(path.join(tmp, "venues.cjs"));
+
+test("Article schema distinguishes the BSTC organisation from a founder byline", () => {
+  const post = {
+    slug: "founder-networking-bali-2027",
+    title: "Founder Networking in Bali",
+    excerpt: "A dated guide to founder networking.",
+    date: "2026-12-22",
+    author: SITE.fullName,
+  };
+  const organisationArticle = getArticleSchema(post, [{ name: "Josh Morrow" }]);
+  assert.equal(organisationArticle.author["@type"], "Organization");
+  assert.equal(organisationArticle.author["@id"], `${SITE.url}#organization`);
+  assert.equal(organisationArticle.publisher["@id"], `${SITE.url}#organization`);
+
+  const personArticle = getArticleSchema({ ...post, author: "Josh Morrow", authorRole: "Co-founder" }, [{ name: "Josh Morrow" }]);
+  assert.equal(personArticle.author["@type"], "Person");
+  assert.equal(personArticle.author["@id"], `${SITE.url}/leadership#josh-morrow`);
+  assert.equal(personArticle.author.jobTitle, "Co-founder");
+});
 
 // Official organiser sites, checked 15 Nov 2026. A name with no entry must not
 // gain a made-up url, and the community homepage is not a stand-in.
