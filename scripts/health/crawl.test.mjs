@@ -34,7 +34,7 @@ test('crawls nested sitemaps, normalises root inlinks and retains network failur
   const responses = new Map([
     ['https://example.com/sitemap.xml', '<sitemapindex><sitemap><loc>https://example.com/pages.xml</loc></sitemap></sitemapindex>'],
     ['https://example.com/pages.xml', sitemap],
-    ['https://example.com', '<title>Home</title><a href="/article">Article</a>'],
+    ['https://example.com/', '<title>Home</title><a href="/article">Article</a>'],
     ['https://example.com/article', '<title>Article</title><a href="/">Home</a><a href="/?src=footer">Home again</a>'],
   ]);
   globalThis.fetch = async url => {
@@ -54,6 +54,34 @@ test('crawls nested sitemaps, normalises root inlinks and retains network failur
     assert.match(failed.error, /Simulated network failure/);
     assert.equal(result.metrics.status200, 2);
     assert.match(await readFile(join(directory, 'crawl.csv'), 'utf8'), /inboundCount/);
+  } finally {
+    globalThis.fetch = originalFetch;
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+test('crawler fetches the selected local base while reporting canonical sitemap URLs', async () => {
+  const directory = await mkdtemp(join(tmpdir(), 'bstc-health-local-test-'));
+  const originalFetch = globalThis.fetch;
+  const responses = new Map([
+    ['http://localhost:3000/sitemap.xml', '<sitemapindex><sitemap><loc>https://www.balistartupandtech.com/pages.xml</loc></sitemap></sitemapindex>'],
+    ['http://localhost:3000/pages.xml', '<urlset><url><loc>https://www.balistartupandtech.com/</loc></url><url><loc>https://www.balistartupandtech.com/events</loc></url></urlset>'],
+    ['http://localhost:3000/', '<link rel="canonical" href="https://www.balistartupandtech.com/"><a href="/events">Events</a>'],
+    ['http://localhost:3000/events', '<link rel="canonical" href="https://www.balistartupandtech.com/events"><a href="/">Home</a>'],
+  ]);
+  globalThis.fetch = async url => {
+    assert.ok(responses.has(url), `unexpected request to ${url}`);
+    const response = new Response(responses.get(url));
+    Object.defineProperty(response, 'url', { value: url });
+    return response;
+  };
+  try {
+    await crawl('http://localhost:3000', directory);
+    const result = JSON.parse(await readFile(join(directory, 'crawl.json'), 'utf8'));
+    assert.equal(result.rows.length, 2);
+    assert.equal(result.rows.find(row => row.url === 'https://www.balistartupandtech.com/').inboundCount, 1);
+    assert.equal(result.rows.find(row => row.url.endsWith('/events')).inboundCount, 1);
+    assert.ok(result.rows.every(row => row.finalUrl.startsWith('http://localhost:3000/')));
+    assert.equal(result.metrics.nonSelfCanonical, 0);
   } finally {
     globalThis.fetch = originalFetch;
     await rm(directory, { recursive: true, force: true });

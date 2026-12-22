@@ -112,7 +112,7 @@ export async function crawl(base, output) {
     if (!response.ok) throw new Error(`Sitemap ${url}: ${response.status}`);
     await writeFile(resolve(output, `sitemap-${seen.size}.xml`), body);
     const locations = [...body.matchAll(/<loc\b[^>]*>([\s\S]*?)<\/loc>/gi)].map(m => decode(m[1].trim()));
-    if (/<sitemapindex\b/i.test(body)) { for (const location of locations) await sitemap(location); }
+    if (/<sitemapindex\b/i.test(body)) { for (const location of locations) await sitemap(requestUrlForSitemapLoc(location, base)); }
     else { locations.forEach(location => urls.add(location)); sitemapEntries(body).forEach(e => lastmods.set(e.loc, e.lastmod)); }
   }
   await sitemap(new URL('/sitemap.xml', base).href);
@@ -123,8 +123,10 @@ export async function crawl(base, output) {
       const url = queue.shift();
       const sampledAt = new Date().toISOString();
       try {
-        const { response, body } = await get(url);
-        rows.push({ url, sampledAt, status: response.status, finalUrl: response.url, redirected: response.redirected, ...inspect(body, response.url, Object.fromEntries(response.headers)) });
+        const { response, body } = await get(requestUrlForSitemapLoc(url, base));
+        // The row and its internal links stay on canonical URLs for comparison,
+        // while finalUrl records the target that was actually fetched.
+        rows.push({ url, sampledAt, status: response.status, finalUrl: response.url, redirected: response.redirected, ...inspect(body, url, Object.fromEntries(response.headers)) });
       } catch (error) { rows.push({ url, sampledAt, status: 0, error: error.message, internalOutlinks: [] }); }
     }
   }));
