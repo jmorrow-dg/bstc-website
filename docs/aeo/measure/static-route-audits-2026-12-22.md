@@ -116,3 +116,25 @@ templates; lane 3 owns the flagged blog wording. Lane 4 owns the homepage
 figures. The 31 FAQ mismatches include two on `/faq`, one on the digital nomad
 guide and two on each of 14 city comparisons. Confirm rendered wording with
 each owner after its draft is combined; no cross-lane page was changed here.
+
+### Owner route matrix from the #41 local sweep
+
+The saved 103-route row-level matrix is at
+`~/orca/evidence/bstc/site-health-2026-12-23/owner-route-matrix.csv`. Counts
+below are routes with a finding, not numbers of distinct issues or new
+production observations. The 72 blog/event detail pages have split ownership:
+lane 2 owns the shared templates; lane 3 owns the Markdown content. A title
+or description may come from content while a duplicate breadcrumb comes from
+the template.
+
+| Owner group | Routes | Title >60 | Description >155 | Duplicate breadcrumb | FAQ mismatch route | Retired-figure route | Heading jump |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Lane 4 homepage | 1 | 1 | 1 | 0 | 0 | 1 | 0 |
+| Lane 2 pages and comparisons | 21 | 11 | 11 | 14 | 15 | 6 | 1 |
+| Lane 2 template / lane 3 content details | 72 | 44 | 60 | 35 | 1 | 54 | 0 |
+| Lane 5 narrow sponsor correction, other claims held | 1 | 1 | 1 | 0 | 0 | 0 on #41 | 0 |
+| Unowned pages | 8 | 2 | 5 | 0 | 0 | 2 | 1 |
+
+Main-page titles and metas, all visible claim changes and any shared-file
+integration still need the appropriate owner review and Josh's typed SHIP.
+The sponsor row reflects #41's separate corrected build, not #117's capture.
