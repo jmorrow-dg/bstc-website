@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE, STATS } from "./constants";
+import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE } from "./constants";
 import { canRsvpToEvent, isValidEventDate } from "./event-status";
 import { getVenue, organizerWebsite } from "./venues";
 import { OG_IMAGE_PATH } from "./og";
@@ -83,13 +83,6 @@ export function getOrganizationSchema() {
     sameAs: [SITE.meetup, SITE.linkedin, SITE.instagram].filter(
       (url) => url !== "#"
     ),
-    interactionStatistic: [
-      {
-        "@type": "InteractionCounter",
-        interactionType: "https://schema.org/JoinAction",
-        userInteractionCount: STATS.members,
-      },
-    ],
   };
 }
 
