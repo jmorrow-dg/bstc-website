@@ -91,7 +91,7 @@ export default async function BaliVsCityPage({
   const faqSchema = getFAQSchema(faqs);
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
-    { name: "Bali vs", url: "/blog" },
+    { name: "Blog", url: "/blog" },
     { name: c.city, url: `/bali-vs/${c.slug}` },
   ]);
   const relatedSchema = getItemListSchema({
@@ -116,7 +116,7 @@ export default async function BaliVsCityPage({
           schema={false}
           items={[
             { label: "Home", href: "/" },
-            { label: "Bali vs", href: "/blog" },
+            { label: "Blog", href: "/blog" },
             { label: c.city },
           ]}
         />
