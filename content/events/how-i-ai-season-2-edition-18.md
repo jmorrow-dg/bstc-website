@@ -15,7 +15,7 @@ coverImageAlt: "An audience facing the screen during a talk at a past Bali Start
 description: "Archived invitation for How I AI #18 on 4 November 2026 at Seoul Soul Project. The planned format included a Money Round, AI Intel Drop and Builder Spotlights."
 seo:
   title: "How I AI | Edition 18 | BSTC Bali"
-  description: "How I AI #18 was listed for 4 November 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry, guests paid for their own orders."
+  description: "How I AI #18 was listed for 4 November 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry and guest-paid orders were listed."
   keywords:
     - How I AI
     - AI builder event Bali

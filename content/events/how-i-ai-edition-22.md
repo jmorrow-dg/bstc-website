@@ -20,7 +20,7 @@ coverImageAlt: "Founders standing and listening to a speaker at a past Bali Star
 description: "Archived invitation for How I AI #22 on 2 December 2026 at Seoul Soul Project. The planned format included a Money Round, AI Intel Drop and Builder Spotlights."
 seo:
   title: "How I AI | Edition 22 | BSTC Bali"
-  description: "How I AI #22 was listed for 2 December 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry, guests paid for their own orders."
+  description: "How I AI #22 was listed for 2 December 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry and guest-paid orders were listed."
   keywords:
     - How I AI
     - AI builder event Bali
