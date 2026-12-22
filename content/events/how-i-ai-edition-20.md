@@ -8,7 +8,6 @@ series: "how-i-ai"
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
 status: upcoming
-capacity: 50
 announced: "2026-11-02T13:01:00+08:00"
 rsvpUrl: https://luma.com/0zzumvch
 coverImage: /images/photos/events/undated_bstc_night-18.jpg
