@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Compare source FAQs, rendered FAQPage nodes and visible answers on every
-// blog and event route, then check the main FAQ-capable pages. No packages.
+// blog and event route, then check comparison and main FAQ-capable pages. No packages.
 // Usage: node scripts/aeo/check-faq-parity.mjs --base http://localhost:3000
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -62,7 +62,7 @@ function normalise(value) {
   return visibleText(String(value ?? "")).replace(/\s+/g, "").trim();
 }
 
-function inspectRoute(html, expected, label) {
+function inspectRoute(html, expected, label, minQuestions = 0) {
   const problems = [];
   const faqPages = faqNodes(html);
   if (faqPages.length > 1) problems.push(`${label}: ${faqPages.length} FAQPage nodes`);
@@ -72,6 +72,9 @@ function inspectRoute(html, expected, label) {
   })));
   if (expected && actual.length !== expected.length) {
     problems.push(`${label}: source has ${expected.length} FAQs, schema has ${actual.length}`);
+  }
+  if (actual.length < minQuestions) {
+    problems.push(`${label}: expected at least ${minQuestions} FAQ answers, found ${actual.length}`);
   }
   const visible = normalise(html).replace(/\s+/g, "");
   actual.forEach(({ question, answer }, index) => {
@@ -100,6 +103,15 @@ async function routesFromContent() {
   return routes;
 }
 
+async function routesFromCitySource() {
+  const source = await readFile(join(process.cwd(), "src/data/city-comparisons.ts"), "utf8");
+  const slugs = [...source.matchAll(/^\s+slug:\s*"([a-z0-9-]+)"/gm)].map((match) => match[1]);
+  if (!slugs.length || new Set(slugs).size !== slugs.length) {
+    throw new Error("Missing or duplicate city comparison slugs");
+  }
+  return slugs.map((slug) => ({ route: `/bali-vs/${slug}`, label: `city/${slug}`, expected: null, minQuestions: 2 }));
+}
+
 async function main() {
   const args = process.argv.slice(2);
   let base = "http://localhost:3000";
@@ -111,15 +123,24 @@ async function main() {
   }
   const routes = [
     ...(await routesFromContent()),
-    ...["/events", "/faq", "/about", "/"].map((route) => ({ route, label: route, expected: null })),
+    ...(await routesFromCitySource()),
+    ...[
+      { route: "/events", minQuestions: 0 },
+      { route: "/how-i-build-with-ai", minQuestions: 1 },
+      { route: "/community", minQuestions: 1 },
+      { route: "/drinks-and-dinner", minQuestions: 1 },
+      { route: "/faq", minQuestions: 1 },
+      { route: "/about", minQuestions: 0 },
+      { route: "/", minQuestions: 0 },
+    ].map(({ route, minQuestions }) => ({ route, label: route, expected: null, minQuestions })),
   ];
   const problems = [];
   let questions = 0;
-  for (const { route, label, expected } of routes) {
+  for (const { route, label, expected, minQuestions } of routes) {
     try {
       const response = await fetch(new URL(route, base), { redirect: "manual", signal: AbortSignal.timeout(30000) });
       if (response.status !== 200) { problems.push(`${label}: HTTP ${response.status}`); continue; }
-      const result = inspectRoute(await response.text(), expected, label);
+      const result = inspectRoute(await response.text(), expected, label, minQuestions);
       problems.push(...result.problems);
       questions += result.questions;
     } catch (error) {
