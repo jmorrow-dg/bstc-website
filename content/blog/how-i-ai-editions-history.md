@@ -139,4 +139,8 @@ No. An elapsed listing can state its published date, venue and planned format, w
 
 Compare the exact date, venue and listing IDs, then check the current BSTC event page and ask the organiser which listing is active before travelling or RSVPing. A cancelled original link can coexist with a replacement invitation; neither listing proves that a past event took place.
 
+## Related reading
+
+For a choice between this builder format and a networking dinner, see the [Bali tech events guide](/blog/best-tech-events-bali).
+
 [Join BSTC for free](/join?src=blog-how-i-ai-editions-history-footer) and check the [current event calendar](/events) for the next dated gathering.
