@@ -93,3 +93,26 @@ Closed #110 had attempted to add the missing final breadcrumb URL on
 Its closed branch is not a release input. Lane 2 should decide whether a fresh
 owner patch is needed and verify the final URL and exactly one emitted
 `BreadcrumbList` after #42 is integrated.
+
+## 23 Dec captured HTML gate
+
+With the Mac below its 85% swap threshold and above the 10 GiB disk floor,
+the built #117 worktree served 103 local sitemap routes. All 103 returned
+HTTP 200 and were saved with the sitemap and a manifest at
+`~/orca/evidence/bstc/site-health-2026-12-23/pr117-capture/`. The audit
+normalises the root canonical's optional trailing slash, decodes common HTML
+entities for visible FAQ comparison, and checks for forbidden rating schema.
+Its current result is **FAILED**, with 248 inherited page findings: 136
+breadcrumb findings (49 duplicate lists and 87 final items without a valid
+URL), 81 retired member-figure instances and 31 FAQPage answers absent
+word for word from visible text. The local capture had no missing sitemap
+route, invalid JSON-LD, invalid join tag, non-root canonical mismatch, Review
+or AggregateRating schema finding. Full output is `audit-faq-schema.log` in
+that evidence folder. These are page-owner release issues, not exceptions in
+the HTML audit. #41's separate sponsor correction is not in this #117 build.
+
+Lane 2 owns the shared breadcrumb component, FAQ page and comparison
+templates; lane 3 owns the flagged blog wording. Lane 4 owns the homepage
+figures. The 31 FAQ mismatches include two on `/faq`, one on the digital nomad
+guide and two on each of 14 city comparisons. Confirm rendered wording with
+each owner after its draft is combined; no cross-lane page was changed here.
