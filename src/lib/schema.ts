@@ -106,6 +106,7 @@ export function isIsoDateTimeWithZone(value?: string): value is string {
   return (
     typeof value === "string" &&
     /^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d(:[0-5]\d(\.\d+)?)?(Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(value) &&
+    isValidEventDate(value.slice(0, 10)) &&
     !Number.isNaN(Date.parse(value))
   );
 }

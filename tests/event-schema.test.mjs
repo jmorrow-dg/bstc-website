@@ -217,6 +217,11 @@ test("validFrom is omitted, never invented, when no valid announced date is give
   assert.equal(s2.offers.validFrom, undefined);
 });
 
+test("zoned announcement timestamps reject impossible calendar dates", () => {
+  assert.equal(isIsoDateTimeWithZone("2027-02-31T18:00:00+08:00"), false);
+  assert.equal(isIsoDateTimeWithZone("2028-02-29T18:00:00+08:00"), true);
+});
+
 test("the How I AI EventSeries organiser is the venue with its url, so the built-page check passes", async () => {
   const { organizerProblems } = await import("../scripts/check-event-jsonld.mjs");
   const edition = events.find((event) => event.slug === "how-i-ai-edition-22");
