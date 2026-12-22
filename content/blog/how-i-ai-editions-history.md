@@ -7,7 +7,7 @@ author: Bali Startup & Tech Community
 authorRole: Event organiser
 category: guide
 excerpt: "Browse dated How I AI listings, the cancelled January 2027 nights and the next confirmed February event."
-readTime: "4 min read"
+readTime: "7 min read"
 tags: ["How I AI", "How I Build with AI", "Bali builder events", "event history"]
 seo:
   title: "How I AI Editions: Event History | BSTC"

@@ -5,6 +5,7 @@ updated: "2026-12-23"
 date: "2026-10-26"
 author: Lachlan McRitchie
 category: guide
+readTime: "13 min"
 excerpt: "Compare Bali founder and developer communities using dated listings. BSTC's January pause and next February events are recorded separately from the October directory checks."
 keyTakeaways:
   - "BSTC's January 2027 nights are cancelled; How I AI Edition 29 is next listed for 3 February."
