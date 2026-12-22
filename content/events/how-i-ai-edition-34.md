@@ -16,7 +16,7 @@ announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/y66fvo1g
 coverImage: /images/photos/events/undated_bstc_night-09.jpg
 coverImageAlt: "An audience watching a presentation at a past Bali Startup & Tech night, some taking photos"
-description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
+description: "How I AI builder night at Seoul Soul Project, Canggu. Planned Money Round, AI Intel Drop and Builder Spotlights. Check the dated RSVP listing."
 seo:
   title: "How I AI | Edition 34 | BSTC Bali"
   description: "Wednesday 10 March 2027, 6pm at Seoul Soul Project, Canggu. How I AI Edition 34 is free to attend; guests pay for the food and drinks they order."

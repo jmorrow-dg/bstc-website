@@ -16,7 +16,7 @@ announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/n966ij43
 coverImage: /images/photos/events/undated_bstc_speaker-at-projector.jpg
 coverImageAlt: "A speaker presenting to the room at a past Bali Startup & Tech night"
-description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
+description: "Archived invitation for How I AI #24 on 16 December 2026 at Seoul Soul Project. The original Meetup entry was cancelled; replacement listings carried the plan."
 seo:
   title: "How I AI | Edition 24 | BSTC Bali"
   description: "How I AI #24 was listed for 16 December 2026 in Canggu. The original Meetup entry was cancelled; replacement listings carried the invitation."
@@ -35,7 +35,7 @@ Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Communi
 
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
-## How the builder night runs
+## Published plan for Edition 24
 
 - 6:00 PM: Doors open. Informal chat, drinks, settle in
 - 6:30 PM: Welcome + The Money Round: share what you've been building or shipping with AI this week, 1 minute each
@@ -44,7 +44,7 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - 7:30 PM: Builder Spotlights: two builders, 10 minutes each + Q&A. Real tools, real numbers
 - 8:00 PM onwards: Dinner, drinks & open networking
 
-## Who the builder night is for
+## Who the invitation was for
 
 - Founders integrating AI into their products
 - Engineers building AI-powered features

@@ -17,10 +17,10 @@ announced: "2026-11-02T13:01:00+08:00"
 rsvpUrl: https://luma.com/elvmmh6b
 coverImage: /images/photos/events/undated_bstc_crowd-listening-wide.jpg
 coverImageAlt: "Founders standing and listening to a speaker at a past Bali Startup & Tech night"
-description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
+description: "Archived invitation for How I AI #22 on 2 December 2026 at Seoul Soul Project. The planned format included a Money Round, AI Intel Drop and Builder Spotlights."
 seo:
   title: "How I AI | Edition 22 | BSTC Bali"
-  description: "Wed 2 Dec, 6pm, Seoul Soul Project, Canggu. How I AI Edition 22, BSTC's weekly builder night. Free entry. Order your own dinner and drinks at the venue."
+  description: "How I AI #22 was listed for 2 December 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry, guests paid for their own orders."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -28,7 +28,7 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI, Edition 22.** BSTC's weekly builder series at Seoul Soul Project, every Wednesday.
+**How I AI, Edition 22.** The published invitation listed this builder night for Wednesday 2 December 2026 at Seoul Soul Project. It records a plan, not a verified recap.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
