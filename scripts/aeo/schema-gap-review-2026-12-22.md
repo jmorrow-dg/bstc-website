@@ -43,6 +43,8 @@ The target already has a dated next-event line, visible event cards, series link
 
 `src/lib/content.ts` auto-merges in the simulation but still needs a frontmatter-type review. Both branches must use the current main event set: Editions 25 to 28 and the January dinner stay removed; Edition 29 on 3 February 2027 is next. No #49 branch file was edited.
 
+The later line-by-line read of #49's source adds these explicit choices. #49's proposed Luma and Telegram Organization `sameAs` URLs lack Josh's same-entity confirmation; do not carry them into #42. Its `foundingDate: "2023-10"` and raw `STATS.members` JoinAction counter also need an approved source and must not silently reappear. Its `getHowIAISeriesSchema` publishes an unbroken weekly `Schedule` across the cancelled January nights, so reject that schedule and keep #42's source-date `subEvent` set. The new `getEventPageSchema` and embedded-Event option duplicate #42's existing Event helper/ItemList and lose its venue registry, `validFrom` and event-photo handling; preserve the current helper. #49's previous/next event navigation and `getPastEvents` filter are already present on #42. The only type field in #49's `src/lib/content.ts` that is absent from #42 is `venueAddress`; no current event source file uses it, and #42 already resolves venue addresses from the venue registry. Review it only if content adds a sourced value. These are integration choices, not edits to #49.
+
 ### #39 conflict decision update
 
 The previous nine-file conflict table predates #113 and #39's current head. The current merge-tree found these content conflicts:
