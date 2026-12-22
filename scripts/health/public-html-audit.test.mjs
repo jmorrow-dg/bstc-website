@@ -1,0 +1,35 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { auditJoinCtas, auditPublicHtml, ORIGIN } from "./public-html-audit.mjs";
+
+const html = (body, canonical = `${ORIGIN}/events`) => `
+  <link rel="canonical" href="${canonical}">
+  <script type="application/ld+json">${JSON.stringify({
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, item: ORIGIN },
+      { "@type": "ListItem", position: 2, item: `${ORIGIN}/events` },
+    ],
+  })}</script>${body}`;
+
+test("public HTML requires one absolute www canonical and valid breadcrumb URLs", () => {
+  assert.deepEqual(auditPublicHtml("/events", html("<p>Welcome</p>")), []);
+  assert.deepEqual(auditPublicHtml("/", '<link rel="canonical" href="https://www.balistartupandtech.com/">'), []);
+  assert.match(auditPublicHtml("/events", html("", "/events"))[0], /expected one canonical/);
+  assert.match(auditPublicHtml("/events", html("").replace(`"item":"${ORIGIN}/events"`, '"item":"https://balistartupandtech.com/events"'))[0], /BreadcrumbList/);
+  assert.ok(auditPublicHtml("/events", html("") + html("")).some((issue) => /2 BreadcrumbList blocks/.test(issue)));
+});
+
+test("retired member figures are found without treating rupiah prices as membership", () => {
+  const issues = auditPublicHtml("/events", html("<p>Join 2,700+ founders.</p><p>Rp2,700,000 for a venue.</p>"));
+  assert.equal(issues.length, 1);
+  assert.match(issues[0], /retired member figure 2,700/);
+});
+
+test("join CTAs need one page and position src tag", () => {
+  assert.deepEqual(auditJoinCtas("/community", '<a href="/join?src=community-hero">Join</a>'), []);
+  assert.deepEqual(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example-inline">Join</a>'), []);
+  assert.match(auditJoinCtas("/community", '<a href="/join?src=community">Join</a>')[0], /invalid src/);
+  assert.match(auditJoinCtas("/blog/example", '<a href="/join?src=blog-example">Join</a>')[0], /invalid src/);
+  assert.match(auditJoinCtas("/events", '<a href="/join">Join</a>')[0], /invalid src/);
+});
