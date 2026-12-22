@@ -1,5 +1,6 @@
 import { getAllBlogPosts, getAllEvents, getUpcomingEvents } from "@/lib/content";
 import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
+import { isIsoDateTimeWithZone } from "@/lib/schema";
 
 export const revalidate = 3600;
 
@@ -23,11 +24,15 @@ export async function GET() {
 
   const eventItems = upcomingEvents.map((event) => {
     const e = event.frontmatter;
+    // The event date is when the night starts, not when the listing was
+    // published. Only a sourced announcement timestamp can be an RSS pubDate.
+    const pubDateLine = isIsoDateTimeWithZone(e.announced)
+      ? `\n      <pubDate>${new Date(e.announced).toUTCString()}</pubDate>`
+      : "";
     return `    <item>
       <title><![CDATA[Event: ${e.title}]]></title>
       <link>${SITE.url}/events/${e.slug}</link>
-      <guid isPermaLink="true">${SITE.url}/events/${e.slug}</guid>
-      <pubDate>${new Date(e.date).toUTCString()}</pubDate>
+      <guid isPermaLink="true">${SITE.url}/events/${e.slug}</guid>${pubDateLine}
       <description><![CDATA[${e.description}]]></description>
       <category>event</category>
     </item>`;
