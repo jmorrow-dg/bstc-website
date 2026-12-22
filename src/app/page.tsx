@@ -319,9 +319,9 @@ export default async function Home() {
               </>
             ) : (
               <>
-                <p>Every new event lands in the community chat first. Join to see it.</p>
+                <p>No event is listed right now. Join to hear about the next one.</p>
                 <a className="gl-link" href="/join?src=home-fixtures-empty">
-                  Join to hear first
+                  Join for updates
                 </a>
               </>
             )}
