@@ -859,7 +859,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 3 + 10. Latest from the blog, led by this week's signal */}
+      {/* 3 + 10. Latest from the blog, with a featured article */}
       <section className="gl-sec gl-sec-tight" id="blog" aria-labelledby="blog-title">
         <div className="gl-wrap">
           <div className="gl-sec-head">
@@ -870,7 +870,7 @@ export default async function Home() {
           {latestSignal && (
             <article className="gl-signal" aria-labelledby="signal-title">
               <div className="gl-signal-meta">
-                <span className="gl-tag">This week&apos;s signal</span>
+                <span className="gl-tag">Featured article</span>
                 <p>
                   <time dateTime={latestSignal.frontmatter.date}>
                     {formatLongDate(latestSignal.frontmatter.date)}
@@ -889,7 +889,7 @@ export default async function Home() {
                 </h2>
                 <p>{latestSignal.frontmatter.excerpt}</p>
                 <Link className="gl-link" href={`/blog/${latestSignal.frontmatter.slug}`}>
-                  Read the full signal
+                  Read the full article
                 </Link>
               </div>
             </article>
