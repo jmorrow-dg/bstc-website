@@ -1,6 +1,6 @@
 // Run with: npm test
 // Home page credibility (28 Nov 2026): "Members you'll meet" cards, the
-// self-expiring growth line and the How I AI line in the hero.
+// self-expiring growth line and the dated How I AI line in the hero.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -73,9 +73,11 @@ test("growth line shows for 14 days from its own date, then disappears", () => {
   assert.equal(growthDate("2026-11-28"), "28 Nov 2026");
 });
 
-test("home hero says How I AI runs every Wednesday and what happens there", () => {
-  assert.match(homeSource, /How I AI runs every Wednesday/);
-  assert.match(homeSource, /AI tools, workflows and revenue behind[\s\S]{0,40}what they ship/);
+test("home hero explains the January 2027 pause and names the next confirmed builder night", () => {
+  assert.match(homeSource, /How I AI is paused in January 2027/);
+  assert.match(homeSource, /Edition 29 on \{januaryPauseReturn\} at Seoul Soul/);
+  assert.match(homeSource, /januaryPauseReturn = nextHowIAI\?\.slug === "how-i-ai-edition-29"/);
+  assert.match(homeSource, /to share the tools and workflows behind what they ship/);
 });
 
 test("home has no hedging badges or filler", () => {
