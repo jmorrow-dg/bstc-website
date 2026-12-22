@@ -3,8 +3,8 @@ title: "How I AI Editions: Event History and Listed Dates"
 slug: how-i-ai-editions-history
 updated: "2026-12-22"
 date: "2026-10-30"
-author: Bali Startup & Tech Community
-authorRole: Event organiser
+author: Josh Morrow
+authorRole: Founder, BSTC
 category: guide
 excerpt: "Browse dated How I AI listings, the cancelled January 2027 nights and the next confirmed February event."
 readTime: "7 min read"
