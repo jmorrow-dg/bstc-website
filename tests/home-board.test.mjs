@@ -103,3 +103,18 @@ test("the board is soonest first, at most four rows, and never shows a past date
     for (const d of dates) assert.ok(d >= day, `${day}: shows ${d}`);
   }
 });
+
+test("the January 2027 break points to Edition 29, then rolls forward after it", () => {
+  const before = board(baliMorning("2026-12-23"));
+  assert.deepEqual(
+    before.map((f) => f.slug),
+    [
+      "how-i-ai-edition-29",
+      "how-i-ai-edition-30",
+      "networking-drinks-dinner-canggu-42",
+      "how-i-ai-edition-31",
+    ],
+  );
+  assert.equal(before[0].longDate, "Wednesday 3 February");
+  assert.equal(board(baliMorning("2027-02-04"))[0].slug, "how-i-ai-edition-30");
+});
