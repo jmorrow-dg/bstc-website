@@ -110,6 +110,8 @@ A static scan of lane-2 templates found thirteen distinct literal internal desti
 
 The dynamic route source graph also covers all 37 current event pages through `/events` cards and all 35 blog posts through `/blog` cards. Blog guides link into the city comparison set; each city page links to the other thirteen, covering all 14 variants. At the 22 Dec Bali date, event source status divides into 18 future and 19 past cards, with no `pastList: false` or unavailable source. This is source expression coverage for 86 dynamic routes, not a rendered no-orphan or no-redirect pass. Evidence: `~/orca/evidence/bstc/aeo-schema-dynamic-link-coverage-2026-12-22.md`.
 
+A separate read-only scan of all 72 blog and event Markdown files found 220 root-relative inline links. All resolve to a local static page, current content/city slug or the protected `/join` route by source; all 35 inline join links carry lower-case `src` values. None points to a cancelled January slug or `/chapters`. This excludes raw HTML and generated links and does not prove public status or no redirect. Evidence: `~/orca/evidence/bstc/aeo-schema-markdown-link-audit-2026-12-22.md`; no content file was edited.
+
 ### Schema logo asset
 
 Organization and blog Article JSON-LD both used `/images/logo.svg`, which has no source file or route in this repo. The existing `/images/logo.png` is a 248 by 216 PNG and is already used by the site and RSS feed. Both JSON-LD references now use that asset; the Organization ImageObject dimensions match the actual file. `src/lib/schema.ts` overlaps #49 and #39, and the blog template overlaps #39, so retain this fix in the integration resolution. Asset presence and dimensions were checked statically; public HTTP and rendered JSON-LD were NOT RUN.
