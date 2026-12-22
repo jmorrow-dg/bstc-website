@@ -65,24 +65,31 @@ correction. The only figure allowed in new work is "2,850+ members on Meetup
 from 100+ countries (28 Nov 2026)". Josh's typed SHIP is needed before any
 copy or claims change merges.
 
+23 Dec update: Josh approved default 17, so the source test now reports these
+31 exact inherited findings as expected and fails on any newly introduced
+finding. This is a tooling exception for this PR, not approval of the public
+claims. The captured HTML audit still reports every retired figure as an
+issue. The test's line-specific exceptions should be removed as owner fixes
+land; line movement or a new occurrence fails and requires a fresh review.
+
 | Owner | Exact source lines flagged by the static audit | Coordination |
 | --- | --- | --- |
 | Lane 2 | `src/app/faq/page.tsx:35,124` (1,200) | Review against #80 and any FAQ source updates. |
-| Unowned, integrator and Josh | `src/app/sponsors/page.tsx:100,272` (1,200) | Measure only in lane 5; assign the page owner before editing. |
+| Lane 5, Josh approved default 18 | `src/app/sponsors/page.tsx:100,272` (1,200) | The correction is on separate draft #41, commit `1eb3896`; it has not merged into this tooling branch or main. Josh's typed SHIP remains required. |
 | Lane 3 | `content/blog/ai-tools-founders-2026.md:107`; `bali-tech-ecosystem-2026-guide.md:93`; `bali-vs-jakarta-for-founders-2026.md:188`; `best-tech-events-bali.md:113`; `digital-nomad-community-bali.md:36`; `ecommerce-business-from-bali.md:143`; `find-technical-cofounder-bali.md:50`; `founder-spotlight-building-from-bali.md:104`; `how-to-network-at-tech-events.md:123`; `new-to-bali-first-week-checklist.md:175`; `rise-of-ai-agencies-bali.md:53`; `running-an-agency-from-bali.md:135`; `singapore-vcs-guide-southeast-asia-founders-2026.md:158`; `state-of-ai-southeast-asia-2026.md:139`; `why-bali-for-startups.md:135` (2,700) | Coordinate #39 with #51, #71 and #102 before integration. Paths in this row are under `content/blog/`. |
 | Lane 3 | `content/blog/tech-communities-in-bali.md:13,55,144` (2,700, 1,200 and 3,900 on each line); `content/blog/what-is-bstc.md:7,10,15` (2,700) | These owner pages overlap #39 and #102; recheck the combined head. |
 
 These are source flags, not a fresh live HTML observation. The page sources do
 not include runtime counters; the homepage's observed counters remain a
-separate Josh decision in the lane handoff.
+separate Josh decision in the lane handoff. #102, #53 and #110 were closed
+unmerged on 22 Dec; their branches are no longer owner edit targets. Lane 2
+still owns the FAQ and breadcrumb helpers; lane 3 owns the listed blog files;
+lane 4 owns homepage claims found only in live output. #103 remains an open
+member-figure tooling draft that touches off-limits `package.json`; #29 remains
+a footer capture readiness decision for the integrator and Josh.
 
-PR #110 attempts to add the missing final breadcrumb URL on
-`/drinks-and-dinner`. At its head, `src/app/drinks-and-dinner/page.tsx:94`
-passes `currentUrl` to `Breadcrumbs`, but the component on main accepts only
-`items` and omits the final item's URL. Draft #42 adds that prop to the
-component, so #110 depends on #42 and fails type checking alone against main.
-The integrator should combine them under lane 2 ownership, check the final
-URL, and ensure the page emits exactly one `BreadcrumbList`. Adding a second
-page-level breadcrumb script would create a duplicate. Keep #110's branch
-separate. PR #29, footer newsletter capture, is a P1 readiness item for the
-integrator and Josh.
+Closed #110 had attempted to add the missing final breadcrumb URL on
+`/drinks-and-dinner`, but depended on the `currentUrl` prop in open draft #42.
+Its closed branch is not a release input. Lane 2 should decide whether a fresh
+owner patch is needed and verify the final URL and exactly one emitted
+`BreadcrumbList` after #42 is integrated.
