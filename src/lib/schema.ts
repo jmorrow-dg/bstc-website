@@ -293,8 +293,8 @@ export function getEventItemListSchema(
 }
 
 // The series page's EventSeries keeps its identity as editions change.
-// Organiser and location come from the next listed night; archived editions
-// retain their own dates and canonical URLs in subEvent.
+// Organiser and location come from the next listed night. Following and
+// archived editions retain their own dates and canonical URLs in subEvent.
 export function getEventSeriesSchema(params: {
   name: string;
   description: string;

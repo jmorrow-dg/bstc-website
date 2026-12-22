@@ -245,17 +245,21 @@ test("the How I AI EventSeries organiser is the venue with its url, so the built
   const { organizerProblems } = await import("../scripts/check-event-jsonld.mjs");
   const edition = events.find((event) => event.slug === "how-i-ai-edition-22");
   const next = schemaFor(edition, new Date("2026-12-01T08:00:00+08:00"));
+  const followingEdition = events.find((event) => event.slug === "how-i-ai-edition-23");
+  const following = schemaFor(followingEdition, new Date("2026-12-01T08:00:00+08:00"));
   const series = getEventSeriesSchema({
     name: "How I AI",
     description: "BSTC builder night",
     url: `${SITE.url}/how-i-build-with-ai`,
     next,
+    following: [following],
   });
   assert.ok(series);
   assert.equal(series.organizer.name, "Seoul Soul Project");
   assert.equal(series.organizer.url, ORGANIZER_URLS["Seoul Soul Project"]);
   assert.equal(series["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
-  assert.deepEqual(series.subEvent, [next]);
+  assert.deepEqual(series.subEvent, [next, following]);
+  assert.equal(series.subEvent[1].url, `${SITE.url}/events/how-i-ai-edition-23`);
   assert.deepEqual(organizerProblems(series, { requireName: true }), []);
 });
 
