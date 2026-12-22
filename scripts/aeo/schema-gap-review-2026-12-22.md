@@ -124,6 +124,8 @@ The `/blog` index source title was exactly 60 characters before the root layout 
 
 The same `/blog` template also called BSTC Southeast Asia's "most active founder community" in its visible intro, a separate unsourced ranking. The draft now uses Josh's approved "Southeast Asia's largest tech community" phrase in that sentence. The surrounding subject and links remain. This visible claim correction stays in draft until Josh's typed SHIP; rendered output is NOT RUN.
 
+The `/drinks-and-dinner` source title resolved to 65 characters after the layout's ` | BSTC` suffix, and its source description exceeded 155 characters. The draft title now resolves to 52 and the description is 134. The new description uses the existing free-entry and venue facts and points to the page's source-derived next confirmed date instead of repeating a historical count in search copy. The page's dated history and FAQ remain visible. Main-page metadata is held for Josh's typed SHIP; rendered head and share-card output are NOT RUN.
+
 ### Breadcrumb source trace and Organization counter
 
 `Breadcrumbs` emits JSON-LD by default. `/drinks-and-dinner` and canonical `/events/<slug>` each use it once with `currentUrl` for the final item. `/blog/<slug>` and `/bali-vs/<city>` each emit an explicit BreadcrumbList and pass `schema={false}` to their visible component. `/perks` and `/members` each have one explicit helper call. The How I AI edition alias has no breadcrumb emitter and canonicals to `/events/<slug>`. This is one source path per audited canonical route, not a rendered count. The exact source trace is in `~/orca/evidence/bstc/aeo-schema-breadcrumb-source-audit-2026-12-22.md`; exact-head JSON-LD node counts remain NOT RUN.

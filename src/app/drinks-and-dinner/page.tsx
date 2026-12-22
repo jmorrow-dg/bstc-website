@@ -29,8 +29,9 @@ const YEMA_NIGHTS = getNights("drinks-and-dinner").filter((n) => n.venue === "Ye
 const YEMA = VENUES.find((v) => v.name === "Yema Kitchen")!;
 
 export const metadata: Metadata = withShareCard({
-  title: "Founder Networking Dinner in Canggu, Bali: Drinks & Dinner",
-  description: `Drinks & Dinner is Bali Startup & Tech's free monthly founder night at Yema Kitchen, Canggu: a couple of short founder talks, then open networking. ${STATS.nights} nights since ${shortDate(STATS.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
+  title: "Drinks & Dinner: Free Founder Night in Canggu",
+  description:
+    "Free founder networking at Yema Kitchen in Canggu, Bali. See the next confirmed dinner date, how the night works and how to join BSTC.",
   alternates: { canonical: "/drinks-and-dinner" },
   openGraph: {
     images: [roomShareImage()],
