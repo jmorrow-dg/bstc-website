@@ -6,10 +6,9 @@ import { withShareCard } from "@/lib/og";
 import { getItemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = withShareCard({
-  title: "Blog: Insights on Bali's Tech Scene, AI, and Startup Culture",
+  title: "Bali Tech and Founder Guides",
   description:
-    // Confirmed true by Lachlan, 28 Oct 2026
-    "Thought leadership on Bali's growing tech ecosystem, AI trends, founder stories, and community insights from Southeast Asia's largest startup community.",
+    "Guides on Bali's startup scene, AI and founder events from Southeast Asia's largest tech community.",
   keywords: [
     "Bali tech scene",
     "startup Bali",

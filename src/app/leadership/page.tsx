@@ -7,7 +7,7 @@ import { withShareCard } from "@/lib/og";
 export const metadata: Metadata = withShareCard({
   title: "Leadership",
   description:
-    "Meet the leaders behind BSTC: Lachlan McRitchie, Josh Morrow, and Matthew Carr. Our tiered leadership model recognises contribution and consistency, not titles.",
+    "Meet BSTC's co-founders and see how the community's leadership works in Bali.",
   keywords: [
     "BSTC founders",
     "Bali Startup and Tech Community leadership",
