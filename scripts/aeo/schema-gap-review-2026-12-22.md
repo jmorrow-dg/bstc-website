@@ -45,7 +45,23 @@ The target already has a dated next-event line, visible event cards, series link
 
 ### #39 conflict decision update
 
-The previous nine-file conflict table predates #113 and #39's current head. The current merge-tree found content conflicts in `public/llms.txt`, `public/robots.txt`, `src/app/bali-vs/[city]/page.tsx`, `src/app/blog/[slug]/page.tsx`, `src/app/events/[slug]/page.tsx`, `src/app/events/page.tsx`, `src/app/how-i-build-with-ai/[slug]/page.tsx`, `src/app/how-i-build-with-ai/page.tsx`, `src/app/sitemap.ts`, `src/lib/schema.ts` and `tests/event-schema.test.mjs`. Keep #42's schema and template features in those files; inspect any #39 content addition against the combined result. Keep main's deletions of `content/events/how-i-ai-edition-25.md` through `-28.md` and `content/events/networking-drinks-dinner-canggu-41.md`. Do not recreate a cancelled January session to resolve the conflict. Blog and event Markdown from #39 are lane 3 content and need their own fact review.
+The previous nine-file conflict table predates #113 and #39's current head. The current merge-tree found these content conflicts:
+
+| Conflict | Integrator decision |
+|---|---|
+| `public/llms.txt` | Keep #42's current event dates, approved member wording and owned join paths; review any new guide links separately. |
+| `public/robots.txt` | Keep #42's crawler groups and public share-image exception. |
+| `src/app/bali-vs/[city]/page.tsx` | Keep #42's single breadcrumb, visible FAQ, canonical and join attribution. |
+| `src/app/blog/[slug]/page.tsx` | Keep #42's single breadcrumb, update date, table scroll and join attribution; #39's guide text belongs in Markdown. |
+| `src/app/events/[slug]/page.tsx` | Keep #42's event schema, series link, venue credit, RSVP attribution and proof. |
+| `src/app/events/page.tsx` | Keep #42's date-led index and upcoming Event ItemList; review held January answers after #49. |
+| `src/app/how-i-build-with-ai/[slug]/page.tsx` | Keep #42's canonical Event identity and page features. |
+| `src/app/how-i-build-with-ai/page.tsx` | Keep #42's listed-date wording, EventSeries, visible FAQ and join attribution. |
+| `src/app/sitemap.ts` | Keep #42's verified update-date rule and event-state frequency. |
+| `src/lib/schema.ts` | Keep #42's organiser, contributor, date, offer and series identity helpers. |
+| `tests/event-schema.test.mjs` | Keep #42's schema assertions, then run on the resolved exact head. |
+
+Keep main's deletions of `content/events/how-i-ai-edition-25.md` through `-28.md` and `content/events/networking-drinks-dinner-canggu-41.md`. Do not recreate a cancelled January session to resolve the five modify/delete conflicts. Blog and event Markdown from #39 are lane 3 content and need their own fact review.
 
 ### Held visitor notice and answer block
 
