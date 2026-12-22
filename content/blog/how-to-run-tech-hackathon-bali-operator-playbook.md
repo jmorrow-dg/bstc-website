@@ -2,7 +2,7 @@
 title: "How to Plan a Tech Hackathon in Bali"
 slug: how-to-run-tech-hackathon-bali-operator-playbook
 date: "2026-04-16"
-updated: "2026-12-14"
+updated: "2026-12-23"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -71,6 +71,8 @@ Make a sheet with the quantity, supplier, tax, deposit, due date and cancellatio
 | Insurance and permits | Which requirements apply to the venue and format? |
 
 Add a contingency to your own estimate. Do not advertise sponsor packages or prize amounts until the commitments and terms are real. The cost of a small day event and a multi-day overnight event will differ enough that a generic dollar range is misleading.
+
+For a future BSTC event, joining and attendance remain free, and guests order and pay for their own food and drinks. A planning line for catering is not a promise of free meals. Publish only the food arrangement the organiser and venue have actually confirmed for that date.
 
 ## Sponsors and partners
 
