@@ -1,5 +1,5 @@
 ---
-title: "Founder Networking in Bali: Free Weekly Meetups, Dinners & Communities (2027 Guide)"
+title: "Founder Networking in Bali: Free Meetups, Dinners & Communities (2027 Guide)"
 slug: founder-networking-bali-2027
 date: "2026-12-22"
 author: Bali Startup & Tech Community
