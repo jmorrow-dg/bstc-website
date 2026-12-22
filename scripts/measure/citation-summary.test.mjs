@@ -36,6 +36,13 @@ test('unavailable answers are not scored as negative', () => {
   assert.throws(() => summarise(log([{ ...row, named_bstc: 'no' }]), row.run_date), /blank/);
   assert.throws(() => summarise(log([{ ...row, status: 'no_overview' }]), row.run_date), /Google/);
 });
+test('pending slots cannot hide collected answer evidence', () => {
+  const row = Object.fromEntries(COLUMNS.map(c => [c, '']));
+  Object.assign(row, { run_date: '2026-11-02', question_id: 'Q02', engine: 'Claude', status: 'pending' });
+  assert.equal(summarise(log([row]), row.run_date).find(r => r.question_id === 'Q02' && r.engine === 'Claude').status, 'pending');
+  assert.throws(() => summarise(log([{ ...row, observed_at: '2026-11-02T09:00:00+08:00' }]), row.run_date), /Pending observations/);
+  assert.throws(() => summarise(log([{ ...row, answer_file: 'answers/Q02-claude.txt' }]), row.run_date), /Pending observations/);
+});
 test('rejects unverified join claims, bad IDs and incomplete answer evidence', () => {
   const row = observation();
   for (const change of [{join_checked_at: ''}, {question_id: 'Q19'}, {engine: 'Other'}, {answer_file: ''}, {observed_at: '2026-11-02'}, {links_to_join: 'not_applicable'}, {linked_url: 'javascript:void(0)'}, {linked_url: 'https://example.com/faq'}, {cited_page: 'https://other.balistartupandtech.com/faq'}]) {

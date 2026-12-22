@@ -60,6 +60,7 @@ export function summarise(log, runDate) {
     if (row.status !== 'pending' && !timestamp(row.observed_at)) throw new Error(`Missing timestamp with timezone: ${key}`);
     if (row.status !== 'complete') {
       if (['named_bstc','linked_url','cited_page','links_to_join','join_checked_at'].some(k => row[k])) throw new Error(`Unobserved outcomes must remain blank: ${key}`);
+      if (row.status === 'pending' && ['observed_at','model','search_mode','locale','answer_file'].some(k => row[k])) throw new Error(`Pending observations must not carry answer evidence: ${key}`);
       if (row.status !== 'pending' && !row.notes.trim()) throw new Error(`Record why the answer is unavailable: ${key}`);
       continue;
     }

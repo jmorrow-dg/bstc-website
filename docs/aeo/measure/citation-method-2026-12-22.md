@@ -67,6 +67,7 @@ location does not satisfy the final evidence-location requirement.
 | notes | Limitations, additional links, inaccuracies, or reason for unavailable/no_overview |
 
 Do not treat missing observations as negative answers. Leave outcome fields blank for pending, unavailable and no_overview rows. A completed answer with no mention can legitimately have named_bstc=no, empty links, and links_to_join=not_applicable. A hyperlink without a clear name can have named_bstc=no and a linked URL. Record what was shown.
+Pending rows also leave observation time, model, search mode, locale and answer file blank; move a collected answer to complete, unavailable or no_overview with the required evidence rather than leaving it pending.
 
 Use standard CSV quoting for commas, quotes and multiline notes. The summary rejects malformed fields, duplicate observations, unknown question/engine identifiers and contradictory check states. One row per date, question and engine. Preserve any rerun as a separate evidence file and explain which run is reported; do not cherry-pick or silently overwrite.
 
