@@ -109,6 +109,30 @@ const HOMEPAGE_FAQS: {
       `Join at ${JOIN_URL}. Signing up is free, and the member chat link arrives after signup. Browse upcoming events, RSVP to a night that suits you, and come to Canggu to meet the community.`,
     links: [{ href: "/join?src=home-faq-join", label: "Join BSTC" }],
   },
+  {
+    question: "Is there a startup community in Bali?",
+    answer:
+      `Yes. Bali Startup & Tech Community (BSTC) brings founders, engineers, operators and investors together at free events in Canggu. It has ${MEMBER_FIGURE}.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "Where can startup founders meet in Bali?",
+    answer:
+      `Startup founders can meet other builders at BSTC's How I AI nights and networking drinks and dinner in Canggu. Check ${EVENTS_URL} for the next listed date.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "Are startup events in Bali free?",
+    answer:
+      "Every BSTC event is free to attend. You order and pay for your own food and drinks at the venue.",
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "How do I join a startup community in Bali?",
+    answer:
+      `Join BSTC at ${JOIN_URL}. Signing up is free, and the member chat link arrives after signup. Check ${EVENTS_URL} for upcoming gatherings in Canggu.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
 ];
 
 
@@ -351,8 +375,10 @@ export default async function Home() {
             details and dates are on the <Link href="/events">events page</Link>.
           </p>
           <p className="gl-score-note">
-            New to Bali? Read our <Link className="gl-link" href="/blog/tech-communities-in-bali">guide to tech communities in Bali</Link> and
-            <Link className="gl-link" href="/blog/what-is-bstc"> learn what BSTC is</Link>.
+            New to Bali? Read our <Link className="gl-link" href="/blog/tech-communities-in-bali">guide to tech communities in Bali</Link>,{" "}
+            <Link className="gl-link" href="/blog/what-is-bstc">what BSTC is</Link>, or{" "}
+            <Link className="gl-link" href="/blog/meet-founders-in-bali">how to meet founders in Bali</Link>.{" "}
+            <a className="gl-link" href="/join?src=home-community-links">Join the community</a>.
           </p>
         </div>
       </section>
