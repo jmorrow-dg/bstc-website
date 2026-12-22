@@ -283,6 +283,9 @@ export default async function EventsPage() {
                 <EventCard key={event.frontmatter.slug} event={event} now={now} />
               ))}
             </div>
+            <Link href="/blog" className="inline-block gl-link mt-8">
+              Read BSTC founder guides and event stories
+            </Link>
           </div>
         </section>
       )}
