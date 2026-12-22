@@ -119,7 +119,7 @@ const result = { startedAt, finishedAt: new Date().toISOString(), targetBase: ba
 await writeFile(`${output}/serial-sweep.json`, JSON.stringify(result, null, 2));
 const count = predicate => rows.filter(predicate).length;
 const summary = [
-  `# Live sitemap sweep, ${witaDate(new Date(startedAt))} (WITA)`, '',
+  `# ${new URL(base).hostname === 'www.balistartupandtech.com' ? 'Live' : 'Local'} sitemap sweep, ${witaDate(new Date(startedAt))} (WITA)`, '',
   `Started: ${startedAt}. Finished: ${result.finishedAt}. Request target: ${base}. At least 1.1 seconds between request starts.`,
   `Sitemap: HTTP ${sitemapResponse.status}, ${sitemapUrls.length} URLs, ${urls.length} checked, ${skippedJoinUrls.length} /join entries skipped, ${futureLastmods.length} future lastmod values.`, '',
   `HTTP 200: ${count(r => r.status === 200)}. Non-200 or request error: ${count(r => r.status !== 200)}.`,
