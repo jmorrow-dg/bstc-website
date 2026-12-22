@@ -30,8 +30,6 @@ Bali Startup & Tech Community's approved snapshot is 2,850+ members on Meetup fr
 
 
 
-# Startup and tech communities in Bali (2026)
-
 As of 25 October 2026, three of the Bali tech groups in this directory have a dated in-person event in the last four months: Bali Startup & Tech Community (BSTC) in Canggu, GDG Bali in Denpasar and the Ubud Tech Meetup. Several better-known names (Startup Grind Bali, AI Tinkerers Canggu, Build Club Bali, the AI Founders Meetup at BWork) had no recent event we could find on their own pages, so check them before you plan around them.
 
 This is a directory, not a ranking. Every group gets the same template: what it's for, who goes, where, how often, the most recent event we could find with a date, and a link to its own page so you can check for yourself. I co-host BSTC, so I've held it to exactly the same template and given it no extra adjectives.

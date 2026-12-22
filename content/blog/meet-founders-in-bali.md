@@ -30,8 +30,6 @@ Meet founders, engineers and remote builders at Bali Startup & Tech Community's 
 
 
 
-# How to meet founders and tech people in Bali
-
 The fastest way to meet founders in Bali is to go to the same weekly event two or three times in a row, then follow up in the community chat. In Canggu that's BSTC's free How I AI night every Wednesday at Seoul Soul Project, plus the monthly networking drinks and dinner on the second Thursday at Yema Kitchen ([next dinner](/drinks-and-dinner)). Add a coworking space where builders work and you'll know a useful group of people within two weeks.
 
 Most people do it the other way round: they join five WhatsApp groups, lurk, go to one event, and leave Bali knowing nobody. Repetition beats volume. People here remember the face they've seen three Wednesdays running, not the one who turned up once.

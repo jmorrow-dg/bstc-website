@@ -30,8 +30,6 @@ faq:
     answer: "In Canggu, BSTC runs How I AI every Wednesday from 4 November 2026 at Seoul Soul Project, 6 to 9pm, free, and Networking Drinks & Dinner on the second Thursday of every month at Yema Kitchen (dates at /drinks-and-dinner). Coworking spaces are where the follow-up coffees happen."
 ---
 
-# New to Bali? The first-week checklist for remote entrepreneurs (2026)
-
 Your first week in Bali comes down to five jobs: arrive on the right visa, get through the airport with the arrival card and tourist levy done, get a working phone and a legal way to get around, set up money that doesn't bleed fees, and get into a room with people building what you're building. This moving to Bali checklist puts those jobs in order, with every rule and fee linked to the page we checked it on (26 October 2026). It's for SaaS founders, agency owners, ecom operators, freelancers turning into businesses and creators with products, not just startup founders.
 
 Rules here change often, sometimes with little notice. This guide isn't legal, tax or immigration advice; for that, start with our [visa guide](/blog/indonesia-startup-visa-guide) and [tax guide](/blog/bali-founder-tax-guide-2026), then talk to a licensed agent or adviser.

@@ -28,8 +28,6 @@ Meet founders, engineers and remote builders at Bali Startup & Tech Community's 
 
 
 
-# Digital nomad community in Bali for people building a business
-
 If you're in Bali to build a business rather than just travel, look past the big nomad chats and go where builders meet in person. Most Bali nomad groups are social Telegram, WhatsApp and Facebook chats. The builder communities are smaller and meet on a schedule: in Canggu in late 2026 that means BSTC's weekly How I AI night (Wednesdays from 4 November) and its monthly founder dinner, plus developer meetups like GDG Bali in Denpasar.
 
 Both kinds of community are useful. They're just useful for different things. A social group finds you a scooter, a flatmate or a surf buddy. A builder community finds you a developer, a first customer, an honest read on your pricing, and people at your stage who'll still be answering your messages after you've left the island.

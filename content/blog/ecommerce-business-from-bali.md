@@ -30,8 +30,6 @@ faq:
     answer: "BSTC's free events in Canggu: How I AI every Wednesday from 4 November 2026, 6 to 9pm at Seoul Soul Project, and networking drinks and dinner on the second Thursday of every month, 6:30pm at Yema Kitchen, Canggu (dates at /drinks-and-dinner). Sign up at /join to get the community chat."
 ---
 
-# Running an ecommerce business from Bali: payments, sourcing, shipping and visas
-
 You can run an ecommerce business from Bali when the store's business is registered abroad, because Shopify Payments and Stripe start from where the business is registered, not where you sit (though Stripe also checks where the people behind the account live). The Bali-specific parts are your visa, which limits selling in Indonesia, and Indonesian export rules, which need a registered exporter, so without a local company you export through your supplier or a forwarder. Get those two right and the rest is ordinary ecommerce.
 
 This page is for Shopify, Amazon and DTC operators. It isn't legal, tax or immigration advice: read our [visa guide](/blog/indonesia-startup-visa-guide) and [tax guide](/blog/bali-founder-tax-guide-2026), then check your own case with a lawyer.

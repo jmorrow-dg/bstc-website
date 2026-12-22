@@ -10,8 +10,6 @@ seo:
   description: "BSTC is Bali Startup & Tech Community: 2,850+ members on Meetup from 100+ countries (28 Nov 2026), with monthly events in Bali."
 ---
 
-# What is BSTC?
-
 **BSTC (Bali Startup & Tech Community)** is the largest founder-led tech community in Bali and Southeast Asia. Founded in October 2023, its approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026), plus a WhatsApp community and Telegram member chat.
 
 ## Who's in the community?

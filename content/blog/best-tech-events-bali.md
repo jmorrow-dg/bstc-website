@@ -42,8 +42,6 @@ Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community
 
 
 
-# The Best Tech Events in Bali
-
 Bali's tech event scene has exploded. Five years ago, there was barely a meetup. Now there are multiple events every week across Canggu, Ubud, Sanur, and Uluwatu.
 
 But not all events are created equal. Some are high-signal gatherings of serious builders. Others are thinly disguised pitch sessions or social events with a "tech" label.
