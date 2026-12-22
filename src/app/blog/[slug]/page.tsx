@@ -7,8 +7,8 @@ import { ArrowLeft, Calendar, User, Clock, ArrowRight, Check } from "lucide-reac
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import NewsletterSignup from "@/components/layout/NewsletterSignup";
 import { getAllBlogPosts, getBlogPostBySlug, ContentItem, BlogFrontmatter } from "@/lib/content";
-import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
-import { getBreadcrumbSchema, getFAQSchema, personId } from "@/lib/schema";
+import { MEETUP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
+import { getArticleSchema, getBreadcrumbSchema, getFAQSchema } from "@/lib/schema";
 import { FOUNDERS } from "@/data/founders";
 
 export const dynamicParams = false;
@@ -48,43 +48,6 @@ export async function generateMetadata({
       ],
     },
   });
-}
-
-function getArticleSchema(post: BlogFrontmatter) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: post.title,
-    description: post.excerpt,
-    datePublished: post.date,
-    dateModified: post.updated || post.date,
-    author: post.author === SITE.fullName
-      ? {
-          "@type": "Organization",
-          "@id": `${SITE.url}#organization`,
-          name: SITE.fullName,
-          url: SITE.url,
-        }
-      : {
-          "@type": "Person",
-          ...(FOUNDERS.some((f) => f.name === post.author) && {
-            "@id": personId(post.author),
-            url: `${SITE.url}/leadership`,
-          }),
-          name: post.author,
-          ...(post.authorRole && { jobTitle: post.authorRole }),
-        },
-    publisher: {
-      "@id": `${SITE.url}#organization`,
-      "@type": "Organization",
-      logo: { "@type": "ImageObject", "@id": `${SITE.url}#logo`, url: `${SITE.url}/images/logo.png` },
-      name: SITE.fullName,
-      url: SITE.url,
-    },
-    mainEntityOfPage: `${SITE.url}/blog/${post.slug}`,
-    image: `${SITE.url}/api/og?title=${encodeURIComponent(post.title)}&type=blog`,
-    ...(post.tags && { keywords: post.tags.join(", ") }),
-  };
 }
 
 function RelatedPosts({
@@ -162,7 +125,7 @@ export default async function BlogPostPage({
   const htmlContent = post.htmlContent
     .replace(/<table>/g, '<div class="my-7 overflow-x-auto"><table>')
     .replace(/<\/table>/g, "</table></div>");
-  const articleSchema = getArticleSchema(p);
+  const articleSchema = getArticleSchema(p, FOUNDERS);
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Blog", url: "/blog" },

@@ -2,6 +2,7 @@ import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE } from "./constants";
 import { canRsvpToEvent, isValidEventDate } from "./event-status";
 import { getVenue, organizerWebsite } from "./venues";
 import { OG_IMAGE_PATH } from "./og";
+import type { BlogFrontmatter } from "./content";
 
 export const personId = (name: string) =>
   `${SITE.url}/leadership#${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
@@ -431,5 +432,42 @@ export function getItemListSchema(params: {
       name: item.name,
       ...(item.description && { description: item.description }),
     })),
+  };
+}
+
+export function getArticleSchema(post: BlogFrontmatter, founders: readonly { name: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    dateModified: post.updated || post.date,
+    author: post.author === SITE.fullName
+      ? {
+          "@type": "Organization",
+          "@id": `${SITE.url}#organization`,
+          name: SITE.fullName,
+          url: SITE.url,
+        }
+      : {
+          "@type": "Person",
+          ...(founders.some((f) => f.name === post.author) && {
+            "@id": personId(post.author),
+            url: `${SITE.url}/leadership`,
+          }),
+          name: post.author,
+          ...(post.authorRole && { jobTitle: post.authorRole }),
+        },
+    publisher: {
+      "@id": `${SITE.url}#organization`,
+      "@type": "Organization",
+      logo: { "@type": "ImageObject", "@id": `${SITE.url}#logo`, url: `${SITE.url}/images/logo.png` },
+      name: SITE.fullName,
+      url: SITE.url,
+    },
+    mainEntityOfPage: `${SITE.url}/blog/${post.slug}`,
+    image: `${SITE.url}/api/og?title=${encodeURIComponent(post.title)}&type=blog`,
+    ...(post.tags && { keywords: post.tags.join(", ") }),
   };
 }
