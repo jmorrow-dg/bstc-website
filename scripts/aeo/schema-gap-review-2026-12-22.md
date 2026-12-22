@@ -32,6 +32,8 @@ Source: DataForSEO Google organic and AI Overview SERPs, Indonesia, desktop, Eng
 
 The target already has a dated next-event line, visible event cards, series links and a source-tagged `/join?src=events-cta` link. Missing in its first screen are the exact Q05 to Q08 answers, a no-event-this-week case and the approved January cancellation. The source still says How I AI runs every Wednesday in the hero, metadata and series card, despite the January break. The held answer and holiday patches address those gaps, but both edit a template also changed by #49. Competing pages' questions, evidence, entities and depth remain `source needed` because the pack contains no page bodies.
 
+A wider source sweep found the same unconditional cadence on the homepage, sponsors page, `/faq` and seven blog guides. The homepage belongs to its own lane, sponsors is unowned, `/faq` overlaps #80 and blog Markdown belongs to the content lane. Dated November/December guide history should be distinguished from a current promise. None of those files was edited here. Exact source lines and owner handling: `~/orca/evidence/bstc/aeo-schema-holiday-cadence-sweep-2026-12-22.md`. Current-facing wording and the sponsors page's pricing/room-size claims remain held for Josh's typed SHIP.
+
 ### #49 to #42 file-by-file reconciliation for the integrator
 
 | File | Preserve from #42 and approved main | Selective #49 idea or decision |
