@@ -87,7 +87,8 @@ export default async function BaliVsCityPage({
   if (!c) notFound();
 
   const related = CITY_COMPARISONS.filter((x) => x.slug !== c.slug);
-  const faqSchema = getFAQSchema(getCityComparisonFaqs(c));
+  const faqs = getCityComparisonFaqs(c);
+  const faqSchema = getFAQSchema(faqs);
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Bali vs", url: "/blog" },
@@ -138,15 +139,15 @@ export default async function BaliVsCityPage({
             <div className="grid md:grid-cols-2 gap-4 mb-12">
               <div className="p-6 rounded-lg border border-brand-red/20 bg-brand-red/5">
                 <div className="text-xs uppercase tracking-wider text-brand-red mb-2">
-                  Choose Bali if
+                  {faqs[0].question}
                 </div>
-                <p className="text-brand-white">{c.whoShouldChooseBali}</p>
+                <p className="text-brand-white">{faqs[0].answer}</p>
               </div>
               <div className="p-6 rounded-lg border border-ink/15 bg-white/70">
                 <div className="text-xs uppercase tracking-wider text-brand-grey mb-2">
-                  Choose {c.city} if
+                  {faqs[1].question}
                 </div>
-                <p className="text-brand-white">{c.whoShouldChooseCity}</p>
+                <p className="text-brand-white">{faqs[1].answer}</p>
               </div>
             </div>
 
