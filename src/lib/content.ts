@@ -207,6 +207,7 @@ export function getHIWAEvents(
 export function formatEventDate(dateStr: string): string {
   const date = new Date(dateStr);
   return date.toLocaleDateString("en-US", {
+    timeZone: "UTC",
     weekday: "long",
     year: "numeric",
     month: "long",
