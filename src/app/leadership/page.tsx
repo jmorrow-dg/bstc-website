@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
-import { getPersonSchema } from "@/lib/schema";
+import { getPersonSchema, personSlug } from "@/lib/schema";
 import { FOUNDERS, initials } from "@/data/founders";
 import { withShareCard } from "@/lib/og";
 
@@ -88,6 +88,7 @@ export default function LeadershipPage() {
             {FOUNDERS.map((person) => (
               <div
                 key={person.name}
+                id={personSlug(person.name)}
                 className="p-6 rounded-lg border border-ink/10 bg-white/70"
               >
                 <div className="w-14 h-14 rounded-full bg-brand-red/20 flex items-center justify-center text-brand-red font-bold text-lg mb-4">

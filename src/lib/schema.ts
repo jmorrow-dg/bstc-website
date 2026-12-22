@@ -4,8 +4,11 @@ import { getVenue, organizerWebsite } from "./venues";
 import { OG_IMAGE_PATH } from "./og";
 import type { BlogFrontmatter } from "./content";
 
+export const personSlug = (name: string) =>
+  name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
 export const personId = (name: string) =>
-  `${SITE.url}/leadership#${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+  `${SITE.url}/leadership#${personSlug(name)}`;
 
 const HOW_I_AI_SERIES_ID = `${SITE.url}/how-i-build-with-ai#how-i-ai`;
 
