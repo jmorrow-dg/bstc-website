@@ -149,6 +149,9 @@ export default async function BlogPage() {
             trends, startup culture, and insights from Southeast Asia&apos;s
             largest tech community.
           </p>
+          <Link href="/events" className="inline-flex items-center gap-2 mt-5 text-brand-red font-medium hover:text-brand-red-dark">
+            Browse BSTC events in Bali <ArrowRight size={16} aria-hidden="true" />
+          </Link>
         </div>
       </section>
 
