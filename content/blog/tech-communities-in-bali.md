@@ -1,46 +1,56 @@
 ---
-title: "Startup and tech communities in Bali (2026)"
+title: "Startup and tech communities in Bali"
 slug: tech-communities-in-bali
-updated: "2026-11-21"
+updated: "2026-12-23"
 date: "2026-10-26"
 author: Lachlan McRitchie
 category: guide
-excerpt: "Every startup, founder and tech group we could find in Bali, checked on 25 October 2026: what each one is for, who goes, where and how often it meets, and the last event we could actually find."
+excerpt: "Compare Bali founder and developer communities using dated listings. BSTC's January pause and next February events are recorded separately from the October directory checks."
+keyTakeaways:
+  - "BSTC's January 2027 nights are cancelled; How I AI Edition 29 is next listed for 3 February."
+  - "Choose a community by its current event calendar, location and format, not an undated membership ranking."
+  - "Other-group entries retain their 25 October 2026 check dates and need a fresh source check before travel."
 seo:
-  title: "Startup and Tech Communities in Bali (2026) | BSTC"
-  description: "Directory of Bali's startup and tech communities: BSTC, GDG Bali, Ubud Tech Meetup, AI Tinkerers, Build Club, Startup Grind and more. Checked 25 Oct 2026."
+  title: "Startup and Tech Communities in Bali | BSTC"
+  description: "Compare Bali founder and developer groups using dated listings. Check BSTC's January pause and next confirmed Canggu events in February 2027."
 faq:
   - question: "What is the biggest startup community in Bali?"
-    answer: "The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). GDG Bali's chapter page listed 2,869 members when checked on 25 Oct 2026. Membership is not the same as activity, so check each group's current event calendar before choosing where to go."
+    answer: "The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Current comparable figures for other groups are source needed. Membership is not the same as activity, so check each group's current event calendar before choosing where to go."
+  - question: "What are the best tech communities in Bali for founders?"
+    answer: "Choose by the work and event format you need. BSTC lists free founder and builder gatherings in Canggu, with the next confirmed How I AI night on 3 February 2027. Other groups in this directory focus on developers, technical AI or an accelerator; their details were last checked on 25 October 2026, so verify their current calendars."
+  - question: "Is there a startup or founder community in Canggu?"
+    answer: "Yes. Bali Startup & Tech Community lists free founder and builder events in Canggu. Its January 2027 nights are cancelled; the next confirmed How I AI listing is Wednesday 3 February and the next networking dinner is Thursday 11 February. Check the current event calendar before travelling."
+  - question: "Where do tech people and software engineers meet in Bali?"
+    answer: "BSTC lists free builder nights in Canggu, with the next confirmed How I AI listing on 3 February 2027. GDG Bali has historical developer and AI event listings in Denpasar, last checked here on 25 October 2026. Check each group's current calendar for an actual date."
   - question: "Are there AI meetups in Bali?"
-    answer: "Yes. BSTC's How I AI runs weekly in Canggu (every Wednesday from 4 November 2026), and GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked."
+    answer: "Yes. BSTC has a confirmed How I AI listing for 3 February 2027 in Canggu; its January nights were cancelled. GDG Bali has historical AI-focused developer listings in Denpasar, last checked here on 25 October 2026. Check both current calendars before attending."
   - question: "Is Startup Grind still active in Bali?"
     answer: "Its chapter page is live and describes monthly fireside chats with BWork, but the most recent event we found was a virtual catch-up on 24 February 2026 and no upcoming Bali events were listed on 25 October 2026."
   - question: "Are there tech meetups in Ubud?"
     answer: "The Ubud Tech Meetup meets on the last Tuesday of each month. Its most recent listed event was on 30 June 2026 at Outpost Ubud Penestanan, and its calendar showed nothing newer when we checked."
   - question: "Do I have to pay to join a Bali tech community?"
-    answer: "The community meetups in this list are free to attend, though venues usually ask you to order food or drinks. Founder Institute is a paid accelerator."
+    answer: "Joining BSTC and attending its events are free; guests order and pay for their own food and drinks. Other groups and programmes set their own terms, so check the current listing before joining."
   - question: "How often is this page updated?"
     answer: "Every group shows its \"last checked\" date. If you run a Bali tech group and something here is out of date, tell us in the community chat and we'll recheck it."
 ---
 
-Bali Startup & Tech Community's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). [Join BSTC for free](/join?src=blog-tech-communities-in-bali-answer) to meet founders, engineers and operators at free events in Canggu.
+Bali Startup & Tech Community lists free founder and builder events in Canggu. Its January 2027 nights are cancelled; the next confirmed [How I AI listing is Wednesday 3 February](/events/how-i-ai-edition-29), followed by a [networking dinner on Thursday 11 February](/events/networking-drinks-dinner-canggu-42). BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Use the current calendar and [join BSTC for free](/join?src=blog-tech-communities-in-bali-answer) before attending.
 
-**BSTC's regular events:** How I AI runs every Wednesday, 6:00 to 9:00 PM WITA at Seoul Soul Project, and Networking Drinks & Dinner runs on the second Thursday of every month, from 6:30 PM WITA at Yema Kitchen. Both are free; order and pay for your own food and drinks. Every upcoming date is on the [events page](/events).
+**Check the next date:** The February listings show How I AI at 6:00 PM WITA at Seoul Soul Project and Networking Drinks & Dinner at 6:30 PM WITA at Yema Kitchen. Joining and attendance are free; guests order and pay for their own food and drinks. Verify the [events page](/events) before travelling.
 
 
 
-As of 25 October 2026, three of the Bali tech groups in this directory have a dated in-person event in the last four months: Bali Startup & Tech Community (BSTC) in Canggu, GDG Bali in Denpasar and the Ubud Tech Meetup. Several better-known names (Startup Grind Bali, AI Tinkerers Canggu, Build Club Bali, the AI Founders Meetup at BWork) had no recent event we could find on their own pages, so check them before you plan around them.
+This directory's other-group entries reflect the pages checked on 25 October 2026. They are historical snapshots, so check each group's own calendar for a new date. BSTC's January cancellation and February listings were checked against its event pages on 23 December 2026.
 
 This is a directory, not a ranking. Every group gets the same template: what it's for, who goes, where, how often, the most recent event we could find with a date, and a link to its own page so you can check for yourself. I co-host BSTC, so I've held it to exactly the same template and given it no extra adjectives.
 
-**How we checked.** On 25 October 2026 we opened each group's own page (Meetup, Luma, its chapter site) and any event listings we could find. If a group's page showed no event in the last six months, we say so plainly. Groups change fast in Bali, so treat "last checked" as the date the facts were true.
+**How we checked.** On 25 October 2026 we opened each other group's own page (Meetup, Luma, its chapter site) and any event listings we could find. The BSTC date update uses its [current event pages](/events), checked 23 December 2026. A past listing does not prove attendance or a current programme. Treat each "last checked" date as the source boundary.
 
 ## The short version
 
 | Group | Focus | Area | Most recent dated event we found | Upcoming listed |
 |---|---|---|---|---|
-| Bali Startup & Tech Community (BSTC) | Founders, builders, AI | Canggu | How I AI Edition 17, Wed 29 July 2026 | Yes, from 4 Nov 2026 |
+| Bali Startup & Tech Community (BSTC) | Founders, builders, AI | Canggu | Edition 24 was listed for 16 Dec 2026; occurrence unverified | Next listed: Edition 29, 3 Feb 2027 |
 | GDG Bali | Developers, Google tech, AI | Denpasar | Monthly meetup, 19 July 2026 | None listed |
 | Ubud Tech Meetup | Tech people in Ubud | Ubud | 30 June 2026 | None listed |
 | Founder Institute (Indonesia / Bali) | Pre-seed accelerator | Online | Online events listed 18 Nov and 2 Dec 2026 | Online only |
@@ -49,23 +59,23 @@ This is a directory, not a ranking. Every group gets the same template: what it'
 | Build Club Bali | AI builders | Denpasar | No dated event found | None listed |
 | AI Founders Meetup at BWork | AI founders | Canggu | Listing last updated Feb 2024 | Not confirmed |
 
-All rows last checked 25 Oct 2026. Details and sources below.
+Other-group rows last checked 25 October 2026; BSTC's February event dates checked 23 December 2026. Details and sources below.
 
 ## Bali Startup & Tech Community (BSTC)
 
 - **What it's for:** networking and learning for people building startups, SaaS and AI products in Bali. The Meetup group describes monthly networking lunches and dinners plus access to mentors, investors and startup leaders ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
 - **Who goes:** founders, engineers, operators and people building with AI. Hosted by Josh Morrow and Lachlan McRitchie.
-- **Where:** Canggu. The weekly How I AI series runs at Seoul Soul Project and the networking dinners at Yema Kitchen ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
-- **How often:** How I AI runs every Wednesday from 4 November 2026, 6 to 9pm, free ([event page](/events/how-i-ai-season-2-edition-18)). The networking drinks and dinner runs monthly on the second Thursday at 6:30pm ([all dates](/drinks-and-dinner)).
-- **Size:** 2,850+ members on Meetup from 100+ countries (28 Nov 2026), plus a Telegram member chat. The [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) showed a 4.7 rating from 155 ratings and 54 past events when checked on 25 Oct 2026.
-- **Most recent dated event:** How I AI Edition 17, Wednesday 29 July (2026) at Seoul Soul Project. Meetup also lists six upcoming events, starting with How I AI Edition 18 on 4 November 2026 ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
+- **Where:** Canggu. The next [How I AI listing](/events/how-i-ai-edition-29) is at Seoul Soul Project and the next [networking dinner listing](/events/networking-drinks-dinner-canggu-42) is at Yema Kitchen (site event pages checked 23 December 2026).
+- **How often:** Check each dated listing. The January 2027 nights are cancelled; Edition 29 is listed for 3 February at 6pm and dinner #42 for 11 February at 6:30pm. Both are free to attend, and guests pay for their own food and drinks.
+- **Size:** 2,850+ members on Meetup from 100+ countries (28 Nov 2026), plus a Telegram member chat. Source needed for a current rating or completed-event count, so neither is used here.
+- **Most recent dated listing before the pause:** How I AI Edition 24 was listed for 16 December 2026. Its elapsed listing does not establish that the session took place. See the [edition history](/blog/how-i-ai-editions-history) and the [current calendar](/events).
 - **Join:** [balistartupandtech.com/join](/join?src=blog-tech-communities-in-bali-inline). The Telegram link arrives after you sign up.
-- **Last checked 25 Oct 2026.**
+- **BSTC dates last checked 23 Dec 2026; member snapshot 28 Nov 2026.**
 
 ## GDG Bali (Google Developer Group)
 
 - **What it's for:** developer meetups, talks and workshops, lately with a strong AI focus. The chapter page says it's an independent group, not affiliated with Google ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026).
-- **Who goes:** software developers and students, mostly Indonesian. The chapter page lists 2,869 members (checked 25 Oct 2026) and a team of local organisers.
+- **Who goes:** software developers and students, mostly Indonesian, according to the chapter page checked 25 October 2026. Source needed for a current member figure.
 - **Where:** Denpasar. The July 2026 meetup was at INSTIKI ([event](https://gdg.community.dev/events/details/google-gdg-bali-presents-july-2026-monthly-gdg-meetup/)) and Build with AI Bali 2026 was at Primakara University ([event](https://gdg.community.dev/events/details/google-gdg-bali-presents-build-with-ai-bali-2026/)).
 - **How often:** roughly monthly meetups plus larger events. The chapter's past events include DevFest Bali on 6 December 2025, a meetup on 7 March 2026, Build with AI Bali on 25 April 2026 and a meetup on 19 July 2026.
 - **Most recent dated event:** July 2026 Monthly GDG Meetup, Sunday 19 July 2026, 2 to 5pm WITA, on AI in backend development ([event](https://gdg.community.dev/events/details/google-gdg-bali-presents-july-2026-monthly-gdg-meetup/), checked 25 Oct 2026). The chapter page said "There are currently no upcoming events."
@@ -100,7 +110,7 @@ All rows last checked 25 Oct 2026. Details and sources below.
 
 ## AI Tinkerers Canggu
 
-- **What it's for:** a hands-on technical AI meetup: live demos of working systems, technical Q&A and networking with no sales pitches. Part of the AI Tinkerers network, which its page says spans 269 cities and 140,000+ members ([AI Tinkerers Canggu](https://canggu.aitinkerers.org), checked 25 Oct 2026).
+- **What it's for:** a hands-on technical AI meetup: live demos of working systems, technical Q&A and networking with no sales pitches. It is part of the wider [AI Tinkerers network](https://canggu.aitinkerers.org), checked 25 October 2026. Source needed for a current network size.
 - **Who goes:** engineers, founders, researchers and product builders working on agents, RAG, evals and AI infrastructure, per the chapter page.
 - **Where:** Canggu.
 - **How often:** the page says most chapters meet monthly but frequency varies by city.
@@ -134,7 +144,7 @@ All rows last checked 25 Oct 2026. Details and sources below.
 
 ## How to choose
 
-- **You're a founder or building with AI and based in Canggu:** start with BSTC's weekly How I AI and the monthly dinner. Of the groups in this list, they're the only ones with Canggu dates listed for November 2026.
+- **You're a founder or building with AI and based in Canggu:** compare BSTC's next dated How I AI and networking dinner listings. The January 2027 nights are cancelled, so use the February dates on the current calendar rather than a generic weekly schedule.
 - **You're a developer, or want to meet Indonesian engineers:** watch GDG Bali's chapter page. Its events are developer-focused and run in Denpasar.
 - **You live in Ubud:** the Ubud Tech Meetup is the local one. Check its Luma calendar near the last Tuesday of the month.
 - **You want a structured accelerator:** Founder Institute, knowing it runs online.
@@ -146,11 +156,23 @@ Then read [how to meet founders and tech people in Bali](/blog/meet-founders-in-
 
 ### What is the biggest startup community in Bali?
 
-The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). GDG Bali's chapter page listed 2,869 members when checked on 25 Oct 2026. Membership is not the same as activity, so check each group's current event calendar before choosing where to go.
+The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Current comparable figures for other groups are source needed. Membership is not the same as activity, so check each group's current event calendar before choosing where to go.
+
+### What are the best tech communities in Bali for founders?
+
+Choose by the work and event format you need. BSTC lists free founder and builder gatherings in Canggu, with the next confirmed How I AI night on 3 February 2027. Other groups in this directory focus on developers, technical AI or an accelerator; their details were last checked on 25 October 2026, so verify their current calendars.
+
+### Is there a startup or founder community in Canggu?
+
+Yes. Bali Startup & Tech Community lists free founder and builder events in Canggu. Its January 2027 nights are cancelled; the next confirmed How I AI listing is Wednesday 3 February and the next networking dinner is Thursday 11 February. Check the current event calendar before travelling.
+
+### Where do tech people and software engineers meet in Bali?
+
+BSTC lists free builder nights in Canggu, with the next confirmed How I AI listing on 3 February 2027. GDG Bali has historical developer and AI event listings in Denpasar, last checked here on 25 October 2026. Check each group's current calendar for an actual date.
 
 ### Are there AI meetups in Bali?
 
-Yes. BSTC's How I AI runs weekly in Canggu (every Wednesday from 4 November 2026), and GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked.
+Yes. BSTC has a confirmed How I AI listing for 3 February 2027 in Canggu; its January nights were cancelled. GDG Bali has historical AI-focused developer listings in Denpasar, last checked here on 25 October 2026. Check both current calendars before attending.
 
 ### Is Startup Grind still active in Bali?
 
@@ -162,7 +184,7 @@ The Ubud Tech Meetup meets on the last Tuesday of each month. Its most recent li
 
 ### Do I have to pay to join a Bali tech community?
 
-The community meetups in this list are free to attend, though venues usually ask you to order food or drinks. Founder Institute is a paid accelerator.
+Joining BSTC and attending its events are free; guests order and pay for their own food and drinks. Other groups and programmes set their own terms, so check the current listing before joining.
 
 ### How often is this page updated?
 
