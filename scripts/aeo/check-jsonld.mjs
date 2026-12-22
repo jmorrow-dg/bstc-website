@@ -106,6 +106,7 @@ async function main() {
         if (strictEvents && !event.organizer) result.errors.push('Event has no organizer');
         if (strictEvents && !event.organizerUrl) result.errors.push('Event organizer has no URL');
         if (strictEvents && !event.contributor) result.errors.push('Event has no contributor');
+        if (strictEvents && !event.offers) result.errors.push('Event has no offer');
         if (strictEvents && event.offers && !event.priceZero) result.errors.push('Event offer price is not 0');
       }
       if (result.errors.length) failed++;

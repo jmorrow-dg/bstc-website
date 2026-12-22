@@ -179,6 +179,8 @@ Extending the same source trace to all 37 current event files found 23 Seoul Sou
 
 The strict JSON-LD checker already reported Event organiser and organiser-URL coverage but did not make either field a failure. It now fails an Event missing either field when `--strict-events` is used, alongside its existing free-entry, contributor and zero-price checks. This guards the venue credit during #49/#39 integration without changing public schema output. Script syntax was checked statically; the rendered checker remains NOT RUN under the Mac rule.
 
+The later strict-gate audit found that an Event without an `offers` field still passed because the price check only ran when an offer existed. The checker now fails missing offers separately and retains the zero-price check for present offers. This is a gate correction, not a change to public schema; render-driven validation remains NOT RUN.
+
 ### FAQ parity gate coverage
 
 The draft FAQ parity checker previously enumerated blog and event Markdown routes plus only four main pages. It omitted FAQ-bearing `/how-i-build-with-ai`, `/community`, `/drinks-and-dinner` and all 14 city comparisons. Its source route list now includes those pages, deriving the city slugs from the existing comparison data and requiring at least two FAQ answers per city and one on each of the three added hubs. On the current source set it would check 93 routes: 35 blog, 37 event, 14 city and seven main routes. `node --check` and a 14-unique-slug source scan passed. The checker itself was NOT RUN against rendered pages under Josh's static-only Mac rule, so this is coverage preparation, not a FAQ parity pass.
