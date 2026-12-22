@@ -180,6 +180,20 @@ test("every event that offers an RSVP has offers.validFrom (ISO 8601 with offset
   assert.ok(withOffers >= 16, `expected the 16 open events to carry offers, got ${withOffers}`);
 });
 
+test("every 23 Dec future RSVP listing emits a free offer", () => {
+  const checkpoint = new Date("2026-12-23T12:00:00+08:00");
+  const future = events.filter((e) => e.date > "2026-12-23" && e.status === "upcoming" && e.rsvpUrl);
+  assert.equal(future.length, 18, "review the future source set when the calendar changes");
+  for (const e of future) {
+    const offer = schemaFor(e, checkpoint)?.offers;
+    assert.ok(offer, `${e.slug}: future RSVP listing has no Offer`);
+    assert.equal(offer.url, e.rsvpUrl, `${e.slug}: Offer URL`);
+    assert.equal(offer.price, "0", `${e.slug}: Offer price`);
+    assert.equal(offer.priceCurrency, "USD", `${e.slug}: Offer currency`);
+    assert.ok(isIsoDateTimeWithZone(offer.validFrom), `${e.slug}: Offer validFrom`);
+  }
+});
+
 test("upcoming events with an RSVP link all have an announced date in frontmatter", () => {
   for (const e of events.filter((x) => x.status === "upcoming" && x.rsvpUrl)) {
     assert.ok(isIsoDateTimeWithZone(e.announced), `${e.slug}: frontmatter "announced" missing or invalid`);
