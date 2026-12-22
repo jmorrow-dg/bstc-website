@@ -25,6 +25,7 @@ export const metadata: Metadata = withShareCard({
 
 function formatDate(dateStr: string): string {
   return new Date(dateStr).toLocaleDateString("en-AU", {
+    timeZone: "UTC",
     year: "numeric",
     month: "long",
     day: "numeric",

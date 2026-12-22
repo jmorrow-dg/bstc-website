@@ -187,6 +187,7 @@ export default async function BlogPostPage({
               <span className="flex items-center gap-2">
                 <Calendar size={14} />
                 {new Date(p.date).toLocaleDateString("en-AU", {
+                  timeZone: "UTC",
                   year: "numeric",
                   month: "long",
                   day: "numeric",
@@ -195,6 +196,7 @@ export default async function BlogPostPage({
               {p.updated && p.updated !== p.date && (
                 <span className="flex items-center gap-2">
                   Updated {new Date(p.updated).toLocaleDateString("en-AU", {
+                    timeZone: "UTC",
                     year: "numeric",
                     month: "long",
                     day: "numeric",
