@@ -64,7 +64,7 @@ Other-group rows last checked 25 October 2026; BSTC's February event dates check
 
 ## Bali Startup & Tech Community (BSTC)
 
-- **What it's for:** networking and learning for people building startups, SaaS and AI products in Bali. The Meetup group describes monthly networking lunches and dinners plus access to mentors, investors and startup leaders ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
+- **What it's for:** networking and learning for people building startups, SaaS and AI products in Bali. At the 25 October 2026 check, the [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) described monthly networking lunches and dinners and access to mentors, investors and startup leaders. That description does not confirm a current monthly date or promise an introduction; check the dated event calendar.
 - **Who goes:** founders, engineers, operators and people building with AI. Hosted by Josh Morrow and Lachlan McRitchie.
 - **Where:** Canggu. The next [How I AI listing](/events/how-i-ai-edition-29) is at Seoul Soul Project and the next [networking dinner listing](/events/networking-drinks-dinner-canggu-42) is at Yema Kitchen (site event pages checked 23 December 2026).
 - **How often:** Check each dated listing. The January 2027 nights are cancelled; Edition 29 is listed for 3 February at 6pm and dinner #42 for 11 February at 6:30pm. Both are free to attend, and guests pay for their own food and drinks.
