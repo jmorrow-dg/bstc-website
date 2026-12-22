@@ -96,3 +96,7 @@ The schedule block is explicitly dated 22 Dec 2026 so that its Edition 29 claim 
 ### RSS event publication dates
 
 The RSS route previously assigned an upcoming event's start date to `<pubDate>`, making a November-announced February listing look like a February publication. The draft now uses the event's zone-qualified `announced` timestamp and omits the item date if that source is missing or invalid. This changes feed metadata, not the public event start time. A static pass found valid announcement timestamps on all 18 event files dated after 22 Dec 2026; Edition 29's sourced announcement resolves to 13 Nov 2026 at 11:30 UTC. No feed was rendered under the static-only rule, so XML output and feed-reader behaviour remain NOT RUN.
+
+### Blog metadata length audit
+
+`pageTitle` makes a title containing `BSTC` absolute; otherwise the root layout adds ` | BSTC`. A static pass over all 35 blog frontmatter files found 32 resolved titles over 60 characters and 32 source SEO descriptions over 155. The blog index title itself is 60 before the layout suffix and 67 after it; its description is 152. The per-file lengths are in `~/orca/evidence/bstc/aeo-schema-blog-metadata-audit-2026-12-22.md`. The content lane owns the Markdown and has overlapping drafts; it should rewrite source metadata with factual review. Main-page title changes, including `/blog`, remain held for Josh. Rendered metadata was not checked.
