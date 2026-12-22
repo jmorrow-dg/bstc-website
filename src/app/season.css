@@ -513,6 +513,8 @@
   /* The join button comes before the How I AI note on phones (30 Nov 2026): after it, the button sat
      about 714px down at 390px wide, below a phone's first screen. */
   .gl-hero-ai { order: 1; }
+  /* Keep the first-screen join button clear of the fixed chat control at bottom left. */
+  .gl-hero-ctas { padding-left: 80px; }
   .gl-duo { height: 300px; }
   .gl-sec-head { grid-template-columns: 1fr; }
   .gl-score dd { font-size: 44px; }
