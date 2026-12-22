@@ -8,7 +8,7 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import NewsletterSignup from "@/components/layout/NewsletterSignup";
 import { getAllBlogPosts, getBlogPostBySlug, ContentItem, BlogFrontmatter } from "@/lib/content";
 import { MEETUP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
-import { getArticleSchema, getBreadcrumbSchema, getFAQSchema } from "@/lib/schema";
+import { getArticleSchema, getBreadcrumbSchema, getFAQSchema, personSlug } from "@/lib/schema";
 import { FOUNDERS } from "@/data/founders";
 
 export const dynamicParams = false;
@@ -126,6 +126,9 @@ export default async function BlogPostPage({
     .replace(/<table>/g, '<div class="my-7 overflow-x-auto"><table>')
     .replace(/<\/table>/g, "</table></div>");
   const articleSchema = getArticleSchema(p, FOUNDERS);
+  const authorHref = FOUNDERS.some((founder) => founder.name === p.author)
+    ? `/leadership#${personSlug(p.author)}`
+    : null;
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Blog", url: "/blog" },
@@ -266,7 +269,9 @@ export default async function BlogPostPage({
                     .join("")}
                 </div>
                 <div>
-                  <p className="font-semibold text-brand-white">{p.author}</p>
+                  <p className="font-semibold text-brand-white">
+                    {authorHref ? <Link href={authorHref} className="hover:text-brand-red">{p.author}</Link> : p.author}
+                  </p>
                   {p.authorRole && (
                     <p className="text-sm text-brand-grey">{p.authorRole}</p>
                   )}
