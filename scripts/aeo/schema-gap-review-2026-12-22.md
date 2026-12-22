@@ -110,3 +110,5 @@ A static scan of lane-2 templates found thirteen distinct literal internal desti
 ### Schema logo asset
 
 Organization and blog Article JSON-LD both used `/images/logo.svg`, which has no source file or route in this repo. The existing `/images/logo.png` is a 248 by 216 PNG and is already used by the site and RSS feed. Both JSON-LD references now use that asset; the Organization ImageObject dimensions match the actual file. `src/lib/schema.ts` overlaps #49 and #39, and the blog template overlaps #39, so retain this fix in the integration resolution. Asset presence and dimensions were checked statically; public HTTP and rendered JSON-LD were NOT RUN.
+
+The wider asset source pass found the 1200 by 630 Organization Open Graph image, all 27 explicit event cover paths, all 27 mapped event share-image paths and all 57 event-photo manifest paths present locally. Every manifest entry has nonempty alt text. The ten historical event files without a cover source remain a content-owner question. Details and limits are in `~/orca/evidence/bstc/aeo-schema-asset-source-audit-2026-12-22.md`; no rendered or visual validation was run.
