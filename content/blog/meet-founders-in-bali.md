@@ -20,13 +20,13 @@ faq:
   - question: "Are there networking events for founders in Canggu?"
     answer: "Yes. BSTC's next confirmed free networking dinner is listed for Thursday 11 February 2027 at 6:30pm at Yema Kitchen, Canggu. Guests pay for their own food and drinks. Check its current event page before travelling."
   - question: "Do I need to be a member to go to BSTC events?"
-    answer: "No. The events are free and open, you just RSVP. Signing up at /join gets you into the Telegram chat, which is where follow-ups and smaller meetups happen."
+    answer: "No. BSTC's current event listings are free and open, with their own RSVP instructions. The separate /join form provides the community chat route."
   - question: "Where do tech people work in Canggu?"
     answer: "BWork, Tropical Nomad and Tribal in Pererenan were all listed as open by sources dated July to October 2026. Dojo Bali and Outpost Canggu's coworking floor have closed, though older guides still list them."
   - question: "Is there a tech scene in Ubud?"
     answer: "The Ubud Tech Meetup's Luma page listed a 30 June 2026 event at Outpost Ubud Penestanan when checked on 25 October 2026. That historical listing does not confirm a current meetup. Check its calendar before going."
   - question: "Can I pitch my startup at these events?"
-    answer: "Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. How I AI has a one-minute round to share what you've built that week, which is the right place to say what you're working on."
+    answer: "Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. The current How I AI listing describes a planned one-minute Money Round to share what you built; check the event format before attending."
 ---
 
 Meet founders and engineers in Bali by choosing a dated event, asking about their work and following up when invited. BSTC's January 2027 nights are cancelled. The next confirmed [How I AI listing is Wednesday 3 February](/events/how-i-ai-edition-29) at 6pm in Canggu, and the next [networking dinner is Thursday 11 February](/events/networking-drinks-dinner-canggu-42). Check the current calendar, then [join BSTC for free](/join?src=blog-meet-founders-in-bali-answer) to stay in touch between events.
@@ -54,11 +54,13 @@ BSTC dates below were checked against its event pages on 23 December 2026. The o
 
 **Networking Drinks & Dinner** is listed as a broader founder and builder conversation. The [11 February page](/events/networking-drinks-dinner-canggu-42) describes a planned open mic, short founder talks and open networking. It does not guarantee a particular person will attend. Check that page for the current time, venue and RSVP route.
 
+For a comparison of current founder and builder formats, see the [Bali tech events guide](/blog/best-tech-events-bali). The [BSTC explainer](/blog/what-is-bstc) covers the community ground rules and free join route.
+
 **Outside Canggu:** the Ubud Tech Meetup's [30 June 2026 listing](https://luma.com/bp7doqpy) and GDG Bali's [19 July 2026 listing](https://gdg.community.dev/gdg-bali/) were historical entries at the 25 October check. Neither proves a current event. For other groups and their dated source notes, see [startup and tech communities in Bali](/blog/tech-communities-in-bali).
 
 **Two other sources, checked on their own pages on 29 November 2026:**
 
-- **Nomads.com Canggu meetups.** The [Canggu page](https://nomads.com/meetups/canggu) showed no upcoming meetups, and the latest listed was a karaoke night on Friday 30 October 2026. They're social rather than business, but an easy way to meet people in your first week.
+- **Nomads.com Canggu meetups.** The [Canggu page](https://nomads.com/meetups/canggu) showed no upcoming meetups, and the latest listed was a karaoke night on Friday 30 October 2026. That historical social listing is not a confirmed first-week event.
 - **Founders Network.** The [Founders Network site](https://foundersnetwork.com/) lists a Bali chapter. It describes itself as invite-only, with annual dues based on your experience and a monthly application deadline, so it suits founders who want a vetted peer group more than a first-week plan.
 
 ## Your first week, day by day
@@ -68,16 +70,16 @@ This is a sequence, not a promise that an event falls in your first seven days. 
 1. **Before you land:** sign up at [/join](/join?src=blog-meet-founders-in-bali-inline) so you're in the Telegram chat from day one, and RSVP for the next How I AI on the [events page](/events). Write one line on what you're building and one line on what you need. You'll use it all week.
 2. **Day 1 to 2:** pick a coworking space (see below) and buy a few day passes rather than a month. Say hello in the community chat with your two lines.
 3. **Event day, when listed:** check the current How I AI page for the start time and format. Arrive in time for the welcome, and describe what you are building briefly if the host opens the Money Round.
-4. **Thursday or Friday:** message the two or three people you had a real conversation with. Suggest a coffee or a coworking day, not a call.
+4. **After a useful conversation:** ask the people you spoke with whether they want to continue. A coffee or coworking day is one option if it suits both people.
 5. **Weekend:** if you're a developer, check GDG Bali for a weekend meetup in Denpasar.
 6. **A second dated event:** if the format helped, check the calendar and return when another session is confirmed. Follow up only with people who want to continue.
 7. **The networking dinner:** check the [next listed dinner](/events/networking-drinks-dinner-canggu-42) and its RSVP route. A familiar face may make a later conversation easier, but no introduction is guaranteed.
 
 ## Where people actually work
 
-Coworking is where the follow-up coffees happen. We only list spaces with a dated source showing they're operating, and Bali spaces close often, so check before you pay for a month.
+A coworking pass can give you a place to work or continue a conversation. The locations below had dated source checks in 2026; confirm the particular venue is open and its current terms before paying for a month.
 
-- **BWork, Canggu and Uluwatu.** Its own site lists both locations, 24/7 member access and community events, including events at BWork Canggu on 30 October and BWork Uluwatu on 31 October ([bwork.id](https://bwork.id), [community calendar](https://bwork.id/community), checked 25 Oct 2026). It's also where Startup Grind Bali says it holds its fireside chats.
+- **BWork, Canggu and Uluwatu.** Its own site lists both locations, 24/7 member access and community events, including events at BWork Canggu on 30 October and BWork Uluwatu on 31 October ([bwork.id](https://bwork.id), [community calendar](https://bwork.id/community), checked 25 Oct 2026). Those dates do not confirm a future founder event at either workspace.
 - **Tropical Nomad, Canggu.** Listed as open by two independent guides: Finns' coworking guide updated 21 July 2026 ([Finns](https://finnsbeachclub.com/guides/best-coworking-in-canggu/)) and a Canggu nomad guide dated 4 July 2026 that says it's open 24/7 ([Tunextravels](https://www.tunextravels.com/canggu-digital-nomad-guide-coworking-villa-rentals-2026/)). We couldn't load its own website on 25 Oct 2026.
 - **Tribal, Pererenan.** Listed as open by the same two guides; Finns says there's no membership and you stay by ordering food or drinks, and that it runs "Tribal Talks" events (both checked 25 Oct 2026).
 - **Outpost Ubud Penestanan, Ubud.** Hosted the Ubud Tech Meetup on 30 June 2026 ([Luma](https://luma.com/bp7doqpy)). We couldn't load Outpost's own site on 25 Oct 2026.
@@ -96,12 +98,12 @@ For a fuller comparison of spaces and prices, see our [coworking guide](/blog/be
 
 BSTC's event rules are short: no hard selling, 60-second intros max, signal over noise ([event page](/events/networking-drinks-dinner-canggu-39)). In practice:
 
-- **Don't pitch on the first conversation.** Ask what they're building and what's hard about it. If what you sell is relevant, they'll ask.
-- **Be specific.** Something like "I'm building a scheduling tool for physios, 40 paying clinics, stuck on hiring a second dev" gets you an intro. "I'm in tech" gets you a nod.
-- **Order something.** The venues host for free and ask you to buy dinner or drinks. It's how the events stay free.
-- **Don't add everyone on LinkedIn at the table.** Follow up the next day with one line that references what you talked about.
+- **Don't pitch on the first conversation.** Ask what they're building and what's hard about it. If your product seems relevant, ask permission before discussing it.
+- **Be specific.** You can describe the customer problem, what you have tested and one question you want help with. A clear explanation makes a useful conversation possible; it does not guarantee an introduction.
+- **Order something.** BSTC event listings ask guests to pay for the food and drinks they order. Check the current listing for the venue's terms.
+- **Ask before connecting online.** If someone wants to stay in touch, follow up with a line that references what you discussed. Do not add everyone to a contact list at the table.
 - **Give before you ask.** Answer someone's question in the chat before you post your own request.
-- **Respect the island.** These events depend on local venues that host for free. Treat staff and neighbours well.
+- **Respect the island.** These events take place at local venues. Treat staff and neighbours well.
 
 More detail in [how to network at tech events](/blog/how-to-network-at-tech-events), and if you're looking for a partner specifically, [how to find a technical co-founder in Bali](/blog/find-technical-cofounder-bali).
 
@@ -123,7 +125,7 @@ Yes. BSTC's next confirmed free networking dinner is listed for Thursday 11 Febr
 
 ### Do I need to be a member to go to BSTC events?
 
-No. The events are free and open, you just RSVP. Signing up at /join gets you into the Telegram chat, which is where follow-ups and smaller meetups happen.
+No. BSTC's current event listings are free and open, with their own RSVP instructions. The separate /join form provides the community chat route.
 
 ### Where do tech people work in Canggu?
 
@@ -135,7 +137,7 @@ The Ubud Tech Meetup's Luma page listed a 30 June 2026 event at Outpost Ubud Pen
 
 ### Can I pitch my startup at these events?
 
-Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. How I AI has a one-minute round to share what you've built that week, which is the right place to say what you're working on.
+Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. The current How I AI listing describes a planned one-minute Money Round to share what you built; check the event format before attending.
 
 ## Join BSTC
 
