@@ -152,6 +152,8 @@ All 16 fixed sitemap entries have local page sources and self-canonical declarat
 
 A frontmatter presence scan of all 35 blog guides found `keyTakeaways` in five and `faq` in eleven. Thirty lack the first field and 24 lack the second. The five Q-owner guides were sampled separately above; this wider count is in `~/orca/evidence/bstc/aeo-schema-blog-faq-source-audit-2026-12-22.md`. The content lane owns these files and has overlapping drafts. It should add sourced answers and verify visible/schema parity, rather than adding empty fields. No blog Markdown was edited here.
 
+The blog Article constructor is local to `src/app/blog/[slug]/page.tsx`, although the written page standard calls for a shared helper in `src/lib/schema.ts`. The current repository has no Article helper there. The local node already carries the corrected PNG publisher logo and founder Person IDs, so moving it is a post-#39/#49 integration refactor, not a reason to discard its fields now. See `~/orca/evidence/bstc/aeo-schema-article-helper-source-2026-12-22.md`; rendered Article nodes remain NOT RUN.
+
 ### RSS XML text and inherited member claims
 
 The feed source inserted `SITE.fullName`, which contains an ampersand, into two plain XML `<title>` nodes. This draft now escapes those text nodes and the dynamic blog author/category nodes. It retains the sourced announcement `pubDate` rule and the existing CDATA item titles/descriptions; no current Markdown contains a CDATA terminator. The exact trace is in `~/orca/evidence/bstc/aeo-schema-rss-xml-source-audit-2026-12-22.md`. Rendered `/feed.xml` XML parsing and feed-reader checks are NOT RUN.
