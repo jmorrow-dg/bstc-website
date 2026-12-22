@@ -4,6 +4,7 @@ slug: founder-networking-bali-2027
 date: "2026-12-22"
 author: Bali Startup & Tech Community
 category: guide
+readTime: "3 min"
 tags: ["founder networking Bali", "Canggu", "startup events", "Bali founders"]
 excerpt: "A dated guide to free founder networking in Bali, with the next confirmed Canggu events and a comparison of Canggu, Ubud and Uluwatu."
 keyTakeaways:
