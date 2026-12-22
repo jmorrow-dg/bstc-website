@@ -147,7 +147,7 @@ export default async function BlogPage() {
           <p className="text-brand-grey max-w-2xl text-lg">
             Thought leadership on Bali&apos;s growing tech ecosystem, AI
             trends, startup culture, and insights from Southeast Asia&apos;s
-            most active founder community.
+            largest tech community.
           </p>
         </div>
       </section>
