@@ -98,8 +98,12 @@ owner patch is needed and verify the final URL and exactly one emitted
 
 With the Mac below its 85% swap threshold and above the 10 GiB disk floor,
 the built #117 worktree served 103 local sitemap routes. All 103 returned
-HTTP 200 and were saved with the sitemap and a manifest at
-`~/orca/evidence/bstc/site-health-2026-12-23/pr117-capture/`. The audit
+HTTP 200 and were audited from transient HTML captures. The sitemap,
+manifest, per-route hashes, aggregate findings and audit log remain at
+`~/orca/evidence/bstc/site-health-2026-12-23/pr117-capture/`; raw HTML was
+cleared after the audit so public member profiles were not retained in the
+evidence folder. The manifest needs a fresh capture before it can be rerun.
+The audit
 normalises the root canonical's optional trailing slash, decodes common HTML
 entities for visible FAQ comparison, and checks for forbidden rating schema.
 Its current result is **FAILED**, with 248 inherited page findings: 136
