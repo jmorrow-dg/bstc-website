@@ -22,7 +22,7 @@ faq:
     answer: "Define who the event serves and what participants should leave with, then choose a simple format, date and venue brief. Confirm the venue, costs and responsibilities in writing before publishing a listing."
   - question: "How much does it cost to host a Bali tech event?"
     answer: "There is no reliable universal amount. Request dated quotes for the actual room, equipment, staff, food arrangement, permits or insurance if applicable, and cancellation terms. Add your own contingency before approving a budget."
-  - question: "Does a free event mean the venue provides free food?"
+  - question: "Does free entry include a meal?"
     answer: "No. State admission and food terms separately. BSTC's published free events ask guests to order and pay for their own food and drinks. A different event must describe its own confirmed arrangement."
   - question: "Should an event organiser promise sponsors attendee contacts?"
     answer: "Do not promise a guest list or contact export. Describe any partner benefit precisely and obtain the attendee's clear permission before sharing personal information. A logo, speaking slot or introduction also needs written agreement."
@@ -59,7 +59,7 @@ Send a venue the proposed date, setup and pack-down times, format, realistic cap
 
 Request written answers for room hire or minimum spend, deposits, tax, payment dates, cancellation, weather backup, power outlets, Wi-Fi use, microphones, projection, toilets, accessibility and the venue's own safety process. If a venue says it can handle a certain number of people, confirm whether that includes staff and normal diners and whether the room still works for conversation. A cafe suitable for laptop work is not automatically available for a private event; the [coworking comparison](/blog/best-coworking-spaces-bali-founders-2026) is a starting list, not a venue quote.
 
-For a free gathering where guests buy their own food and drinks, agree whether there is any organiser minimum spend and how orders are taken. Publish the separate facts plainly: entry is free; guests pay for what they order. Do not use “free dinner” unless a specific meal is actually provided under confirmed terms. If food is included, verify dietary handling, service times and who bears the cost.
+For a free gathering where guests buy their own food and drinks, agree whether there is any organiser minimum spend and how orders are taken. Publish the separate facts plainly: entry is free; guests pay for what they order. Do not say a meal is included unless that is confirmed in the venue terms. If food is included, verify dietary handling, service times and who bears the cost.
 
 ## Build a budget and responsibilities sheet
 
@@ -118,7 +118,7 @@ Define who the event serves and what participants should leave with, then choose
 ### How much does it cost to host a Bali tech event?
 There is no reliable universal amount. Request dated quotes for the actual room, equipment, staff, food arrangement, permits or insurance if applicable, and cancellation terms. Add your own contingency before approving a budget.
 
-### Does a free event mean the venue provides free food?
+### Does free entry include a meal?
 No. State admission and food terms separately. BSTC's published free events ask guests to order and pay for their own food and drinks. A different event must describe its own confirmed arrangement.
 
 ### Should an event organiser promise sponsors attendee contacts?
