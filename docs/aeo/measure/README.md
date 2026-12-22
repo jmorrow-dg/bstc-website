@@ -41,6 +41,12 @@ renders, the site test suite or the post-merge 14-day comparison. Recheck the
 machine guard before any build or browser work: static only at swap 85% or
 higher, and no heavy job below 10 GiB free disk.
 
+Keep raw route HTML only while the audit runs in this lane's own temporary
+evidence folder. A public page may include member profiles or event details.
+After recording per-route hashes, aggregate results and the audit log, clear
+the raw HTML. The manifest then requires a fresh capture for a rerun. Never
+copy member or attendee contacts into reports or tools.
+
 Prepare a future Monday sheet with `scripts/measure/prepare-run.mjs` and
 validate it with `scripts/measure/citation-summary.mjs` using the method
 document's exact commands. Neither preparation nor an empty sheet is a new
