@@ -24,7 +24,7 @@ Full test, typecheck, lint, build, rendered route and browser validation: **NOT 
 
 Lever: acquisition through a dated, answerable `/events` page and its owned `/join` path; measurement through the Q05 to Q08 baseline and a merge-date-plus-14-day check. This is a static review. The exact-head rendered gate remains not run.
 
-The branch head is `10b008845cff75f159cd4978d12fd4214e13ac00`; main is its merge base. PR #42 is open and draft. PR #49 is an older draft stacked on an earlier #42 head, and PR #39 is a separate content draft. A merge-tree simulation found four content conflicts with #49. It also found eleven content conflicts and five modify/delete conflicts with #39. The five deleted paths are the January 2027 event files removed by approved main PR #113; they must remain deleted. The simulated merge changed no worktree files.
+At the start of this evening pass the branch head was `10b008845cff75f159cd4978d12fd4214e13ac00`; main was its merge base. PR #42 is open and draft. PR #49 is an older draft stacked on an earlier #42 head, and PR #39 is a separate content draft. The initial merge-tree simulation found four content conflicts with #49, and eleven content conflicts plus five modify/delete conflicts with #39 before #39 incorporated main #113. The five deleted paths are the January 2027 event files removed by approved main PR #113; they must remain deleted. The simulated merge changed no worktree files. A later #39 recheck is below.
 
 ### SERP gap from the supplied data pack
 
@@ -47,7 +47,7 @@ The later line-by-line read of #49's source adds these explicit choices. #49's p
 
 ### #39 conflict decision update
 
-The previous nine-file conflict table predates #113 and #39's current head. The current merge-tree found these content conflicts:
+The previous nine-file conflict table predates #113. The initial 22 Dec merge-tree found these content conflicts before #39 incorporated #113:
 
 | Conflict | Integrator decision |
 |---|---|
@@ -55,6 +55,7 @@ The previous nine-file conflict table predates #113 and #39's current head. The 
 | `public/robots.txt` | Keep #42's crawler groups and public share-image exception. |
 | `src/app/bali-vs/[city]/page.tsx` | Keep #42's single breadcrumb, visible FAQ, canonical and join attribution. |
 | `src/app/blog/[slug]/page.tsx` | Keep #42's single breadcrumb, update date, table scroll and join attribution; #39's guide text belongs in Markdown. |
+| `src/app/blog/page.tsx` | Added at the later #39 recheck: keep #42's shorter approved title/meta, visible-card ItemList, Australian date order and owned join source. The conflict comes from the branches' merge history; #39's final file matches main here. |
 | `src/app/events/[slug]/page.tsx` | Keep #42's event schema, series link, venue credit, RSVP attribution and proof. |
 | `src/app/events/page.tsx` | Keep #42's date-led index and upcoming Event ItemList; review held January answers after #49. |
 | `src/app/how-i-build-with-ai/[slug]/page.tsx` | Keep #42's canonical Event identity and page features. |
@@ -63,7 +64,7 @@ The previous nine-file conflict table predates #113 and #39's current head. The 
 | `src/lib/schema.ts` | Keep #42's organiser, contributor, date, offer and series identity helpers. |
 | `tests/event-schema.test.mjs` | Keep #42's schema assertions, then run on the resolved exact head. |
 
-Keep main's deletions of `content/events/how-i-ai-edition-25.md` through `-28.md` and `content/events/networking-drinks-dinner-canggu-41.md`. Do not recreate a cancelled January session to resolve the five modify/delete conflicts. Blog and event Markdown from #39 are lane 3 content and need their own fact review.
+At the latest #39 head `e35069b9263409cec0cbddce5992b6add43837fa`, #39 has merged main #113 and GitHub reports it clean against main. A read-only merge-tree of that head with #42 at `b54afb56fc8adf44e0b87096058a2801b3b995d3` now reports twelve content conflicts, the eleven routes/helpers above plus `/blog`, and zero modify/delete conflicts. The five January event files are absent from both trees; keep them deleted. The merge-tree's stage-one virtual ancestor can contain conflict markers because of branch history, even when a final #39 file matches main, so resolve by the reviewed file content rather than treating every stage-one blob as main. Blog and event Markdown from #39 are lane 3 content and need their own fact review. Neither branch worktree was changed by this simulation.
 
 ### Held visitor notice and answer block
 
