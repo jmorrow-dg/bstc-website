@@ -2,7 +2,7 @@
 // Usage: node scripts/aeo/check-jsonld.mjs --base http://localhost:3000 / /faq
 // --sitemap checks all routes in the base URL's sitemap. Exit 1 means QA failed.
 // Event nodes are counted by field (endDate, isAccessibleForFree, organizer and its url, contributor, offers).
-// --strict-events also fails an Event that is not free, has no contributor or has a priced offer.
+// --strict-events also requires an organizer and URL, a contributor, free entry and zero-price offers.
 import { pathToFileURL } from 'node:url';
 
 const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '\u2013', mdash: '\u2014', rsquo: '\u2019', lsquo: '\u2018', rdquo: '\u201d', ldquo: '\u201c' };
@@ -103,6 +103,8 @@ async function main() {
         for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero']) if (event[key]) eventTotals[key]++;
         for (const currency of event.currencies) currencies[currency] = (currencies[currency] ?? 0) + 1;
         if (strictEvents && !event.free) result.errors.push('Event is not isAccessibleForFree');
+        if (strictEvents && !event.organizer) result.errors.push('Event has no organizer');
+        if (strictEvents && !event.organizerUrl) result.errors.push('Event organizer has no URL');
         if (strictEvents && !event.contributor) result.errors.push('Event has no contributor');
         if (strictEvents && event.offers && !event.priceZero) result.errors.push('Event offer price is not 0');
       }
