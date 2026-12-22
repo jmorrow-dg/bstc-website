@@ -230,16 +230,16 @@ Draft #39 already contains the three exact questions below in frontmatter FAQ an
 | Q14: Are there VCs or investor events in Bali? | Check current event listings and the organiser's published programme for a named investor or a pitch slot. BSTC's Canggu events are community gatherings, not investment meetings. A regional investor network may offer a separate application process. |
 | Q15: Where can I pitch my startup in Bali? | BSTC events in Canggu are for conversations, not formal pitch slots, and the rule is no hard selling. Check the BSTC events calendar for the next free gathering. For a formal pitch process, check a network's own application and selection criteria. |
 
-### Source-only integration queue after main #113 (held for integrator)
+### Main #113 integration record, 22 December 2026
 
-The following is a per-file decision record, not permission for this lane to delete, merge or edit another owner's file. #39 is now `DIRTY` against main. Resolve the combined tree before any release and run the exact-head route gate when swap permits.
+Draft #39 merged `origin/main` normally at `231c7a1694fbe16c3732fdf37143a4be2766a663`. The five cancelled January source files stayed deleted, and main's redirects stayed in `next.config.mjs`. The content corrections below were committed at `989892d3fee23ea3cf3b7ac69027befa60d8c803`. This is a source-level reconciliation; the exact-head rendered route gate remains unrun under the swap restriction. No merge to main is authorised without Josh's typed SHIP.
 
 | File or owner path | Proposed resolution |
 | --- | --- |
-| `content/events/how-i-ai-edition-25.md` through `how-i-ai-edition-28.md` | Preserve main #113's cancellation and redirect for each January date; do not restore #39's open RSVP pages. The four source files still exist on #39 because it has not integrated main. |
-| `content/events/networking-drinks-dinner-canggu-41.md` | Preserve main #113's cancelled January dinner and redirect to `/drinks-and-dinner`; do not restore #39's RSVP page. |
-| `content/blog/how-i-ai-editions-history.md` | #39's future-date table still links Editions 25 to 28 as scheduled. Move those dates out of upcoming language and record cancellation only with the 21 December organiser decision; keep any elapsed invitation distinct from an attendance recap. Lane 3 owns the file, but this order permits docs only. |
-| `content/events/networking-drinks-dinner-canggu-40.md` | Its closing line calls cancelled #41 the next listed dinner. Point readers to the current calendar or the next verified dinner after the cancellation is reconciled. Lane 3 owns the file, but this order permits docs only. |
+| `content/events/how-i-ai-edition-25.md` through `how-i-ai-edition-28.md` | Resolved all four modify/delete conflicts in favour of main #113's cancellations. Their old routes keep main's redirects to `/how-i-build-with-ai`. |
+| `content/events/networking-drinks-dinner-canggu-41.md` | Resolved the fifth modify/delete conflict in favour of main #113's cancellation. Its old route keeps main's redirect to `/drinks-and-dinner`. |
+| `content/blog/how-i-ai-editions-history.md` | Replaced the four January upcoming links with a dated cancellation table, kept their former dates for context, and named Edition 29 on 3 February as the next confirmed listing. No elapsed night is described as a verified recap. |
+| `content/events/networking-drinks-dinner-canggu-40.md` | Replaced the link calling cancelled #41 the next dinner with a cancellation note and a link to the current dinner calendar. |
 | `content/blog/digital-nomad-community-bali.md` | The saved B4 owner candidate mentions Edition 25 on 6 January. That example is superseded; use current dated listings after #102/#51 set the merge order and a source recheck is allowed. |
 | `content/blog/best-tech-events-bali.md`, `meet-founders-in-bali.md`, `tech-communities-in-bali.md` | #102 owns overlapping date language. Replace fixed Wednesday or expired December examples with a date-bound current calendar path; resolve #102's seven content conflicts without copying retired counts. |
 | `src/app/events/page.tsx`, `src/app/how-i-build-with-ai/page.tsx` | Lane 2 schema owner: the static `every Wednesday` text is inaccurate during the announced January break. Preserve dynamic next-event selection, and update metadata and answer wording through that owner. |
