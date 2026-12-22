@@ -44,4 +44,4 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-Free entry. Please order dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/0zzumvch), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-how-i-ai-edition-20-body) for the community chat and a free member profile.
+The published invitation offered free entry and asked guests to order and pay for their own food and drinks. This elapsed listing is not a current RSVP; see [upcoming BSTC events](/events) and [join the BSTC community](https://www.balistartupandtech.com/join?src=event-how-i-ai-edition-20-body) for current dates and the community chat.
