@@ -31,7 +31,7 @@ It described a relaxed event with a quick open mic, short presentations and time
 
 **Who it was for:** founders, builders, developers and investors interested in Bali's tech community.
 
-Entry was free; guests paid for their own food and drinks. The listing directed people to RSVP on Meetup.
+The invitation offered free entry and asked guests to pay for their own food and drinks. The listing directed people to RSVP on Meetup.
 
 ## More in this series
 

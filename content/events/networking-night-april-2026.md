@@ -11,7 +11,7 @@ rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/312639794/
 description: "Archived invitation for BSTC Drinks & Dinner #35 on 16 April 2026. The Meetup listing planned a quick open mic and short presentations before relaxed networking."
 seo:
   title: "BSTC Drinks & Dinner #35, April 2026 | Bali"
-  description: "BSTC Drinks & Dinner #35 was listed for 16 April 2026 at Yema Kitchen, Canggu. Free entry; guests paid for their own food and drinks."
+  description: "BSTC Drinks & Dinner #35 was listed for 16 April 2026 at Yema Kitchen, Canggu. The invitation offered free entry and guest-paid orders."
   keywords:
     - BSTC Drinks and Dinner 35
     - Bali founder networking April 2026
@@ -21,7 +21,7 @@ seo:
 
 **BSTC Drinks & Dinner #35** was listed for Thursday 16 April 2026, 6:30 to 8:30 PM WITA at Yema Kitchen, Canggu. The [original Meetup invitation](https://www.meetup.com/bali-start-ups-tech-community/events/312639794/), checked 14 December 2026, is the source for the date, time, venue and edition number. It is an invitation record, not a verified recap of attendance or talks.
 
-The listing described a relaxed networking night with a quick open mic and some short presentations. It did not promise a rigid minute-by-minute programme. Entry was free; guests paid for their own food and drinks.
+The listing described a relaxed networking night with a quick open mic and some short presentations. It did not promise a rigid minute-by-minute programme. The invitation offered free entry and asked guests to pay for their own food and drinks.
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 

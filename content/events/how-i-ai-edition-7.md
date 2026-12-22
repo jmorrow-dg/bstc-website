@@ -10,7 +10,7 @@ rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/314360296/
 description: "Archived How I AI invitation. The series format planned an open floor, AI Intel Drop and Builder Spotlights; edition-specific proceedings are not verified here."
 seo:
   title: "How I AI Edition 6, 27 May 2026 | BSTC"
-  description: "Meetup listed How I AI Edition 6 for 27 May 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry, guests paid for food and drinks."
+  description: "Meetup listed How I AI Edition 6 for 27 May 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry and guest-paid orders were listed."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -37,7 +37,7 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Engineers building AI-powered features
 - Operators automating workflows with AI
 
-Entry was free under the published BSTC event policy; guests paid for their own food and drinks. See [upcoming BSTC events](/events) for a current RSVP.
+The published invitation offered free entry and asked guests to pay for their own food and drinks. See [upcoming BSTC events](/events) for a current RSVP.
 
 ## More in this series
 

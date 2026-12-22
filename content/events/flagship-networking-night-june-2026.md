@@ -10,7 +10,7 @@ status: completed
 rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313760697/
 coverImage: /images/photos/events/undated_bstc_canggu-crowd-garden.jpg
 coverImageAlt: "People seated and standing in a garden facing a screen at a past Bali Startup & Tech night"
-description: "The 37th community networking drinks and dinner was listed for 18 June 2026 at Yema Kitchen, Canggu. Entry was free; guests paid for their own orders."
+description: "The 37th community networking drinks and dinner was listed for 18 June 2026 at Yema Kitchen, Canggu. The invitation offered free entry and guest-paid orders."
 seo:
   title: "BSTC Networking Drinks & Dinner #37: June 2026"
   description: "Archived Meetup invitation for BSTC Networking Drinks & Dinner #37, 18 June 2026 at Yema Kitchen, Canggu. Free entry; guest-paid orders."
@@ -22,7 +22,7 @@ seo:
     - Bali tech event June 2026
 ---
 
-The 37th BSTC networking drinks and dinner was listed for **18 June 2026, 6:30 to 8:30 PM**, at Yema Kitchen, Canggu. Entry was free; guests paid for their own food and drinks. The published listing describes the planned format, not a verified account of attendance or proceedings.
+The 37th BSTC networking drinks and dinner was listed for **18 June 2026, 6:30 to 8:30 PM**, at Yema Kitchen, Canggu. The invitation offered free entry and asked guests to pay for their own food and drinks. The published listing describes the planned format, not a verified account of attendance or proceedings.
 
 Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
@@ -39,7 +39,7 @@ The invitation was open to founders, builders, operators and other people intere
 - **No hard selling.** No cornering people with pitches.
 - **Short introductions.** The listing offered an open mic and short founder talks.
 
-Entry to this edition was free. Guests paid for their own food and drinks.
+The invitation offered free entry and asked guests to pay for their own food and drinks.
 
 ## More in this series
 
