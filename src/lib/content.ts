@@ -165,11 +165,12 @@ export async function getAllBlogPosts(): Promise<
   ContentItem<BlogFrontmatter>[]
 > {
   const posts = await getAllContent<BlogFrontmatter>("blog");
-  return posts.sort(
-    (a, b) =>
+  return posts.sort((a, b) => {
+    const byDate =
       new Date(b.frontmatter.date).getTime() -
-      new Date(a.frontmatter.date).getTime()
-  );
+      new Date(a.frontmatter.date).getTime();
+    return byDate || a.frontmatter.slug.localeCompare(b.frontmatter.slug);
+  });
 }
 
 export async function getBlogPostBySlug(
