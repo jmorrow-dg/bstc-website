@@ -128,10 +128,12 @@ async function main() {
       { route: "/events", minQuestions: 0 },
       { route: "/how-i-build-with-ai", minQuestions: 1 },
       { route: "/community", minQuestions: 1 },
+      { route: "/sponsors", minQuestions: 1 },
       { route: "/drinks-and-dinner", minQuestions: 1 },
       { route: "/faq", minQuestions: 1 },
+      { route: "/podcast", minQuestions: 1 },
       { route: "/about", minQuestions: 0 },
-      { route: "/", minQuestions: 0 },
+      { route: "/", minQuestions: 1 },
     ].map(({ route, minQuestions }) => ({ route, label: route, expected: null, minQuestions })),
   ];
   const problems = [];
