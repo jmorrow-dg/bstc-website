@@ -1,7 +1,7 @@
 ---
 title: "Canggu for Founders: Coworking and Community"
 slug: canggu-founders-neighbourhood-guide
-updated: "2026-12-16"
+updated: "2026-12-22"
 date: "2026-03-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -43,6 +43,8 @@ faq:
     answer: "For a confidential or time-critical call, compare a bookable focus room and its pass terms with the cafe's stated laptop policy and live seating. BWork and PUCO publish day-pass and focus-room terms; cafe pages do not guarantee a private call space or a minimum-spend amount for your visit. Confirm both with the venue before relying on either."
   - question: "What should I confirm before booking a Canggu meeting room for a buyer call?"
     answer: "Confirm the room size, exact time and time zone, pass requirement, total price, availability, cancellation terms, privacy, connection and backup contact in writing. The published BWork and PUCO pages show room types and some prices, but a listing is not a booking confirmation or a promise that a confidential call will be private."
+  - question: "What should a founder verify before taking a remote-work call from a Bali villa?"
+    answer: "Ask for the exact property's current connection and power details, a room where the call can be private, and a way to test mobile data there. Run a trial call at the hour you expect to work, then identify a bookable workspace as a fallback. A villa listing is not proof that a buyer call will be reliable."
 ---
 
 For a founder choosing where to work in Canggu, compare a current desk pass with the events you can actually attend. On 14 December 2026, [BWork's own Canggu membership page](https://bwork.id/membership/canggu/) listed a Rp299K day pass and a Rp3,850K unlimited month. Those are venue prices, not a general cost-of-living benchmark. The [BSTC events calendar](/events) is the separate route for dated, free builder and networking gatherings.
@@ -58,6 +60,12 @@ Compare the full cost and the privacy needed for the particular call, not just w
 Roasted and LOOP publish laptop, WiFi and seating information, but their cited work pages do not promise a private call table or state a visit-wide minimum spend. ZIN asks workers to use designated areas. Ask staff about calls, seating and current food-order expectations, then budget from the live menu. For a confidential buyer conversation, test the focus room and a mobile-data backup. For writing or email, a cafe may fit after a short on-site trial. No venue's advertised WiFi speed is a measured guarantee at your seat.
 
 For a group buyer call, the [BWork Canggu plan page](https://bwork.id/membership/canggu/) and [PUCO coworking page](https://pucorooftop.com/coworking-space/) list separate meeting-room sizes and prices. Ask which room is available at your date and hour, whether a day pass is also required, what equipment works, and whether the door and acoustics meet the buyer's confidentiality needs. BWork's published membership terms restrict refunds after payment and activation; ask how the specific room booking can be changed or cancelled. PUCO's public page does not settle a booking's cancellation terms. Get those terms and the total price in writing, then test the connection and identify a backup contact before the buyer joins.
+
+## Test a Bali villa before relying on it for calls
+
+A villa with an office in its listing still needs a test at the exact property. Ask the host for the current connection type, upload and download evidence, power backup, where the work room is and whether other guests or staff will use it during your call. Ask about mobile coverage at that address and the terms for a trial or short stay. Source needed for any claimed speed, uptime or quietness at an unnamed villa.
+
+If access is possible, take your own laptop and run a trial call at the hour your customers will be online. Test the camera, microphone, connection, room noise and a mobile-data fallback from the seat you intend to use. Keep a [bookable Canggu workspace](/blog/best-coworking-spaces-bali-founders-2026) in mind if the villa fails that test. A property photograph, an advertised WiFi speed or a host's earlier test cannot guarantee the call on your date.
 
 ## TL;DR
 
@@ -170,6 +178,9 @@ For a confidential or time-critical call, compare a bookable focus room and its 
 
 ### What should I confirm before booking a Canggu meeting room for a buyer call?
 Confirm the room size, exact time and time zone, pass requirement, total price, availability, cancellation terms, privacy, connection and backup contact in writing. The published BWork and PUCO pages show room types and some prices, but a listing is not a booking confirmation or a promise that a confidential call will be private.
+
+### What should a founder verify before taking a remote-work call from a Bali villa?
+Ask for the exact property's current connection and power details, a room where the call can be private, and a way to test mobile data there. Run a trial call at the hour you expect to work, then identify a bookable workspace as a fallback. A villa listing is not proof that a buyer call will be reliable.
 
 ---
 
