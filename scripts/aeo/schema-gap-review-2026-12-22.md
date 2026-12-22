@@ -136,6 +136,8 @@ Organization JSON-LD no longer emits the raw `STATS.members` value as a `JoinAct
 
 The current source has 37 event files, 35 blog files and 14 city variants, with unique Markdown slugs matching their filenames. `sitemap.ts` maps these to canonical paths alongside 16 fixed routes and an optional `/members` entry. With the current source inputs it would emit 102 URLs, or 103 if `/members` meets its indexability condition. The How I AI edition alias and noindex `/join` are intentionally omitted. The cancelled January slugs exist only in redirects after approved main #113, not in event content. This is a source count; generated sitemap, route status and redirects are NOT RUN. Evidence: `~/orca/evidence/bstc/aeo-schema-sitemap-source-audit-2026-12-22.md`.
 
+All 16 fixed sitemap entries have local page sources and self-canonical declarations by source trace. Fourteen declare them in `page.tsx`; the client-rendered `/contact` and `/sponsors/apply` routes declare them in sibling `layout.tsx`. The root layout has no inherited canonical. This does not verify generated tags, 200 responses or redirect behaviour.
+
 A frontmatter presence scan of all 35 blog guides found `keyTakeaways` in five and `faq` in eleven. Thirty lack the first field and 24 lack the second. The five Q-owner guides were sampled separately above; this wider count is in `~/orca/evidence/bstc/aeo-schema-blog-faq-source-audit-2026-12-22.md`. The content lane owns these files and has overlapping drafts. It should add sourced answers and verify visible/schema parity, rather than adding empty fields. No blog Markdown was edited here.
 
 ### RSS XML text and inherited member claims
