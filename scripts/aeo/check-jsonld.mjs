@@ -2,7 +2,7 @@
 // Usage: node scripts/aeo/check-jsonld.mjs --base http://localhost:3000 / /faq
 // --sitemap checks all routes in the base URL's sitemap. Exit 1 means QA failed.
 // Event nodes are counted by field (endDate, isAccessibleForFree, organizer and its url, contributor, offers).
-// --strict-events also requires an organizer and URL, a contributor, free entry and zero-price offers.
+// --strict-events also requires an organizer and URL, a contributor, free entry and zero-price offers when present.
 import { pathToFileURL } from 'node:url';
 
 const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '\u2013', mdash: '\u2014', rsquo: '\u2019', lsquo: '\u2018', rdquo: '\u201d', ldquo: '\u201c' };
@@ -106,7 +106,6 @@ async function main() {
         if (strictEvents && !event.organizer) result.errors.push('Event has no organizer');
         if (strictEvents && !event.organizerUrl) result.errors.push('Event organizer has no URL');
         if (strictEvents && !event.contributor) result.errors.push('Event has no contributor');
-        if (strictEvents && !event.offers) result.errors.push('Event has no offer');
         if (strictEvents && event.offers && !event.priceZero) result.errors.push('Event offer price is not 0');
       }
       if (result.errors.length) failed++;

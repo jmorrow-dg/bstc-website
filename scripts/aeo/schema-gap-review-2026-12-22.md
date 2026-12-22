@@ -179,7 +179,7 @@ Extending the same source trace to all 37 current event files found 23 Seoul Sou
 
 The strict JSON-LD checker already reported Event organiser and organiser-URL coverage but did not make either field a failure. It now fails an Event missing either field when `--strict-events` is used, alongside its existing free-entry, contributor and zero-price checks. This guards the venue credit during #49/#39 integration without changing public schema output. Script syntax was checked statically; the rendered checker remains NOT RUN under the Mac rule.
 
-The later strict-gate audit found that an Event without an `offers` field still passed because the price check only ran when an offer existed. The checker now fails missing offers separately and retains the zero-price check for present offers. This is a gate correction, not a change to public schema; render-driven validation remains NOT RUN.
+The later strict-gate audit checked whether missing offers should fail. `getEventSchema` intentionally omits offers for past events, including archived editions nested in EventSeries, while advertising a zero-price offer for open future nights with valid RSVP URLs. The initial blanket missing-offer gate was reverted immediately after that source check. The strict checker requires free entry and a zero price for any present offer; offer presence on future listings remains a separate exact-head rendered check, NOT RUN under the Mac rule.
 
 ### FAQ parity gate coverage
 
