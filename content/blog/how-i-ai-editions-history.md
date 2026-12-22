@@ -1,7 +1,7 @@
 ---
 title: "How I AI Editions: Event History and Listed Dates"
 slug: how-i-ai-editions-history
-updated: "2026-12-22"
+updated: "2026-12-23"
 date: "2026-10-30"
 author: Josh Morrow
 authorRole: Founder, BSTC

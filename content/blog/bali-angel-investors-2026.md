@@ -1,7 +1,7 @@
 ---
 title: "Bali Angel Investors: How Founders Find a Pitch Route"
 slug: bali-angel-investors-2026
-updated: "2026-12-22"
+updated: "2026-12-23"
 date: "2026-06-08"
 author: Josh Morrow
 authorRole: Founder, BSTC
