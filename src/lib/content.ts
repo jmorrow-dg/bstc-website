@@ -148,10 +148,19 @@ export async function getAllContent<T>(
 
 export async function getAllEvents(): Promise<ContentItem<EventFrontmatter>[]> {
   const events = await getAllContent<EventFrontmatter>("events");
-  return events.sort(
-    (a, b) =>
-      new Date(b.frontmatter.date).getTime() -
-      new Date(a.frontmatter.date).getTime()
+  return events.sort((a, b) => compareEventStart(b, a));
+}
+
+// All event source dates and times are local to Bali. A same-day tie should
+// follow the listed start time, then the slug, regardless of directory order.
+function compareEventStart(
+  a: ContentItem<EventFrontmatter>,
+  b: ContentItem<EventFrontmatter>
+): number {
+  return (
+    a.frontmatter.date.localeCompare(b.frontmatter.date) ||
+    a.frontmatter.time.localeCompare(b.frontmatter.time) ||
+    a.frontmatter.slug.localeCompare(b.frontmatter.slug)
   );
 }
 
@@ -185,18 +194,16 @@ export function getUpcomingEvents(
 ): ContentItem<EventFrontmatter>[] {
   return events
     .filter((e) => getEventState(e.frontmatter, now) === "upcoming")
-    .sort(
-      (a, b) =>
-        new Date(a.frontmatter.date).getTime() -
-        new Date(b.frontmatter.date).getTime()
-    );
+    .sort(compareEventStart);
 }
 
 export function getPastEvents(
   events: ContentItem<EventFrontmatter>[],
   now: Date = new Date()
 ): ContentItem<EventFrontmatter>[] {
-  return events.filter((e) => e.frontmatter.pastList !== false && getEventState(e.frontmatter, now) === "past");
+  return events
+    .filter((e) => e.frontmatter.pastList !== false && getEventState(e.frontmatter, now) === "past")
+    .sort((a, b) => compareEventStart(b, a));
 }
 
 export function getHIWAEvents(
