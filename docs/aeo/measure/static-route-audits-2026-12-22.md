@@ -77,10 +77,16 @@ claims. The captured HTML audit still reports every retired figure as an
 issue. The test's line-specific exceptions should be removed as owner fixes
 land; line movement or a new occurrence fails and requires a fresh review.
 
+24 Dec PM update: an additional current `2,100+ members` claim on
+`/resources` was found by static source review. The detector now reports
+**32** exact inherited source findings and rejects any new one. The page is
+unowned; this PR changes only its detector and owner record, not visitor copy.
+
 | Owner | Exact source lines flagged by the static audit | Coordination |
 | --- | --- | --- |
 | Lane 2 | `src/app/faq/page.tsx:35,124` (1,200) | Review against #80 and any FAQ source updates. |
 | Lane 5, Josh approved default 18 | `src/app/sponsors/page.tsx:100,272` (1,200) | The correction is on separate draft #41, commit `1eb3896`; it has not merged into this tooling branch or main. Josh's typed SHIP remains required. |
+| Unowned `/resources` | `src/app/resources/page.tsx:189` (2,100) | Current community member claim, not a dated historical milestone. Request owner and Josh claim review; do not edit this visitor page in lane 5. |
 | Lane 3 | `content/blog/ai-tools-founders-2026.md:107`; `bali-tech-ecosystem-2026-guide.md:93`; `bali-vs-jakarta-for-founders-2026.md:188`; `best-tech-events-bali.md:113`; `digital-nomad-community-bali.md:36`; `ecommerce-business-from-bali.md:143`; `find-technical-cofounder-bali.md:50`; `founder-spotlight-building-from-bali.md:104`; `how-to-network-at-tech-events.md:123`; `new-to-bali-first-week-checklist.md:175`; `rise-of-ai-agencies-bali.md:53`; `running-an-agency-from-bali.md:135`; `singapore-vcs-guide-southeast-asia-founders-2026.md:158`; `state-of-ai-southeast-asia-2026.md:139`; `why-bali-for-startups.md:135` (2,700) | Coordinate #39 with #51, #71 and #102 before integration. Paths in this row are under `content/blog/`. |
 | Lane 3 | `content/blog/tech-communities-in-bali.md:13,55,144` (2,700, 1,200 and 3,900 on each line); `content/blog/what-is-bstc.md:7,10,15` (2,700) | These owner pages overlap #39 and #102; recheck the combined head. |
 
@@ -139,6 +145,13 @@ snapshot; the revised source check will reject them on that owner draft.
 #42's bounded dynamic footer has one double-hyphen case under
 this audit's stricter separated-segment format. Owner decisions and dated
 heads are in the PM lane handoff and evidence folder.
+
+The 24 Dec expanded retired-figure detector adds the `/resources` claim.
+Replaying it against the same saved built HTML, with the join-length rule,
+failed **251** on #117's earlier build and **248** on #41's saved build.
+Each gained one `/resources` figure finding; no new build or live page read
+was made. #41's site-wide retired-figure tally is now 79 instances across
+61 routes under the expanded detector, while `/sponsors` remains clean.
 
 ### Owner route matrix from the #41 local sweep
 

@@ -82,8 +82,10 @@ B2 #42 and #39 need their event/template overlap resolved; B3 to B5 #39,
 #51, #71, #80 and #115 need owner and copy review. #49, #102 and #110 were
 closed unmerged, so they are not release inputs. Q14's proposed comparison
 line and investor-events FAQ were not approved and must stay out of page copy.
-The source audit's 31 exact inherited member-figure findings are accepted
-only for #117 tooling; they remain public content issues for the owners.
+The source audit accepted 31 exact inherited member-figure findings on
+23 Dec. A 24 Dec static-only review added the current `/resources` 2,100+
+claim to the detector, making 32 exact inherited source findings. They are
+accepted only for #117 tooling and remain public content issues for owners.
 
 | Measurement row | 23 Dec status | Next check |
 | --- | --- | --- |

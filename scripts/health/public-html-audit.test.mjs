@@ -27,6 +27,7 @@ test("retired member figures are found without treating rupiah prices as members
   assert.match(issues[0], /retired member figure 2,700/);
   assert.match(auditPublicHtml("/events", html('<meta name="description" content="Join 3,900 members">'))[0], /metadata/);
   assert.match(auditPublicHtml("/events", html("<p>3,900+ across the two.</p>"))[0], /retired member figure 3,900/);
+  assert.match(auditPublicHtml("/resources", html("<p>Where our 2,100+ members register.</p>", `${ORIGIN}/resources`))[0], /retired member figure 2,100/);
 });
 
 test("FAQ answers match visible text and rating schemas are refused", () => {

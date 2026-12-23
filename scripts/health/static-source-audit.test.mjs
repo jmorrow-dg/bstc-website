@@ -92,6 +92,7 @@ const expectedInherited = new Set([
   "src/app/faq/page.tsx:124: 1,200",
   "src/app/sponsors/page.tsx:100: 1,200",
   "src/app/sponsors/page.tsx:272: 1,200",
+  "src/app/resources/page.tsx:189: 2,100",
   ...[
     ["ai-tools-founders-2026.md", 107],
     ["bali-tech-ecosystem-2026-guide.md", 93],
@@ -124,7 +125,7 @@ test("public source audit reports inherited figures and rejects new ones", (t) =
       .filter((name) => name.endsWith(".md"))
       .map((name) => `content/blog/${name}`),
   ];
-  const retired = /(?<![\d,])(?:2,700|2,858|3,900|4,500|1,200)(?![\d,])/g;
+  const retired = /(?<![\d,])(?:2,100|2,700|2,858|3,900|4,500|1,200)(?![\d,])/g;
   for (const file of files) {
     read(file).split("\n").forEach((line, index) => {
       if (line.trimStart().startsWith("//")) return;

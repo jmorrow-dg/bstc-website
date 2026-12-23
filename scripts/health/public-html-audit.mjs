@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 export const ORIGIN = "https://www.balistartupandtech.com";
-const RETIRED = /(?<![\d,])(?:2,700|2,858|3,900|4,500|1,200)(?![\d,])/g;
+const RETIRED = /(?<![\d,])(?:2,100|2,700|2,858|3,900|4,500|1,200)(?![\d,])/g;
 
 function decodeEntities(value) {
   return value.replace(/&#(x[\da-f]+|\d+);|&(amp|quot|apos|lt|gt|nbsp);/gi, (match, code, name) => {

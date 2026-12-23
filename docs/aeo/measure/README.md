@@ -17,7 +17,7 @@ GA4 read access are source needed.
   is prepared outside the repo, with zero collected answers.
 - `static-route-audits-2026-12-22.md`: source and captured-HTML checks,
   exact inherited figure findings, owner routing and the 23 Dec rendered
-  failure list. The 31 exact inherited source findings are expected only for
+  failure list. The 32 exact inherited source findings are expected only for
   this tooling PR; the HTML audit still reports them in public output.
 - `citation-method-2026-12-22.md`, `prompt-map.csv`,
   `weekly-note-template.md` and `citation-log.csv`: the frozen manual citation
