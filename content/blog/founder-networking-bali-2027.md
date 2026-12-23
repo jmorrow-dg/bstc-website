@@ -44,6 +44,12 @@ This compares **confirmed BSTC listings**, not every event in Bali. The Ubud dir
 
 A coworking pass gives you a place to work, not a reservation for a founder gathering. Read the [BSTC community overview](/community) for its values and event formats, then use the [dated events calendar](/events) for a night and its RSVP instructions. The [free community signup](/join?src=founder-networking-community) is a separate step from an event RSVP.
 
+## Choose the gathering that fits your question
+
+The [How I AI Edition 29 invitation](/events/how-i-ai-edition-29) describes a Money Round, an AI Intel Drop and Builder Spotlights. It is the more specific listing if you want to discuss how someone is using AI in a product or workflow. Those are planned programme elements, not a record of who spoke or what happened.
+
+The [dinner #42 invitation](/events/networking-drinks-dinner-canggu-42) describes short introductions, founder talks and open conversation. Choose it for a broader founder discussion, without expecting a particular investor, customer or pitch slot. Its published plan is not a guarantee of who will attend. Check either event's current RSVP page and status on the day you plan to go. Joining BSTC and attending are free; guests order and pay for their own food and drinks.
+
 ## A practical first visit
 
 1. Pick a confirmed date on the [events calendar](/events) and follow that event's RSVP instructions.
