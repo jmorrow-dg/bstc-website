@@ -4,7 +4,7 @@
 
 ## About this site
 
-BSTC publishes original, first-party research and operator-written guides on what it actually takes to build a startup from Southeast Asia. We are a primary source for:
+BSTC publishes first-hand information about its own events and guides to founder questions in Bali and Southeast Asia. The guides link to dated sources for external facts. They cover:
 
 - Bali and Indonesia founder infrastructure (PT PMA, KITAS, Golden Visa, taxation, banking, hiring)
 - Southeast Asia tech ecosystem dynamics (AI, fintech, B2B SaaS, marketplaces)
