@@ -41,6 +41,7 @@ export function inspect(html) {
       if (types.includes('Event')) {
         const offers = [].concat(node.offers ?? []);
         events.push({
+          id: typeof node['@id'] === 'string' ? node['@id'] : '',
           endDate: Boolean(node.endDate),
           free: node.isAccessibleForFree === true,
           organizer: Boolean(node.organizer?.name),
@@ -89,6 +90,7 @@ async function main() {
   if (!routes.length) routes.push('/', '/events', '/blog', '/faq', '/community', '/how-i-build-with-ai', '/leadership');
   const rows = [];
   const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, offers: 0, priceZero: 0 };
+  const eventIds = new Set();
   const currencies = {};
   let failed = 0;
   for (const route of [...new Set(routes)]) {
@@ -100,6 +102,7 @@ async function main() {
       if (result.events.length) eventTotals.routes++;
       for (const event of result.events) {
         eventTotals.nodes++;
+        if (event.id) eventIds.add(event.id);
         for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero']) if (event[key]) eventTotals[key]++;
         for (const currency of event.currencies) currencies[currency] = (currencies[currency] ?? 0) + 1;
         if (strictEvents && !event.free) result.errors.push('Event is not isAccessibleForFree');
@@ -116,7 +119,7 @@ async function main() {
   console.table(rows);
   if (eventTotals.nodes) {
     const t = eventTotals;
-    console.log(`Events: ${t.nodes} nodes on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; currency ${JSON.stringify(currencies)})`);
+    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; currency ${JSON.stringify(currencies)})`);
   }
   console.log(`${new Date().toISOString()}: ${rows.length} routes; ${failed} failed`);
   if (failed) process.exitCode = 1;
