@@ -6,6 +6,7 @@ import {
   getAllEvents,
   getHIWAEvents,
   getUpcomingEvents,
+  getPastEvents,
   ContentItem,
   EventFrontmatter,
 } from "@/lib/content";
@@ -146,9 +147,7 @@ export default async function HIWAPage() {
   const now = new Date();
   const hiwaEvents = getHIWAEvents(allEvents);
   const upcomingHiwa = getUpcomingEvents(hiwaEvents, now);
-  const pastHiwa = hiwaEvents
-    .filter((event) => getEventState(event.frontmatter, now) === "past")
-    .sort((a, b) => b.frontmatter.date.localeCompare(a.frontmatter.date));
+  const pastHiwa = getPastEvents(hiwaEvents, now);
   const orderedHiwa = [
     ...upcomingHiwa,
     ...pastHiwa,
