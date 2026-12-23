@@ -21,7 +21,8 @@ canonical on `https://www.balistartupandtech.com`, valid `BreadcrumbList`
 positions and URLs, no duplicate lists, zero retired member figures in visible
 text, metadata and JSON-LD, and valid
 `?src=<page>-<position>` tags for `/join` CTAs on the four requested route
-families. It also requires a saved sitemap and reports any sitemap route absent
+families. It rejects tags longer than 60 characters, matching the website's
+session-carry limit. It also requires a saved sitemap and reports any sitemap route absent
 from the capture. The `/join` rewrite and redirects are outside this HTML
 audit. Duplicate `/how-i-build-with-ai/<slug>` pages may be included with
 `canonicalRoute` set to their `/events/<slug>` URL.
@@ -122,6 +123,19 @@ templates; lane 3 owns the flagged blog wording. Lane 4 owns the homepage
 figures. The 31 FAQ mismatches include two on `/faq`, one on the digital nomad
 guide and two on each of 14 city comparisons. Confirm rendered wording with
 each owner after its draft is combined; no cross-lane page was changed here.
+
+24 Dec PM static-only update: the 60-character rule is in #117 at
+`a75224cdf5d8b052df7fa345421bd339f0d88f83`. Replaying that auditor
+against the saved built HTML from preceding head `203fa368290b4dd9a2849aaf93e3b621450008a3`
+failed with 250 findings: the same 248 owner findings plus two overlength
+`/join?src=` tags on one blog route (70 and 63 characters). No new build,
+server or browser check was run. The native join form is outside this repo,
+so the overlength result establishes a mismatch with the website's carry
+contract, not the form's final attribution behaviour. Owner draft #39 has
+14 overlength literal Markdown tags across 13 articles in a source-only
+snapshot; #42's bounded dynamic footer has one double-hyphen case under
+this audit's stricter separated-segment format. Owner decisions and dated
+heads are in the PM lane handoff and evidence folder.
 
 ### Owner route matrix from the #41 local sweep
 
