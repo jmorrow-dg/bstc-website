@@ -22,6 +22,7 @@ export async function GET() {
     const p = post.frontmatter;
     return {
       publishedAt: Date.parse(p.date),
+      tieKey: `${p.date}:${p.slug}`,
       xml: `    <item>
       <title><![CDATA[${p.title}]]></title>
       <link>${SITE.url}/blog/${p.slug}</link>
@@ -46,6 +47,7 @@ export async function GET() {
       : "";
     return {
       publishedAt: announcement?.getTime() ?? 0,
+      tieKey: `${e.date}T${e.time}:${e.slug}`,
       xml: `    <item>
       <title><![CDATA[Event: ${e.title}]]></title>
       <link>${SITE.url}/events/${e.slug}</link>
@@ -57,7 +59,7 @@ export async function GET() {
   });
 
   const allItems = [...postItems, ...eventItems]
-    .sort((a, b) => b.publishedAt - a.publishedAt)
+    .sort((a, b) => b.publishedAt - a.publishedAt || a.tieKey.localeCompare(b.tieKey))
     .map((item) => item.xml)
     .join("\n");
   const feedTitle = xmlText(`${SITE.fullName} - Blog and Events`);
