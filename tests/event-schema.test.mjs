@@ -48,6 +48,7 @@ test("Article schema distinguishes the BSTC organisation from a founder byline",
   const personArticle = getArticleSchema({ ...post, author: "Josh Morrow", authorRole: "Co-founder" }, [{ name: "Josh Morrow" }]);
   assert.equal(personArticle.author["@type"], "Person");
   assert.equal(personArticle.author["@id"], `${SITE.url}/leadership#josh-morrow`);
+  assert.equal(personArticle.author.url, personArticle.author["@id"]);
   assert.equal(personArticle.author.jobTitle, "Co-founder");
 });
 

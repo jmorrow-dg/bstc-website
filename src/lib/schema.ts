@@ -459,7 +459,7 @@ export function getArticleSchema(post: BlogFrontmatter, founders: readonly { nam
           "@type": "Person",
           ...(founders.some((f) => f.name === post.author) && {
             "@id": personId(post.author),
-            url: `${SITE.url}/leadership`,
+            url: personId(post.author),
           }),
           name: post.author,
           ...(post.authorRole && { jobTitle: post.authorRole }),
