@@ -31,8 +31,8 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [Bali members](https://www.balistartupandtech.com/members): members based in Bali, each linking to their profile in the Remote Builders member directory (https://remotebuilders.io/directory/). Refreshed daily.
 - [Community](https://www.balistartupandtech.com/community): values, how membership works, the member directory and FAQs.
 - [FAQ](https://www.balistartupandtech.com/faq): events, membership and Bali's tech scene. Direct answers cover [founder-event venues in Canggu](https://www.balistartupandtech.com/faq#founder-event-venues) and [meeting investors in Bali](https://www.balistartupandtech.com/faq#meet-investors-bali); current event dates are on the events page.
-- [Podcast](https://www.balistartupandtech.com/podcast): founders, engineers and operators building from Bali and Southeast Asia.
-- [Resources](https://www.balistartupandtech.com/resources): the tools and stack BSTC founders use.
+- [Podcast](https://www.balistartupandtech.com/podcast): Plans for founder and builder conversations; the page says the first episode is still in production.
+- [Resources](https://www.balistartupandtech.com/resources): A directory of software and services for founders and builders.
 - [Sponsors](https://www.balistartupandtech.com/sponsors): event, quarterly and annual sponsor packages.
 
 ### Founder infrastructure in Bali / Indonesia
@@ -53,7 +53,7 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [Running an Agency from Bali](https://www.balistartupandtech.com/blog/running-an-agency-from-bali): Visa and work rules, entity options, time zone overlap, hiring in Indonesia.
 - [Ecommerce Business from Bali](https://www.balistartupandtech.com/blog/ecommerce-business-from-bali): Shopify Payments and Stripe country rules, exporting without a PT PMA, shipping and duties.
 - [How to Meet Founders in Bali](https://www.balistartupandtech.com/blog/meet-founders-in-bali): A first-week plan for finding builder nights and founder dinners; check the events page for current dates.
-- [Startup and Tech Communities in Bali](https://www.balistartupandtech.com/blog/tech-communities-in-bali): Every active group, each with its last dated event.
+- [Startup and Tech Communities in Bali](https://www.balistartupandtech.com/blog/tech-communities-in-bali): Selected groups with last-checked dates and the most recent dated listings found.
 - [Digital Nomad Community for Builders](https://www.balistartupandtech.com/blog/digital-nomad-community-bali): Where people building businesses meet, with dates.
 
 ### Southeast Asia tech and AI
