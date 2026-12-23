@@ -156,7 +156,7 @@ export default function LeadershipPage() {
             event. Get approved by founders. It starts with showing up.
           </p>
           <a
-            href="/join?src=leadership"
+            href="/join?src=leadership-footer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join the Community First
