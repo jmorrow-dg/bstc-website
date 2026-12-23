@@ -124,7 +124,7 @@ export function auditJoinCtas(route, html) {
     const pagePosition = tag?.startsWith(`${page}-`) && tag.length > page.length + 1;
     const fullSlugPosition = blogSlug && tag?.startsWith(`${blogSlug}-`) && tag.length > blogSlug.length + 1;
     const legacy = sharedLegacyTags.has(tag) || tag === pageLegacyTag;
-    if (values.length !== 1 || !tag || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tag) ||
+    if (values.length !== 1 || !tag || tag.length > 60 || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tag) ||
         !(pagePosition || fullSlugPosition || legacy)) {
       issues.push(`${route}: /join CTA has invalid src: ${href}`);
     }

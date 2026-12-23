@@ -48,4 +48,7 @@ test("join CTAs keep approved legacy tags and require page and position on new t
   assert.match(auditJoinCtas("/events", '<a href="/join?src=community">Join</a>')[0], /invalid src/);
   assert.match(auditJoinCtas("/blog/example", '<a href="/join?src=blog-other">Join</a>')[0], /invalid src/);
   assert.match(auditJoinCtas("/events", '<a href="/join">Join</a>')[0], /invalid src/);
+  const sixty = `blog-example-${"a".repeat(47)}`;
+  assert.deepEqual(auditJoinCtas("/blog/example", `<a href="/join?src=${sixty}">Join</a>`), []);
+  assert.match(auditJoinCtas("/blog/example", `<a href="/join?src=${sixty}a">Join</a>`)[0], /invalid src/);
 });
