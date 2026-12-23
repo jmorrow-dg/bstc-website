@@ -30,8 +30,8 @@ export interface EventFrontmatter {
   // Meetup, Luma, BaliSquad or Nomeo. Only real listing URLs; they feed the
   // "Registrations are open on ..." line and the registration count match.
   registerUrls?: { meetup?: string; luma?: string; balisquad?: string; nomeo?: string };
-  // When the event page first went live on main (ISO 8601 with offset). Used as
-  // Event schema `offers.validFrom`. Required on upcoming events with an RSVP link.
+  // Recorded announcement timestamp (ISO 8601 with offset). Check publication
+  // evidence before adding it; this feeds Event `offers.validFrom` and RSS pubDate.
   announced?: string;
   // The event's picture everywhere it is shown: its card on /events, its own page and its link
   // preview. Always a real photo from public/images/photos/, never artwork (6 Dec 2026).
@@ -51,8 +51,8 @@ export interface EventFrontmatter {
     name: string;
     logo: string;
   };
-  // Organiser of record for this event. Falls back to EVENT_ORGANIZER in
-  // constants.ts when omitted.
+  // Explicit organiser of record, if supplied. Otherwise getEventOrganizer()
+  // derives it from the venue; an unusable venue leaves it out of Event schema.
   organizer?: string | {
     name: string;
     url?: string;
