@@ -129,6 +129,8 @@ export default async function BlogPostPage({
   const authorHref = FOUNDERS.some((founder) => founder.name === p.author)
     ? `/leadership#${personSlug(p.author)}`
     : null;
+  // The join carry accepts at most 60 lower-case characters in a source tag.
+  const footerJoinSrc = `blog-${p.slug.slice(0, 48)}-footer`;
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Blog", url: "/blog" },
@@ -319,7 +321,7 @@ export default async function BlogPostPage({
             Join conversations about AI, startups and technology in Southeast Asia.
           </p>
           <a
-            href={`/join?src=blog-${p.slug}-footer`}
+            href={`/join?src=${footerJoinSrc}`}
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join BSTC
