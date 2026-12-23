@@ -77,7 +77,7 @@ Before changing plans, ask what problem the upgrade would solve. If the issue is
 
 The [provider's plan-login instructions](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) say to authenticate with plan credentials to use plan allocation and avoid being prompted to use API credits when limits are reached. Check the active login and billing settings before running a workflow. Do not treat an advertised subscription as an allowance for API calls or other products.
 
-For a broader selection method, use the [BSTC AI tools guide](/blog/ai-tools-founders-2026). To compare how other builders test workflows, see [How I Build with AI sessions](/how-i-build-with-ai) or [join BSTC](/join?src=blog-end-of-subsidised-ai-claude-code-pricing-sea-founders-2026-inline). Events are free to attend; people pay for their own food and drinks.
+For a broader selection method, use the [BSTC AI tools guide](/blog/ai-tools-founders-2026). To compare how other builders test workflows, see [How I Build with AI sessions](/how-i-build-with-ai) or [join BSTC](/join?src=blog-ai-coding-plan-pricing-sea-founders-inline). Events are free to attend; people pay for their own food and drinks.
 
 ## A five-step margin and continuity stress test
 

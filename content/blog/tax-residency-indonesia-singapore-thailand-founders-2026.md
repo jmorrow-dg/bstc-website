@@ -97,7 +97,7 @@ Nor is tax residence permission to work. Get immigration advice for the activiti
 
 Do this before relying on a projected after-tax income or changing entity structure. A short stay may still create a source-income or business question. A long stay may change both the current year and the next. Keep the resulting advice private and up to date.
 
-For the Bali side of the move, read the [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) and [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026). To compare notes on finding qualified advisers and building with other founders, [join Bali Startup & Tech Community for free](/join?src=blog-tax-residency-indonesia-singapore-thailand-founders-2026-inline) and [check upcoming events](/events). BSTC events are free; guests order and pay for their own food and drinks.
+For the Bali side of the move, read the [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) and [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026). To compare notes on finding qualified advisers and building with other founders, [join Bali Startup & Tech Community for free](/join?src=blog-tax-residency-sea-founders-inline) and [check upcoming events](/events). BSTC events are free; guests order and pay for their own food and drinks.
 
 ## Frequently asked questions
 

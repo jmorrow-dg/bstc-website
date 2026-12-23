@@ -184,4 +184,4 @@ Ask for the exact property's current connection and power details, a room where 
 
 ---
 
-*[Join the BSTC community](/join?src=blog-canggu-founders-neighbourhood-guide-footer) to plug into Canggu's tech scene from day one.*
+*[Join the BSTC community](/join?src=blog-canggu-founders-neighbourhood-guide-closing) to plug into Canggu's tech scene from day one.*

@@ -32,7 +32,7 @@ faq:
 
 **Choose Discord or WhatsApp for a founder community by the conversations members need, the privacy they expect and the moderation capacity available.** WhatsApp [Communities](https://faq.whatsapp.com/495856382464992) organise announcements and topic groups. Discord [Community Servers](https://support.discord.com/hc/en-us/articles/33023827550359-Discord-Server-Setup-Guide) offer channels, roles, onboarding and moderation tools. Neither feature list proves a better outcome for a particular community in Southeast Asia. Test the member job first.
 
-This is a product and governance comparison, not an announcement that BSTC is moving platforms. BSTC's owned signup remains [/join](/join?src=blog-discord-vs-whatsapp-founder-community-southeast-asia-2026-intro). Never treat an event RSVP or a chat invite as a replacement for consent or an owned signup.
+This is a product and governance comparison, not an announcement that BSTC is moving platforms. BSTC's owned signup remains [/join](/join?src=blog-discord-whatsapp-founder-community-intro). Never treat an event RSVP or a chat invite as a replacement for consent or an owned signup.
 
 ## TL;DR
 
@@ -99,7 +99,7 @@ For one defined member segment, test one main task for a short period. Keep the 
 
 If both platforms are used, give each a distinct purpose and a named owner. Keep one authoritative event calendar and signup route, and link to it from both. Do not send duplicate notifications merely because two channels exist. If you change the platform, invite existing members to choose whether to join the new one and explain what will happen to the old space. Never bulk-add event contacts.
 
-BSTC's [free Bali builder events](/events) are a place to meet peers and ask how they manage their own communities. [Join Bali Startup & Tech Community for free](/join?src=blog-discord-vs-whatsapp-founder-community-southeast-asia-2026-inline) to see the current BSTC route. Guests order and pay for their own food and drinks. This article does not change that route or promise access through a direct chat invitation.
+BSTC's [free Bali builder events](/events) are a place to meet peers and ask how they manage their own communities. [Join Bali Startup & Tech Community for free](/join?src=blog-discord-whatsapp-founder-community-inline) to see the current BSTC route. Guests order and pay for their own food and drinks. This article does not change that route or promise access through a direct chat invitation.
 
 ## Frequently asked questions
 

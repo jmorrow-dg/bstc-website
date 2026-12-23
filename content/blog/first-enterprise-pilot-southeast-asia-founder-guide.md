@@ -123,7 +123,7 @@ After the outcome review, ask whether the buyer is willing to be a reference and
 
 Check the pilot agreement's publicity and confidentiality terms, plus the [cross-border contract data questions](/blog/cross-border-b2b-contract-questions-sea-2026), before drafting. Remove personal data and commercially sensitive details unless the appropriate people approve their use. Give the buyer a short, reviewable draft with every outcome claim tied to the agreed pilot record, and keep its written approval and a contact for later corrections. If the buyer declines, keep the learning in a private, anonymised product decision log. Never turn a screenshot or informal message into a public endorsement.
 
-For a founder working from Bali, [BSTC's current events](/events) are a place to meet other builders and compare how they ask buyer questions. [Join BSTC](/join?src=blog-first-enterprise-pilot-southeast-asia-founder-guide-inline) for the community route. Joining and events are free; guests pay for food and drinks. A community introduction does not establish a buyer's procurement authority.
+For a founder working from Bali, [BSTC's current events](/events) are a place to meet other builders and compare how they ask buyer questions. [Join BSTC](/join?src=blog-first-enterprise-pilot-sea-founder-inline) for the community route. Joining and events are free; guests pay for food and drinks. A community introduction does not establish a buyer's procurement authority.
 
 ## Frequently asked questions
 

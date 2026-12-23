@@ -79,7 +79,7 @@ Connection matters, but it should not be measured as a productivity tactic. Arra
 
 A founder community can help with practical questions such as how others set client hours or find a qualified adviser. It is not a therapy group. Do not ask other attendees to diagnose someone, record a private disclosure or make it part of a member story without explicit permission. If a peer says they are struggling, listen, encourage appropriate professional support and respect confidentiality.
 
-BSTC's [current free events](/events) can provide a low-pressure place to meet other builders if that feels helpful. [Join Bali Startup & Tech Community for free](/join?src=blog-bali-founder-burnout-mental-health-work-plan-2026-inline) for the current community route. Guests order and pay for their own food and drinks. Attending an event is optional and is not a substitute for care.
+BSTC's [current free events](/events) can provide a low-pressure place to meet other builders if that feels helpful. [Join Bali Startup & Tech Community for free](/join?src=blog-bali-founder-burnout-work-plan-inline) for the current community route. Guests order and pay for their own food and drinks. Attending an event is optional and is not a substitute for care.
 
 ## Make a care plan while you can think clearly
 

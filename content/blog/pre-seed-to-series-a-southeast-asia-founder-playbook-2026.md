@@ -101,7 +101,7 @@ Do not copy a financing instrument or term sheet from another jurisdiction witho
 
 Before accepting money, ask for written terms, independent legal and tax review and a clear record of board and shareholder decisions. Avoid promising a future valuation or exit to close a round. A funding announcement is not evidence that money has arrived or that the business milestone has been met. If you plan a public announcement, use the [Indonesian press-pitch guide](/blog/indonesian-press-coverage-startup-founder-guide-2026) to check names, figures, permissions and newsroom fit.
 
-BSTC's [free founder events in Canggu](/events) offer a place to discuss product and fundraising questions without a hard sell. They are not guaranteed pitch slots. [Join Bali Startup & Tech Community for free](/join?src=blog-pre-seed-to-series-a-southeast-asia-founder-playbook-2026-inline); guests pay for their own food and drinks at events.
+BSTC's [free founder events in Canggu](/events) offer a place to discuss product and fundraising questions without a hard sell. They are not guaranteed pitch slots. [Join Bali Startup & Tech Community for free](/join?src=blog-preseed-series-a-sea-founder-inline); guests pay for their own food and drinks at events.
 
 ## Frequently asked questions
 

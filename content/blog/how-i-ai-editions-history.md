@@ -143,4 +143,4 @@ Compare the exact date, venue and listing IDs, then check the current BSTC event
 
 For a choice between this builder format and a networking dinner, see the [Bali tech events guide](/blog/best-tech-events-bali).
 
-[Join BSTC for free](/join?src=blog-how-i-ai-editions-history-footer) and check the [current event calendar](/events) for the next dated gathering.
+[Join BSTC for free](/join?src=blog-how-i-ai-editions-history-closing) and check the [current event calendar](/events) for the next dated gathering.

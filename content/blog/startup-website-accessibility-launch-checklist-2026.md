@@ -95,7 +95,7 @@ Prioritise barriers that prevent the task: unreachable actions, unlabelled field
 
 If the site offers several languages, repeat the key checks for each: translated text may change layout, labels and error messages. If the product is about to add a new form field or modal, include accessibility in the release review rather than treating the first launch check as a permanent certificate. Use the actual [WCAG 2.2 criteria](https://www.w3.org/TR/WCAG22/) and a qualified evaluation process before making any conformance claim.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-startup-website-accessibility-launch-checklist-2026-inline) and check a current [BSTC event](/events) to discuss practical website QA. Guests pay for the food and drinks they order. Share reproducible methods and fixes without exposing test users' personal data.
+Founders building from Bali can [join BSTC for free](/join?src=blog-startup-accessibility-launch-checklist-inline) and check a current [BSTC event](/events) to discuss practical website QA. Guests pay for the food and drinks they order. Share reproducible methods and fixes without exposing test users' personal data.
 
 ## Frequently asked questions
 

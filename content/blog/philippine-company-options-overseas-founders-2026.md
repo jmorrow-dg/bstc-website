@@ -108,7 +108,7 @@ If staff will work in the Philippines, get advice on employment contracts, payro
 
 Ask the adviser to date the answers, cite the applicable rule, state assumptions and separate government fees from professional charges. Use the response to compare structures on liability, ability to invoice, administrative load and future hiring. Recheck when the actual business differs from the original brief.
 
-If you are building from Bali while evaluating a Philippine market, [join BSTC for free](/join?src=blog-philippine-company-options-overseas-founders-2026-inline) and check the current [BSTC events](/events) for founder conversations. Guests pay for the food and drinks they order. Peer experience can sharpen questions for counsel; it cannot approve a registration route.
+If you are building from Bali while evaluating a Philippine market, [join BSTC for free](/join?src=blog-philippine-company-options-inline) and check the current [BSTC events](/events) for founder conversations. Guests pay for the food and drinks they order. Peer experience can sharpen questions for counsel; it cannot approve a registration route.
 
 ## Frequently asked questions
 

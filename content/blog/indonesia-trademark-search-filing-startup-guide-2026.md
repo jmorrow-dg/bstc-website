@@ -95,7 +95,7 @@ Keep a single record of the mark file, PDKI searches, filing receipt, official n
 
 For a product announcement, the [Indonesian press-pitch guide](/blog/indonesian-press-coverage-startup-founder-guide-2026) helps separate a verified launch fact from a promotional claim. A founder can say an application has been filed when that is supported by its receipt; saying a mark is registered calls for the official registered status. Those words may appear in pitch decks and investor diligence as well as on a product page.
 
-Founders working through these checks can meet other builders at [current free BSTC events](/events), then use the [owned community signup](/join?src=blog-indonesia-trademark-search-filing-startup-guide-2026-inline) if the conversation is useful. Guests order and pay for their own food and drinks. A peer can help test whether a product name is clear; only the official record and qualified advice can answer the filing risk.
+Founders working through these checks can meet other builders at [current free BSTC events](/events), then use the [owned community signup](/join?src=blog-indonesia-trademark-search-filing-inline) if the conversation is useful. Guests order and pay for their own food and drinks. A peer can help test whether a product name is clear; only the official record and qualified advice can answer the filing risk.
 
 ## Frequently asked questions
 

@@ -91,7 +91,7 @@ If someone asks for money while claiming to be a reporter, verify their identity
 
 Track pitches by angle, outlet fit, date, response, follow-up, correction and resulting article or interview. Record whether the published piece accurately described the product and whether suitable readers reached a useful next step. A published link may help discovery, but only if the story is relevant and the linked page serves the reader. Do not treat every mention as a customer or owned signup.
 
-For a BSTC founder event or resource, keep the event page dated, the admission conditions accurate and the [/join](/join?src=blog-indonesian-press-coverage-startup-founder-guide-2026-inline) route usable. [See current free BSTC events](/events) to meet other builders who can review an angle. Guests order and pay for their own food and drinks. A community conversation can improve a story, but it does not grant permission to quote or pitch another member.
+For a BSTC founder event or resource, keep the event page dated, the admission conditions accurate and the [/join](/join?src=blog-indonesian-press-coverage-founder-inline) route usable. [See current free BSTC events](/events) to meet other builders who can review an angle. Guests order and pay for their own food and drinks. A community conversation can improve a story, but it does not grant permission to quote or pitch another member.
 
 ## Frequently asked questions
 
