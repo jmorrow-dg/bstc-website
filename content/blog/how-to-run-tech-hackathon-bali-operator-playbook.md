@@ -2,7 +2,7 @@
 title: "How to Plan a Tech Hackathon in Bali"
 slug: how-to-run-tech-hackathon-bali-operator-playbook
 date: "2026-04-16"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -40,6 +40,19 @@ For a shorter talk or founder meetup without teams, judging or prizes, use the [
 - Publish the rules, judging criteria and any prize terms before registration opens.
 - Distinguish a planned first event from a completed BSTC hackathon.
 - Use the current event calendar for actual dates; do not convert a planning guide into an RSVP.
+
+## A flexible planning sequence
+
+Work backwards from the date your venue and suppliers can actually support. Each checkpoint below depends on a written decision, not a fixed number of weeks.
+
+| Checkpoint | What to have before moving on |
+| --- | --- |
+| Before announcing a date | A participant outcome and format, a venue hold with usable hours, a holiday and local-restriction check, and an owner for the budget. |
+| Before opening registration | Written venue and supplier terms, confirmed food and access details, conduct rules, a real capacity limit, and published judging and prize terms if they apply. |
+| Before participants arrive | A tested connection and demo setup, named people for registration and safety support, a fallback for submissions, and a way to tell registrants about changes. |
+| After the event | Verified attendance and project details, permission for any quotes or photos, supplier settlement, and an accurate recap if there is evidence to publish one. |
+
+If a checkpoint is incomplete, revise the date or format before making a public promise. The sections below give the questions behind each decision.
 
 ## Decide what participants should leave with
 
