@@ -308,7 +308,7 @@ export default async function DrinksAndDinnerPage() {
             profile.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
-            <a href="/join?src=drinks-and-dinner" className="gl-btn gl-btn-red">
+            <a href="/join?src=drinks-and-dinner-footer" className="gl-btn gl-btn-red">
               Join the community
             </a>
             <Link href="/how-i-build-with-ai" className="gl-btn gl-btn-line">
