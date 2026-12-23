@@ -13,6 +13,10 @@ function xmlText(value: string): string {
     .replace(/'/g, "&apos;");
 }
 
+function xmlCdata(value: string): string {
+  return `<![CDATA[${value.replace(/]]>/g, "]]]]><![CDATA[>")}]]>`;
+}
+
 export async function GET() {
   const posts = await getAllBlogPosts();
   const events = await getAllEvents();
@@ -24,11 +28,11 @@ export async function GET() {
       publishedAt: Date.parse(p.date),
       tieKey: `${p.date}:${p.slug}`,
       xml: `    <item>
-      <title><![CDATA[${p.title}]]></title>
+      <title>${xmlCdata(p.title)}</title>
       <link>${SITE.url}/blog/${p.slug}</link>
       <guid isPermaLink="true">${SITE.url}/blog/${p.slug}</guid>
       <pubDate>${new Date(p.date).toUTCString()}</pubDate>
-      <description><![CDATA[${p.excerpt}]]></description>
+      <description>${xmlCdata(p.excerpt)}</description>
       <author>${xmlText(p.author)}</author>
       <category>${xmlText(p.category)}</category>
     </item>`,
@@ -49,10 +53,10 @@ export async function GET() {
       publishedAt: announcement?.getTime() ?? 0,
       tieKey: `${e.date}T${e.time}:${e.slug}`,
       xml: `    <item>
-      <title><![CDATA[Event: ${e.title}]]></title>
+      <title>${xmlCdata(`Event: ${e.title}`)}</title>
       <link>${SITE.url}/events/${e.slug}</link>
       <guid isPermaLink="true">${SITE.url}/events/${e.slug}</guid>${pubDateLine}
-      <description><![CDATA[${e.description}]]></description>
+      <description>${xmlCdata(e.description)}</description>
       <category>event</category>
     </item>`,
     };
