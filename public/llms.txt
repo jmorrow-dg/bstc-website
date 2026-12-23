@@ -36,10 +36,10 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [Sponsors](https://www.balistartupandtech.com/sponsors): event, quarterly and annual sponsor packages.
 
 ### Founder infrastructure in Bali / Indonesia
-- [Setting Up a PT PMA in Indonesia (2026)](https://www.balistartupandtech.com/blog/pt-pma-indonesia-founder-playbook-2026): Real cost, timeline, KBLI codes, founder traps.
+- [Setting Up a PT PMA in Indonesia (2026)](https://www.balistartupandtech.com/blog/pt-pma-indonesia-founder-playbook-2026): Capital rules, OSS steps and adviser questions.
 - [Bali Founder Tax Guide (2026)](https://www.balistartupandtech.com/blog/bali-founder-tax-guide-2026): Residency, structures, compliance.
 - [Indonesia Startup Visa Guide](https://www.balistartupandtech.com/blog/indonesia-startup-visa-guide): KITAS, Golden Visa, C1/C2 visit visas (formerly B211A).
-- [Cost of Living Bali for Founders (2026)](https://www.balistartupandtech.com/blog/cost-of-living-bali-founder-2026): Real founder budgets.
+- [Cost of Living Bali for Founders (2026)](https://www.balistartupandtech.com/blog/cost-of-living-bali-founder-2026): A founder budget method and dated price checks.
 - [Hiring Developers in Indonesia (2026)](https://www.balistartupandtech.com/blog/hiring-developers-indonesia-founders-guide-2026): Role scoping, current pay evidence, assessments and engagement routes.
 - [Best Coworking Spaces in Bali (2026)](https://www.balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026): Workspace options, venue checks and builder events.
 - [Best Bali Villas for Founder Retreats (2026)](https://www.balistartupandtech.com/blog/best-bali-villas-founder-retreats-team-offsites-2026): Retreat venue playbook.
@@ -59,14 +59,14 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 ### Southeast Asia tech and AI
 - [State of AI in Southeast Asia (2026)](https://www.balistartupandtech.com/blog/state-of-ai-southeast-asia-2026): Market analysis and opportunities.
 - [Bali's Tech Ecosystem (2026)](https://www.balistartupandtech.com/blog/bali-tech-ecosystem-2026-guide): Who, what, why.
-- [The AI Stack for Founders (2026)](https://www.balistartupandtech.com/blog/ai-tools-founders-2026): What builders actually use.
-- [Making Money with AI (2026)](https://www.balistartupandtech.com/blog/making-money-with-ai-2026): Revenue patterns and models.
-- [The Rise of AI Agencies in Bali](https://www.balistartupandtech.com/blog/rise-of-ai-agencies-bali): Service business case studies.
-- [What Investors Look for in Southeast Asian Startups](https://www.balistartupandtech.com/blog/what-investors-look-for-southeast-asia): VC POV.
+- [The AI Stack for Founders (2026)](https://www.balistartupandtech.com/blog/ai-tools-founders-2026): Choosing a working AI tool stack.
+- [Making Money with AI (2026)](https://www.balistartupandtech.com/blog/making-money-with-ai-2026): Five business models and ways to test demand.
+- [AI Agency Service Guide](https://www.balistartupandtech.com/blog/rise-of-ai-agencies-bali): Service workflow, pricing and quality checks.
+- [What Investors Look for in Southeast Asian Startups](https://www.balistartupandtech.com/blog/what-investors-look-for-southeast-asia): Published criteria, evidence and pitch process.
 - [Bali Angel Investors (2026)](https://www.balistartupandtech.com/blog/bali-angel-investors-2026): Angel-network applications, pitch routes and fit checks.
 - [Singapore VCs (2026)](https://www.balistartupandtech.com/blog/singapore-vcs-guide-southeast-asia-founders-2026): Fund fit, application routes and pitch preparation.
 - [Claude Code plan and pricing check](https://www.balistartupandtech.com/blog/end-of-subsidised-ai-claude-code-pricing-sea-founders-2026): Access, usage limits and founder workflow cost.
-- [Founder Spotlight: Building from Bali](https://www.balistartupandtech.com/blog/founder-spotlight-building-from-bali): Three founders on building revenue-generating companies from Bali.
+- [Founder Interview Guide](https://www.balistartupandtech.com/blog/founder-spotlight-building-from-bali): Questions for a sourced founder interview.
 
 ### Founder hub comparisons (programmatic)
 - [Bali vs Singapore](https://www.balistartupandtech.com/bali-vs/singapore)
