@@ -151,6 +151,14 @@ test("getEventSchema fills a missing organiser url, and an explicit url wins", (
   assert.equal(unknown.organizer.url, undefined);
 });
 
+test("an unmapped venue does not gain an invented address", () => {
+  const e = events.find((x) => x.status === "upcoming");
+  const schema = schemaFor({ ...e, venue: "Unmapped Room, Ubud" });
+  assert.equal(schema.location.name, "Unmapped Room, Ubud");
+  assert.equal(schema.location.address, undefined);
+  assert.equal(schema.location.geo, undefined);
+});
+
 test("every Event has the BSTC team as contributor (Organization, name and url)", () => {
   for (const e of events) {
     const s = schemaFor(e);

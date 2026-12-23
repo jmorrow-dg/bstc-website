@@ -227,14 +227,9 @@ export function getEventSchema(event: {
           },
         }
       : {
+          // Keep only the source venue name until an address is verified.
           "@type": "Place",
           name: event.venue,
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: "Canggu",
-            addressRegion: "Bali",
-            addressCountry: "ID",
-          },
         },
     ...(organizer.name && {
       organizer: {
