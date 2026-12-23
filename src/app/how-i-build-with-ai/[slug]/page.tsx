@@ -360,6 +360,9 @@ export default async function HIWAEpisodePage({
           >
             {canRsvp ? "RSVP Now": "See All Episodes"}
           </Link>
+          <Link href={`/join?src=hiwa-${e.slug}-footer`} className="block mt-4 text-sm text-brand-red hover:text-brand-white">
+            Join BSTC for free
+          </Link>
         </div>
       </section>
     </>
