@@ -138,15 +138,15 @@ export default async function BaliVsCityPage({
             {/* Quick verdict */}
             <div className="grid md:grid-cols-2 gap-4 mb-12">
               <div className="p-6 rounded-lg border border-brand-red/20 bg-brand-red/5">
-                <div className="text-xs uppercase tracking-wider text-brand-red mb-2">
+                <h2 className="text-xs uppercase tracking-wider text-brand-red mb-2">
                   {faqs[0].question}
-                </div>
+                </h2>
                 <p className="text-brand-white">{faqs[0].answer}</p>
               </div>
               <div className="p-6 rounded-lg border border-ink/15 bg-white/70">
-                <div className="text-xs uppercase tracking-wider text-brand-grey mb-2">
+                <h2 className="text-xs uppercase tracking-wider text-brand-grey mb-2">
                   {faqs[1].question}
-                </div>
+                </h2>
                 <p className="text-brand-white">{faqs[1].answer}</p>
               </div>
             </div>
