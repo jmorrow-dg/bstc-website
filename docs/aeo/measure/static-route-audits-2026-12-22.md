@@ -142,8 +142,13 @@ so the overlength result establishes a mismatch with the website's carry
 contract, not the form's final attribution behaviour. Owner draft #39 has
 14 overlength literal Markdown tags across 13 articles in a source-only
 snapshot; the revised source check will reject them on that owner draft.
-#42's bounded dynamic footer has one double-hyphen case under
-this audit's stricter separated-segment format. Owner decisions and dated
+#42's bounded dynamic footer would fail this audit on two current article
+slugs longer than its 48-character slice; one of those also produces a
+double hyphen. Combining #39's 81 articles would raise that count to 14,
+including five double-hyphen cases. The receiver accepts the bounded
+60-character tags, but the current auditor still requires the full page
+prefix. A bounded alias convention and collision check need owner and lane 5
+agreement. Owner decisions and dated
 heads are in the PM lane handoff and evidence folder.
 
 The 24 Dec expanded retired-figure detector adds the `/resources` claim.
