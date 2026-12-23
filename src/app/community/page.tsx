@@ -28,7 +28,7 @@ const COMMUNITY_FAQS = [
   {
     question: "How do I join BSTC?",
     answer:
-      "Sign up at balistartupandtech.com/join and you'll get the Telegram community link straight after. Then RSVP on Meetup for events and show up. Joining is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
+      "Sign up at balistartupandtech.com/join and you'll get the Telegram community link straight after. Then check each dated event page for its current RSVP link. Joining is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
   },
   {
     question: "Is BSTC only for people in Bali?",
@@ -393,7 +393,7 @@ export default function CommunityPage() {
             Ready to Join?
           </h2>
           <p className="text-brand-grey max-w-lg mx-auto mb-8">
-            Sign up, get the Telegram link straight after, RSVP on Meetup, and show up. Joining is free.
+            Sign up, get the Telegram link straight after, then check the dated event page for its current RSVP link. Joining is free.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
