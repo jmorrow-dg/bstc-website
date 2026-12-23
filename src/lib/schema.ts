@@ -298,11 +298,15 @@ export function getEventSeriesSchema(params: {
   name: string;
   description: string;
   url: string;
-  next: NonNullable<ReturnType<typeof getEventSchema>>;
+  next?: NonNullable<ReturnType<typeof getEventSchema>>;
   following?: NonNullable<ReturnType<typeof getEventSchema>>[];
   archived?: NonNullable<ReturnType<typeof getEventSchema>>[];
 }) {
-  if (!params.next.organizer?.url) return null;
+  // Keep the series identity through a break in scheduled editions. An
+  // archived edition can establish its organiser, but it cannot establish a
+  // future location for the series.
+  const anchor = params.next ?? params.following?.[0] ?? params.archived?.[0];
+  if (!anchor?.organizer?.url) return null;
   return {
     "@context": "https://schema.org",
     "@type": "EventSeries",
@@ -312,10 +316,10 @@ export function getEventSeriesSchema(params: {
     url: params.url,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     isAccessibleForFree: true,
-    organizer: params.next.organizer,
-    ...(params.next.contributor && { contributor: params.next.contributor }),
-    location: params.next.location,
-    subEvent: [params.next, ...(params.following ?? []), ...(params.archived ?? [])],
+    organizer: anchor.organizer,
+    ...(anchor.contributor && { contributor: anchor.contributor }),
+    ...(params.next && { location: params.next.location }),
+    subEvent: [...(params.next ? [params.next] : []), ...(params.following ?? []), ...(params.archived ?? [])],
   };
 }
 

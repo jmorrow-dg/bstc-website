@@ -286,4 +286,20 @@ test("the How I AI EventSeries organiser is the venue with its url, so the built
   assert.deepEqual(organizerProblems(series, { requireName: true }), []);
 });
 
+test("the How I AI EventSeries retains its ID during a gap with only archived editions", () => {
+  const edition = events.find((event) => event.slug === "how-i-ai-edition-22");
+  const archived = schemaFor(edition, new Date("2027-04-01T08:00:00+08:00"));
+  const series = getEventSeriesSchema({
+    name: "How I AI",
+    description: "BSTC builder night",
+    url: `${SITE.url}/how-i-build-with-ai`,
+    archived: [archived],
+  });
+  assert.ok(series);
+  assert.equal(series["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
+  assert.deepEqual(series.subEvent, [archived]);
+  assert.equal(series.location, undefined);
+  assert.equal(series.organizer.url, ORGANIZER_URLS["Seoul Soul Project"]);
+});
+
 test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));

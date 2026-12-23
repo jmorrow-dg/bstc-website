@@ -187,13 +187,13 @@ export default async function HIWAPage() {
     ...HIWA_FAQS,
   ];
   const jsonLd = [
-    nextSchema &&
+    (nextSchema || archivedSchema.length > 0) &&
       getEventSeriesSchema({
         name: "How I AI",
         description:
           "BSTC's free AI builder nights at Seoul Soul Project, Canggu. Check the listed dates for the next edition. Free entry.",
         url: `${SITE.url}/how-i-build-with-ai`,
-        next: nextSchema,
+        next: nextSchema ?? undefined,
         following: followingSchema,
         archived: archivedSchema,
       }),
