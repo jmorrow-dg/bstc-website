@@ -242,10 +242,10 @@ export default async function BaliVsCityPage({
               The honest answer
             </h2>
             <p className="text-brand-grey mb-4">
-              Most founders don&apos;t pick one city for life. They cycle. A common
-              pattern in the BSTC community is 6 to 9 months in Bali for
-              community and shipping, with 2 to 3 months in {c.city} or another
-              hub when they need what that city offers.
+              Founders can revisit where they work as their customers, team and
+              projects change. Use the comparison above as a starting point,
+              then check current costs, visas and tax rules for your own
+              situation in Bali and {c.city}.
             </p>
             <p className="text-brand-grey mb-12">
               If your customers are global and you value being around other
