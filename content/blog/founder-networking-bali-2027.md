@@ -37,8 +37,8 @@ The dates above come from the [How I AI Edition 29 listing](/events/how-i-ai-edi
 | Area | Dated founder gathering | What to check |
 | --- | --- | --- |
 | Canggu | BSTC: How I AI, 3 February; networking dinner, 11 February 2027 | [Current BSTC events](/events) |
-| Ubud | No BSTC event listed for 2027 | Local organisers' current calendars; an older Ubud tech listing is described in our [communities directory](/blog/tech-communities-in-bali) |
-| Uluwatu | No BSTC event listed for 2027 | Local organisers' current calendars; do not assume a coworking space has a founder event |
+| Ubud | None in the BSTC calendar checked on 22 December 2026 | Local organisers' current calendars; an older Ubud tech listing is described in our [communities directory](/blog/tech-communities-in-bali) |
+| Uluwatu | None in the BSTC calendar checked on 22 December 2026 | Local organisers' current calendars; do not assume a coworking space has a founder event |
 
 This compares **confirmed BSTC listings**, not every event in Bali. The Ubud directory entry is historical and does not establish a 2027 meetup. For Canggu workspace options, see the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026); check each space's own calendar for a dated event.
 
