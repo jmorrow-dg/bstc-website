@@ -21,6 +21,7 @@ export const metadata: Metadata = withShareCard({
     "meet investors Bali",
     "meet VCs Bali",
     "investor events Bali",
+    "where to pitch startup Bali",
   ],
   alternates: { canonical: "/faq" },
 });
@@ -36,7 +37,7 @@ const VENUE_DETAIL =
 const INVESTOR_LEAD =
   "Meet investors and VCs in Bali at BSTC events in Canggu, with 100+ founders, operators, and VCs in the room every week.";
 const INVESTOR_DETAIL =
-  "If you are looking for investor events in Bali, start with these Canggu nights, where investors and VCs are in the room. How I AI runs on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner runs at Yema Kitchen. The local venue is the organiser and BSTC is the moderator. Members include funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders from 100+ countries. All BSTC events are free. You order and pay for your own food and drinks at the venue. Upcoming events are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
+  "If you are looking for investor events in Bali, start with these Canggu nights, where investors and VCs are in the room. How I AI runs on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner runs at Yema Kitchen. The local venue is the organiser and BSTC is the moderator. Members include funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders from 100+ countries. All BSTC events are free. You order and pay for your own food and drinks at the venue. Upcoming events are at balistartupandtech.com/events. Join at balistartupandtech.com/join. A longer guide is at balistartupandtech.com/blog/where-to-pitch-and-meet-investors-in-bali. More answers are on balistartupandtech.com/faq.";
 
 const ANSWER_LINKS = [
   { href: "/events", label: "Events" },
@@ -110,6 +111,40 @@ const FAQ_SECTIONS: FAQSection[] = [
         links: [
           ...ANSWER_LINKS,
           { href: "/how-i-build-with-ai", label: "How I AI" },
+          {
+            href: "/blog/where-to-pitch-and-meet-investors-in-bali",
+            label: "Pitch and investor events in Bali",
+          },
+        ],
+      },
+      {
+        id: "investor-events-bali",
+        answerFirst: true,
+        question: "Are there VCs or investor events in Bali?",
+        answer:
+          "Yes. You can meet VCs and angel investors at BSTC events in Canggu, where 100+ founders, operators, and VCs are in the room every week. How I AI runs on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner runs at Yema Kitchen. The local venue is the organiser and BSTC is the moderator. All BSTC events are free. You order and pay for your own food and drinks at the venue. These nights are not investor pitch sessions. Hard selling is banned. Other public investor gatherings also take place in Bali from time to time, including HUB.ID's Global Summit, which was held in Bali on 20 and 21 October 2026 as part of Bali Tech Week. Viva Vita lists Bali editions of HAPPY STARTUP and TECH NEXUS with pitch or investment formats on its own site. Check each organiser's own page for dates, tickets and whether a pitch slot is offered. Official BSTC events are listed at balistartupandtech.com/events and are free to attend. A longer guide is at balistartupandtech.com/blog/where-to-pitch-and-meet-investors-in-bali. Join at balistartupandtech.com/join.",
+        links: [
+          ...ANSWER_LINKS,
+          { href: "/how-i-build-with-ai", label: "How I AI" },
+          {
+            href: "/blog/where-to-pitch-and-meet-investors-in-bali",
+            label: "Pitch and investor events in Bali",
+          },
+        ],
+      },
+      {
+        id: "pitch-startup-bali",
+        answerFirst: true,
+        question: "Where can I pitch my startup in Bali?",
+        answer:
+          "BSTC events are not pitch nights. Hard selling is banned. You can still meet founders, operators, VCs and angel investors there, then follow up later. At How I AI on Wednesdays at Seoul Soul Project, the Money Round is a one-minute share of what you have built or shipped that week, not a formal pitch. Networking Drinks & Dinner at Yema Kitchen uses 60-second intros. All BSTC events are free. For a formal pitch slot, look at independent public events and check their own pages for dates and terms. HUB.ID has held startup-investor matchmaking in Bali. Viva Vita lists pitch formats for its Bali editions. Check each organiser's own page for dates and terms. Official BSTC events are at balistartupandtech.com/events. The longer guide is at balistartupandtech.com/blog/where-to-pitch-and-meet-investors-in-bali. Join at balistartupandtech.com/join.",
+        links: [
+          ...ANSWER_LINKS,
+          { href: "/how-i-build-with-ai", label: "How I AI" },
+          {
+            href: "/blog/where-to-pitch-and-meet-investors-in-bali",
+            label: "Pitch and investor events in Bali",
+          },
         ],
       },
     ],
