@@ -4,7 +4,7 @@ slug: founder-networking-bali-2027
 date: "2026-12-22"
 author: Bali Startup & Tech Community
 category: guide
-readTime: "3 min"
+readTime: "4 min"
 tags: ["founder networking Bali", "Canggu", "startup events", "Bali founders"]
 excerpt: "A dated guide to free founder networking in Bali, with the next confirmed Canggu events and a comparison of Canggu, Ubud and Uluwatu."
 keyTakeaways:
@@ -24,9 +24,11 @@ faq:
     answer: "The BSTC calendar checked on 22 December 2026 lists its next confirmed events in Canggu, with no BSTC event listed in Ubud or Uluwatu. Check current local calendars for events in those areas."
   - question: "Is How I AI running in January 2027?"
     answer: "No. The January 2027 BSTC nights were cancelled. The next confirmed free How I AI night is Wednesday 3 February 2027 at 6pm at Seoul Soul Project, Canggu."
+  - question: "Does joining BSTC reserve a place at a founder event?"
+    answer: "No. /join is the free community signup. For a specific event, open its current dated listing and follow the organiser's RSVP instructions. Both joining and BSTC event attendance are free; guests pay for their own food and drinks."
 ---
 
-Founders networking in Bali can start with Bali Startup & Tech Community's free Canggu events. January 2027 nights are cancelled. The next confirmed How I AI meetup is Wednesday 3 February at 6pm at Seoul Soul Project; the next networking dinner is Thursday 11 February. Check the event listing before travelling, then [join the community](/join?src=founder-networking-top) to meet builders between events.
+To meet founders in Bali in early 2027, start with a dated Bali Startup & Tech Community event in Canggu. January nights were cancelled. The next confirmed How I AI listing is Wednesday 3 February at 6pm at Seoul Soul Project; the next networking dinner is Thursday 11 February. Check the [current event calendar](/events) before travelling, then [join the community](/join?src=founder-networking-top) to meet builders between events.
 
 The dates above come from the [How I AI Edition 29 listing](/events/how-i-ai-edition-29) and the [networking dinner #42 listing](/events/networking-drinks-dinner-canggu-42), checked against the BSTC event files on 22 December 2026. Both events are free to attend; guests pay for their own food and drinks. Check the [current events calendar](/events) before making plans.
 
@@ -39,6 +41,8 @@ The dates above come from the [How I AI Edition 29 listing](/events/how-i-ai-edi
 | Uluwatu | No BSTC event listed for 2027 | Local organisers' current calendars; do not assume a coworking space has a founder event |
 
 This compares **confirmed BSTC listings**, not every event in Bali. The Ubud directory entry is historical and does not establish a 2027 meetup. For Canggu workspace options, see the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026); check each space's own calendar for a dated event.
+
+A coworking pass gives you a place to work, not a reservation for a founder gathering. Read the [BSTC community overview](/community) for its values and event formats, then use the [dated events calendar](/events) for a night and its RSVP instructions. The [free community signup](/join?src=founder-networking-community) is a separate step from an event RSVP.
 
 ## A practical first visit
 
@@ -65,6 +69,10 @@ The BSTC calendar checked on 22 December 2026 lists its next confirmed events in
 ### Is How I AI running in January 2027?
 
 No. The January 2027 BSTC nights were cancelled. The next confirmed free How I AI night is Wednesday 3 February 2027 at 6pm at Seoul Soul Project, Canggu.
+
+### Does joining BSTC reserve a place at a founder event?
+
+No. /join is the free community signup. For a specific event, open its current dated listing and follow the organiser's RSVP instructions. Both joining and BSTC event attendance are free; guests pay for their own food and drinks.
 
 ## Join the community
 
