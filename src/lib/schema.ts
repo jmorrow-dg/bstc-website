@@ -171,7 +171,8 @@ export function getEventSchema(event: {
   // Finish time (HH:MM, Bali time) from the night's own RSVP listing. Left out
   // when the listing has none: endDate is then omitted, never guessed.
   endTime?: string;
-  // A real photo from a BSTC night, listed in `image` before the cover graphic.
+  // Only pass a photo verified for this exact event. Keep generic archive
+  // photos in visible proof strips; Event schema uses the page cover below.
   photo?: string;
   // "how-i-ai" links the edition to the How I AI EventSeries.
   series?: string;
