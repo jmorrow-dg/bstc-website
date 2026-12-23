@@ -13,7 +13,6 @@ import {
 } from "@/lib/content";
 import { getEventItemListSchema, schemaEventFromListing } from "@/lib/schema";
 import { formatBaliDate, formatTime } from "@/lib/fixtures";
-import { eventSchemaPhoto } from "@/components/events/EventPageExtras";
 import { getEventState } from "@/lib/event-status";
 import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
@@ -159,9 +158,7 @@ export default async function EventsPage() {
         "Free upcoming BSTC nights in Bali, soonest first. How I AI and Networking Drinks and Dinner.",
       events: upcoming
         .filter((event) => event.frontmatter.schema !== false)
-        .map((event) =>
-          schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
-        ),
+        .map((event) => schemaEventFromListing(event.frontmatter)),
     },
     now
   );

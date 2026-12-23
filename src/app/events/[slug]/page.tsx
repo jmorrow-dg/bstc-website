@@ -29,7 +29,6 @@ import {
   EventPageProof,
   EventVenueLine,
   RegistrationsOpen,
-  eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
 import { PastNightRegistrations } from "@/components/events/PastNightRegistrations";
@@ -115,7 +114,6 @@ export default async function EventPage({
     announced: e.announced,
     organizer: getEventOrganizer(e),
     endTime: e.endTime,
-    photo: eventSchemaPhoto(e.type),
   }, now);
 
   return (

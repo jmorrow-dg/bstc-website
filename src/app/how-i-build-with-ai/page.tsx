@@ -25,7 +25,7 @@ import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
-import { EventVenueLine, eventSchemaPhoto } from "@/components/events/EventPageExtras";
+import { EventVenueLine } from "@/components/events/EventPageExtras";
 import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
@@ -162,9 +162,7 @@ export default async function HIWAPage() {
   const next = upcomingHiwa[0]?.frontmatter;
   const schemaEvents = upcomingHiwa
     .filter((event) => event.frontmatter.schema !== false)
-    .map((event) =>
-      schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
-    );
+    .map((event) => schemaEventFromListing(event.frontmatter));
   const nextSchema = schemaEvents[0] ? getEventSchema(schemaEvents[0], now) : null;
   const followingSchema = schemaEvents.slice(1)
     .map((event) => getEventSchema(event, now))
@@ -172,7 +170,7 @@ export default async function HIWAPage() {
   const archivedSchema = pastHiwa
     .filter((event) => event.frontmatter.schema !== false)
     .map((event) => getEventSchema(
-      schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type)),
+      schemaEventFromListing(event.frontmatter),
       now
     ))
     .filter((event): event is NonNullable<ReturnType<typeof getEventSchema>> => event !== null);
