@@ -4,7 +4,7 @@
 
 ## About this site
 
-BSTC publishes first-hand information about its own events and guides to founder questions in Bali and Southeast Asia. The guides link to dated sources for external facts. They cover:
+BSTC publishes first-hand information about its own events and guides to founder questions in Bali and Southeast Asia. For external facts, check each guide's cited sources and current official pages. The guides cover:
 
 - Bali and Indonesia founder infrastructure (PT PMA, KITAS, Golden Visa, taxation, banking, hiring)
 - Southeast Asia tech ecosystem dynamics (AI, fintech, B2B SaaS, marketplaces)
