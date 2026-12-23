@@ -1,5 +1,7 @@
 # BSTC schema gap review, 22 Dec 2026
 
+**24 Dec 2026 source checkpoint:** This file retains the historical 22 Dec review below. On draft #42, main #120's tooling-only merge is included; #49 is closed unmerged; Josh approved the EventSeries identity and series link as decisions, not a typed SHIP. The Organization Article byline, future `subEvent` links, tagged event-detail join paths, event date order and event-specific image selection described as proposals below are now committed on #42. The generic undated archive photo is no longer assigned to an individual Event node by the four owned page templates; source cover images remain. Q05 to Q08 visible answers and FAQPage, the January/meta copy, recording FAQ, city claim corrections and secondary offsite signup decision remain held. Current integration and patch evidence is in `~/orca/evidence/bstc/aeo-schema-pr39-silent-merge-loss-2026-12-24.md`, `aeo-schema-event-image-provenance-2026-12-24.md` and `aeo-schema-events-q05-q08-2026-12-23.patch`. Exact-head runtime and rendered QA remain NOT RUN under Josh's static-only Mac instruction. Main merge still requires his typed SHIP in the main Grok Bot chat on the final head.
+
 1 - AEO SCHEMA (handover BSTC-2). Static source review on the draft #42 branch after incorporating main's approved #113 January cancellations. The pre-existing uncommitted lockfile and untracked breadcrumb note were left alone. Swap exceeded 85%, so no build, test run, server or browser check was made.
 
 ## Event date and canonical route
