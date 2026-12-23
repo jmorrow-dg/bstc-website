@@ -31,8 +31,10 @@ test("each public page template has a canonical resolved against the www metadat
   assert.deepEqual(errors, []);
 });
 
-test("the source link audit covers every blog markdown file and the shared CTAs", () => {
+test("the source link audit covers every blog markdown file and the shared CTAs", (t) => {
   const errors = [];
+  const inheritedLongTag = "content/blog/end-of-subsidised-ai-claude-code-pricing-sea-founders-2026.md:blog-end-of-subsidised-ai-claude-code-pricing-sea-founders-2026-inline";
+  let inheritedLongTagCount = 0;
   const legacyTags = new Map([
     ["src/app/community/page.tsx", new Set(["community"])],
     ["src/app/blog/[slug]/page.tsx", new Set(["blog-${p.slug}"])],
@@ -59,8 +61,15 @@ test("the source link audit covers every blog markdown file and the shared CTAs"
     for (const match of source.matchAll(/(?:\]\(|href\s*=\s*(?:\{|))["`]?\/join(?:\?src=([^\s"`)>)]*))?/g)) {
       const tag = match[1];
       const legacy = legacyTags.get(file)?.has(tag);
+      const longTag = tag?.length > 60;
+      let inherited = false;
+      if (longTag && `${file}:${tag}` === inheritedLongTag) {
+        inherited = inheritedLongTagCount === 0;
+        inheritedLongTagCount += 1;
+      }
       if (!tag || !/^[a-z0-9${}.]+(?:-[a-z0-9${}.]+)*$/.test(tag) ||
-          !(allowedPages.some((name) => tag.startsWith(`${name}-`)) || legacy)) {
+          !(allowedPages.some((name) => tag.startsWith(`${name}-`)) || legacy) ||
+          (longTag && !inherited)) {
         errors.push(`${file}: ${match[0]}`);
       }
     }
@@ -71,6 +80,7 @@ test("the source link audit covers every blog markdown file and the shared CTAs"
       }
     }
   }
+  t.diagnostic(`${inheritedLongTagCount} known inherited overlength literal join tag; generated tags still need the HTML audit`);
   assert.deepEqual(errors, []);
 });
 

@@ -13,7 +13,9 @@ and the shared navigation and footer. Existing source tags are accepted only
 at their current shared or page-specific placement. New links require a page
 and position tag. A blog article may use its full slug with or without the
 `blog-` prefix, followed by a position; a shortened page alias still needs
-owner review to keep attribution unambiguous. The source checks report known
+owner review to keep attribution unambiguous. Literal `src` tags longer than
+60 characters fail, except for one exact inherited blog tag reported by the
+test; generated tags still require the HTML audit. The source checks report known
 failures owned by other lanes; they do not change visitor copy or attribution.
 
 The HTML audit verifies what each captured route actually emits: one absolute
@@ -133,7 +135,8 @@ server or browser check was run. The native join form is outside this repo,
 so the overlength result establishes a mismatch with the website's carry
 contract, not the form's final attribution behaviour. Owner draft #39 has
 14 overlength literal Markdown tags across 13 articles in a source-only
-snapshot; #42's bounded dynamic footer has one double-hyphen case under
+snapshot; the revised source check will reject them on that owner draft.
+#42's bounded dynamic footer has one double-hyphen case under
 this audit's stricter separated-segment format. Owner decisions and dated
 heads are in the PM lane handoff and evidence folder.
 
