@@ -158,6 +158,18 @@ Each gained one `/resources` figure finding; no new build or live page read
 was made. #41's site-wide retired-figure tally is now 79 instances across
 61 routes under the expanded detector, while `/sponsors` remains clean.
 
+That 79/61 tally covers sitemap routes only. A further read of all 127
+saved HTML files in each prior build found 23 linked alternate How I AI
+event routes outside the sitemap, each with one shared retired figure in
+visible text. The saved #41 build therefore has 102 figure instances on
+84 built routes; #117 has 105 on 85, with the same three sponsor findings
+as the only difference. `_not-found` has no figure. These aliases are
+canonical to `/events/<slug>` but are still public HTML. A future
+all-public-route capture should include them with `canonicalRoute` set to
+their event route; `auditCapture` accepts extra entries beyond the sitemap.
+This was a static read of prior build output, not a new current-head build
+or HTTP pass. The PM evidence folder contains an alias route-only CSV.
+
 ### Owner route matrix from the #41 local sweep
 
 The saved 103-route row-level matrix is at
