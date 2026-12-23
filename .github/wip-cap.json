@@ -1,0 +1,11 @@
+{
+  "cap": 3,
+  "override_label": "override-wip",
+  "lanes": [
+    { "id": "BSTC-INT", "prefixes": ["integrator/"] },
+    { "id": "BSTC-2", "prefixes": ["aeo/schema"] },
+    { "id": "BSTC-3", "prefixes": ["aeo/events-blog"] },
+    { "id": "BSTC-4", "prefixes": ["aeo/homepage"] },
+    { "id": "BSTC-5", "prefixes": ["measure/site-health"] }
+  ]
+}

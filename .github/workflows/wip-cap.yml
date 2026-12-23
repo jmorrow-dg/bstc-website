@@ -1,0 +1,36 @@
+name: WIP cap
+
+# Fail a pull request when its lane already has more than 3 open PRs,
+# unless the override-wip label is present. Lane identity is the branch prefix
+# in .github/wip-cap.json. Uses pull_request only (never pull_request_target).
+# GitHub-hosted runner: this repository is public.
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, labeled, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: wip-cap-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  wip-cap:
+    name: WIP cap
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Count open PRs for this lane
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: node scripts/wip-cap.mjs --pr "$PR_NUMBER"
