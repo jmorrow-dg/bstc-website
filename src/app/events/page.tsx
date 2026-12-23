@@ -157,9 +157,11 @@ export default async function EventsPage() {
       name: "Upcoming BSTC events in Bali",
       description:
         "Free upcoming BSTC nights in Bali, soonest first. How I AI and Networking Drinks and Dinner.",
-      events: upcoming.map((event) =>
-        schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
-      ),
+      events: upcoming
+        .filter((event) => event.frontmatter.schema !== false)
+        .map((event) =>
+          schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
+        ),
     },
     now
   );

@@ -161,9 +161,11 @@ export default async function HIWAPage() {
   const stats = getHistoryStats("how-i-ai");
   const frontmatters = allEvents.map((e) => e.frontmatter);
   const next = upcomingHiwa[0]?.frontmatter;
-  const schemaEvents = upcomingHiwa.map((event) =>
-    schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
-  );
+  const schemaEvents = upcomingHiwa
+    .filter((event) => event.frontmatter.schema !== false)
+    .map((event) =>
+      schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
+    );
   const nextSchema = schemaEvents[0] ? getEventSchema(schemaEvents[0], now) : null;
   const followingSchema = schemaEvents.slice(1)
     .map((event) => getEventSchema(event, now))
