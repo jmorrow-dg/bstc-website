@@ -349,8 +349,8 @@ export const CITY_COMPARISONS: CityComparison[] = [
     timezoneUtc: "UTC-6",
     visaFriction: "Low",
     englishFluency: "Moderate",
-    taxNote: "Mexico has clear tax residency rules and reasonable rates for foreign founders. Many US founders use Mexico for proximity without US tax burden, though US persons remain taxed on worldwide income.",
-    bestFor: "Founders selling to US customers who want time zone overlap without US tax exposure",
+    taxNote: "Mexico has clear tax residency rules and reasonable rates for foreign founders. Many US founders use Mexico for proximity, though US persons remain taxed on worldwide income.",
+    bestFor: "Founders selling to US customers who want time zone overlap",
     worstFor: "Founders building Asia-facing companies or prioritising Asian market access",
     whyChooseBali: [
       "Higher founder density in Canggu than Roma/Condesa",
