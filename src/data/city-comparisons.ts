@@ -50,7 +50,7 @@ export const CITY_COMPARISONS: CityComparison[] = [
     ],
     whoShouldChooseBali: "Funded or revenue-generating founders who value community, lifestyle leverage, and being around other serious operators in person.",
     whoShouldChooseCity: "Bootstrapped solo founders or small remote teams optimising for low burn and deep focus over networking density.",
-    metaDescription: "Bali vs Chiang Mai for founders in 2026: cost, community, infrastructure, time zones and fit by stage. Honest comparison from operators in both.",
+    metaDescription: "Bali vs Chiang Mai for founders in 2026: cost, community, infrastructure, time zones and fit by stage. Compare the two hubs.",
   },
   {
     slug: "lisbon",
@@ -107,7 +107,7 @@ export const CITY_COMPARISONS: CityComparison[] = [
     ],
     whoShouldChooseBali: "Pre-PMF founders, bootstrapped operators, founders prioritising community and lifestyle over corporate infrastructure.",
     whoShouldChooseCity: "Funded founders raising from SEA VCs, founders selling to enterprises, founders who need the credibility of a Singapore base.",
-    metaDescription: "Bali vs Singapore for founders in 2026: cost, community, talent, infrastructure, tax. Which hub fits your stage. Honest comparison from operators in both.",
+    metaDescription: "Bali vs Singapore for founders in 2026: cost, community, talent, infrastructure and tax. Which hub fits your stage?",
   },
   {
     slug: "ho-chi-minh-city",
@@ -194,7 +194,7 @@ export const CITY_COMPARISONS: CityComparison[] = [
     ],
     whoShouldChooseBali: "Founders prioritising community density, focus, and lifestyle. Pre-PMF or revenue-positive operators who do not need a corporate APAC base.",
     whoShouldChooseCity: "Funded founders needing APAC airport connectivity, founders qualifying for LTR visa tax treatment, enterprise-focused operators.",
-    metaDescription: "Bali vs Bangkok for founders in 2026: cost, visas, community, tax, infrastructure. Two Southeast Asian hubs in an honest comparison from BSTC operators.",
+    metaDescription: "Bali vs Bangkok for founders in 2026: cost, visas, community, tax and infrastructure. Compare two Southeast Asian hubs.",
   },
   {
     slug: "manila",
@@ -337,7 +337,7 @@ export const CITY_COMPARISONS: CityComparison[] = [
     ],
     whoShouldChooseBali: "Founders prioritising community, lifestyle, and cost over tax optimisation. Pre-exit founders who don't yet need a UAE structure.",
     whoShouldChooseCity: "Founders with real liquidity events approaching, willing to establish actual UAE residency, prioritising tax efficiency.",
-    metaDescription: "Bali vs Dubai for founders in 2026: cost, tax, community, lifestyle. Which hub fits your stage. Honest comparison from founders who have considered both.",
+    metaDescription: "Bali vs Dubai for founders in 2026: cost, tax, community and lifestyle. Which hub fits your stage?",
   },
   {
     slug: "mexico-city",
@@ -366,7 +366,7 @@ export const CITY_COMPARISONS: CityComparison[] = [
     ],
     whoShouldChooseBali: "Founders selling globally or to Asia, prioritising founder community density, building AI or B2B SaaS for non-US-only markets.",
     whoShouldChooseCity: "Founders selling primarily to US customers, US founders who need to fly home regularly, founders prioritising US time zone overlap.",
-    metaDescription: "Bali vs Mexico City for founders in 2026: cost, time zones, community, US access. Which hub fits your stage. Honest comparison from operators in both.",
+    metaDescription: "Bali vs Mexico City for founders in 2026: cost, time zones, community and US access. Which hub fits your stage?",
   },
   {
     slug: "tbilisi",
