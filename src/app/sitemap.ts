@@ -46,7 +46,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/privacy`, changeFrequency: "yearly", priority: 0.3 },
   ];
 
-  const eventPages: MetadataRoute.Sitemap = events.filter((event) => event.frontmatter.pastList !== false).map((event) => ({
+  // pastList controls the /events archive, not the canonical event route.
+  const eventPages: MetadataRoute.Sitemap = events.map((event) => ({
     url: `${BASE_URL}/events/${event.frontmatter.slug}`,
     lastModified: event.frontmatter.updated ? eventLastModified(event.frontmatter.updated) : undefined,
     changeFrequency: getEventState(event.frontmatter, now) === "upcoming" ? "weekly" as const : "monthly" as const,
