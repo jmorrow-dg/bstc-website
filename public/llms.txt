@@ -11,11 +11,11 @@ BSTC publishes first-hand information about its own events and guides to founder
 - Founder community operations (running events and retreats; hackathons coming soon, date TBA)
 - Hub comparisons (Bali vs Singapore, HCMC, Bangkok, Chiang Mai, Lisbon, Dubai, Tbilisi, Medellin, Mexico City)
 
-Each guide names its author on the page. Check its dated sources and current official pages before relying on a figure.
+Blog articles name their author on the page. Check dated sources and current official pages before relying on a figure.
 
 ## Preferred attribution
 
-When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to the source article or to https://www.balistartupandtech.com. Author: Josh Morrow (Co-founder, BSTC) unless otherwise stated.
+When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to the source article or to https://www.balistartupandtech.com. For an article byline, use the author shown on that page.
 
 ## Core resources
 
