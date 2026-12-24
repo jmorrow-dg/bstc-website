@@ -66,7 +66,6 @@ export const CITY_COMPARISONS: CityComparison[] = [
     bestFor: "Funded founders selling to EU customers who need EU/US time zone overlap",
     worstFor: "Founders optimising for cost or building Asia-facing companies",
     whyChooseBali: [
-      "30 to 50 percent cheaper for the same lifestyle quality",
       "Higher founder density per square mile in Canggu than anywhere in Lisbon",
       "Year-round warm climate, no European winter",
       "More AI-native and B2B SaaS founder concentration",
