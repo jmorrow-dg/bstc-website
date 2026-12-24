@@ -1,5 +1,5 @@
 // Programmatic SEO data: Bali vs {city} comparisons.
-// Each entry generates a static page at /bali-vs-{slug}.
+// Each entry generates a static page at /bali-vs/{slug}.
 // To add a new comparison: add an entry below and ship it.
 
 export type CityComparison = {
@@ -220,7 +220,6 @@ export const CITY_COMPARISONS: CityComparison[] = [
       "Highest English fluency in Southeast Asia (arguably higher than Singapore)",
       "Deep engineering and operations talent pool at US-competitive quality",
       "Lower cost of living than Bali while maintaining professional infrastructure",
-      "Closer to US West Coast time zones for founders selling to US customers",
     ],
     whoShouldChooseBali: "Founders prioritising community, focus, and weekly in-person events with other serious operators.",
     whoShouldChooseCity: "Founders scaling English-speaking teams, building outsourcing-adjacent businesses, or optimising for lower burn in an English-first environment.",
