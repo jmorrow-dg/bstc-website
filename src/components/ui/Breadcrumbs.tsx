@@ -1,4 +1,4 @@
-import { SITE } from "@/lib/constants";
+import { getBreadcrumbSchema } from "@/lib/schema";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
@@ -14,16 +14,9 @@ interface BreadcrumbsProps {
 }
 
 export default function Breadcrumbs({ items, schema: includeSchema = true, currentUrl }: BreadcrumbsProps) {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: items.map((item, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: item.label,
-      ...((item.href || currentUrl) && { item: `${SITE.url}${item.href || currentUrl}` }),
-    })),
-  };
+  const schema = getBreadcrumbSchema(
+    items.map((item) => ({ name: item.label, url: item.href || currentUrl }))
+  );
 
   return (
     <>
