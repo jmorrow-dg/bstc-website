@@ -139,9 +139,13 @@ failed with 250 findings: the same 248 owner findings plus two overlength
 `/join?src=` tags on one blog route (70 and 63 characters). No new build,
 server or browser check was run. The native join form is outside this repo,
 so the overlength result establishes a mismatch with the website's carry
-contract, not the form's final attribution behaviour. Owner draft #39 has
-14 overlength literal Markdown tags across 13 articles in a source-only
-snapshot; the revised source check will reject them on that owner draft.
+contract, not the form's final attribution behaviour. Owner draft #39 at
+`848a18c` had 14 overlength literal Markdown tags across 13 articles.
+At newer head `43bf747b0564be788f28a56a333faea976f113db`, all fourteen
+were shortened to at most 50 characters and are unique across articles.
+They satisfy the receiver and segmented-shape rules but not #117's
+full-slug page-prefix rule. The current source audit therefore still needs
+an agreed short-alias convention before #39 can pass it.
 #42's bounded dynamic footer would fail this audit on two current article
 slugs longer than its 48-character slice; one of those also produces a
 double hyphen. Combining #39's 81 articles would raise that count to 14,
