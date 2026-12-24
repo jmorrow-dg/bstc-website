@@ -88,7 +88,7 @@ The organiser should retain control of moderation and conduct. A hard sales pitc
 
 ## Make registration and day-of information accurate
 
-A useful event page answers: who is invited, what will happen, date and local time zone, exact location, admission and food terms, accessibility information, capacity or waitlist if real, and how to ask a question. Give a clear RSVP route and a separate join route if community membership is optional. Do not turn an archived event page into a live registration page after its date passes.
+A useful event page answers: who is invited, what will happen, date and local time zone, exact location, admission and food terms, accessibility information, capacity or waitlist if real, and how to ask a question. Give a clear RSVP route and a separate join route if community membership is optional. Do not turn an archived event page into a live registration page after its date passes. For the digital RSVP path, the [startup website accessibility checklist](/blog/startup-website-accessibility-launch-checklist-2026) covers keyboard, form-error and confirmation checks; verify the venue access separately.
 
 Send a confirmation that repeats the essential details and any expected preparation. Keep attendee information to what the event needs. If you want to take photos, tell guests how photos may be used and how to raise a concern. A visible contact and host introduction help someone new to the room know where to go.
 

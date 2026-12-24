@@ -102,7 +102,7 @@ For a team working across countries, the legal employer, customer data and work 
 
 ## Review output and workload together
 
-For each project, define a deliverable and how it will be accepted. Review whether work reached that standard, how much clarification it took and whether the schedule is sustainable. If a teammate is regularly working outside agreed hours, change the handoff or coverage plan. Presence indicators and meeting counts do not by themselves show whether the work is good.
+For each project, define a deliverable and how it will be accepted. Review whether work reached that standard, how much clarification it took and whether the schedule is sustainable. If a teammate is regularly working outside agreed hours, change the handoff or coverage plan. For a founder whose own workload remains unsustainable, the [Bali founder burnout work and support plan](/blog/bali-founder-burnout-mental-health-work-plan-2026) adds care and support questions. Presence indicators and meeting counts do not by themselves show whether the work is good.
 
 A short weekly review can ask: What shipped? Which decision waited too long? Where did a handoff fail? Did anyone lose protected time? Change one rule and test it the following week. This is a proposed operating rhythm, not a measured BSTC-wide result.
 

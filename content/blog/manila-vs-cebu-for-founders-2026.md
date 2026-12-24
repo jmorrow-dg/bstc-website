@@ -70,7 +70,7 @@ For the final budget, separate recurring expenses from deposits and setup costs.
 
 The [Philippine Startup Week site](https://phsw.startup.gov.ph/) lists its November 2026 conference in Quezon City and identifies its government partners. It is a past event, not a current registration route. The [Startup Philippines portal's Central Visayas report](https://startup.gov.ph/news/view/?id=6a718d985c7aa31a489d985a) describes a 2026 reverse-pitch initiative involving regional government agencies and startups. That is evidence of a Cebu-area initiative, not proof that an identical opportunity is open now or that any founder secured a contract.
 
-For a visit, check the [official startup portal](https://startup.gov.ph/) and local organisers for a date, venue, eligibility and registration link. Choose a relevant session, prepare a specific question about your customer problem and follow up with people who want to continue the conversation. Do not assume that attending an event gives you funding access or an introduction.
+For a visit, check the [official startup portal](https://startup.gov.ph/) and local organisers for a date, venue, eligibility and registration link. Choose a relevant session, prepare a specific question about your customer problem and follow up with people who want to continue the conversation. Do not assume that attending an event gives you funding access or an introduction. For a separate eligibility check, use the [Philippine startup grants and programmes guide](/blog/philippines-startup-grants-programmes-2026) and confirm the current official call.
 
 ## What should a foreign remote founder check about visas?
 
