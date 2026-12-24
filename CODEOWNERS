@@ -1,0 +1,28 @@
+# CODEOWNERS for bstc-website.
+# Josh (@jmorrow-dg) owns Tier 2 and Tier 3 paths from .github/risk-policy.yaml.
+# Unlisted paths default to Tier 2, so they are owned here too.
+# This file does not enable auto-merge. Josh merges the risk-policy PR himself.
+
+# Default: unlisted paths are Tier 2.
+*                                         @jmorrow-dg
+
+# Floor paths: workflows, policy, env, flags, deploy config.
+/.github/                                 @jmorrow-dg
+/.github/risk-policy.yaml                 @jmorrow-dg
+/CODEOWNERS                               @jmorrow-dg
+/vercel.json                              @jmorrow-dg
+/supabase/                                @jmorrow-dg
+
+# Client-facing UI, homepage, brand claims, pricing, auth.
+/src/                                     @jmorrow-dg
+/content/                                 @jmorrow-dg
+/public/                                  @jmorrow-dg
+/next.config.mjs                          @jmorrow-dg
+/package.json                             @jmorrow-dg
+/package-lock.json                        @jmorrow-dg
+
+# Tier 3: legal and external sends.
+/src/app/privacy/                         @jmorrow-dg
+/src/app/api/contact/                     @jmorrow-dg
+/src/app/api/newsletter/                  @jmorrow-dg
+/src/app/api/sponsor-inquiry/             @jmorrow-dg
