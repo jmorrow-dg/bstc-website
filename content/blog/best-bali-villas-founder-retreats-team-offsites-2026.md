@@ -2,7 +2,7 @@
 title: "Bali Villas for Founder Retreats and Team Offsites"
 slug: best-bali-villas-founder-retreats-team-offsites-2026
 date: "2026-04-15"
-updated: "2026-12-16"
+updated: "2026-12-24"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -61,13 +61,13 @@ Compare properties here if the team wants to spend most of the programme togethe
 
 Compare this area if participants will split between shared sessions and individual meetings. Check the real travel route from each shortlisted villa to the coworking space, dinner venue and any [BSTC event](/events) the group might attend.
 
-Elite Havens currently lists [Dea Villas in Canggu](https://www.elitehavens.com/dea%20villas-estate/) and [Seseh Beach Villas](https://www.elitehavens.com/sesehbeachvillas-estate/) in group configurations. Ask which buildings, rooms and facilities a particular quote includes. For independent work sessions, compare the [Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before committing to a villa location.
+At the 16 December 2026 check, Elite Havens listed [Dea Villas in Canggu](https://www.elitehavens.com/dea%20villas-estate/) and [Seseh Beach Villas](https://www.elitehavens.com/sesehbeachvillas-estate/) in group configurations. Ask which buildings, rooms and facilities a particular quote includes. For independent work sessions, compare the [Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026) before committing to a villa location.
 
 ### Ubud: a retreat centred on the property
 
 Ubud is worth comparing when the agenda can happen mostly in one place. Ask whether the property has a covered meeting area, private call space and transport for planned trips.
 
-The operator lists [The Pala Ubud](https://www.elitehavens.com/the-pala-ubud-villa/ubud-bali-indonesia.aspx) as a group property. Verify the available configuration, work setup and current terms directly; a group-accommodation listing does not prove it has the meeting facilities your team needs.
+At that check, the operator listed [The Pala Ubud](https://www.elitehavens.com/the-pala-ubud-villa/ubud-bali-indonesia.aspx) as a group property. Verify the available configuration, work setup and current terms directly; a group-accommodation listing does not prove it has the meeting facilities your team needs.
 
 ### Nusa Dua and Jimbaran: hotel-style logistics
 
