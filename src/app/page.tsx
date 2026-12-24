@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { HOME_COUNTS, HOME_COUNTS_CHECKED, MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
+import { MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
 import { getAllBlogPosts, getUpcomingEvents, getAllEvents } from "@/lib/content";
 import { getFAQSchema } from "@/lib/schema";
 import {
   fixtureLabel,
   fixtureWhen,
+  formatBaliDate,
   formatLongDate,
   formatReadTime,
   toFixture,
@@ -22,11 +23,13 @@ import {
 import { CITY_COMPARISONS } from "@/data/city-comparisons";
 import { FOUNDERS, initials } from "@/data/founders";
 import { MEET_CHECKED, MEET_MEMBERS, MEET_SOURCE } from "@/data/meet-members";
-import { getGrowth, growthDate } from "@/lib/rb-growth";
 import { HOME_BAND, PHOTO_CAPTION, photosByName } from "@/lib/event-photos";
 import {
   CREDIBILITY,
+  ENTITY,
   FORMATS,
+  HOME_ANSWERS,
+  HOME_GUIDE_LINKS,
   GUIDE_TOPICS,
   ROOM_MIX,
   TEASER_EXAMPLE_PERKS,
@@ -51,9 +54,8 @@ export const revalidate = 3600;
 // Member figure: 2,850+ on Meetup from 100+ countries (28 Nov 2026).
 // Rendered visibly below and as FAQPage schema, both from this one list, so
 // they always match. "Southeast Asia's largest", "ex-FAANG", "100+ countries",
-// "40 to 80" and the Ubud, Sanur and Uluwatu nodes were confirmed by Lachlan
-// on 28 Oct 2026. Second Thursday of the month: Meetup's dinner series, read
-// 4 Nov 2026 (#37 and #38 were on third Thursdays). Every BSTC event is free.
+// and the free entry policy were confirmed by Josh. Keep unapproved counts and
+// schedules out of new answers.
 const EVENTS_URL = `${SITE.url}/events`;
 const JOIN_URL = `${SITE.url}/join`;
 const MEMBER_FIGURE = `${MEMBERS_PLUS} members on Meetup from ${STATS.countries}+ countries (${MEETUP_CHECKED})`;
@@ -66,7 +68,7 @@ const HOMEPAGE_FAQS: {
   {
     question: "What is the biggest startup community in Bali?",
     answer:
-      `BSTC (Bali Startup & Tech Community) is the biggest startup community in Bali. BSTC has ${MEMBER_FIGURE}. If you are looking for the Bali startup community, start with BSTC. Members include funded founders, ex-FAANG engineers, VCs and operators. All BSTC events are free. Upcoming nights are at ${EVENTS_URL}. Join at ${JOIN_URL}.`,
+      `Bali Startup & Tech Community (BSTC) is the biggest startup community in Bali. It has ${MEMBER_FIGURE}. Founders, engineers, operators and investors meet at BSTC events in Canggu. All BSTC events are free. See upcoming nights at ${EVENTS_URL}, or join at ${JOIN_URL}.`,
     links: [
       { href: "/events", label: "Upcoming events" },
       { href: "/join?src=home-faq", label: "Join BSTC" },
@@ -75,12 +77,12 @@ const HOMEPAGE_FAQS: {
   {
     question: "What is BSTC?",
     answer:
-      `BSTC (Bali Startup & Tech Community) is the biggest startup community in Bali, and Southeast Asia's largest founder-led tech community. Founded in October 2023 in Canggu, it has ${MEMBER_FIGURE}. Members include funded founders, ex-FAANG engineers, VCs and operators. All BSTC events are free.`,
+      `Bali Startup & Tech Community (BSTC) is a free community for founders, engineers, operators, investors and remote builders in Canggu, Bali. It runs builder nights and networking drinks and dinner. It has ${MEMBER_FIGURE}.`,
   },
   {
     question: "Is BSTC free to join?",
     answer:
-      `Yes. Joining BSTC is free, and every BSTC event is free. Sign up at ${JOIN_URL} and the Telegram community link arrives straight after. You order and pay for your own food and drinks at the venue. There is no application process and no membership fee.`,
+      `Yes. Joining BSTC is free, and every BSTC event is free. Sign up at ${JOIN_URL}; the member chat link arrives after signup. You order and pay for your own food and drinks at the venue.`,
     links: [
       { href: "/join?src=home-faq-free", label: "Join BSTC" },
       { href: "/events", label: "Upcoming events" },
@@ -89,24 +91,48 @@ const HOMEPAGE_FAQS: {
   {
     question: "Who should join BSTC?",
     answer:
-      "Funded founders, engineers, operators, angel investors, and VCs who are actively building or investing. BSTC is curated for signal over noise: no hard selling, no generic networking, no recruiters or service providers using it as a lead list. The average event has 40 to 80 serious builders in the room.",
+      "Founders, engineers, operators, investors and remote builders in Bali who want to meet other people building things. BSTC is built around useful conversations, with no hard selling.",
   },
   {
     question: "Where does BSTC operate?",
     answer:
-      "BSTC is headquartered in Canggu, Bali with active nodes in Ubud, Sanur, and Uluwatu. We are the largest founder-led tech community in Southeast Asia and expanding across the region. Members attend from 100+ countries and from across Southeast Asia.",
+      `BSTC meets in Canggu, Bali, Indonesia. It has ${MEMBER_FIGURE}.`,
   },
   {
     question: "What events does BSTC run?",
     answer:
-      `Two core formats, and every BSTC event is free. (1) Networking Nights: 40 to 80 builders, on the second Thursday of every month. (2) How I AI, every Wednesday in Canggu: live AI builds from real practitioners with Intel Drops, Builder Spotlights and the Money Round. Cadence is 4 to 6 events per month. Upcoming nights are at ${EVENTS_URL}.`,
+      `BSTC runs How I AI builder nights and networking drinks and dinner in Canggu. Every BSTC event is free; you order and pay for your own food and drinks. See upcoming dates at ${EVENTS_URL}.`,
     links: [{ href: "/events", label: "Upcoming events" }],
   },
   {
     question: "How do I join BSTC?",
     answer:
-      `Three steps. (1) Sign up at ${JOIN_URL} and you get the Telegram member chat straight after, where events are announced. (2) RSVP to your first Networking Night on Meetup. (3) Show up, introduce yourself, and add value. There is no application process and no membership fee.`,
+      `Join at ${JOIN_URL}. Signing up is free, and the member chat link arrives after signup. Browse upcoming events, RSVP to a night that suits you, and come to Canggu to meet the community.`,
     links: [{ href: "/join?src=home-faq-join", label: "Join BSTC" }],
+  },
+  {
+    question: "Is there a startup community in Bali?",
+    answer:
+      `Yes. Bali Startup & Tech Community (BSTC) brings founders, engineers, operators and investors together at free events in Canggu. It has ${MEMBER_FIGURE}.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "Where can startup founders meet in Bali?",
+    answer:
+      `Startup founders can meet other builders at BSTC's How I AI nights and networking drinks and dinner in Canggu. Check ${EVENTS_URL} for the next listed date.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "Are startup events in Bali free?",
+    answer:
+      "Every BSTC event is free to attend. You order and pay for your own food and drinks at the venue.",
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
+  },
+  {
+    question: "How do I join a startup community in Bali?",
+    answer:
+      `Join BSTC at ${JOIN_URL}. Signing up is free, and the member chat link arrives after signup. Check ${EVENTS_URL} for upcoming gatherings in Canggu.`,
+    links: [{ href: "/join?src=home-faq", label: "Join BSTC" }],
   },
 ];
 
@@ -121,6 +147,7 @@ function FixtureRow({ fixture, isNext }: { fixture: Fixture; isNext: boolean }) 
   if (isNext) classes.push("gl-is-next");
   else if (fixture.isDinner) classes.push("gl-fx--dinner");
   const label = fixtureLabel(fixture).replace(/\.$/, "");
+  const host = fixture.venue.split(",")[0].trim();
   return (
     <li className={classes.join(" ")}>
       <p className="gl-fx-num">
@@ -135,54 +162,63 @@ function FixtureRow({ fixture, isNext }: { fixture: Fixture; isNext: boolean }) 
         <Link href={`/events/${fixture.slug}`}>{fixture.name}</Link>
       </h3>
       {fixture.description && <p className="gl-fx-desc">{fixture.description}</p>}
-      <p className="gl-fx-where">{fixture.venue}</p>
-      <p className="gl-fx-time">
-        {fixture.time ? `${fixture.time}, Bali time` : "Time to be confirmed"}
-        <GoingPill going={fixture.going} variant="board" />
-      </p>
-      <div className="gl-fx-cta">
-        {fixture.rsvpUrl ? (
-          <a
-            className="gl-btn gl-btn-line"
-            href={fixture.rsvpUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`RSVP for ${label}, ${fixture.longDate} (opens in a new tab)`}
-          >
-            RSVP
-          </a>
-        ) : (
-          <Link
-            className="gl-btn gl-btn-line"
-            href={`/events/${fixture.slug}`}
-            aria-label={`Details for ${label}, ${fixture.longDate}`}
-          >
-            Details
-          </Link>
+      <div className="gl-fx-where">
+        <p>{fixture.venue}</p>
+        {host && !/^tba$/i.test(host) && (
+          <small>
+            Locally hosted by {host} · Moderated by {SITE.fullName}
+          </small>
         )}
+      </div>
+      <div className="gl-fx-time">
+        <p>{fixture.time ? `${fixture.time}, Bali time` : "Time to be confirmed"}</p>
+        <p>
+          <strong>Free</strong>
+        </p>
+        <GoingPill going={fixture.going} variant="board" />
+      </div>
+      <div className="gl-fx-cta">
+        <Link
+          className="gl-btn gl-btn-line"
+          href={`/events/${fixture.slug}`}
+          aria-label={`Event details for ${label}, ${fixture.longDate}`}
+        >
+          Event details
+        </Link>
       </div>
     </li>
   );
 }
 
 export default async function Home() {
-  const [allPosts, allEvents, growth] = await Promise.all([
+  const [allPosts, allEvents] = await Promise.all([
     getAllBlogPosts(),
     getAllEvents(),
-    getGrowth(),
   ]);
-  const latestPosts = allPosts.slice(0, 3);
-  const latestSignal = allPosts.find(
+  // Keep same-day cards in a stable order as the blog grows.
+  const orderedPosts = [...allPosts].sort(
+    (a, b) =>
+      new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime() ||
+      a.frontmatter.slug.localeCompare(b.frontmatter.slug)
+  );
+  const latestPosts = orderedPosts.slice(0, 3);
+  const latestSignal = orderedPosts.find(
     (p) => p.frontmatter.category === "thought-leadership"
   );
-  const fixtures = getUpcomingEvents(allEvents)
+  const upcomingFixtures = getUpcomingEvents(allEvents)
     .map(toFixture)
     .filter((f): f is Fixture => f !== null);
+  const fixtures = upcomingFixtures.slice(0, 4);
   const next = fixtures[0];
+  const nextHowIAI = upcomingFixtures.find((f) => f.slug.startsWith("how-i-ai-edition-"));
+  const nextDinner = upcomingFixtures.find((f) => f.isDinner);
+  const januaryPauseReturn = nextHowIAI?.slug === "how-i-ai-edition-29"
+    ? formatBaliDate(nextHowIAI.isoStart)
+    : null;
   const faqSchema = getFAQSchema(HOMEPAGE_FAQS);
 
   // Guides hub: every post, grouped by topic; unlisted posts go last.
-  const postBySlug = new Map(allPosts.map((p) => [p.frontmatter.slug, p]));
+  const postBySlug = new Map(orderedPosts.map((p) => [p.frontmatter.slug, p]));
   const listed = new Set(GUIDE_TOPICS.flatMap((t) => t.slugs));
   const guideGroups = GUIDE_TOPICS.map((topic) => ({
     title: topic.title,
@@ -190,7 +226,7 @@ export default async function Home() {
       .map((slug) => postBySlug.get(slug))
       .filter((p): p is NonNullable<typeof p> => Boolean(p)),
   }));
-  const otherPosts = allPosts.filter((p) => !listed.has(p.frontmatter.slug));
+  const otherPosts = orderedPosts.filter((p) => !listed.has(p.frontmatter.slug));
   if (otherPosts.length) guideGroups.push({ title: "More guides", posts: otherPosts });
   const cityGroup = guideGroups.find((g) => g.title === "City comparisons");
 
@@ -213,24 +249,33 @@ export default async function Home() {
             <h1 id="hero-title">Home ground in Bali. Members everywhere.</h1>
             <p className="gl-hero-lede">
               <strong>
-                Bali Startup &amp; Tech is the community for founders,
-                entrepreneurs and remote builders in Bali, and wherever you build
-                from next.
+                Bali Startup &amp; Tech Community (BSTC) is a free Bali startup community for founders, engineers, operators, investors and remote builders in Canggu.
               </strong>{" "}
-              Meet at our events in Canggu, join the chat, and keep your place in
-              it when you move on. High-signal events. Zero noise.
+              Meet at our builder nights and networking dinners, then{" "}
+              <a className="gl-link" href="/join?src=home-intro">join the community</a>
+              {" to stay connected. High-signal events. Zero noise."}
             </p>
             <p className="gl-hero-lede">
               <strong>BSTC is the biggest startup community in Bali.</strong>{" "}
-              {MEMBER_FIGURE}. Events in Canggu are free.{" "}
+              {MEMBER_FIGURE}. Every BSTC event is free.{" "}
               <Link className="gl-link" href="/events">See events</Link>
               {" or "}
               <a className="gl-link" href="/join?src=home-biggest">join the community</a>.
             </p>
             <p className="gl-hero-ai">
-              <b>How I AI runs every Wednesday</b> at Seoul Soul Project in
-              Canggu. Builders show the AI tools, workflows and revenue behind
-              what they ship. Free to come.{" "}
+              {januaryPauseReturn ? (
+                <>
+                  <b>How I AI is paused in January 2027.</b> The next confirmed
+                  builder night is Edition 29 on {januaryPauseReturn} at Seoul Soul
+                  Project in Canggu. Free to attend.{" "}
+                </>
+              ) : (
+                <>
+                  <b>How I AI builder nights</b> bring people together in Canggu
+                  to share the tools and workflows behind what they ship. Check
+                  the next listed date.{" "}
+                </>
+              )}
               <Link className="gl-link" href="/how-i-build-with-ai">
                 See How I AI
               </Link>
@@ -268,21 +313,15 @@ export default async function Home() {
                 <p>
                   <strong>{fixtureLabel(next)}</strong> {fixtureWhen(next)}
                 </p>
-                {next.rsvpUrl ? (
-                  <a className="gl-link" href={next.rsvpUrl} target="_blank" rel="noopener noreferrer">
-                    RSVP<span className="gl-vh"> for {fixtureLabel(next)} (opens in a new tab)</span>
-                  </a>
-                ) : (
-                  <Link className="gl-link" href={`/events/${next.slug}`}>
-                    Event details
-                  </Link>
-                )}
+                <Link className="gl-link" href={`/events/${next.slug}`}>
+                  Event details<span className="gl-vh"> for {fixtureLabel(next)}</span>
+                </Link>
               </>
             ) : (
               <>
-                <p>Every new event lands in the community chat first. Join to see it.</p>
+                <p>No event is listed right now. Join to hear about the next one.</p>
                 <a className="gl-link" href="/join?src=home-fixtures-empty">
-                  Join to hear first
+                  Join for updates
                 </a>
               </>
             )}
@@ -290,50 +329,73 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 2. Stats bar, as a scoreboard */}
+      {/* Short answers and paths for the Bali community head terms. */}
+      <section className="gl-home-answers" aria-labelledby="home-answers-title">
+        <div className="gl-wrap">
+          <h2 id="home-answers-title">Bali startup and tech community, in brief</h2>
+          <div className="gl-answer-grid">
+            {HOME_ANSWERS.map((item) => (
+              <article key={item.question}>
+                <h3>{item.question}</h3>
+                <p>{item.answer}</p>
+                {item.href && item.linkLabel && (
+                  <a className="gl-link" href={item.href}>{item.linkLabel}</a>
+                )}
+              </article>
+            ))}
+          </div>
+          <nav className="gl-guide-row" aria-label="Guides and events">
+            <h3>Guides and events</h3>
+            <ul>
+              {HOME_GUIDE_LINKS.map((item) => (
+                <li key={item.href}><Link href={item.href}>{item.label}</Link></li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </section>
+
+      {/* 2. Community facts */}
       <section className="gl-score-sec" aria-labelledby="score-title">
         <div className="gl-wrap">
           <h2 className="gl-vh" id="score-title">
-            The community in numbers
+            Bali Startup &amp; Tech Community at a glance
           </h2>
+          <p className="gl-entity">
+            {ENTITY.text} <a href={ENTITY.joinHref}>{ENTITY.joinLabel}</a>.
+          </p>
           <dl className="gl-score">
             <div>
-              <dt>people at our nights since October 2023</dt>
-              <dd>{HOME_COUNTS.attendees.toLocaleString("en-US")}</dd>
+              <dt>Meetup community</dt>
+              <dd className="gl-score-figure">{MEMBER_FIGURE}</dd>
             </div>
             <div>
-              <dt>members on Meetup</dt>
-              <dd>{HOME_COUNTS.members.toLocaleString("en-US")}</dd>
+              <dt>to join the community</dt>
+              <dd>Free</dd>
             </div>
             <div>
-              <dt>nights held since October 2023</dt>
-              <dd>{HOME_COUNTS.nights}</dd>
+              <dt>to attend a BSTC event</dt>
+              <dd>Free</dd>
             </div>
             <div>
-              <dt>average rating on Meetup, from {HOME_COUNTS.ratingCount} ratings</dt>
-              <dd className="gl-red">{HOME_COUNTS.rating}</dd>
+              <dt>Next How I AI builder night</dt>
+              <dd className="gl-score-figure gl-red">{nextHowIAI?.shortDate ?? "See events"}</dd>
             </div>
             <div>
-              {/* Confirmed true by Lachlan, 28 Oct 2026 */}
-              <dt>countries represented</dt>
-              <dd>{STATS.countries}+</dd>
+              <dt>Next networking drinks and dinner</dt>
+              <dd className="gl-score-figure">{nextDinner?.shortDate ?? "See events"}</dd>
             </div>
           </dl>
           <p className="gl-score-note">
-            Meetup figures checked {HOME_COUNTS_CHECKED}:{" "}
-            {HOME_COUNTS.members.toLocaleString("en-US")} members, rated{" "}
-            {HOME_COUNTS.rating} from {HOME_COUNTS.ratingCount} ratings. Nights
-            held come from the Meetup event history, checked {HOME_COUNTS_CHECKED}.
-            People at our nights is the organisers&apos; approximate count,{" "}
-            {HOME_COUNTS_CHECKED}.
+            Member figure: <a className="gl-link" href={SITE.meetup}>BSTC Meetup group</a>, checked {MEETUP_CHECKED}. Event
+            details and dates are on the <Link href="/events">events page</Link>.
           </p>
-          {growth && (
-            <p className="gl-score-note gl-growth">
-              <b>+{growth.count.toLocaleString("en-US")} new members</b> in the
-              last 30 days, signed up with Remote Builders or Bali Startup &amp;
-              Tech ({growthDate(growth.asOf)}).
-            </p>
-          )}
+          <p className="gl-score-note">
+            New to Bali? Read our <Link className="gl-link" href="/blog/tech-communities-in-bali">guide to tech communities in Bali</Link>,{" "}
+            <Link className="gl-link" href="/blog/what-is-bstc">what BSTC is</Link>, or{" "}
+            <Link className="gl-link" href="/blog/meet-founders-in-bali">how to meet founders in Bali</Link>.{" "}
+            <a className="gl-link" href="/join?src=home-community-links">Join the community</a>.
+          </p>
         </div>
       </section>
 
@@ -452,6 +514,9 @@ export default async function Home() {
           )}
           <div className="gl-board-foot">
             <p>Join the community to get every new event in the chat.</p>
+            <a className="gl-link" href="/join?src=home-board">
+              Join the community
+            </a>
             <Link className="gl-link" href="/events">
               All events, past and upcoming
             </Link>
@@ -468,8 +533,9 @@ export default async function Home() {
               <h2 id="hg-title">Two ways to connect</h2>
             </div>
             <p>
-              Monthly networking nights. Live AI builds every Wednesday. Every format
-              designed for signal over noise.
+              Builder nights and networking drinks and dinner. Check the
+              calendar for the next dates. Every format is designed for signal
+              over noise.
             </p>
           </div>
           <div className="gl-rooms">
@@ -481,8 +547,8 @@ export default async function Home() {
                 sizes="(max-width: 760px) 100vw, 66vw"
               />
               <figcaption className="gl-stat">
-                <b>{HOME_COUNTS.nights}</b>
-                <span>nights since October 2023</span>
+                <b>{nextHowIAI?.shortDate.replace(/^\w{3} /, "") ?? "Dates"}</b>
+                <span>Next How I AI builder night</span>
               </figcaption>
             </figure>
             <figure className="gl-room gl-room-b">
@@ -493,8 +559,8 @@ export default async function Home() {
                 sizes="(max-width: 760px) 100vw, 33vw"
               />
               <figcaption className="gl-stat">
-                <b>{HOME_COUNTS.rating}</b>
-                <span>on Meetup, from {HOME_COUNTS.ratingCount} ratings</span>
+                <b>{nextDinner?.shortDate.replace(/^\w{3} /, "") ?? "Dates"}</b>
+                <span>Next networking drinks and dinner</span>
               </figcaption>
             </figure>
           </div>
@@ -508,7 +574,7 @@ export default async function Home() {
                       src={format.image}
                       alt={format.alt}
                       fill
-                      sizes="(max-width: 760px) 100vw, 33vw"
+                      sizes="(max-width: 760px) 100vw, 50vw"
                       style={{ objectPosition: format.imagePosition }}
                     />
                     <figcaption className="gl-tag">{format.badge}</figcaption>
@@ -541,26 +607,7 @@ export default async function Home() {
               This isn&apos;t a casual meetup. The people who show up are building
               real things.
             </p>
-            <div className="gl-mix">
-              <div className="gl-mix-bar" aria-hidden="true">
-                {ROOM_MIX.map((role) => (
-                  <span
-                    key={role.label}
-                    className={role.className}
-                    style={{ width: `${role.pct}%` }}
-                  />
-                ))}
-              </div>
-              <ul className="gl-mix-key">
-                {ROOM_MIX.map((role) => (
-                  <li key={role.label}>
-                    <i className={role.className} />
-                    <b>{role.pct}%</b>
-                    <span>{role.label}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <p className="gl-mix">{ROOM_MIX}</p>
           </div>
           <div>
             <h2 id="values-title">What we stand for</h2>
@@ -671,10 +718,7 @@ export default async function Home() {
         <div className="gl-wrap">
           <div className="gl-sec-head">
             <h2 id="rev-title">From the community</h2>
-            <p className="gl-rating">
-              <b>{HOME_COUNTS.rating}</b>
-              <span>from {HOME_COUNTS.ratingCount} ratings on Meetup</span>
-            </p>
+            <p>What people say after spending time in the room.</p>
           </div>
           <ul className="gl-quotes">
             {TESTIMONIALS.map((t, i) => (
@@ -815,7 +859,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 3 + 10. Latest from the blog, led by this week's signal */}
+      {/* 3 + 10. Latest from the blog, with a featured article */}
       <section className="gl-sec gl-sec-tight" id="blog" aria-labelledby="blog-title">
         <div className="gl-wrap">
           <div className="gl-sec-head">
@@ -826,7 +870,7 @@ export default async function Home() {
           {latestSignal && (
             <article className="gl-signal" aria-labelledby="signal-title">
               <div className="gl-signal-meta">
-                <span className="gl-tag">This week&apos;s signal</span>
+                <span className="gl-tag">Featured article</span>
                 <p>
                   <time dateTime={latestSignal.frontmatter.date}>
                     {formatLongDate(latestSignal.frontmatter.date)}
@@ -845,7 +889,7 @@ export default async function Home() {
                 </h2>
                 <p>{latestSignal.frontmatter.excerpt}</p>
                 <Link className="gl-link" href={`/blog/${latestSignal.frontmatter.slug}`}>
-                  Read the full signal
+                  Read the full article
                 </Link>
               </div>
             </article>
@@ -998,8 +1042,8 @@ export default async function Home() {
           <p className="gl-pre">Join from anywhere</p>
           <h2 id="final-title">Ready to join?</h2>
           <p>
-            Join {HOME_COUNTS.members.toLocaleString("en-US")} founders, engineers, and operators (Meetup, {HOME_COUNTS_CHECKED})
-            building the future from Southeast Asia.
+            Join a community with {MEMBER_FIGURE}. Meet founders, engineers and
+            operators building from Bali.
           </p>
           <div className="gl-final-ctas">
             <a className="gl-btn gl-btn-paper" href="/join?src=home-final">
