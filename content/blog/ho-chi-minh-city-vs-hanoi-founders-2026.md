@@ -90,6 +90,8 @@ The [Vietnam visa and company setup guide](/blog/vietnam-startup-visa-company-se
 
 If hiring engineers is part of the decision, the [Vietnam engineering hiring guide](/blog/how-to-hire-engineers-vietnam-2026) separates dated salary references from the legal-employer and candidate-assessment questions.
 
+For public programme leads, the [Vietnam startup support guide](/blog/vietnam-startup-support-programmes-2026) records dated national routes and their eligibility questions. It does not establish which city or company will receive support.
+
 ## A two-city test that produces a decision
 
 Arrange at least one normal workweek in each shortlisted city. Book the kind of workspace and accommodation you would really use, schedule customer or hiring conversations, and time the journeys. Check a current event or programme page for its date and eligibility; past event photos are not a live invitation. Keep notes on what moved the business forward and what consumed time or money.

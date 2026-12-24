@@ -41,6 +41,8 @@ faq:
 
 This guide covers a commercial pilot, not a government procurement route or legal template. It complements the [BSTC B2B SaaS pricing guide](/blog/b2b-saas-pricing-emerging-markets-founder-guide-2026), which focuses on value metrics and billing, and the [customer-discovery guide](/blog/customer-discovery-southeast-asia-founders), which helps identify the task before a sale.
 
+If the target country or buyer is still untested, use the [Southeast Asia market-entry experiment](/blog/sea-product-market-entry-experiment-2026) to define that question before planning a procurement pilot.
+
 ## TL;DR
 
 - Identify the user, problem owner, budget holder and people who review vendors.

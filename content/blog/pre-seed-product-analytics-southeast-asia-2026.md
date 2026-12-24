@@ -95,6 +95,8 @@ Keep the original denominator fixed. If accounts are excluded later due to fraud
 
 Pair the table with a few conversations. Contact users who returned and users who did not, with an appropriate invitation and privacy process. Ask about the customer job, alternative tools and the next time the need occurred. The goal is to choose a product or go-to-market change, not to manufacture a flattering retention number.
 
+Use the [customer-interview synthesis guide](/blog/ai-founder-customer-interview-synthesis-2026) to keep those observations traceable to a decision without treating an AI summary as evidence on its own.
+
 ## Respect data and access boundaries
 
 Collect the minimum data needed to answer the product question. Separate product events from interview notes, health details, payment data and other sensitive material. Keep an owner for permissions, retention and deletion. The [Singapore privacy regulator's analytics guidance](https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-4-oct-2021.pdf) recommends anonymised data where possible and describes how personal-data rules apply to analytics. The [Philippine privacy regulator's notice guidance](https://privacy.gov.ph/the-right-to-be-informed/) sets out information people should receive about personal-data processing. The relevant rule depends on where the people and business operate; get qualified review for the actual collection and vendors.

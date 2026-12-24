@@ -34,6 +34,8 @@ This guide concentrates on each fund's published route and criteria. It does not
 
 An angel network, accelerator-linked programme and VC fund can differ in process, timing, ownership expectations and legal structure. Read the organisation's own description before building a target list. A fund name appearing in a regional article is not evidence that it is currently deploying into your sector or stage.
 
+If you are considering programme support alongside equity funding, the [Singapore startup support guide](/blog/singapore-startup-grants-programmes-2026) separates dated grant and investment-linked routes. Check each programme's current call before treating it as an alternative to a fund application.
+
 Ask these questions of each candidate:
 
 - What stage and geography does the official site say it considers?
