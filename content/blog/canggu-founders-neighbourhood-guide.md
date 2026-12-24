@@ -1,7 +1,7 @@
 ---
 title: "Canggu for Founders: Coworking and Community"
 slug: canggu-founders-neighbourhood-guide
-updated: "2026-12-24"
+updated: "2026-12-25"
 date: "2026-03-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -141,6 +141,8 @@ Check the actual route and work setup for a specific address, and get a current 
 ## The Community Layer
 
 The dated BSTC listings show places to meet builders in Canggu. Check the current event calendar before planning a visit.
+
+BSTC's January 2027 nights are cancelled. The [How I AI Edition 29 listing](/events/how-i-ai-edition-29) is for Wednesday 3 February 2027 at 6pm in Canggu. That date comes from the BSTC event listing checked 25 December 2026; confirm its current status and RSVP details before travelling. A coworking pass is separate from an event RSVP.
 
 - **BSTC events** include free networking dinners and How I AI builder nights. A hackathon is only planned, date TBA.
 - **Informal founder dinners** may be listed by organisers; check their dated calendar before assuming a recurring schedule.
