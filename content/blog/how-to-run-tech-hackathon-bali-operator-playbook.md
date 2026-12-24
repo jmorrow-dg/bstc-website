@@ -1,200 +1,134 @@
 ---
-title: "How to Run a Tech Hackathon in Bali: The Operator Playbook"
+title: "How to Plan a Tech Hackathon in Bali"
 slug: how-to-run-tech-hackathon-bali-operator-playbook
 date: "2026-04-16"
+updated: "2026-12-24"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-readTime: "10 min"
+readTime: "8 min"
 tags: ["hackathon", "bali", "events", "operator playbook", "community", "BSTC", "tech events"]
-excerpt: "The operator playbook for running a tech hackathon in Bali. Venue, sponsors, judging, prizes, food, AV, and the timeline that actually works. Drawn from our planning for a first BSTC hackathon."
+excerpt: "A planning checklist for a tech hackathon in Bali: purpose, date, venue, budget quotes, sponsors, food, judging and follow-up."
+keyTakeaways:
+  - "Define the participant outcome and format before asking venues and sponsors for quotes."
+  - "Confirm current holiday dates, venue hours, connection capacity and written supplier terms."
+  - "Build the budget from current local quotes for your chosen date and format."
+  - "This is a planning guide for a possible first BSTC hackathon, not a recap of one."
+faq:
+  - question: "Has BSTC already run a hackathon in Bali?"
+    answer: "This article is a planning framework for a possible first BSTC hackathon. It does not document a completed BSTC hackathon. Check the BSTC events calendar for announced events."
+  - question: "How much does a Bali hackathon cost?"
+    answer: "There is no reliable fixed price. Get dated written quotes for the venue, food, connectivity, equipment, staff, insurance, photography and prizes, then add a contingency before promising a budget."
+  - question: "How far ahead should I start planning?"
+    answer: "Work backwards from venue and supplier lead times, registration, sponsors and the date. Confirm Indonesian public holidays and local venue restrictions before publishing."
 seo:
-  title: "How to Run a Tech Hackathon in Bali (2026): Operator Playbook"
-  description: "The full operator playbook for running a tech hackathon in Bali: venue selection, sponsor outreach, judging panel, prize structure, food, AV, and the 8 week run-up timeline that works."
-  keywords: ["how to run hackathon bali", "bali hackathon", "tech hackathon indonesia", "organise hackathon bali", "hackathon operator playbook", "bali tech events", "BSTC hackathon"]
+  title: "Plan a Tech Hackathon in Bali | BSTC Guide"
+  description: "Plan a Bali tech hackathon with a practical checklist for format, venue, budget quotes, sponsors, food, judging and follow-up."
+  keywords: ["how to run hackathon bali", "bali hackathon", "tech hackathon indonesia", "organise hackathon bali", "hackathon operator playbook", "bali tech event planning"]
 ---
 
-# How to Run a Tech Hackathon in Bali: The Operator Playbook
+**A Bali hackathon starts with a clear participant outcome, a feasible format and written supplier quotes.** If you are choosing a 2027 date, check Indonesia's [official 2027 public-holiday schedule](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027): the government lists Nyepi on 8 March 2027 (checked 14 December 2026). Confirm local restrictions with your venue before publishing a date.
 
-A great hackathon in Bali takes 8 to 12 weeks of preparation, between USD $5,000 and $25,000 in budget depending on scale, and a clear answer to one question: what is this hackathon actually for?
+This is a planning framework for a *possible first BSTC hackathon*. It does not describe a BSTC hackathon that has already happened. Use actual local quotes for your date and format.
 
-This post is the operator playbook we built while planning a first BSTC hackathon. It is the version of this guide we wished existed when we started, and it pulls from conversations with operators who have run hackathons in Singapore, Jakarta, Ho Chi Minh City, and Berlin.
-
-If you are thinking about running a hackathon in Bali, this is the full sequence: what to decide first, who to call, what to budget, and the mistakes that have killed Bali hackathons before they shipped.
+For a shorter talk or founder meetup without teams, judging or prizes, use the [Bali tech-event hosting checklist](/blog/host-tech-event-bali-founder-checklist-2026).
 
 ## TL;DR
 
-- **Total prep time:** 8 to 12 weeks if you have never done one, 6 to 8 weeks once you have a template
-- **Realistic budget for 50 to 80 participants over 48 hours:** USD $8,000 to $18,000 all-in
-- **Hardest thing to lock:** sponsors. Start outreach week one.
-- **Single biggest decision:** the theme. A vague "general hackathon" attracts a vague crowd. A sharp theme attracts the right one.
-- **Most underrated cost:** food and beverage for 48 hours. Budget USD $40 to $70 per participant just for F&B.
+- Define the participant outcome and format before asking a venue for a quote.
+- Confirm room access, power, internet, food, accessibility and cancellation terms in writing.
+- Publish the rules, judging criteria and any prize terms before registration opens.
+- Distinguish a planned first event from a completed BSTC hackathon.
+- Use the current event calendar for actual dates; do not convert a planning guide into an RSVP.
 
-## Decide what the hackathon is for
+## A flexible planning sequence
 
-Every other decision flows from this. The four most common hackathon goals, in order of how often Bali events get them right:
+Work backwards from the date your venue and suppliers can actually support. Each checkpoint below depends on a written decision, not a fixed number of weeks.
 
-1. **Community building.** The point is to bring the local tech scene together, deepen relationships, and signal that the ecosystem is alive. Output quality matters less than attendance and energy.
-2. **Sponsor lead generation.** A sponsor (cloud platform, AI provider, fintech) wants to put their tools in front of 60+ engineers for two days. The point is qualified leads and developer mindshare.
-3. **Recruiting pipeline.** Sponsors or your own company want to identify top engineering talent. Judging and follow-up matter more than the projects themselves.
-4. **Genuine product breakthroughs.** Rare for a 48 hour event. Possible if you pick the theme carefully and run a slower 1 to 2 week format.
+| Checkpoint | What to have before moving on |
+| --- | --- |
+| Before announcing a date | A participant outcome and format, a venue hold with usable hours, a holiday and local-restriction check, and an owner for the budget. |
+| Before opening registration | Written venue and supplier terms, confirmed food and access details, conduct rules, a real capacity limit, and published judging and prize terms if they apply. |
+| Before participants arrive | A tested connection and demo setup, named people for registration and safety support, a fallback for submissions, and a way to tell registrants about changes. |
+| After the event | Verified attendance and project details, permission for any quotes or photos, supplier settlement, and an accurate recap if there is evidence to publish one. |
 
-Pick one primary goal. State it explicitly in your sponsor deck and your participant comms. Hackathons that try to be all four become none of them.
+If a checkpoint is incomplete, revise the date or format before making a public promise. The sections below give the questions behind each decision.
 
-For a first BSTC hackathon, goal 1 would come first: community building and signalling Bali's developer ecosystem to the wider region. Goal 2 (sponsor leads) would be secondary. Goals 3 and 4 are not on the table for a first edition.
+## Decide what participants should leave with
 
-## The 8 week run-up timeline
+Choose one primary purpose: meeting collaborators, building a prototype, testing a product idea, learning a tool or finding talent. Write down what a participant can reasonably finish in the time available. A brief for sponsors and judges should use the same outcome so people do not arrive with different expectations.
 
-This is the realistic sequence. Compress it at your own risk.
+Decide whether the event is a short in-person sprint, a multi-day build, or an online preparation period followed by a live demo. The format determines venue hours, food, internet capacity, staffing and whether overnight access is needed. A first edition can be small if that makes the experience easier to run well.
 
-### Week 8 (the start)
+## Check date and venue before announcing
 
-- Lock the date. Avoid Indonesian public holidays, Ramadan, and Nyepi. Avoid Bali Spirit Festival, Ubud Writers Festival, and major surf comp weekends if you want venue staff and participants to actually show up.
-- Decide the theme, format (48 hour vs 24 hour vs 1 week async + in-person finale), and target participant count
-- Draft the sponsor deck (1 page summary, 5 to 8 page full deck)
-- Start sponsor outreach. This always takes longer than expected.
+Ask a candidate venue for its written opening hours, maximum occupancy, accessibility, power capacity, backup arrangements, internet performance under concurrent load and cancellation terms. If you want overnight work, get explicit permission; a normal day-pass or event booking does not establish it. Visit during the hours the event would run.
 
-### Week 7
+Check the [official holiday calendar](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027) and ask about local ceremonies or noise restrictions. A room suitable for a talk may be unsuitable for a day of laptops, calls and demos. Ask the venue and qualified local advisers what permits, insurance and safety arrangements your format requires.
 
-- Lock the venue (see venue section below)
-- Confirm at least one anchor sponsor verbally
-- Open the participant signup landing page, with capacity cap
-- Publish the date and theme publicly (in the BSTC Telegram chat, on socials, in coworking space Slacks)
+For a starting list of workspaces, see our [Bali coworking comparison](/blog/best-coworking-spaces-bali-founders-2026). It is not a quote for a private event: contact the operator directly about availability and buyout terms.
 
-### Week 6
+## Build a budget from quotes
 
-- Confirm anchor sponsor with a deposit invoice paid
-- Sign the venue contract with deposit
-- Approach 5 to 8 secondary sponsors and 3 to 5 in-kind partners (food, drinks, swag)
-- Recruit 5 to 7 judges (mix of local founders, technical leaders, and one or two visiting names)
+Make a sheet with the quantity, supplier, tax, deposit, due date and cancellation rule for each line. Request dated quotes for:
 
-### Week 5
+| Line | Question to settle |
+|---|---|
+| Venue | What rooms and hours are included, and what happens if the date changes? |
+| Food and water | Who handles dietary needs, delivery times and late participants? |
+| Connectivity and power | What is tested capacity, and who supplies a backup? |
+| Audio and visual equipment | What is included, and who operates it during demos? |
+| People | Who covers registration, support, judging and cleanup? |
+| Documentation | Do you need photos, video, consent notices or a recap? |
+| Prizes and supplies | What is actually committed, and who delivers it? |
+| Insurance and permits | Which requirements apply to the venue and format? |
 
-- Confirm all judges in writing. Send them the brief.
-- Lock food vendors (more on this below). Confirm dietary requirements process.
-- Set up Discord or Telegram for participants. Start posting regular updates.
-- Order swag if doing it (T-shirts have a 3 to 4 week turnaround in Bali)
+Add a contingency to your own estimate. Do not advertise sponsor packages or prize amounts until the commitments and terms are real. The cost of a small day event and a multi-day overnight event will differ enough that a generic dollar range is misleading.
 
-### Week 4
+For a future BSTC event, joining and attendance remain free, and guests order and pay for their own food and drinks. A planning line for catering is not a promise of free meals. Publish only the food arrangement the organiser and venue have actually confirmed for that date.
 
-- Begin participant outreach push. This is when you realise you only have 25 signups and need 60.
-- Confirm AV vendor: stage, screen, mics, lighting, livestream gear if streaming
-- Order any prizes that need lead time (custom plaques, etc.)
+## Sponsors and partners
 
-### Week 3
+Show a prospective sponsor the event purpose, proposed audience, date, format and what you can deliver. Avoid promising a headcount or attendee data without a reliable registration method and a consent plan. Put contributions, payment dates, branding, speaking rights and cancellation terms in writing. Keep the event useful for participants even if a sponsor withdraws.
 
-- Final sponsor confirmations. Anyone who hasn't paid by now is not coming.
-- Detailed run-of-show document. Share with venue, AV, food, judges.
-- Send participant prep email: what to bring, schedule, expectations
-- Start posting on social to drive late signups
+A venue, food supplier or tool provider might contribute in kind. Confirm what is provided, when, and any conditions before treating it as part of the budget.
 
-### Week 2
+## Participant signup and communication
 
-- Walk-through at venue with the AV team
-- Confirm photographer and videographer
-- Pack day-of kit: badges, lanyards, signage, extension cords, gaffer tape, sharpies, sticky notes, whiteboard markers
-- Send judging brief and scoring rubric to all judges, in writing
+Publish a page that answers who the event is for, what they will build, the venue, access needs, start and end times, equipment to bring, food arrangements, conduct rules and how to contact the organisers. If capacity is limited, use a real registration cap and explain the waitlist. Do not call a venue's maximum occupancy an expected attendance figure.
 
-### Week 1
+Send a preparation note with the prompt, team rules, submission format and judging criteria. At the event, make the schedule and help point visible. Give participants a way to ask for access or safety support without addressing the whole room.
 
-- Daily Discord/Telegram updates to participants
-- Confirm food delivery times with vendors
-- Brief volunteers on roles: registration, food, AV, judging coordination, social media
-- Day before: walk through the entire run-of-show with the core team
+## Judging and demos
 
-### Hackathon weekend
+Tell judges what they are scoring before anyone builds. A simple rubric might cover usefulness to a named user, evidence from testing and quality of the demo. Set the same demo time for every team and decide in advance how ties and conflicts of interest are handled. Confirm each judge's availability and any compensation in writing.
 
-- Arrive at venue 3 hours before participants
-- Run your run-of-show
-- Sleep when you can
+If prizes include introductions, credits or services, secure those offers before publication and explain the conditions. Do not imply an investor meeting or funding decision is guaranteed.
 
-## Venue: where to actually host it in Bali
+## Rehearse the failure points
 
-Bali venue options for 50 to 100 person hackathons fall into four categories.
+Before people arrive, run one dry test with the actual equipment and a connection load that resembles the planned format. Ask who can restore sound or Wi-Fi, who can pause the programme, and whether a phone hotspot is sufficient for a demonstration rather than assuming it will cover every participant. Have a low-tech submission route if the presentation system fails. Confirm that the person holding venue keys or approving access will be on site for the full booked period.
 
-### Coworking spaces
+For multi-day formats, write down overnight access, supervision, transport home and the venue's safety responsibilities. Do not treat participant enthusiasm as consent to an unsafe schedule. Give each team a way to report a conduct problem privately and say who will act on it. If the venue has a capacity limit or local noise condition, design the schedule around it rather than hoping that a late demo will be exempt.
 
-The default option. Tropical Nomad, B Work, and Outpost (Ubud) have hosted the best community hackathons of the last few years. Pros: built-in fast wifi, power, decent kitchens, familiar with hosting events. Cons: most have a hard 9pm or 11pm cap, which complicates a true 48 hour overnight format.
+Keep a change log once the invitation is public. If a speaker, prize, venue or time changes, update the event page and tell registered people through the channel they used. A copy of the original listing helps resolve what was promised. These steps are part of the cost of the event and should have an assigned organiser, not an unowned last-minute task.
 
-**Pricing:** USD $1,500 to $4,500 for a full weekend buyout, depending on space and timing.
+## Write a truthful post-event recap
 
-### Hotels and resorts
+Ask participants what worked, share projects only with their consent, thank the venue and sponsors, and publish a factual recap if you have verified details and photo permissions. A recap should distinguish registrations from attendance and should not invent project outcomes. Bring interested builders to a current [BSTC event](/events) or the [community](/community) for follow-up.
 
-For larger budgets. The Stones (Legian), Como Uma Canggu, and a few Nusa Dua resorts have proper conference space, can do 24/7 access, and bundle catering. Pros: turnkey logistics. Cons: expensive, less character, harder to keep the energy high.
+To test interest in a future hackathon, [join BSTC](/join?src=blog-how-to-run-tech-hackathon-bali-operator-playbook-inline) and check the [events calendar](/events). A planned event should appear there with a date and venue before anyone treats it as scheduled.
 
-**Pricing:** USD $5,000 to $20,000 for a weekend with venue plus catering.
+## Frequently asked questions
 
-### Villa estates
+### Has BSTC already run a hackathon in Bali?
 
-For boutique hackathons of 25 to 40 people. Multi-villa compounds with a central event space can host smaller invite-only hackathons that double as a retreat. Best for a curated cohort, not an open community event.
+This article is a planning framework for a possible first BSTC hackathon. It does not document a completed BSTC hackathon. Check the BSTC events calendar for announced events.
 
-**Pricing:** USD $4,000 to $12,000 for a weekend including accommodation for organisers and judges.
+### How much does a Bali hackathon cost?
 
-### Cultural venues and warehouses
+There is no reliable fixed price. Get dated written quotes for the venue, food, connectivity, equipment, staff, insurance, photography and prizes, then add a contingency before promising a budget.
 
-The most interesting option, the most logistically complex. Bali has a few cultural venues and converted warehouses (the Loft Bali, Pirates Nest, several spaces in Pererenan and Tibubeneng) that can be rented out for events. Pros: distinctive vibe, often photogenic. Cons: you bring everything (wifi, AV, furniture, sometimes power upgrades).
+### How far ahead should I start planning?
 
-**Pricing:** USD $2,000 to $6,000 for venue, plus USD $2,000 to $4,000 in setup costs.
-
-For a first BSTC hackathon, we would lean toward a coworking space buyout in Canggu for the working hours and a separate venue for the closing ceremony.
-
-## Sponsors: how to actually land them
-
-Sponsor outreach is where most Bali hackathons get stuck. The pattern that works:
-
-1. **Lead with the audience, not the event.** Sponsors do not care that you are running a hackathon. They care about getting their tools in front of 60 mid-to-senior engineers in Southeast Asia. Quantify the audience.
-
-2. **Three sponsor tiers, clear deliverables.** Title sponsor (USD $5,000+), gold sponsor (USD $2,000), supporting sponsor (USD $500). Each tier with explicit deliverables: logo placement, demo slot, judging seat, swag inclusion, lead capture.
-
-3. **Approach the right type of sponsor.** Cloud providers (AWS, Google Cloud, Vercel) and AI infrastructure (Anthropic, OpenAI, smaller infra players) sponsor developer events readily. Local fintech and crypto companies sponsor for talent visibility. Your local coffee chain probably will not.
-
-4. **The realistic conversion rate:** 1 in 8 to 1 in 12 outreach contacts will commit. Outreach to 30 to 50 prospects to land 4 to 6 sponsors.
-
-5. **Send the invoice the same day they say yes.** A verbal yes that drags into a 4-week invoicing process becomes a no.
-
-## Food, prizes, and the small things that decide whether the hackathon is great
-
-### Food
-
-Budget USD $40 to $70 per participant for two full days. The format that works in Bali: catered lunch and dinner from 2 to 3 different local vendors (Hujan Locale, Crate, Warung Kolega, Mason for higher end), plus all-day coffee and snacks from a coworking partner.
-
-Common mistake: "we'll just order Gojek food when people are hungry." This works for 8 people, not 60. By hour 14, half the team has not eaten and morale crashes.
-
-### Prizes
-
-The prize pool is less important than most people think. A USD $5,000 cash prize is nice, but the most valuable prizes for community hackathons are:
-
-- An intro round to 3 to 5 local angel investors
-- 6 months of free credits from a serious cloud or AI sponsor
-- A featured slot at the next BSTC event
-- A trip to Singapore or Jakarta for a regional showcase
-
-For a first BSTC hackathon, the prize structure would lean on credit packages and intro rounds rather than cash, because the goal is community and ecosystem building.
-
-### Judging
-
-Five to seven judges. Mix of local founders, technical operators, and one or two visiting names. Each judge gets a brief in advance with the rubric and the time commitment (typically 4 to 6 hours including final pitches). Pay them a small honorarium or cover their meals and rides; they are giving up a weekend.
-
-### AV and livestream
-
-AV vendors in Bali have improved dramatically since 2024. For a stage with screen, sound, and basic lighting, budget USD $400 to $900 per day. For livestream, add USD $500 to $1,200 per day. Confirm vendor references from at least one event in the last 3 months.
-
-## The mistakes that have killed Bali hackathons before
-
-1. **Confirming sponsors verbally and never invoicing.** The sponsor changes priorities, the budget evaporates, you are 3 weeks out with USD $7,000 less than expected.
-2. **Underestimating wifi load.** 60 engineers all pushing to GitHub at the same time will saturate a 100 Mbps line. Confirm bandwidth and have a backup hotspot plan.
-3. **No food plan past dinner of day one.** Participants are still building at 2am with no snacks. Half leave to find Indomie at the warung. Energy collapses.
-4. **Judging that runs 90 minutes long.** Demos compressed from 5 minutes to 2 minutes mid-event. Final pitches feel rushed. Set the schedule, defend it.
-5. **No clear post-event follow-up.** Hackathon ends, everyone goes home, no shared Discord or follow-up. The community-building goal evaporates within a week.
-
-## What to do this week if you are planning a Bali hackathon
-
-1. **Decide the goal and the theme.** One of the four goals above. One sentence theme that you can put on a poster.
-2. **Pick a date and lock the venue.** Without a date, sponsors will not commit.
-3. **Draft the sponsor deck.** One page summary, five page full deck. State the audience, goal, and tier deliverables clearly.
-4. **Read the related guides:** [why Bali for startups](/blog/why-bali-for-startups) for the broader ecosystem context, and [the rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) for a sense of who is actually building locally.
-5. **Plug into the [BSTC community](/community)** for venue and sponsor referrals. Most of the venues and vendors above came from BSTC member recommendations.
-
-A great Bali hackathon is a flywheel for the entire ecosystem: founders meet engineers, sponsors discover talent, the wider region notices Bali as a serious tech hub.
-
-If you are running one yourself, share your prep notes back with the community. Every operator who has done this in Bali has wished for a playbook like this. Now there is one.
+Work backwards from venue and supplier lead times, registration, sponsors and the date. Confirm Indonesian public holidays and local venue restrictions before publishing.

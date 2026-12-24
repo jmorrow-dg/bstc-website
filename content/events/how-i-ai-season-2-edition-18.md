@@ -4,18 +4,18 @@ slug: how-i-ai-season-2-edition-18
 date: "2026-11-04"
 time: "18:00"
 endTime: "21:00" # from the Luma nf8gu11f and Meetup 317128078 listing, read 11 Nov 2026
+series: "how-i-ai"
 venue: Seoul Soul Project, Canggu
 type: how-i-build-with-ai
 status: upcoming
-capacity: 50
 announced: "2026-10-25T19:34:21+08:00"
 rsvpUrl: https://luma.com/nf8gu11f?utm_source=website
 coverImage: /images/photos/events/undated_bstc_night-05.jpg
 coverImageAlt: "An audience facing the screen during a talk at a past Bali Startup & Tech night"
-description: "How I AI is back at Seoul Soul Project, every Wednesday: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
+description: "Archived invitation for How I AI #18 on 4 November 2026 at Seoul Soul Project. The planned format included a Money Round, AI Intel Drop and Builder Spotlights."
 seo:
   title: "How I AI | Edition 18 | BSTC Bali"
-  description: "Wednesday 4 November at Seoul Soul Project, Canggu. Edition 18 of the weekly builder series about making money with AI. Free entry, dinner & drinks at the venue."
+  description: "How I AI #18 was listed for 4 November 2026 at Seoul Soul Project, Canggu. Archived invitation; free entry and guest-paid orders were listed."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -23,9 +23,9 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI is back.** After 17 editions at Seoul Soul Project, BSTC's weekly builder series is back, every Wednesday from 4 November.
+**How I AI, Edition 18.** The published invitation listed this builder night for Wednesday 4 November 2026 at Seoul Soul Project. It records a plan, not a verified recap.
 
-Locally hosted by Seoul Soul Project · Moderated by Bali Start-Up & Tech Community.
+Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
@@ -43,4 +43,8 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-Free entry. Please order dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/nf8gu11f?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+The published invitation offered free entry and asked guests to order and pay for their own food and drinks. This elapsed listing is not a current RSVP; see [upcoming BSTC events](/events) and [join the BSTC community](https://www.balistartupandtech.com/join?src=event-how-i-ai-season-2-edition-18-body) for current dates and the community chat.
+
+Previous edition: [How I AI: Edition #11](/events/how-i-ai-edition-11).
+
+Next confirmed edition: [browse the How I AI event record](/how-i-build-with-ai). Edition 19 was cancelled, so no event was held for it.

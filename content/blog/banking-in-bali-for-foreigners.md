@@ -182,4 +182,4 @@ Not on a visit visa or the E33G remote worker visa: Indonesia's immigration page
 
 ## Join BSTC
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-banking-in-bali-for-foreigners-inline). The Telegram community link arrives straight after you sign up, so you can ask which branch opened an account for someone last month. Free events are on the [events page](/events).
+Sign up at [balistartupandtech.com/join](/join?src=blog-banking-in-bali-for-foreigners-closing). The Telegram community link arrives straight after you sign up, so you can ask which branch opened an account for someone last month. Free events are on the [events page](/events).

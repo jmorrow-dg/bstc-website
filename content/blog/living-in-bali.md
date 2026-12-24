@@ -1,35 +1,35 @@
 ---
-title: "Living in Bali in 2026: An Honest Guide for Founders, Builders & Remote Workers"
+title: "Living in Bali: Founder Relocation Guide (2026)"
 slug: living-in-bali
+updated: "2026-12-16"
 date: "2026-06-08"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
-readTime: "12 min read"
+readTime: "7 min"
 tags: ["living in bali", "bali", "digital nomad", "remote work", "expat", "relocation", "canggu", "ubud"]
-excerpt: "What living in Bali is actually like in 2026 - the real costs, the honest pros and cons, where to live, visas, healthcare and how to settle in fast. Written by and for the founders, builders and remote workers who actually live here."
+excerpt: "A source-led relocation guide for founders in Bali: check current costs, visa activities, safety advice, workspaces and free BSTC events."
 keyTakeaways:
-  - "Living in Bali costs roughly $1,800-$6,500/month depending on lifestyle - most builders land around $3,000-$4,000 for a comfortable, productive setup."
-  - "The real draw isn't only cost: it's the density of founders and remote workers, year-round weather, and a surf-and-wellness lifestyle that's hard to replicate."
-  - "The honest downsides are traffic (especially Canggu), visa admin, variable infrastructure, and that serious healthcare means a short flight to Singapore."
-  - "Where you live matters most - Canggu and Pererenan for community, Ubud for focus, Uluwatu for surf, Sanur for quiet."
-  - "The single biggest unlock is plugging into a community on day one instead of figuring it all out alone."
+  - "Budget from dated local quotes and your own needs; there is no single reliable monthly figure for every founder."
+  - "Check the permitted activities of your visa with Indonesian Immigration before working remotely."
+  - "Read current official travel and health advice, then compare a workspace and a dated event."
+  - "BSTC joining and events are free; attendees pay for their own food and drinks."
 faq:
   - question: "Is Bali a good place to live?"
-    answer: "For founders, builders and remote workers, yes - it offers one of the best lifestyle-to-cost ratios in the world, a dense community of other operators, year-round tropical weather and a strong wellness culture. It's less suited to people who need top-tier healthcare on the island, hate traffic, or want a fast path to permanent residency."
+    answer: "That depends on your work, visa, health needs and budget. Test a neighbourhood and workspace on a short stay, check current official travel advice, and use dated local quotes before committing to a longer lease."
   - question: "What are the downsides or problems of living in Bali?"
-    answer: "The most common honest complaints are traffic (especially around Canggu), visa and bureaucracy admin, variable infrastructure (occasional power and internet drops), serious medical care requiring a flight to Singapore or Jakarta, scooter-accident risk, and rising prices from rapid development. None are deal-breakers for most residents, but they're real."
+    answer: "Plan for travel time, your visa conditions, connection reliability and healthcare access. Australian Government travel advice, checked 14 December 2026, recommends a high degree of caution in Indonesia and describes road, health and weather risks."
   - question: "How much does it cost to live in Bali per month?"
-    answer: "Roughly $1,800/month for a lean setup, around $3,500 for a comfortable lifestyle (where most builders sit), and $6,500+ for a senior-operator lifestyle with a large villa, car and staff. See our full cost-of-living breakdown for line-by-line numbers."
+    answer: "There is no reliable single monthly figure for every founder. Rent, food, transport, workspace, visa and insurance costs vary. Use dated quotes and the cost-of-living guide to build your own budget."
   - question: "Is it safe to live in Bali?"
-    answer: "Bali is generally very safe by global standards - violent crime is rare. The main real risks are scooter accidents, petty theft and ATM card skimming. Drive carefully, wear a helmet, use reputable ATMs, and carry good travel and medical-evacuation insurance."
+    answer: "Check current official advice for your nationality and circumstances. Australian Government advice, checked 14 December 2026, recommends a high degree of caution in Indonesia and describes crime, road, natural-disaster and health risks."
   - question: "Where is the best place to live in Bali?"
-    answer: "It depends on what you optimise for. Canggu and Pererenan have the highest founder and nomad density; Ubud is quieter and better for deep focus; Uluwatu (the Bukit) is the surf and lifestyle pick; Sanur is calmer and popular with families and longer-term residents."
+    answer: "Choose from actual commute, workspace, housing and healthcare options rather than a neighbourhood ranking. Canggu has BSTC's dated events; compare a short stay there with other areas before signing a longer lease."
   - question: "Can you work remotely from Bali legally?"
-    answer: "Yes. Most remote workers use a B211A visit visa for shorter stays or Indonesia's Remote Worker Visa (E33G) for longer ones, as long as you earn from a company based outside Indonesia. You only need a KITAS work permit if you're employed by an Indonesian entity such as your own PT PMA."
+    answer: "Check the exact activity against the current visa conditions. Indonesian Immigration describes E33G for eligible remote workers employed by a company outside Indonesia. C1 and C2 visit visas do not list remote work as a permitted activity in the official visa categories. Get qualified advice for your own case."
 seo:
-  title: "Living in Bali in 2026: Honest Pros, Cons, Costs & Where to Live"
-  description: "An honest 2026 guide to living in Bali for founders and remote workers - real costs, genuine pros and cons, the best neighbourhoods, visas, healthcare and how to settle in fast. By Bali's largest tech community."
+  title: "Living in Bali 2026: Pros, Cons, Costs, Where to Live"
+  description: "A source-led Bali relocation guide for founders: current visa rules, cost planning, safety advice, Canggu coworking and free BSTC events."
   keywords:
     - living in bali
     - living in bali pros and cons
@@ -41,136 +41,89 @@ seo:
     - bali expat life
 ---
 
-# Living in Bali in 2026: An Honest Guide
+Living in Bali can work for a founder who checks the practical conditions before committing: visa activities, housing, health cover, a reliable work setup and people to meet. On 14 December 2026, [Australian Government travel advice](https://www.smartraveller.gov.au/destinations/asia/indonesia) advised a high degree of caution for Indonesia and described health, road and weather risks. [Indonesian Immigration's E33G page](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G) describes a specific remote-worker route. Check the rules that apply to your nationality and circumstances.
 
-Most articles about living in Bali are written by people passing through for two weeks, or by businesses trying to sell you a villa, a visa, or a retreat. This one is different. It's written by the team behind Bali's largest tech community - founders, engineers and operators who actually live and build here - and it's deliberately honest about the trade-offs.
+If you are weighing up **living in Bali**, use this guide to plan a short test stay, gather dated quotes and decide whether the work setup and community fit you. Treat any monthly budget or neighbourhood ranking without an identified source as a starting question, not a promise.
 
-If you're a founder, builder or remote worker weighing up **living in Bali**, this is the practical, no-hype version: what it costs, what's genuinely great, what will frustrate you, where to live, and how to settle in without wasting your first three months.
+## Who Bali might suit
 
-## Who Bali is - and isn't - for
+A founder with a business that can operate from abroad may be able to test a Bali base while meeting other operators in person. The deciding factors are practical: permitted work on the relevant visa, a workable time zone, reliable connectivity, an affordable place to stay, and suitable healthcare and insurance. If any of those is critical to your business or health, verify it before signing a long lease.
 
-Bali works extraordinarily well for a specific kind of person: someone who earns in a strong currency from a remote or location-independent business, values lifestyle and community as much as raw productivity, and is comfortable trading some first-world infrastructure for sunshine, surf and a dense network of other builders.
+Bali is one option, not a universal fit. A short stay lets you measure your actual commute, connection, costs and working rhythm.
 
-It works less well if you need world-class healthcare on your doorstep, want a fast and certain path to permanent residency, can't tolerate traffic or bureaucracy, or rely on perfectly stable infrastructure for your work with zero tolerance for the occasional outage.
+## What living in Bali costs
 
-Most of our community sits firmly in the first group. If that's you, read on.
+There is no defensible single monthly figure for founders. Price a realistic stay from current quotes for accommodation, utilities, food, transport, workspace, visa fees, insurance and any dependants. Short stays and longer leases can have different terms, and your choices will move the total.
 
-## What it actually costs
+Use our [cost of living in Bali guide](/blog/cost-of-living-bali-founder-2026) as a checklist of categories, then replace its example figures with written quotes for your dates. For a workspace comparison, [BWork publishes Canggu passes and membership prices](https://bwork.id/membership/canggu/) and [PUCO publishes its current coworking options](https://pucorooftop.com/coworking-space/). Both were checked on 14 December 2026; check their sites again before paying.
 
-The honest range for **living in Bali** in 2026 is roughly **$1,800 to $6,500 a month**, depending entirely on how and where you live. Most builders in our community land around **$3,000 to $4,000** for a comfortable, productive life: a modern villa, premium coworking, good food and a real wellness routine.
+## Pros to test on a short stay
 
-We break this down line by line - villa, scooter, food, coworking, visa, healthcare and the costs the tourist guides always skip - in our companion guide:
+- **In-person introductions.** Check the [BSTC events calendar](/events) for a dated meetup and the [community page](/community) for joining details. Joining BSTC and attending its events are free; you pay for any food and drinks you order.
+- **Choice of work settings.** Compare a desk pass, your accommodation and a cafe during the hours you actually work. Ask about calls, power, opening hours and connection reliability.
+- **Regional working hours.** Bali uses WITA (UTC+8). Calculate the overlap with your customers and team, including their daylight-saving changes.
+- **Lifestyle.** Test the area where you would live rather than assuming a holiday routine will match a working week.
 
-**→ [The full cost of living in Bali breakdown (2026)](/blog/cost-of-living-bali-founder-2026)**
+## Frictions to plan for
 
-## The honest pros of living in Bali
+- **Travel time.** Map a real trip from a candidate home to your workspace and event venues at the hours you expect to travel.
+- **Visa conditions.** Match your planned activities to the current category on the [Indonesian Immigration site](https://www.imigrasi.go.id/). Do not assume a visitor permission covers remote work.
+- **Health and road risks.** The [Australian Government's Indonesia advice](https://www.smartraveller.gov.au/destinations/asia/indonesia), checked 14 December 2026, describes health care, insurance, traffic, crime and natural-hazard considerations. Use the official advice for your own nationality as well.
+- **Connection reliability.** Test the accommodation connection and a backup before making commitments that depend on video calls or large transfers.
+- **Variable expenses.** Confirm what a housing quote includes and how deposits, utilities and cancellations work.
 
-- **Lifestyle per dollar.** Few places on earth let you live this well - private-pool villa, daily good coffee, gym, massage, world-class food - for this little. The quality-to-cost ratio is the headline.
-- **Community density.** This is the underrated one. Bali has a genuinely high concentration of founders, engineers, indie hackers and remote operators. You will meet people building real things, in English, every week.
-- **Weather and environment.** Warm year-round, with a wet season roughly November to March. Beaches, rice fields, surf, jungle and volcanoes within an hour of each other.
-- **A built-in reset.** Surf, yoga, breathwork, sauna, the wellness culture is real and it makes the grind sustainable. Burnout is harder when a sunrise surf is part of your morning.
-- **Time-zone fit for Asia-Pacific.** Strong overlap with Australia, Singapore, Japan and the rest of Southeast Asia, with workable async overlap to Europe.
-- **Ease of arrival.** English is widely spoken in expat areas, visas-on-arrival and agents make the first stay simple, and the nomad infrastructure (coworking, villas, scooter rental) is mature.
+These are questions for a test stay and current sources, not a prediction about every neighbourhood or resident.
 
-## Problems with living in Bali (the honest cons)
+## Where to start looking
 
-No guide is complete - or trustworthy - without the downsides. These are the things our community complains about most:
+**Canggu and nearby areas** are useful to test if you want to attend the BSTC events listed on the calendar and compare local workspaces. Our [Canggu founder guide](/blog/canggu-founders-neighbourhood-guide) has a practical route for checking a desk and meeting other founders. **Ubud, Sanur and the Bukit** are other possible bases; compare the actual home-to-work journey, available workspaces and the services you need before choosing. A neighbourhood label alone does not tell you how long a commute will take.
 
-- **Traffic.** This is the number-one frustration, especially in and around Canggu. A 5km trip can take 30 minutes at the wrong time of day. It's getting worse as the island develops.
-- **Visa and bureaucracy admin.** Visa runs, extensions, and the general friction of Indonesian bureaucracy are a real time tax. Use a good agent and it's manageable, but it never fully disappears.
-- **Healthcare ceiling.** Routine and minor care is good and cheap (clinics like BIMC and Siloam are solid). But for anything serious, the standard play is to fly to Singapore or Jakarta. Comprehensive insurance with medical evacuation isn't optional.
-- **Infrastructure variability.** Occasional power cuts, water issues and internet drops happen. Most serious builders mitigate with a good-villa fibre connection plus a coworking membership, and increasingly a Starlink unit as backup.
-- **Scooter risk.** Scooters are the default way to get around and accidents are common. Wear a helmet, don't ride drunk, and respect that the roads are chaotic.
-- **Rapid development and rising prices.** Bali is booming, which means construction noise, more traffic, and prices that creep up year over year. The Bali of 2026 is busier and pricier than the Bali of 2020.
-- **Distance.** It's a long way from the US and Europe. Factor in long-haul flights and jet lag if your customers, investors or family are there.
-- **The "Bali belly" and adjustment period.** Most people have a stomach-adjustment week. Tap water isn't drinkable. These are minor but real.
+The [coworking guide](/blog/best-coworking-spaces-bali-founders-2026) helps you compare pass terms. Check each operator's current location and prices directly; venues and memberships change.
 
-If you go in clear-eyed about these, none are deal-breakers. If you go in expecting a frictionless paradise, you'll be disappointed.
+## Visa and work permissions
 
-## Where to live in Bali
+[Indonesian Immigration describes the E33G visa](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G) for eligible remote workers employed by a company outside Indonesia. Eligibility and permitted activities depend on the visa and your facts. The [Bali visa guide](/blog/indonesia-startup-visa-guide) links the official categories and explains why C1 and C2 visitor permissions should not be treated as a remote-work route. Check the current official conditions or obtain qualified advice before working or applying.
 
-Where you base yourself matters more than almost anything else. The island's zones have genuinely different personalities:
+Company formation and tax are separate decisions. Our [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) and [tax guide](/blog/bali-founder-tax-guide-2026) identify questions to take to qualified advisers. Neither a community event nor a general guide can decide your residence or tax position.
 
-- **Canggu** - the centre of gravity for founders and nomads. Highest density of community, coworking and cafes; also the most traffic and the busiest. Start here if your priority is meeting people.
-- **Pererenan & Berawa** - just west and around Canggu, quieter and increasingly where people move once Canggu feels too hectic. A good balance of calm and proximity.
-- **Ubud** - inland, green, wellness-focused, and noticeably calmer. The pick if you optimise for deep focus over scene. About 45-60 minutes from the Canggu hub, so you tend to choose one or the other.
-- **Uluwatu / The Bukit** - the surf-and-lifestyle choice on the southern peninsula. Spread out, dramatic clifftops, a fast-growing scene of its own.
-- **Sanur** - on the east coast, calmer and flatter, popular with families and longer-term residents who want less party energy.
+## Health, safety and practical setup
 
-For a deeper, founder-focused look at the main hub, see our **[Canggu neighbourhood guide](/blog/canggu-founders-neighbourhood-guide)**, and for where to actually work, the **[best coworking spaces in Bali](/blog/best-coworking-spaces-bali-founders-2026)**.
+Read current official travel advice before booking, and ask an insurer whether the activities and care you need are covered. Confirm access to suitable care for any existing condition. If you plan to ride, check licence and insurance requirements and take road conditions seriously; the [Australian advice](https://www.smartraveller.gov.au/destinations/asia/indonesia) covers road risks. Test a mobile-data backup for your work and confirm the accommodation's connection before a longer commitment.
 
-## Visas and working legally
+For arrival tasks such as phone registration and local payments, use the [first-week checklist](/blog/new-to-bali-first-week-checklist) and verify its linked official sources against your travel date.
 
-You can live and work remotely from Bali legally - you just need to pick the right visa for your situation. The short version:
+## A first-month test plan
 
-- **B211A visit visa** - the common starting point; 60 days, extendable to ~180. Good for testing the waters.
-- **[Remote Worker Visa (E33G)](/blog/indonesia-startup-visa-guide)** - Indonesia's "digital nomad visa" for people earning from a company based outside Indonesia; longer stays without repeated extensions.
-- **KITAS** - a work/stay permit sponsored by an Indonesian company (your [PT PMA](/blog/pt-pma-indonesia-founder-playbook-2026)); for those committing long-term.
-- **Second Home & Golden Visas** - longer-term options for those with savings or investment.
+1. **Check eligibility before travel.** Confirm the official visa conditions, travel advice, insurance and any health requirements that apply to you.
+2. **Gather dated quotes.** Price accommodation, a workspace pass, transport, food and the less visible costs in your own budget.
+3. **Try the actual routine.** Work from the proposed area, make calls, test a backup connection and time your commute.
+4. **Meet people.** Choose a current [BSTC event](/events) and introduce yourself; joining and attendance are free, with food and drinks at your own cost.
+5. **Commit when the evidence fits.** Compare the actual stay with your budget and business needs before agreeing to a longer lease.
 
-The full walkthrough, including company setup (PT PMA vs offshore) and tax, is here:
-
-**→ [The Bali visa guide for digital nomads and founders](/blog/indonesia-startup-visa-guide)**
-
-Tax is its own topic, and it depends on where you live and how your business is structured. Our [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) covers residency and the structures founders in our community use, and the [PT PMA setup playbook](/blog/pt-pma-indonesia-founder-playbook-2026) covers setting up an Indonesian company.
-
-## The practical stuff: health, safety, connectivity, getting around
-
-- **Connectivity.** Good villas come with fibre (often Biznet). Pair it with a coworking membership for redundancy, and consider Starlink if your work can't tolerate any downtime. Mobile data is cheap and widely available.
-- **Getting around.** Most people ride a scooter ($60-100/month). Ride-hailing apps (Gojek, Grab) are cheap and easy. For comfort or family life, rent a car, with or without a driver.
-- **Healthcare.** Use international-standard clinics for routine care and carry insurance with medical evacuation for anything serious. Don't skip this line item.
-- **Safety.** Generally very safe. The real risks are road accidents and petty theft, not violent crime. Use reputable ATMs to avoid card skimming.
-- **Time zone.** Bali runs on WITA, UTC+8, all year with no daylight saving ([timeanddate.com](https://www.timeanddate.com/worldclock/indonesia/denpasar), checked 29 November 2026). Because other places change their clocks, the gap moves: from 1 November 2026 Bali is 13 hours ahead of New York ([Worldometer](https://www.worldometers.info/time/new-york-city-ny-usa/)) until 14 March 2027, 7 hours ahead of Berlin ([Worldometer](https://www.worldometers.info/time/berlin-germany/)) until 28 March 2027, and 3 hours behind Sydney ([Worldometer](https://www.worldometers.info/time/sydney-australia/)) until 4 April 2027 (all checked 29 November 2026). 9 AM in Berlin is 4 PM in Bali, which makes for a good afternoon overlap.
-
-## How to settle in fast (your first 30 days)
-
-The biggest mistake people make is trying to figure Bali out alone. The locals-who-arrived-six-months-ago know everything you need - the honest villa prices, the good visa agent, the reliable doctor, where the founders actually work - and they'll tell you if you ask.
-
-A simple first-month playbook:
-
-1. **Stay flexible for the first two weeks.** Book a month somewhere central (Canggu or Pererenan) before signing a longer lease anywhere.
-2. **Plug into the community on day one.** Don't wait until you're "settled." The fastest path to a good life here is people.
-3. **Sort the basics in week one** - scooter, SIM, [coworking](/blog/best-coworking-spaces-bali-founders-2026) trial, a go-to warung and cafe.
-4. **Test, then commit.** Try a couple of neighbourhoods and coworking spaces on short passes before locking in.
-5. **Get your visa and insurance right** before you overstay or get caught underinsured.
-
-For the dated, step-by-step version (arrival card, tourist levy, SIM and phone registration, money, getting around and where to meet people), use the [first-week checklist for new arrivals](/blog/new-to-bali-first-week-checklist).
-
-## Build your Bali life with people who've done it
-
-Everything above is the short version of conversations that happen every day inside our community. If you're moving to Bali - or already here - the single highest-leverage thing you can do is meet the people already building the life you want.
-
-- Come to the next **[BSTC Networking Night](/events)** and meet 60-80 founders in person.
-- Join the **[BSTC community](/community)** and ask your real questions - villa prices, visa agents, doctors, coworking - to people who answered them last month.
-- Read the companion guides on the **[cost of living in Bali](/blog/cost-of-living-bali-founder-2026)**, **[visas](/blog/indonesia-startup-visa-guide)**, and **[why founders are choosing Bali](/blog/why-bali-for-startups)**.
-
-Go deeper:
-
-- **Visas:** [Bali digital nomad and founder visa guide](/blog/indonesia-startup-visa-guide)
-- **Tax:** [Bali founder tax guide](/blog/bali-founder-tax-guide-2026)
-- **Company setup:** [PT PMA playbook for founders](/blog/pt-pma-indonesia-founder-playbook-2026)
-- **Cost of living:** [real monthly numbers from founders and builders](/blog/cost-of-living-bali-founder-2026)
-- **Coworking:** [best coworking spaces in Bali](/blog/best-coworking-spaces-bali-founders-2026)
-- **Money and banking:** [cards, Wise, QRIS and local accounts](/blog/banking-in-bali-for-foreigners)
-
-Living in Bali isn't a frictionless paradise, and anyone who tells you it is, is selling something. But for thousands of founders and builders in 2026, the honest math - lifestyle, cost, community, environment - adds up. If you do it with the right people around you, it's hard to beat.
+For next steps, see the [Bali visa guide](/blog/indonesia-startup-visa-guide), [Canggu founder guide](/blog/canggu-founders-neighbourhood-guide) and [coworking comparison](/blog/best-coworking-spaces-bali-founders-2026). Browse the [BSTC community](/community) and [join for free](/join?src=blog-living-in-bali-next-steps) if you want to meet other builders at a current event.
 
 ## Frequently asked questions
 
 ### Is Bali a good place to live?
-For founders, builders and remote workers, yes - it offers one of the best lifestyle-to-cost ratios in the world, a dense community of other operators, year-round tropical weather and a strong wellness culture. It's less suited to people who need top-tier healthcare on the island, hate traffic, or want a fast path to permanent residency.
+
+That depends on your work, visa, health needs and budget. Test a neighbourhood and workspace on a short stay, check current official travel advice, and use dated local quotes before committing to a longer lease.
 
 ### What are the downsides or problems of living in Bali?
-The most common honest complaints are traffic (especially around Canggu), visa and bureaucracy admin, variable infrastructure (occasional power and internet drops), serious medical care requiring a flight to Singapore or Jakarta, scooter-accident risk, and rising prices from rapid development. None are deal-breakers for most residents, but they're real.
+
+Plan for travel time, your visa conditions, connection reliability and healthcare access. [Australian Government travel advice](https://www.smartraveller.gov.au/destinations/asia/indonesia), checked 14 December 2026, recommends a high degree of caution in Indonesia and describes road, health and weather risks.
 
 ### How much does it cost to live in Bali per month?
-Roughly $1,800/month for a lean setup, around $3,500 for a comfortable lifestyle (where most builders sit), and $6,500+ for a senior-operator lifestyle with a large villa, car and staff. See our [full cost-of-living breakdown](/blog/cost-of-living-bali-founder-2026) for line-by-line numbers.
+
+There is no reliable single monthly figure for every founder. Rent, food, transport, workspace, visa and insurance costs vary. Use dated quotes and the [cost-of-living guide](/blog/cost-of-living-bali-founder-2026) to build your own budget.
 
 ### Is it safe to live in Bali?
-Bali is generally very safe by global standards - violent crime is rare. The main real risks are scooter accidents, petty theft and ATM card skimming. Drive carefully, wear a helmet, use reputable ATMs, and carry good travel and medical-evacuation insurance.
+
+Check current official advice for your nationality and circumstances. [Australian Government advice](https://www.smartraveller.gov.au/destinations/asia/indonesia), checked 14 December 2026, recommends a high degree of caution in Indonesia and describes crime, road, natural-disaster and health risks.
 
 ### Where is the best place to live in Bali?
-It depends on what you optimise for. Canggu and Pererenan have the highest founder and nomad density; Ubud is quieter and better for deep focus; Uluwatu (the Bukit) is the surf and lifestyle pick; Sanur is calmer and popular with families and longer-term residents.
+
+Choose from actual commute, workspace, housing and healthcare options rather than a neighbourhood ranking. Canggu has [BSTC's dated events](/events); compare a short stay there with other areas before signing a longer lease.
 
 ### Can you work remotely from Bali legally?
-Yes. Most remote workers use a B211A visit visa for shorter stays or Indonesia's Remote Worker Visa (E33G) for longer ones, as long as you earn from a company based outside Indonesia. You only need a KITAS work permit if you're employed by an Indonesian entity such as your own PT PMA.
+
+Check the exact activity against the current visa conditions. [Indonesian Immigration describes E33G](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G) for eligible remote workers employed by a company outside Indonesia. C1 and C2 visit visas do not list remote work as a permitted activity in the [official visa categories](https://www.imigrasi.go.id/wna/daftar-visa-indonesia). Get qualified advice for your own case.

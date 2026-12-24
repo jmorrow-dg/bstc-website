@@ -7,14 +7,13 @@ endTime: "20:30" # from the Meetup 313760697 listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
 status: completed
-capacity: 80
-rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/
+rsvpUrl: https://www.meetup.com/bali-start-ups-tech-community/events/313760697/
 coverImage: /images/photos/events/undated_bstc_canggu-crowd-garden.jpg
-coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
-description: "Our 37th community networking drinks & dinner. The room where Bali's best founders, engineers, and VCs come together. Monthly at Yema Kitchen, Canggu. Free entry, real connections, zero pitching."
+coverImageAlt: "People seated and standing in a garden facing a screen at a past Bali Startup & Tech night"
+description: "The 37th community networking drinks and dinner was listed for 18 June 2026 at Yema Kitchen, Canggu. The invitation offered free entry and guest-paid orders."
 seo:
-  title: "BSTC Networking Drinks & Dinner #37: June 2026 | Bali Tech Events"
-  description: "Join 40-80 founders, engineers, and VCs at BSTC's flagship monthly networking night in Canggu, Bali on Thursday 18 June 2026. Free entry, open mic, high-signal connections."
+  title: "BSTC Networking Drinks & Dinner #37: June 2026"
+  description: "Archived Meetup invitation for BSTC Networking Drinks & Dinner #37, 18 June 2026 at Yema Kitchen, Canggu. Free entry; guest-paid orders."
   keywords:
     - Bali networking event
     - tech meetup Bali
@@ -23,30 +22,29 @@ seo:
     - Bali tech event June 2026
 ---
 
-# Networking Drinks & Dinner — Edition #37
+The 37th BSTC networking drinks and dinner was listed for **18 June 2026, 6:30 to 8:30 PM**, at Yema Kitchen, Canggu. The invitation offered free entry and asked guests to pay for their own food and drinks. The published listing describes the planned format, not a verified account of attendance or proceedings.
 
-Our flagship monthly networking night returns for its **37th edition**. Every month, 40–80 founders, engineers, investors, and operators gather at Yema Kitchen in Canggu for the highest-signal networking event in Bali.
+Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-## What to Expect
+## Advertised format
 
-**6:00 PM** — Doors open. Grab a drink. Find your name tag.
+The [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/events/313760697/), checked 14 December 2026, advertised a quick open mic, a couple of short founder talks and informal networking. It did not report how many people attended or publish a post-event recap.
 
-**6:30 PM** — Welcome from the host. Quick housekeeping: *"No hard selling. Signal over noise. Builder-first."*
+## Who it was for
 
-**6:40 PM** — Open-mic intros. 60 seconds each. Name, what you're building, what you need.
-
-**7:10 PM** — Open networking. The host floats, makes introductions, connects the right people. This is where the magic happens.
-
-**8:00 PM** — Close. Thank the venue. Tease next month's event.
-
-## Who's in the Room
-
-On any given night you're rubbing shoulders with ex-Facebook and Amazon engineers, unicorn startup founders, local entrepreneurs, developers, solopreneurs, indie hackers, government representatives, and tech investors. The conversations are substantive. The connections are genuine.
+The invitation was open to founders, builders, operators and other people interested in Bali's tech community. See the [current BSTC events calendar](/events) for upcoming dates and venues.
 
 ## The Rules
 
 - **No hard selling.** No cornering people with pitches.
-- **60-second intros.** Keep it tight. Respect the room's time.
-- **Signal > noise.** Every conversation should add value.
+- **Short introductions.** The listing offered an open mic and short founder talks.
 
-**Free entry. Always.** RSVP on Meetup to secure your spot.
+The invitation offered free entry and asked guests to pay for their own food and drinks.
+
+## More in this series
+
+Browse other [event listings](/events). The earlier May page was unpublished; its event record is source needed.
+
+Later listed edition: [Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39](/events/networking-drinks-dinner-canggu-39).
+
+[Join BSTC for free](/join?src=event-flagship-networking-night-june-2026-archive) for community and event updates.

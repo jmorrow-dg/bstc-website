@@ -1,21 +1,20 @@
 ---
-title: "Bali Startup and Tech Networking Drinks & Dinner - Canggu #39"
+title: "Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39"
 slug: networking-drinks-dinner-canggu-39
 date: "2026-11-12"
 time: "18:30"
 endTime: "22:00" # from the Luma 43kdn9aw listing, read 11 Nov 2026
 venue: Yema Kitchen, Canggu
 type: networking
-status: upcoming
-capacity: 80
+status: upcoming # archived invitation; elapsed date renders as past without proof of occurrence
 announced: "2026-10-25T19:34:21+08:00"
 rsvpUrl: https://luma.com/43kdn9aw?utm_source=website
 coverImage: /images/photos/events/2024-11_bstc_packed-house.jpg
 coverImageAlt: "A packed room at a past Bali Startup & Tech night in Canggu"
-description: "Our 39th community networking drinks & dinner at Yema Kitchen, Canggu. Real founders, builders and operators in Bali. A quick open mic, a couple of short founder talks, then easy, no-pressure networking. Free, new faces welcome."
+description: "Archived invitation for BSTC Networking Drinks & Dinner #39 on 12 November 2026 at Yema Kitchen, Canggu. The listing planned an open mic, founder talks and networking."
 seo:
-  title: "Bali Startup and Tech Networking Drinks & Dinner - Canggu #39 | Bali Tech Events"
-  description: "Thursday 12 November, 6:30pm at Yema Kitchen, Canggu. Join Bali's founders, engineers and operators at BSTC's 39th networking drinks & dinner. Free entry, zero pitching."
+  title: "BSTC Networking Drinks & Dinner, Canggu #39"
+  description: "Archived Luma invitation for BSTC Networking Drinks & Dinner #39, 12 November 2026 at Yema Kitchen, Canggu. Free entry; guest-paid orders."
   keywords:
     - Bali networking event
     - tech meetup Bali
@@ -23,17 +22,22 @@ seo:
     - founder meetup Southeast Asia
 ---
 
-Our 39th Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 12 November 2026 at Yema Kitchen, Canggu. Free to attend. New faces welcome.
+The archived invitation listed BSTC Networking Drinks & Dinner #39 for 6:30 PM on Thursday 12 November 2026 at Yema Kitchen, Jl. Tanah Barak No.31, Canggu. Entry was free; the published plan welcomed new faces.
 
-**Who's in the room:** real founders, builders and operators in Bali. Indie hackers, agency owners, solo devs, digital nomads and a few investors, all genuinely shipping something. No suits, no hard pitches.
+## Who the invitation addressed
 
-**How the night runs:** relaxed by design. A quick open mic session with a couple of short founder talks (the real story and learnings behind what they're building), then the rest of the night is yours for easy, no-pressure networking.
+The invitation addressed founders, builders and operators in Bali, including indie hackers, agency owners, solo developers, digital nomads and investors. It asked guests to leave hard pitches out.
 
-**The rules:**
+## Published plan for this Canggu dinner
+
+The published plan called for a relaxed format: a quick open mic, a couple of short founder talks about what they were building and learning, and open networking afterward.
+
+## Community ground rules
+
 - No hard selling
 - 60-second intros max
 - Signal > Noise
 
-Hosted at Yema Kitchen, Canggu · Moderated by Bali Start-Up & Tech Community.
+Locally hosted by Yema Kitchen · Moderated by Bali Startup & Tech Community.
 
-Free entry. [RSVP on Luma](https://luma.com/43kdn9aw?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+The [archived Luma listing](https://luma.com/43kdn9aw) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The open mic and talks above describe the planned format, not a verified recap. The [next listed Canggu dinner, #40](/events/networking-drinks-dinner-canggu-40), is also archived. See [upcoming BSTC events](/events) and [join the community](/join?src=event-networking-drinks-dinner-canggu-39-archive) for current dates.
