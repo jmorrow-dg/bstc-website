@@ -217,7 +217,6 @@ export const CITY_COMPARISONS: CityComparison[] = [
       "Lifestyle leverage that makes long founder cycles sustainable",
     ],
     whyChooseCity: [
-      "Highest English fluency in Southeast Asia (arguably higher than Singapore)",
       "Deep engineering and operations talent pool at US-competitive quality",
       "Lower cost of living than Bali while maintaining professional infrastructure",
     ],
