@@ -1,7 +1,7 @@
 ---
 title: "Singapore VC Routes for Southeast Asian Founders"
 slug: singapore-vcs-guide-southeast-asia-founders-2026
-updated: "2026-12-16"
+updated: "2026-12-24"
 date: "2026-04-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -12,7 +12,7 @@ excerpt: "A source-led guide to checking regional VC fit, official application r
 keyTakeaways:
   - "Check each fund's current stage, geography and application route on its own site."
   - "Published programme terms are not a promise of investment or a typical cheque for your company."
-  - "Source needed for the older guide's VC cheque table, success rates and member deal claims."
+  - "No fund-by-fund cheque comparison, success rate or BSTC member deal is verified here."
 seo:
   title: "Singapore VC Routes for SEA Founders | BSTC"
   description: "Check published VC criteria and application routes for Southeast Asian startups, prepare a source-led pitch and meet founders at free BSTC events in Bali."
@@ -21,14 +21,14 @@ faq:
   - question: "Can a founder based in Bali apply to a regional VC?"
     answer: "Check the fund's current geography and company criteria. Surge says it accepts applications on a rolling basis and describes founders building for India and Southeast Asia. A Bali address alone does not establish eligibility or investment."
   - question: "How much will a Singapore VC invest in my startup?"
-    answer: "There is no reliable universal cheque size. Programme terms, stage and deal structure differ, and the older ranges in this guide were unsourced. Read the fund's own current terms and discuss any offer with qualified advisers."
+    answer: "There is no reliable universal cheque size. Programme terms, stage and deal structure differ, and this guide has no verified fund-by-fund cheque table. Read the fund's own current terms and discuss any offer with qualified advisers."
   - question: "Where can I pitch a startup while based in Bali?"
     answer: "Use a fund's official application or contact route for a formal investment conversation. BSTC events in Canggu are free founder gatherings with a no-hard-selling rule, not VC pitch nights. Check the events calendar for the next community date."
 ---
 
 A Bali founder looking at **Singapore VCs** should begin with fund fit and a current application route, not a generic cheque-size chart. On 16 December 2026, [Surge by Peak XV's FAQ](https://surge.peakxv.com/faqs) said applications were open on a rolling basis and described its own selection criteria. [Jungle Ventures' First Cheque page](https://jungle.vc/first-cheque) described a founder meeting and research process for second-time founders and seasoned operators. Those primary sources show how two programmes describe their own approach; neither predicts what any founder will raise.
 
-The older version of this guide listed many named funds, cheque ranges, revenue bars, response rates and BSTC member deals without dated source records. **Source needed** for those claims. This version concentrates on what a founder can verify before applying. For the dated regional market picture, read the [2026 Southeast Asia VC funding guide](/blog/state-of-southeast-asia-venture-capital-2026); for angel-network routes, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
+This guide concentrates on each fund's published route and criteria. It does not verify a typical cheque, response rate or private BSTC member deal for any named fund. For the dated regional market picture, read the [2026 Southeast Asia VC funding guide](/blog/state-of-southeast-asia-venture-capital-2026); for angel-network routes, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
 
 ## First, choose the right investor type
 
@@ -52,7 +52,7 @@ These examples have public pages that founders can check. They are **not** a ran
 | **Jungle Ventures, First Cheque** | Says it partners with second-time founders and seasoned operators at idea, pre-seed or seed stage; describes founder meetings, industry research and conversations with potential customers or stakeholders | [First Cheque](https://jungle.vc/first-cheque) |
 | **East Ventures** | Its site invites founders to submit a pitch; an investment explainer describes contact through its team or website | [East Ventures](https://east.vc/) and [investment approach](https://east.vc/news/insights/east-ventures-way-of-investing) |
 
-The older guide named many additional firms. **Source needed** for each firm's current stage, active application route, cheque size, relationship with a Bali startup and any assertion that BSTC members have raised from it. Do not treat an old directory as a live investor list.
+The table is limited to the published routes checked for this guide. It does not verify each fund's current stage, likely cheque, relationship with a Bali startup or any BSTC member investment. Check a fund's own current site before applying.
 
 ## What to prepare before applying
 
@@ -64,17 +64,17 @@ Use the fund's own form as the checklist. The [Surge application](https://surge.
 - **Traction:** distinguish actual use or revenue from projections; the official form allows pre-launch applicants to state that traction is not yet available.
 - **Funding question:** explain what milestone you seek to reach and what help you are requesting.
 
-The older article presented fixed revenue thresholds for each stage. **Source needed** for those bands, and they should not be used as universal criteria. [Surge's FAQ](https://surge.peakxv.com/faqs) explicitly says some founders apply at an idea stage, while a different fund may set a different bar.
+Use the fund's published criteria instead of a universal revenue band. [Surge's FAQ](https://surge.peakxv.com/faqs) explicitly says some founders apply at an idea stage, while a different fund may set a different bar.
 
 ## How to assess the terms and a proposed cheque
 
-Do not infer your likely cheque from another company's round. The previous table of pre-seed, seed, Series A and growth ranges was unsourced, as were the individual fund amounts. **Source needed** for any figure that would appear in a current comparison.
+Do not infer your likely cheque from another company's round. No current, comparable fund-by-fund cheque figures have been verified for this guide; assess a specific proposed offer on its own terms.
 
 When an actual investor expresses interest, ask what instrument is proposed, how ownership and governance work, what conditions precede payment, and whether follow-on funding is an option or only a possibility. Discuss the documents with a qualified lawyer and financial adviser in the relevant jurisdiction. A public programme page can help you frame questions, but the signed documents govern your company.
 
 ## Warm introductions and formal applications
 
-A useful introduction can help a founder learn whether a fund fits. It is not a required route for every fund. [Surge publishes an application form](https://surge.peakxv.com/apply), while [East Ventures invites pitch submissions](https://east.vc/). Check the current route and follow its instructions. The older guide's cold-outreach conversion rate and warm-intro percentages are **source needed** and are not repeated here.
+A useful introduction can help a founder learn whether a fund fits. It is not a required route for every fund. [Surge publishes an application form](https://surge.peakxv.com/apply), while [East Ventures invites pitch submissions](https://east.vc/). Check the current route and follow its instructions. Neither route establishes a general cold-outreach or warm-introduction conversion rate.
 
 For an introduction, make the ask specific: company, customer, stage, why this fund's published focus fits, and what question you want answered. If a founder offers an introduction, let them choose whether to make it. Avoid treating a community directory or event attendance as an investor endorsement.
 
@@ -82,7 +82,7 @@ For an introduction, make the ask specific: company, customer, stage, why this f
 
 The strongest preparation is the fund's actual question set. For example, the [Surge form](https://surge.peakxv.com/apply) asks what the company does in one sentence, which problem it solves, what is distinctive and why the team can build it. Prepare concise, evidence-led answers. A deck or demo is a supporting document, not a substitute for the underlying proof.
 
-The old guide specified slide counts, meeting conversion rates, standard runway and how long a raise should take. **Source needed** for treating any of those as a universal rule. Use your company's actual plan and the investor's instructions instead.
+Use your company's actual plan and the investor's instructions to decide deck length, runway assumptions and timing. This guide has no verified universal slide count, meeting conversion rate or fundraising duration.
 
 ## Common mistakes to avoid
 
@@ -94,9 +94,9 @@ The old guide specified slide counts, meeting conversion rates, standard runway 
 
 ## The Bali location question
 
-A founder can live in Bali and research regional capital routes, but eligibility depends on the particular investor and the company, customer and legal structure. The older guide said BSTC members had closed rounds with named funds while based in Bali. **Source needed** for those private deal claims, so no firm is presented as a confirmed BSTC investor here.
+A founder can live in Bali and research regional capital routes, but eligibility depends on the particular investor and the company, customer and legal structure. No private BSTC member deal with a named fund has been verified for this guide, so no firm is presented as a confirmed BSTC investor here.
 
-If travel is needed for a meeting, the investor can tell you. The old guide's fixed travel and fundraising timeline was an anecdotal pattern without a record; plan around your own process rather than treating it as a rule.
+If travel is needed for a meeting, the investor can tell you. Plan timing around your own process and the fund's instructions; this guide has no verified fixed travel or fundraising timeline.
 
 ## Next steps for a Bali founder
 
@@ -108,7 +108,7 @@ Begin with the source table above. Pick a fund whose official criteria match you
 Check the fund's current geography and company criteria. Surge says it accepts applications on a rolling basis and describes founders building for India and Southeast Asia. A Bali address alone does not establish eligibility or investment.
 
 ### How much will a Singapore VC invest in my startup?
-There is no reliable universal cheque size. Programme terms, stage and deal structure differ, and the older ranges in this guide were unsourced. Read the fund's own current terms and discuss any offer with qualified advisers.
+There is no reliable universal cheque size. Programme terms, stage and deal structure differ, and this guide has no verified fund-by-fund cheque table. Read the fund's own current terms and discuss any offer with qualified advisers.
 
 ### Where can I pitch a startup while based in Bali?
 Use a fund's official application or contact route for a formal investment conversation. BSTC events in Canggu are free founder gatherings with a no-hard-selling rule, not VC pitch nights. Check the events calendar for the next community date.
