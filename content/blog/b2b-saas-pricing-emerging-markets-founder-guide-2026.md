@@ -103,7 +103,7 @@ Do not publish a case study or claim a market-wide willingness to pay from a few
 
 ## Check the cross-border commercial plumbing
 
-The billing entity matters. [Stripe's global availability page](https://stripe.com/global) currently lists Indonesia as “Preview”, while other countries have different status. This is a reminder to check the provider's current terms, eligibility and actual account capability, not a claim that every Indonesian founder can open the same account. Evaluate alternative lawful providers if needed. Do not build a checkout around an unverified account.
+The billing entity matters. At the 14 December 2026 check, [Stripe's global availability page](https://stripe.com/global) listed Indonesia as “Preview”, while other countries had different statuses. Check the provider's current terms, eligibility and actual account capability; the dated listing does not mean every Indonesian founder can open the same account. Evaluate alternative lawful providers if needed. Do not build a checkout around an unverified account.
 
 For each market, confirm who contracts with the buyer, who issues the invoice, what currency the buyer sees, what currency is charged and where funds settle. [Stripe's currency guide](https://docs.stripe.com/currencies) notes that currency conversion can occur between charging and settlement. Get current fee schedules and an example settlement calculation. Ask qualified tax and legal advisers about sales tax, VAT or GST, withholding, invoicing and data obligations in the jurisdictions involved. Avoid presenting a payment processor as a substitute for those decisions.
 
