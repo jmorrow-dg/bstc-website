@@ -386,13 +386,22 @@ export default async function HIWAPage() {
             If you build with AI daily and can demo your workflow live, we want
             to hear from you.
           </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
-          >
-            Get in Touch
-            <ArrowRight size={16} />
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
+            >
+              Get in Touch
+              <ArrowRight size={16} />
+            </Link>
+            <Link
+              href="/join?src=how-i-ai-footer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
+            >
+              Join the Community
+              <ArrowRight size={16} />
+            </Link>
+          </div>
         </div>
       </section>
     </>
