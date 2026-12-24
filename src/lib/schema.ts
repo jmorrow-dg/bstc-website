@@ -1,7 +1,16 @@
-import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE, STATS } from "./constants";
+import { CONTACT_EMAIL, EVENT_ORGANIZER, SITE } from "./constants";
 import { canRsvpToEvent, isValidEventDate } from "./event-status";
 import { getVenue, organizerWebsite } from "./venues";
 import { OG_IMAGE_PATH } from "./og";
+import type { BlogFrontmatter } from "./content";
+
+export const personSlug = (name: string) =>
+  name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+export const personId = (name: string) =>
+  `${SITE.url}/leadership#${personSlug(name)}`;
+
+const HOW_I_AI_SERIES_ID = `${SITE.url}/how-i-build-with-ai#how-i-ai`;
 
 export function getOrganizationSchema() {
   return {
@@ -9,22 +18,22 @@ export function getOrganizationSchema() {
     "@type": "Organization",
     "@id": `${SITE.url}#organization`,
     name: SITE.fullName,
-    alternateName: [SITE.name, "Bali Tech Community", "BSTC Community"],
+    alternateName: [SITE.name, "Bali Tech Community", "BSTC Community", "Bali Startup & Tech"],
     url: SITE.url,
     logo: {
       "@type": "ImageObject",
-      url: `${SITE.url}/images/logo.svg`,
-      width: 512,
-      height: 512,
+      "@id": `${SITE.url}#logo`,
+      url: `${SITE.url}/images/logo.png`,
+      width: 248,
+      height: 216,
     },
     image: `${SITE.url}${OG_IMAGE_PATH}`,
     description: SITE.description,
     slogan: "Signal over noise. Builders first.",
-    foundingDate: SITE.founded,
     founders: [
-      { "@type": "Person", name: "Lachlan McRitchie", jobTitle: "Co-founder & Primary Organiser" },
-      { "@type": "Person", name: "Josh Morrow", jobTitle: "Co-founder & Growth Lead" },
-      { "@type": "Person", name: "Matthew Carr", jobTitle: "Co-founder & Community Lead" },
+      { "@type": "Person", "@id": personId("Lachlan McRitchie"), name: "Lachlan McRitchie", jobTitle: "Co-founder & Primary Organiser" },
+      { "@type": "Person", "@id": personId("Josh Morrow"), name: "Josh Morrow", jobTitle: "Co-founder & Growth Lead" },
+      { "@type": "Person", "@id": personId("Matthew Carr"), name: "Matthew Carr", jobTitle: "Co-founder & Community Lead" },
     ],
     email: CONTACT_EMAIL,
     address: {
@@ -32,6 +41,16 @@ export function getOrganizationSchema() {
       addressLocality: "Canggu",
       addressRegion: "Bali",
       addressCountry: "ID",
+    },
+    location: {
+      "@type": "Place",
+      name: SITE.location,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Canggu",
+        addressRegion: "Bali",
+        addressCountry: "ID",
+      },
     },
     areaServed: [
       { "@type": "Country", name: "Indonesia" },
@@ -68,18 +87,6 @@ export function getOrganizationSchema() {
     sameAs: [SITE.meetup, SITE.linkedin, SITE.instagram].filter(
       (url) => url !== "#"
     ),
-    interactionStatistic: [
-      {
-        "@type": "InteractionCounter",
-        interactionType: "https://schema.org/JoinAction",
-        userInteractionCount: STATS.members,
-      },
-      {
-        "@type": "InteractionCounter",
-        interactionType: "https://schema.org/AttendEvent",
-        userInteractionCount: STATS.events,
-      },
-    ],
   };
 }
 
@@ -102,6 +109,7 @@ export function isIsoDateTimeWithZone(value?: string): value is string {
   return (
     typeof value === "string" &&
     /^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d(:[0-5]\d(\.\d+)?)?(Z|[+-]([01]\d|2[0-3]):[0-5]\d)$/.test(value) &&
+    isValidEventDate(value.slice(0, 10)) &&
     !Number.isNaN(Date.parse(value))
   );
 }
@@ -163,8 +171,11 @@ export function getEventSchema(event: {
   // Finish time (HH:MM, Bali time) from the night's own RSVP listing. Left out
   // when the listing has none: endDate is then omitted, never guessed.
   endTime?: string;
-  // A real photo from a BSTC night, listed in `image` before the cover graphic.
+  // Only pass a photo verified for this exact event. Keep generic archive
+  // photos in visible proof strips; Event schema uses the page cover below.
   photo?: string;
+  // "how-i-ai" links the edition to the How I AI EventSeries.
+  series?: string;
 }, now: Date = new Date()) {
   if (!isValidEventDate(event.date)) return null;
 
@@ -190,6 +201,7 @@ export function getEventSchema(event: {
   return {
     "@context": "https://schema.org",
     "@type": "Event",
+    "@id": `${event.url}#event`,
     name: event.title,
     description: event.description,
     startDate: hasStart ? `${event.date}T${event.time}:00+08:00` : event.date,
@@ -216,14 +228,9 @@ export function getEventSchema(event: {
           },
         }
       : {
+          // Keep only the source venue name until an address is verified.
           "@type": "Place",
           name: event.venue,
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: "Canggu",
-            addressRegion: "Bali",
-            addressCountry: "ID",
-          },
         },
     ...(organizer.name && {
       organizer: {
@@ -233,6 +240,9 @@ export function getEventSchema(event: {
       },
     }),
     ...getEventModeratorContributor(),
+    ...(event.series === "how-i-ai" && {
+      superEvent: { "@id": HOW_I_AI_SERIES_ID },
+    }),
     image: images.length ? images : undefined,
     url: event.url,
     // Only open, future events advertise an available (free) ticket.
@@ -281,27 +291,35 @@ export function getEventItemListSchema(
   };
 }
 
-// The series page's EventSeries. Organiser and location are copied from the
-// next real night (the venue), and that night is subEvent.
+// The series page's EventSeries keeps its identity as editions change.
+// Organiser and location come from the next listed night. Following and
+// archived editions retain their own dates and canonical URLs in subEvent.
 export function getEventSeriesSchema(params: {
   name: string;
   description: string;
   url: string;
-  next: NonNullable<ReturnType<typeof getEventSchema>>;
+  next?: NonNullable<ReturnType<typeof getEventSchema>>;
+  following?: NonNullable<ReturnType<typeof getEventSchema>>[];
+  archived?: NonNullable<ReturnType<typeof getEventSchema>>[];
 }) {
-  if (!params.next.organizer?.url) return null;
+  // Keep the series identity through a break in scheduled editions. An
+  // archived edition can establish its organiser, but it cannot establish a
+  // future location for the series.
+  const anchor = params.next ?? params.following?.[0] ?? params.archived?.[0];
+  if (!anchor?.organizer?.url) return null;
   return {
     "@context": "https://schema.org",
     "@type": "EventSeries",
+    "@id": HOW_I_AI_SERIES_ID,
     name: params.name,
     description: params.description,
     url: params.url,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     isAccessibleForFree: true,
-    organizer: params.next.organizer,
-    ...(params.next.contributor && { contributor: params.next.contributor }),
-    location: params.next.location,
-    subEvent: params.next,
+    organizer: anchor.organizer,
+    ...(anchor.contributor && { contributor: anchor.contributor }),
+    ...(params.next && { location: params.next.location }),
+    subEvent: [...(params.next ? [params.next] : []), ...(params.following ?? []), ...(params.archived ?? [])],
   };
 }
 
@@ -320,6 +338,7 @@ export function schemaEventFromListing(
     rsvpUrl?: string;
     announced?: string;
     organizer?: string | { name: string; url?: string };
+    type?: string;
   },
   photo?: string
 ) {
@@ -336,6 +355,7 @@ export function schemaEventFromListing(
     rsvpUrl: event.rsvpUrl,
     announced: event.announced,
     organizer: getEventOrganizer(event),
+    series: event.type === "how-i-build-with-ai" ? "how-i-ai" : undefined,
     photo,
   };
 }
@@ -382,6 +402,7 @@ export function getPersonSchema(person: {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": personId(person.name),
     name: person.name,
     jobTitle: person.role,
     ...(person.bio && { description: person.bio }),
@@ -389,6 +410,7 @@ export function getPersonSchema(person: {
     ...(person.email && { email: person.email }),
     worksFor: {
       "@type": "Organization",
+      "@id": `${SITE.url}#organization`,
       name: SITE.fullName,
       url: SITE.url,
     },
@@ -415,5 +437,42 @@ export function getItemListSchema(params: {
       name: item.name,
       ...(item.description && { description: item.description }),
     })),
+  };
+}
+
+export function getArticleSchema(post: BlogFrontmatter, founders: readonly { name: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    dateModified: post.updated || post.date,
+    author: post.author === SITE.fullName
+      ? {
+          "@type": "Organization",
+          "@id": `${SITE.url}#organization`,
+          name: SITE.fullName,
+          url: SITE.url,
+        }
+      : {
+          "@type": "Person",
+          ...(founders.some((f) => f.name === post.author) && {
+            "@id": personId(post.author),
+            url: personId(post.author),
+          }),
+          name: post.author,
+          ...(post.authorRole && { jobTitle: post.authorRole }),
+        },
+    publisher: {
+      "@id": `${SITE.url}#organization`,
+      "@type": "Organization",
+      logo: { "@type": "ImageObject", "@id": `${SITE.url}#logo`, url: `${SITE.url}/images/logo.png` },
+      name: SITE.fullName,
+      url: SITE.url,
+    },
+    mainEntityOfPage: `${SITE.url}/blog/${post.slug}`,
+    image: `${SITE.url}/api/og?title=${encodeURIComponent(post.title)}&type=blog`,
+    ...(post.tags && { keywords: post.tags.join(", ") }),
   };
 }

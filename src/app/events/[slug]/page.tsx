@@ -29,7 +29,6 @@ import {
   EventPageProof,
   EventVenueLine,
   RegistrationsOpen,
-  eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
 import { PastNightRegistrations } from "@/components/events/PastNightRegistrations";
@@ -91,11 +90,22 @@ export default async function EventPage({
   const canRsvp = canRsvpToEvent(e, now);
   const hasRecap = e.status === "completed" && e.recap;
 
-  const eventSchema = getEventSchema({
+  const timeline = (await getAllEvents())
+    .filter((x) => x.frontmatter.pastList !== false)
+    .reverse();
+  const position = timeline.findIndex((x) => x.frontmatter.slug === e.slug);
+  const prevEvent = position > 0 ? timeline[position - 1].frontmatter : null;
+  const nextEvent =
+    position >= 0 && position < timeline.length - 1
+      ? timeline[position + 1].frontmatter
+      : null;
+
+  const eventSchema = e.schema === false ? null : getEventSchema({
     title: e.title,
     description: e.description,
     date: e.date,
     time: e.time,
+    series: e.type === "how-i-build-with-ai" ? "how-i-ai" : e.series,
     venue: e.venue,
     url: `${SITE.url}/events/${e.slug}`,
     image: e.coverImage,
@@ -104,7 +114,6 @@ export default async function EventPage({
     announced: e.announced,
     organizer: getEventOrganizer(e),
     endTime: e.endTime,
-    photo: eventSchemaPhoto(e.type),
   }, now);
 
   return (
@@ -135,12 +144,18 @@ export default async function EventPage({
       {/* Navigation */}
       <div className="max-w-site mx-auto px-6 pt-6 space-y-3">
         <Breadcrumbs
+          currentUrl={`/events/${e.slug}`}
           items={[
             { label: "Home", href: "/" },
             { label: "Events", href: "/events" },
             { label: e.title },
           ]}
         />
+        {e.type === "how-i-build-with-ai" && (
+          <Link href="/how-i-build-with-ai" className="text-sm text-brand-grey hover:text-brand-white transition-colors">
+            How I AI series
+          </Link>
+        )}
         <Link
           href="/events"
           className="inline-flex items-center gap-2 text-sm text-brand-grey hover:text-brand-white transition-colors"
@@ -386,6 +401,37 @@ export default async function EventPage({
         </div>
       </section>
 
+      {(prevEvent || nextEvent) && (
+        <nav aria-label="More events" className="pb-12">
+          <div className="max-w-site mx-auto px-6 grid gap-4 sm:grid-cols-2">
+            {prevEvent ? (
+              <Link
+                href={`/events/${prevEvent.slug}`}
+                className="block rounded-lg border border-ink/10 p-4 hover:border-brand-red/30 transition-colors"
+              >
+                <span className="block text-xs uppercase tracking-wider text-brand-grey mb-1">
+                  Previous event
+                </span>
+                <span className="font-medium text-brand-white">{prevEvent.title}</span>
+              </Link>
+            ) : (
+              <span />
+            )}
+            {nextEvent && (
+              <Link
+                href={`/events/${nextEvent.slug}`}
+                className="block rounded-lg border border-ink/10 p-4 hover:border-brand-red/30 transition-colors sm:text-right"
+              >
+                <span className="block text-xs uppercase tracking-wider text-brand-grey mb-1">
+                  Next event
+                </span>
+                <span className="font-medium text-brand-white">{nextEvent.title}</span>
+              </Link>
+            )}
+          </div>
+        </nav>
+      )}
+
       {/* CTA */}
       <section className="py-16 border-t border-ink/10">
         <div className="max-w-site mx-auto px-6 text-center">
@@ -402,6 +448,9 @@ export default async function EventPage({
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             {canRsvp ? "RSVP Now": "See Upcoming Events"}
+          </Link>
+          <Link href={`/join?src=event-${e.slug}-footer`} className="block mt-4 text-sm text-brand-red hover:text-brand-white">
+            Join BSTC for free
           </Link>
         </div>
       </section>

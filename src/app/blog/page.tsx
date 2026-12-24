@@ -3,12 +3,12 @@ import { Metadata } from "next";
 import { Calendar, ArrowRight, Clock } from "lucide-react";
 import { getAllBlogPosts, ContentItem, BlogFrontmatter } from "@/lib/content";
 import { withShareCard } from "@/lib/og";
+import { getItemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = withShareCard({
-  title: "Blog: Insights on Bali's Tech Scene, AI, and Startup Culture",
+  title: "Bali Tech and Founder Guides",
   description:
-    // Confirmed true by Lachlan, 28 Oct 2026
-    "Thought leadership on Bali's growing tech ecosystem, AI trends, founder stories, and community insights from Southeast Asia's largest startup community.",
+    "Guides on Bali's startup scene, AI and founder events from Southeast Asia's largest tech community.",
   keywords: [
     "Bali tech scene",
     "startup Bali",
@@ -24,7 +24,8 @@ export const metadata: Metadata = withShareCard({
 });
 
 function formatDate(dateStr: string): string {
-  return new Date(dateStr).toLocaleDateString("en-US", {
+  return new Date(dateStr).toLocaleDateString("en-AU", {
+    timeZone: "UTC",
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -121,9 +122,20 @@ export default async function BlogPage() {
   const posts = await getAllBlogPosts();
   const featured = posts[0];
   const rest = posts.slice(1);
+  const postListSchema = getItemListSchema({
+    name: "BSTC founder guides and articles",
+    items: posts.map(({ frontmatter }) => ({
+      name: frontmatter.title,
+      url: `/blog/${frontmatter.slug}`,
+    })),
+  });
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(postListSchema) }}
+      />
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6">
@@ -136,8 +148,11 @@ export default async function BlogPage() {
           <p className="text-brand-grey max-w-2xl text-lg">
             Thought leadership on Bali&apos;s growing tech ecosystem, AI
             trends, startup culture, and insights from Southeast Asia&apos;s
-            most active founder community.
+            largest tech community.
           </p>
+          <Link href="/events" className="inline-flex items-center gap-2 mt-5 text-brand-red font-medium hover:text-brand-red-dark">
+            Browse BSTC events in Bali <ArrowRight size={16} aria-hidden="true" />
+          </Link>
         </div>
       </section>
 
@@ -174,7 +189,7 @@ export default async function BlogPage() {
             community updates. No spam: just signal.
           </p>
           <a
-            href="/join?src=blog-index"
+            href="/join?src=blog-index-footer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             Join the Community

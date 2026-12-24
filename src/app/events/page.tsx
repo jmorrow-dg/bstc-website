@@ -13,7 +13,6 @@ import {
 } from "@/lib/content";
 import { getEventItemListSchema, schemaEventFromListing } from "@/lib/schema";
 import { formatBaliDate, formatTime } from "@/lib/fixtures";
-import { eventSchemaPhoto } from "@/components/events/EventPageExtras";
 import { getEventState } from "@/lib/event-status";
 import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
@@ -157,9 +156,9 @@ export default async function EventsPage() {
       name: "Upcoming BSTC events in Bali",
       description:
         "Free upcoming BSTC nights in Bali, soonest first. How I AI and Networking Drinks and Dinner.",
-      events: upcoming.map((event) =>
-        schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
-      ),
+      events: upcoming
+        .filter((event) => event.frontmatter.schema !== false)
+        .map((event) => schemaEventFromListing(event.frontmatter)),
     },
     now
   );
@@ -283,6 +282,9 @@ export default async function EventsPage() {
                 <EventCard key={event.frontmatter.slug} event={event} now={now} />
               ))}
             </div>
+            <Link href="/blog" className="inline-block gl-link mt-8">
+              Read BSTC founder guides and event stories
+            </Link>
           </div>
         </section>
       )}
@@ -294,17 +296,26 @@ export default async function EventsPage() {
             Never Miss an Event
           </h2>
           <p className="text-brand-grey mb-8">
-            Join our MeetUp group to get notified when new events are posted.
+            Join the community for free, or join our MeetUp group to get
+            notified when new events are posted.
           </p>
-          <a
-            href="https://www.meetup.com/bali-start-ups-tech-community/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
-          >
-            Join on MeetUp
-            <ArrowRight size={16} />
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="/join?src=events-cta"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
+            >
+              Join the Community
+              <ArrowRight size={16} />
+            </a>
+            <a
+              href="https://www.meetup.com/bali-start-ups-tech-community/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
+            >
+              Join on MeetUp
+            </a>
+          </div>
         </div>
       </section>
     </>

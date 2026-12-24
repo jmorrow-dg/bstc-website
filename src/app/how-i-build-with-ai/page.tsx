@@ -6,7 +6,7 @@ import {
   getAllEvents,
   getHIWAEvents,
   getUpcomingEvents,
-  formatEventDate,
+  getPastEvents,
   ContentItem,
   EventFrontmatter,
 } from "@/lib/content";
@@ -25,7 +25,7 @@ import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
 import EventProof from "@/components/events/EventProof";
 import HistoryTable from "@/components/events/HistoryTable";
-import { EventVenueLine, eventSchemaPhoto } from "@/components/events/EventPageExtras";
+import { EventVenueLine } from "@/components/events/EventPageExtras";
 import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import {
   HISTORY_CHECKED,
@@ -67,7 +67,7 @@ const HIWA_FAQS = [
   {
     question: "Are 'How I Build with AI' sessions recorded?",
     answer:
-      "Yes. Every session is recorded and published as a podcast episode and video. Transcripts and key takeaways are published on our website.",
+      "No podcast episodes are published yet. Details of past sessions are on each event page.",
   },
 ];
 
@@ -78,7 +78,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
 
   return (
     <Link
-      href={`/how-i-build-with-ai/${e.slug}`}
+      href={`/events/${e.slug}`}
       className="group block rounded-lg border border-ink/10 bg-white/70 hover:bg-white hover:border-brand-red/20 transition-all overflow-hidden"
     >
       {/* Cover image */}
@@ -86,7 +86,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
             src={e.coverImage}
-            alt={e.title}
+            alt={e.coverImageAlt || e.title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
             sizes="(max-width: 768px) 100vw, 33vw"
@@ -116,7 +116,7 @@ function EpisodeCard({ event, now }: { event: ContentItem<EventFrontmatter>; now
           </span>
           {isUpcoming && <GoingPill going={goingKeyFor(e)} />}
           <span className="text-xs text-brand-grey">
-            {formatEventDate(e.date)}
+            {formatBaliDate(e.date)}
           </span>
         </div>
 
@@ -147,9 +147,7 @@ export default async function HIWAPage() {
   const now = new Date();
   const hiwaEvents = getHIWAEvents(allEvents);
   const upcomingHiwa = getUpcomingEvents(hiwaEvents, now);
-  const pastHiwa = hiwaEvents
-    .filter((event) => getEventState(event.frontmatter, now) === "past")
-    .sort((a, b) => b.frontmatter.date.localeCompare(a.frontmatter.date));
+  const pastHiwa = getPastEvents(hiwaEvents, now);
   const orderedHiwa = [
     ...upcomingHiwa,
     ...pastHiwa,
@@ -162,10 +160,20 @@ export default async function HIWAPage() {
   const stats = getHistoryStats("how-i-ai");
   const frontmatters = allEvents.map((e) => e.frontmatter);
   const next = upcomingHiwa[0]?.frontmatter;
-  const schemaEvents = upcomingHiwa.map((event) =>
-    schemaEventFromListing(event.frontmatter, eventSchemaPhoto(event.frontmatter.type))
-  );
+  const schemaEvents = upcomingHiwa
+    .filter((event) => event.frontmatter.schema !== false)
+    .map((event) => schemaEventFromListing(event.frontmatter));
   const nextSchema = schemaEvents[0] ? getEventSchema(schemaEvents[0], now) : null;
+  const followingSchema = schemaEvents.slice(1)
+    .map((event) => getEventSchema(event, now))
+    .filter((event): event is NonNullable<ReturnType<typeof getEventSchema>> => event !== null);
+  const archivedSchema = pastHiwa
+    .filter((event) => event.frontmatter.schema !== false)
+    .map((event) => getEventSchema(
+      schemaEventFromListing(event.frontmatter),
+      now
+    ))
+    .filter((event): event is NonNullable<ReturnType<typeof getEventSchema>> => event !== null);
   const when = next
     ? `${formatBaliDate(next.date)}${formatTime(next.time) ? `, ${formatTime(next.time)}` : ""}, at ${next.venue}`
     : "";
@@ -173,19 +181,21 @@ export default async function HIWAPage() {
     {
       question: "What is How I AI in Canggu?",
       answer: next
-        ? `How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. The next night is ${next.title} on ${when}. Free entry. You order and pay for your own food and drinks at the venue.`
-        : "How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. Free entry. You order and pay for your own food and drinks at the venue.",
+        ? `How I AI is BSTC's free builder night at Seoul Soul Project in Canggu. The next listed night is ${next.title} on ${when}. Free entry. You order and pay for your own food and drinks at the venue.`
+        : "How I AI is BSTC's free builder night at Seoul Soul Project in Canggu. Check this page for the next listed date. Free entry. You order and pay for your own food and drinks at the venue.",
     },
     ...HIWA_FAQS,
   ];
   const jsonLd = [
-    nextSchema &&
+    (nextSchema || archivedSchema.length > 0) &&
       getEventSeriesSchema({
         name: "How I AI",
         description:
-          "BSTC's free weekly AI builder night at Seoul Soul Project, Canggu, every Wednesday. Free entry.",
+          "BSTC's free AI builder nights at Seoul Soul Project, Canggu. Check the listed dates for the next edition. Free entry.",
         url: `${SITE.url}/how-i-build-with-ai`,
-        next: nextSchema,
+        next: nextSchema ?? undefined,
+        following: followingSchema,
+        archived: archivedSchema,
       }),
     nextSchema,
     getEventItemListSchema(
@@ -207,7 +217,6 @@ export default async function HIWAPage() {
           __html: JSON.stringify(jsonLd),
         }}
       />
-
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
@@ -242,6 +251,12 @@ export default async function HIWAPage() {
                 </Link>, {when}. Free entry.
               </p>
             )}
+            <a href="/join?src=how-i-ai-hero" className="inline-flex items-center gap-2 text-brand-red font-medium mt-6">
+              Join the community <ArrowRight size={16} aria-hidden="true" />
+            </a>
+            <Link href="/events" className="block text-sm text-brand-grey hover:text-brand-red mt-3">
+              Explore all BSTC events in Bali
+            </Link>
           </div>
           <HeroPhoto name={HERO_PHOTOS.howIBuildWithAi} className="max-w-xl lg:max-w-none" />
         </div>
@@ -250,6 +265,7 @@ export default async function HIWAPage() {
       {/* Episodes Grid */}
       <section className="pb-16 md:pb-24">
         <div className="max-w-site mx-auto px-6">
+          <h2 className="sr-only">How I AI editions</h2>
           {orderedHiwa.length > 0 ? (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {orderedHiwa.map((event) => (
@@ -289,7 +305,7 @@ export default async function HIWAPage() {
               {
                 time: "0:00",
                 title: "Welcome",
-                desc: "Host frames the session. Sponsor mention.",
+                desc: "Host frames the session and welcomes the room.",
               },
               {
                 time: "0:05",
@@ -370,13 +386,22 @@ export default async function HIWAPage() {
             If you build with AI daily and can demo your workflow live, we want
             to hear from you.
           </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
-          >
-            Get in Touch
-            <ArrowRight size={16} />
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
+            >
+              Get in Touch
+              <ArrowRight size={16} />
+            </Link>
+            <Link
+              href="/join?src=how-i-ai-footer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-ink/15 hover:border-ink/30 text-brand-white font-medium rounded transition-colors"
+            >
+              Join the Community
+              <ArrowRight size={16} />
+            </Link>
+          </div>
         </div>
       </section>
     </>

@@ -13,10 +13,14 @@ export interface EventFrontmatter {
   slug: string;
   date: string;
   time: string;
+  schema?: boolean;
+  pastList?: boolean;
   // Finish time (HH:MM, Bali time), copied from the night's own RSVP listing
   // (Meetup or Luma) with the listing named in a comment beside it. Leave it
   // out when the listing gives none: the page and Event schema then omit it.
   endTime?: string;
+  series?: string;
+  updated?: string;
   venue: string;
   type: "networking" | "roundtable" | "builder-session" | "how-i-build-with-ai";
   status: "upcoming" | "completed";
@@ -26,8 +30,8 @@ export interface EventFrontmatter {
   // Meetup, Luma, BaliSquad or Nomeo. Only real listing URLs; they feed the
   // "Registrations are open on ..." line and the registration count match.
   registerUrls?: { meetup?: string; luma?: string; balisquad?: string; nomeo?: string };
-  // When the event page first went live on main (ISO 8601 with offset). Used as
-  // Event schema `offers.validFrom`. Required on upcoming events with an RSVP link.
+  // Recorded announcement timestamp (ISO 8601 with offset). Check publication
+  // evidence before adding it; this feeds Event `offers.validFrom` and RSS pubDate.
   announced?: string;
   // The event's picture everywhere it is shown: its card on /events, its own page and its link
   // preview. Always a real photo from public/images/photos/, never artwork (6 Dec 2026).
@@ -47,9 +51,9 @@ export interface EventFrontmatter {
     name: string;
     logo: string;
   };
-  // Organiser of record for this event. Falls back to EVENT_ORGANIZER in
-  // constants.ts when omitted.
-  organizer?: {
+  // Explicit organiser of record, if supplied. Otherwise getEventOrganizer()
+  // derives it from the venue; an unusable venue leaves it out of Event schema.
+  organizer?: string | {
     name: string;
     url?: string;
   };
@@ -71,6 +75,7 @@ export interface EventFrontmatter {
 }
 
 export interface BlogFrontmatter {
+  updated?: string;
   title: string;
   slug: string;
   date: string;
@@ -143,10 +148,19 @@ export async function getAllContent<T>(
 
 export async function getAllEvents(): Promise<ContentItem<EventFrontmatter>[]> {
   const events = await getAllContent<EventFrontmatter>("events");
-  return events.sort(
-    (a, b) =>
-      new Date(b.frontmatter.date).getTime() -
-      new Date(a.frontmatter.date).getTime()
+  return events.sort((a, b) => compareEventStart(b, a));
+}
+
+// All event source dates and times are local to Bali. A same-day tie should
+// follow the listed start time, then the slug, regardless of directory order.
+function compareEventStart(
+  a: ContentItem<EventFrontmatter>,
+  b: ContentItem<EventFrontmatter>
+): number {
+  return (
+    a.frontmatter.date.localeCompare(b.frontmatter.date) ||
+    a.frontmatter.time.localeCompare(b.frontmatter.time) ||
+    a.frontmatter.slug.localeCompare(b.frontmatter.slug)
   );
 }
 
@@ -160,11 +174,12 @@ export async function getAllBlogPosts(): Promise<
   ContentItem<BlogFrontmatter>[]
 > {
   const posts = await getAllContent<BlogFrontmatter>("blog");
-  return posts.sort(
-    (a, b) =>
+  return posts.sort((a, b) => {
+    const byDate =
       new Date(b.frontmatter.date).getTime() -
-      new Date(a.frontmatter.date).getTime()
-  );
+      new Date(a.frontmatter.date).getTime();
+    return byDate || a.frontmatter.slug.localeCompare(b.frontmatter.slug);
+  });
 }
 
 export async function getBlogPostBySlug(
@@ -179,18 +194,16 @@ export function getUpcomingEvents(
 ): ContentItem<EventFrontmatter>[] {
   return events
     .filter((e) => getEventState(e.frontmatter, now) === "upcoming")
-    .sort(
-      (a, b) =>
-        new Date(a.frontmatter.date).getTime() -
-        new Date(b.frontmatter.date).getTime()
-    );
+    .sort(compareEventStart);
 }
 
 export function getPastEvents(
   events: ContentItem<EventFrontmatter>[],
   now: Date = new Date()
 ): ContentItem<EventFrontmatter>[] {
-  return events.filter((e) => getEventState(e.frontmatter, now) === "past");
+  return events
+    .filter((e) => e.frontmatter.pastList !== false && getEventState(e.frontmatter, now) === "past")
+    .sort((a, b) => compareEventStart(b, a));
 }
 
 export function getHIWAEvents(
@@ -201,7 +214,8 @@ export function getHIWAEvents(
 
 export function formatEventDate(dateStr: string): string {
   const date = new Date(dateStr);
-  return date.toLocaleDateString("en-US", {
+  return date.toLocaleDateString("en-AU", {
+    timeZone: "UTC",
     weekday: "long",
     year: "numeric",
     month: "long",

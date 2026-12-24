@@ -6,12 +6,11 @@ import {
   Users,
   Zap,
   Shield,
-  Star,
   MessageCircle,
   Globe,
   Calendar,
 } from "lucide-react";
-import { ATTENDEES_LINE, MEETUP_CHECKED, STATS, SITE, MEMBERS_PLUS } from "@/lib/constants";
+import { MEETUP_CHECKED, SITE, MEMBERS_PLUS } from "@/lib/constants";
 import { getFAQSchema } from "@/lib/schema";
 import { getEventPhotos, PHOTO_CAPTION, HERO_PHOTOS } from "@/lib/event-photos";
 import { roomShareImage, withShareCard } from "@/lib/og";
@@ -20,7 +19,7 @@ import HeroPhoto from "@/components/ui/HeroPhoto";
 export const metadata: Metadata = withShareCard({
   title: "Community",
   description:
-    `Join ${MEMBERS_PLUS} founders, engineers, and operators (Meetup, ${MEETUP_CHECKED}) in Southeast Asia's most active tech community. Learn about our values, events, and how to get involved.`,
+    `${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}). Explore BSTC's free events, values and ways to join.`,
   openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/community" },
 });
@@ -29,7 +28,7 @@ const COMMUNITY_FAQS = [
   {
     question: "How do I join BSTC?",
     answer:
-      "Sign up at balistartupandtech.com/join and you'll get the Telegram community link straight after. Then RSVP on Meetup for events and show up. Joining is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
+      "Sign up at balistartupandtech.com/join and you'll get the Telegram community link straight after. Then check each dated event page for its current RSVP link. Joining is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
   },
   {
     question: "Is BSTC only for people in Bali?",
@@ -53,14 +52,12 @@ const COMMUNITY_FAQS = [
   },
 ];
 
-function StatBlock({
+function FactBlock({
   value,
-  suffix,
   label,
   icon: Icon,
 }: {
-  value: number;
-  suffix: string;
+  value: string;
   label: string;
   icon: React.ElementType;
 }) {
@@ -68,8 +65,7 @@ function StatBlock({
     <div className="p-6 rounded-lg border border-ink/10 bg-white/70 text-center">
       <Icon className="w-5 h-5 text-brand-red mx-auto mb-3" />
       <div className="text-3xl font-display font-bold text-brand-white">
-        {value.toLocaleString()}
-        <span className="text-brand-red">{suffix}</span>
+        {value}
       </div>
       <div className="text-sm text-brand-grey mt-1">{label}</div>
     </div>
@@ -99,45 +95,40 @@ export default function CommunityPage() {
               <span className="text-brand-red">for Builders</span>
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed">
-              {/* Confirmed true by Lachlan, 28 Oct 2026 */}
-              BSTC is the largest founder-led tech community in Bali and
-              Southeast Asia. We connect founders, engineers, investors, and
-              operators through high-signal events and a private community
-              network. No fluff. No noise. Just builders helping builders.{" "}
-              {ATTENDEES_LINE}
+              BSTC is Southeast Asia&apos;s largest tech community. We connect
+              founders, engineers, investors, and operators through high-signal
+              events and a private community network. No fluff. No noise. Just
+              builders helping builders.
+              Every BSTC event is free, and joining is free. You order and pay
+              for your own food and drinks at the venue.
             </p>
           </div>
           <HeroPhoto name={HERO_PHOTOS.community} className="max-w-xl lg:max-w-none" />
         </div>
       </section>
 
-      {/* Stats */}
+      {/* Approved community facts */}
       <section className="pb-16 md:pb-24">
         <div className="max-w-site mx-auto px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <StatBlock
-              value={STATS.members}
-              suffix="+"
-              label={`Meetup members, ${MEETUP_CHECKED}`}
+            <FactBlock
+              value={MEMBERS_PLUS}
+              label={` members on Meetup from 100+ countries (${MEETUP_CHECKED})`}
               icon={Users}
             />
-            <StatBlock
-              value={STATS.events}
-              suffix="+"
-              label="Events Hosted"
+            <FactBlock
+              value="Free"
+              label="BSTC event entry"
               icon={Calendar}
             />
-            <StatBlock
-              value={STATS.rating}
-              suffix="/5"
-              label="Avg Rating"
-              icon={Star}
+            <FactBlock
+              value="Free"
+              label="Community membership"
+              icon={Zap}
             />
-            {/* Confirmed true by Lachlan, 28 Oct 2026 */}
-            <StatBlock
-              value={STATS.countries}
-              suffix="+"
-              label="Countries"
+            <FactBlock
+              value="Canggu"
+              label="Bali event home base"
               icon={Globe}
             />
           </div>
@@ -289,7 +280,7 @@ export default function CommunityPage() {
               <ArrowRight size={16} />
             </a>
             <p className="text-xs text-brand-grey mt-4">
-              Free for all BSTC community members &middot; Takes 2 minutes
+              Joining BSTC is free.
             </p>
           </div>
         </div>
@@ -315,7 +306,7 @@ export default function CommunityPage() {
             </p>
             <a
               href="/chapters"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-brand-white font-medium rounded transition-all glow-red"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-all glow-red"
             >
               <Globe size={18} />
               Lead or register your city
@@ -334,18 +325,6 @@ export default function CommunityPage() {
           <h2 className="text-3xl font-display font-bold mb-12 text-center">
             From the Community
           </h2>
-          <div className="flex items-center justify-center gap-2 mb-10">
-            <div className="flex gap-0.5">
-              {[1, 2, 3, 4, 5].map((star) => (
-                <span key={star} className={`text-lg ${star <= 4 ? "text-brand-red" : "text-brand-red/40"}`}>
-                  &#9733;
-                </span>
-              ))}
-            </div>
-            <span className="text-sm text-brand-grey">
-              {STATS.rating} from {STATS.ratingCount} ratings on Meetup
-            </span>
-          </div>
           <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
             {[
               {
@@ -414,11 +393,11 @@ export default function CommunityPage() {
             Ready to Join?
           </h2>
           <p className="text-brand-grey max-w-lg mx-auto mb-8">
-            It takes 30 seconds. Sign up, get the Telegram link straight after, RSVP on Meetup, and show up.
+            Sign up, get the Telegram link straight after, then check the dated event page for its current RSVP link. Joining is free.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="/join?src=community"
+              href="/join?src=community-footer"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors glow-red"
             >
               <MessageCircle size={18} />

@@ -29,8 +29,9 @@ const YEMA_NIGHTS = getNights("drinks-and-dinner").filter((n) => n.venue === "Ye
 const YEMA = VENUES.find((v) => v.name === "Yema Kitchen")!;
 
 export const metadata: Metadata = withShareCard({
-  title: "Founder Networking Dinner in Canggu, Bali: Drinks & Dinner",
-  description: `Drinks & Dinner is Bali Startup & Tech's free monthly founder night at Yema Kitchen, Canggu: a couple of short founder talks, then open networking. ${STATS.nights} nights since ${shortDate(STATS.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
+  title: "Drinks & Dinner: Free Founder Night in Canggu",
+  description:
+    "Free founder networking at Yema Kitchen in Canggu, Bali. See the next confirmed dinner date, how the night works and how to join BSTC.",
   alternates: { canonical: "/drinks-and-dinner" },
   openGraph: {
     images: [roomShareImage()],
@@ -50,7 +51,7 @@ const FAQS = [
   {
     question: "When is Drinks & Dinner?",
     answer:
-      "Once a month, usually on a Thursday, from 6:30pm Bali time. Check the next dates on this page and RSVP on each night's page.",
+      "The series is usually monthly, often on a Thursday from 6:30pm Bali time. Check the next confirmed date on this page and RSVP on that event page.",
   },
   {
     question: "Where is it?",
@@ -91,6 +92,7 @@ export default async function DrinksAndDinnerPage() {
 
       <div className="max-w-site mx-auto px-6 pt-6">
         <Breadcrumbs
+          currentUrl="/drinks-and-dinner"
           items={[
             { label: "Home", href: "/" },
             { label: "Events", href: "/events" },
@@ -110,9 +112,9 @@ export default async function DrinksAndDinnerPage() {
               Drinks &amp; Dinner: the monthly founder night in Canggu
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed mb-4">
-              Once a month, usually on a Thursday, founders, builders and remote
-              workers in Bali meet over dinner and drinks at Yema Kitchen in
-              Canggu. It&apos;s free to come. Everyone orders and pays for their
+              The series usually runs monthly, often on a Thursday. Founders,
+              builders and remote workers in Bali meet over dinner and drinks at
+              Yema Kitchen in Canggu. It&apos;s free to come. Everyone orders and pays for their
               own food and drinks, and there&apos;s no set menu.
             </p>
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
@@ -236,7 +238,7 @@ export default async function DrinksAndDinnerPage() {
             </p>
             <p className="flex items-start gap-2 text-brand-grey mt-2">
               <Clock size={16} className="text-brand-red mt-1 flex-shrink-0" aria-hidden="true" />
-              <span>Monthly, usually on a Thursday, from 6:30pm Bali time.</span>
+              <span>Usually monthly, often on a Thursday from 6:30pm Bali time. Check this page for the next confirmed date.</span>
             </p>
             <p className="flex items-start gap-2 text-brand-grey mt-2">
               <Calendar size={16} className="text-brand-red mt-1 flex-shrink-0" aria-hidden="true" />
@@ -306,7 +308,7 @@ export default async function DrinksAndDinnerPage() {
             profile.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
-            <a href="/join?src=drinks-and-dinner" className="gl-btn gl-btn-red">
+            <a href="/join?src=drinks-and-dinner-footer" className="gl-btn gl-btn-red">
               Join the community
             </a>
             <Link href="/how-i-build-with-ai" className="gl-btn gl-btn-line">

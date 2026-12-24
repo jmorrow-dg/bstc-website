@@ -28,7 +28,6 @@ import {
   EventPageProof,
   EventVenueLine,
   RegistrationsOpen,
-  eventSchemaPhoto,
   eventTimeRange,
 } from "@/components/events/EventPageExtras";
 import { PastNightRegistrations } from "@/components/events/PastNightRegistrations";
@@ -92,11 +91,12 @@ export default async function HIWAEpisodePage({
   const canRsvp = canRsvpToEvent(e, now);
   const hasRecap = e.status === "completed" && e.recap;
 
-  const eventSchema = getEventSchema({
+  const eventSchema = e.schema === false ? null : getEventSchema({
     title: e.title,
     description: e.description,
     date: e.date,
     time: e.time,
+    series: "how-i-ai",
     venue: e.venue,
     // Same night as /events/<slug>, which is the canonical page we rank.
     url: `${SITE.url}/events/${e.slug}`,
@@ -106,7 +106,6 @@ export default async function HIWAEpisodePage({
     announced: e.announced,
     organizer: getEventOrganizer(e),
     endTime: e.endTime,
-    photo: eventSchemaPhoto(e.type),
   }, now);
 
   return (
@@ -124,7 +123,7 @@ export default async function HIWAEpisodePage({
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden border border-ink/15">
             <Image
               src={e.coverImage}
-              alt={e.title}
+              alt={e.coverImageAlt || e.title}
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 1200px"
@@ -358,6 +357,9 @@ export default async function HIWAEpisodePage({
             className="inline-flex items-center gap-2 px-6 py-3 bg-brand-red hover:bg-brand-red-dark text-white font-medium rounded transition-colors"
           >
             {canRsvp ? "RSVP Now": "See All Episodes"}
+          </Link>
+          <Link href={`/join?src=hiwa-${e.slug}-footer`} className="block mt-4 text-sm text-brand-red hover:text-brand-white">
+            Join BSTC for free
           </Link>
         </div>
       </section>
