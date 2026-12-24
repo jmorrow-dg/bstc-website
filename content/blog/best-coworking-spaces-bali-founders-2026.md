@@ -1,7 +1,7 @@
 ---
 title: "Coworking in Canggu and Bali for Founders (2026)"
 slug: best-coworking-spaces-bali-founders-2026
-updated: "2026-12-16"
+updated: "2026-12-24"
 date: "2026-04-08"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -36,7 +36,7 @@ seo:
 
 For founders seeking **coworking in Canggu**, start with a current workspace listing, then check the event calendar separately. On [BWork's Canggu membership page](https://bwork.id/membership/canggu/), checked 14 December 2026, a day pass was listed at Rp299K and an unlimited month at Rp3,850K. Desk access and a founder network are different decisions: use this guide to compare workspaces, then see [BSTC's upcoming Canggu events](/events) to meet builders in person.
 
-The older edition of this guide described a six-month, twelve-space test. **Source needed** for the underlying visits, wifi measurements and founder-density rankings. Until that record is available, the comparisons below separate what venues publish from editorial impressions that still need checking.
+This guide compares dated venue listings and suggests a short trial at the desk you might use. It does not rank measured WiFi speed or founder density: there is no visit log or comparable test record here to support those rankings.
 
 There are no affiliate links or paid placements in this guide.
 
@@ -74,7 +74,7 @@ Prices are as each space publishes them, in IDR. Check before you go: they chang
 
 ## Match the space to your work style
 
-Use this decision sheet before buying a longer pass. It is a trial protocol, not a venue rating; the older comparative wifi and founder-density claims still need source records.
+Use this decision sheet before buying a longer pass. It is a trial protocol, not a venue rating; the venue pages do not supply comparable WiFi tests or founder-density figures.
 
 | Your workday | Check on the venue page | Test during a short pass |
 |---|---|---|
@@ -87,7 +87,7 @@ Compare the total price for the hours you will use, including any call-room char
 
 ## Canggu
 
-Canggu is BSTC's event base. Use a desk here if the location and pass terms fit your workday. If your goal is to meet other builders, compare the next [How I Build with AI session](/how-i-build-with-ai) and [Drinks & Dinner gathering](/drinks-and-dinner) on their dated series pages, then check [the current BSTC event calendar](/events) for the latest listing. Source needed for the earlier claim that Canggu has the highest founder density.
+Canggu is BSTC's event base. Use a desk here if the location and pass terms fit your workday. If your goal is to meet other builders, compare the next [How I Build with AI session](/how-i-build-with-ai) and [Drinks & Dinner gathering](/drinks-and-dinner) on their dated series pages, then check [the current BSTC event calendar](/events) for the latest listing. This guide does not claim that Canggu has the highest founder density.
 
 If you are new to a founder gathering, the [guide to networking at a Bali tech event](/blog/how-to-network-at-tech-events) covers a first conversation and a permission-based follow-up. A coworking pass is not required to attend a BSTC event.
 
@@ -95,21 +95,21 @@ If you are new to a founder gathering, the [guide to networking at a Bali tech e
 
 Older editions ranked this space first for quiet work and founder conversations. That ranking had no visit record. The [current official site](https://tropicalnomad.id/), checked 14 December 2026, lists the Canggu location, 24-hour access, meeting rooms and dated upcoming events. It does not prove that a desk or room will be available when you visit.
 
-- **Connection and power:** source needed for the older fibre and generator claims.
-- **Founder conversations:** source needed for the earlier anecdote about BSTC members met there.
+- **Connection and power:** ask the venue what is available on the day, then test the connection at your intended desk. The site does not establish the old fibre and generator claims.
+- **Founder conversations:** check the venue's dated event calendar; a desk listing does not establish who will be there.
 - **Desk and call-room conditions:** its own site lists meeting rooms and 24-hour access; confirm the pass terms directly before travelling or paying.
 - **Availability:** check the current booking flow or contact the venue; do not rely on the old high-season note.
 - **Check first:** use the [current venue site](https://tropicalnomad.id/) for its location and contact details. A listed event or facility is not a live booking confirmation.
 
 ### BWork: published Canggu plans
 
-The [Canggu membership page](https://bwork.id/membership/canggu/), checked 14 December 2026, publishes a day pass, non-peak plans and an unlimited month marked for Canggu and Uluwatu. The page lists focus-room time for each plan. This supports a terms comparison, not the older guide's comparative wifi or crowd claims.
+The [Canggu membership page](https://bwork.id/membership/canggu/), checked 14 December 2026, publishes a day pass, non-peak plans and an unlimited month marked for Canggu and Uluwatu. The page lists focus-room time for each plan. It supports a terms comparison, but supplies no measured WiFi or crowd comparison.
 
 Its [membership FAQ](https://bwork.id/membership/canggu/), checked 14 December, says day passes are for walk-ins, cannot be reserved ahead and have limited daily availability. If a desk is essential for a customer call, confirm availability directly and have a second option before travelling across the island.
 
-- **Wifi:** test your own call; source needed for the earlier comparison.
-- **Founder density and mix:** source needed for the older claims.
-- **Noise:** check at the time you would work; source needed for the old afternoon observation.
+- **WiFi:** test your own call; the listing does not provide a comparative connection test.
+- **Founder conversations:** check a dated event rather than assuming a particular mix at the desks.
+- **Noise:** check at the time you would work; a prior afternoon observation cannot predict your workday.
 - **Other plans (checked 14 December 2026 on [BWork's Canggu page](https://bwork.id/membership/canggu/)):** non-peak weekly Rp800K and non-peak monthly Rp2,000K, with access listed from 3 PM to 10 AM; weekend Rp200K; day pass Rp199K for Indonesian ID holders. The Rp3,850K month is a separate unlimited plan.
 
 ### PUCO Rooftop
@@ -135,14 +135,14 @@ Dojo's [own site](https://dojobali.org/), checked 14 December 2026, says it clos
 
 ## Ubud
 
-If Ubud suits your location, compare its workspace listings and commute before buying a pass. The older guide's claims about founder density and the type of people who work there need a source.
+If Ubud suits your location, compare its workspace listings and commute before buying a pass. A workspace listing cannot tell you how many founders will be there or what conversations you will have.
 
 ### Outpost Ubud
 
 [Outpost's current Ubud page](https://destinationoutpost.co/cowork-in-ubud/), checked 14 December 2026, lists Nyuh Kuning and links Penestanan as another Bali location. It describes coworking passes and private booth access. Its rendered price field did not show a rate in this check, so confirm price in the booking flow.
 
-- **Wifi:** source needed for the old speed and reliability rating.
-- **Founder density:** source needed for the old comparison.
+- **WiFi:** run a connection test at the desk and hour you would use; no measured speed or reliability rating is provided here.
+- **Founder conversations:** look for a dated event; this guide has no comparable count of founders at the venue.
 - **Work style:** check the venue's stated facilities and try a short pass.
 - **Travel:** estimate your own journey to a Canggu event; the older 45-minute estimate is not a reliable fixed travel time.
 
@@ -154,13 +154,13 @@ This area may suit a different commute from Canggu or Ubud. Check each location 
 
 [Biliq's own site](https://www.biliqbali.com/), checked 14 December 2026, lists coworking in Seminyak and on Sunset Road, with phone booths and a Flexidesk offer advertised from IDR 500 per minute. An earlier version incorrectly placed it in Sanur. Verify the actual pass terms before paying.
 
-- **Wifi:** source needed for the old quality rating.
-- **Founder density:** source needed for the old estimate.
+- **WiFi:** test the connection at the desk you might use; this guide has no measured quality rating.
+- **Founder conversations:** check a dated event; this guide has no count of founders at the venue.
 - **Call space:** the venue's site lists phone booths; ask about access before booking.
 
 ## Before you commit
 
-The older guide described bad experiences without a dated testing log, so it cannot rank unnamed spaces. Use the work-style sheet above, ask about construction or booked functions during your hours, and trial the desk before a month pass. Check Outpost's current Ubud location and price in its booking flow if Ubud suits your commute. For a founder conversation, check the [BSTC events calendar](/events); a workspace plan is a separate purchase.
+There is no dated testing log here to rank unnamed spaces. Use the work-style sheet above, ask about construction or booked functions during your hours, and trial the desk before a month pass. Check Outpost's current Ubud location and price in its booking flow if Ubud suits your commute. For a founder conversation, check the [BSTC events calendar](/events); a workspace plan is a separate purchase.
 
 ## What this guide does not cover
 
@@ -195,7 +195,7 @@ On 16 December 2026, BWork listed one hour of focus-room use with its Rp299K day
 
 ## Come work with us
 
-If your goal extends beyond finding a desk, a dated BSTC event gives you a place to meet founders and builders in Bali. Joining BSTC and attending its events are free; attendees order and pay for their own food and drinks. Source needed for the old attendance estimates, so none is used here.
+If your goal extends beyond finding a desk, a dated BSTC event gives you a place to meet founders and builders in Bali. Joining BSTC and attending its events are free; attendees order and pay for their own food and drinks. Check the event page for the next date and registration details; no attendance estimate is promised here.
 
 [See upcoming Canggu events](/events) and [join the community](/join?src=blog-best-coworking-spaces-bali-founders-2026-inline) to connect with BSTC.
 
