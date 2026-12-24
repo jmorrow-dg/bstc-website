@@ -2,7 +2,7 @@
 title: "Discord vs WhatsApp for SEA Founder Communities"
 slug: discord-vs-whatsapp-founder-community-southeast-asia-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-24"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -21,7 +21,7 @@ faq:
   - question: "Is Discord or WhatsApp better for a founder community?"
     answer: "Neither is universally better. Choose by the member's task, preferred way to participate, need for searchable topic channels, privacy expectations and the moderation work the organiser can sustain. Pilot a small opt-in group before moving everyone."
   - question: "Can WhatsApp Community members see one another's phone numbers?"
-    answer: "WhatsApp's current privacy guidance says a group member's phone number cannot be hidden within a group. Check the exact Community and group settings before inviting people, and explain visibility clearly to them. Do not add contacts without consent."
+    answer: "In guidance checked 14 December 2026, WhatsApp said a group member's phone number could not be hidden within a group. Check the exact Community and group settings before inviting people, and explain visibility clearly to them. Do not add contacts without consent."
   - question: "What does Discord Community Onboarding provide?"
     answer: "Discord's official guidance says Community Onboarding can let new members select roles and channels through questions. It requires setup and moderation; it does not guarantee that members will participate or that a server will be publicly discoverable."
   - question: "Should a founder run both Discord and WhatsApp?"
@@ -69,7 +69,7 @@ Discord distinguishes invite-only Community Servers from [Discoverable Servers](
 
 ## Put privacy and consent in the invitation
 
-WhatsApp's [privacy help](https://faq.whatsapp.com/3307102709559968/) says group members' phone numbers cannot currently be hidden within a group. A prospective member may be comfortable with that for a small project team but not for a broad founder network. Explain it before inviting them into a group. Do not assume a person who gave an event registration number consented to join a chat.
+At the 14 December 2026 check, WhatsApp's [privacy help](https://faq.whatsapp.com/3307102709559968/) said group members' phone numbers could not be hidden within a group. A prospective member may be comfortable with that for a small project team but not for a broad founder network. Explain it before inviting them into a group. Do not assume a person who gave an event registration number consented to join a chat.
 
 Discord users have usernames and [profile privacy settings](https://support.discord.com/hc/en-us/articles/38859942749463-Profile-Privacy-Setting-on-Discord), but a server can expose posts to different audiences depending on permissions and discoverability. Audit which roles can read or post in each channel. Avoid asking a member to post customer data, private fundraising material or health details in a shared room.
 
@@ -107,7 +107,7 @@ BSTC's [free Bali builder events](/events) are a place to meet peers and ask how
 Neither is universally better. Choose by the member's task, preferred way to participate, need for searchable topic channels, privacy expectations and the moderation work the organiser can sustain. Pilot a small opt-in group before moving everyone.
 
 ### Can WhatsApp Community members see one another's phone numbers?
-WhatsApp's current privacy guidance says a group member's phone number cannot be hidden within a group. Check the exact Community and group settings before inviting people, and explain visibility clearly to them. Do not add contacts without consent.
+In guidance checked 14 December 2026, WhatsApp said a group member's phone number could not be hidden within a group. Check the exact Community and group settings before inviting people, and explain visibility clearly to them. Do not add contacts without consent.
 
 ### What does Discord Community Onboarding provide?
 Discord's official guidance says Community Onboarding can let new members select roles and channels through questions. It requires setup and moderation; it does not guarantee that members will participate or that a server will be publicly discoverable.
