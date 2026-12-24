@@ -1,7 +1,7 @@
 ---
 title: "What Investors Look for in Southeast Asian Startups"
 slug: what-investors-look-for-southeast-asia
-updated: "2026-12-16"
+updated: "2026-12-24"
 date: "2026-03-18"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
@@ -33,7 +33,7 @@ faq:
   - question: "What do Southeast Asian angel networks look for?"
     answer: "Check each network's own current criteria. BANSEA lists stage, geography, business model, governance and team; AngelCentral describes geography, sector, stage and a review process. These are two published examples, not a rule for every investor."
   - question: "Do I need revenue before pitching an investor?"
-    answer: "There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. The older revenue bands in this guide were unsourced and should not be used as universal benchmarks."
+    answer: "There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. A fixed pre-seed, seed or Series A revenue band would need fund-specific evidence and is not used here."
   - question: "Can I pitch investors at a BSTC event?"
     answer: "BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review."
   - question: "What belongs in a two-minute investor introduction?"
@@ -44,7 +44,7 @@ faq:
 
 To understand what investors look for in Southeast Asian startups, begin with the criteria they publish themselves. On 14 December 2026, [BANSEA's investment page](https://www.bansea.org/invest) listed stage, geography, business model, governance and team requirements; [AngelCentral's review committee](https://www.angelcentral.co/investors/arc) described geography, sector, stage and a review process. Those are examples of published screening criteria, not evidence that every investor uses the same bar.
 
-This guide turns the source checks into preparation questions. The earlier edition described dozens of investor conversations at BSTC and set fixed revenue bands, response rates and other benchmarks without a dated record. **Source needed** for those claims, so they are not used as benchmarks here. For the stage-by-stage process, see the [pre-seed to Series A playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026); for Bali-specific application routes, see [the angel-investor guide](/blog/bali-angel-investors-2026).
+This guide turns the source checks into preparation questions. It has no dated record to support a BSTC investor-conversation count, fixed revenue band or response-rate benchmark, so none is used here. For the stage-by-stage process, see the [pre-seed to Series A playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026); for Bali-specific application routes, see [the angel-investor guide](/blog/bali-angel-investors-2026).
 
 ## What makes a startup ready for an investor conversation?
 
@@ -65,17 +65,17 @@ For a market-size slide, keep a source row in the deck notes: publisher and URL,
 
 Ask the investor what they expect at your stage. [BANSEA's published criteria](https://www.bansea.org/invest), checked 14 December 2026, exclude ideation-stage applications and describe seed through Series A companies with a clear business model. [AngelCentral's review committee page](https://www.angelcentral.co/investors/arc) says pre-seed applicants should have full-time founder commitment and a working entity. That is a useful comparison, but neither source creates a universal monthly-revenue threshold.
 
-Prepare the evidence you actually have: customer interviews, use, contracts, revenue, retention or a working product. Label projections as projections. **Source needed** for the old guide's fixed pre-seed, seed and Series A revenue bands and its claim that revenue automatically changes investment outcomes.
+Prepare the evidence you actually have: customer interviews, use, contracts, revenue, retention or a working product. Label projections as projections. Use the specific investor's criteria rather than a fixed pre-seed, seed or Series A revenue band; revenue alone cannot establish an investment outcome.
 
 ### 3. Capital efficiency and use of funds
 
-Explain what has been built with the resources already used, what the next milestone is and how a proposed round would support it. If you discuss runway or unit economics, show the inputs and assumptions rather than quoting a generic benchmark. The earlier edition's example revenue, burn and growth figures were illustrative but not sourced to actual companies.
+Explain what has been built with the resources already used, what the next milestone is and how a proposed round would support it. If you discuss runway or unit economics, show the inputs and assumptions rather than quoting a generic benchmark. Label any example revenue, burn or growth figures as illustrations unless they come from a named, sourced company record.
 
 A clear use-of-funds plan should distinguish committed costs from choices you could defer. It should also identify the key risk that more money is intended to resolve. A qualified adviser should review proposed financing terms and the relevant company structure.
 
 ### 4. Founder-market fit
 
-Describe why this team can learn from and serve the chosen customer. Relevant work, customer access and evidence of execution are more useful than a borrowed identity claim. The earlier edition used invented first-person examples; **source needed** if any is to be presented as a real founder quote.
+Describe why this team can learn from and serve the chosen customer. Relevant work, customer access and evidence of execution are more useful than a borrowed identity claim. Present a first-person founder account as real only when the person and their words can be verified.
 
 - What did the team learn directly from customers?
 - Which skills are already on the team, and which are missing?
@@ -86,7 +86,7 @@ Describe why this team can learn from and serve the chosen customer. Relevant wo
 
 Show how the first customers are reached, what it costs to reach them and what you have actually measured. A channel that works in one Southeast Asian market may need local adaptation in another. Do not assume a named platform or a generic regional playbook fits your company.
 
-The earlier guide asserted a universal investor preference for certain channels. **Source needed** for that generalisation. Ask the specific investor how they evaluate distribution at your stage and show your own data.
+Ask the specific investor how they evaluate distribution at your stage and show your own channel data. This guide has no basis for a universal preference for one route to customers.
 
 ## What can make an investor pass?
 
@@ -98,7 +98,7 @@ A pass can reflect fund fit, stage, timing, capacity or company-specific risk. I
 4. **Is the team able to execute in the target market?** Explain the actual capabilities and partnerships, not a generic location claim.
 5. **Are your projections labelled and testable?** Show assumptions and a range of outcomes rather than a guaranteed trajectory.
 
-The earlier labels such as "tourist founders" and fixed claims about why investors reject companies were opinions, not documented investor decisions. They should not be presented as universal selection rules.
+These questions are a way to check fit before applying. They do not establish why a particular investor passed on a company; ask for feedback when that investor offers it.
 
 ## Find founder events and investor application routes
 
@@ -116,7 +116,7 @@ For an invited investor conversation, draft a two-minute introduction that cover
 - Ask founders you trust about their experience, without treating an introduction as an endorsement.
 - Discuss legal, tax and financing structure with qualified advisers before agreeing terms.
 
-No fixed deck length, success rate or meeting conversion is asserted. Those figures in the older edition were **source needed**. The purpose of this checklist is to make a real investor conversation more useful, whatever the outcome.
+No fixed deck length, success rate or meeting conversion is asserted. Use the investor's requested format and your own evidence. The purpose of this checklist is to make a real investor conversation more useful, whatever the outcome.
 
 ## Frequently asked questions
 
@@ -124,7 +124,7 @@ No fixed deck length, success rate or meeting conversion is asserted. Those figu
 Check each network's own current criteria. BANSEA lists stage, geography, business model, governance and team; AngelCentral describes geography, sector, stage and a review process. These are two published examples, not a rule for every investor.
 
 ### Do I need revenue before pitching an investor?
-There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. The older revenue bands in this guide were unsourced and should not be used as universal benchmarks.
+There is no single revenue threshold for every investor. Read the investor's stage criteria and ask what evidence they expect. A fixed pre-seed, seed or Series A revenue band would need fund-specific evidence and is not used here.
 
 ### Can I pitch investors at a BSTC event?
 BSTC events are free community gatherings with a no-hard-selling rule, not formal pitch days. Use them for founder conversations, then check a network's own application process if you want a formal investor review.
