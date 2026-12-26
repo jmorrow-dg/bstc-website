@@ -41,9 +41,9 @@ import HeroPhoto from "@/components/ui/HeroPhoto";
 export const revalidate = 3600;
 
 export const metadata: Metadata = withShareCard({
-  title: "How I Build with AI",
+  title: "How I Build with AI: Present at How I AI in Canggu | BSTC",
   description:
-    "Watch real builders share their actual AI workflows. Live demos, real tools, real products. BSTC's flagship practitioner-led event series.",
+    "Want to present at How I AI in Canggu? How Builder Spotlights work, what to share, and how to contact BSTC through the contact page. How I AI is free to attend.",
   openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/how-i-build-with-ai" },
 });
@@ -175,6 +175,31 @@ export default async function HIWAPage() {
       answer: next
         ? `How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. The next night is ${next.title} on ${when}. Free entry. You order and pay for your own food and drinks at the venue.`
         : "How I AI is BSTC's free weekly builder night at Seoul Soul Project in Canggu, every Wednesday. Free entry. You order and pay for your own food and drinks at the venue.",
+    },
+    {
+      question: "Can I speak at a BSTC event?",
+      answer:
+        "Yes. If you are building something interesting with AI or running a tech company, reach out through the contact page. BSTC looks for practitioners with real results, not product demos or sales pitches.",
+    },
+    {
+      question: "How do I apply to present at How I AI in Canggu?",
+      answer:
+        'Use the contact page and choose Speaking / "How I Build with AI", and describe what you have built and the results.',
+    },
+    {
+      question: "What do speakers present at How I AI?",
+      answer:
+        "Their actual AI workflows, tools and products, as live demos with Q&A.",
+    },
+    {
+      question: "Who can present at BSTC events, and what is not allowed?",
+      answer:
+        "BSTC looks for practitioners with real results. Product demos or sales pitches are not what the night is for. Hard selling is not allowed.",
+    },
+    {
+      question: "Is How I AI free?",
+      answer:
+        "Yes. Every BSTC event is free. You order and pay for your own food and drinks at the venue.",
     },
     ...HIWA_FAQS,
   ];
@@ -333,6 +358,96 @@ export default async function HIWAPage() {
             title="Every past How I AI"
             caption={`All ${nights.length} editions on Meetup since ${shortDate(stats.firstDate)}, newest first. Registrations add up Meetup, Luma, BaliSquad and Nomeo wherever a night was listed, and some people register on more than one. A night marked "on Meetup" counts Meetup RSVPs only, checked ${HISTORY_CHECKED}, so read it as a floor.`}
           />
+        </div>
+      </section>
+
+      {/* Want to present */}
+      <section className="py-16 md:py-24 border-t border-ink/10" id="present">
+        <div className="max-w-site mx-auto px-6">
+          <div className="max-w-3xl">
+            <h2 className="text-2xl md:text-3xl font-display font-bold mb-4">
+              Want to present?
+            </h2>
+            <p className="text-brand-grey leading-relaxed mb-4">
+              To present at How I AI in Canggu, contact Bali Startup &amp; Tech
+              Community through the{" "}
+              <Link href="/contact" className="text-brand-red hover:underline">
+                contact page
+              </Link>{" "}
+              and choose Speaking / &quot;How I Build with AI&quot;. BSTC looks
+              for practitioners with real results, not product demos or sales
+              pitches. How I AI is free to attend.
+            </p>
+            <h3 className="text-xl font-display font-bold mb-3">What speakers share</h3>
+            <p className="text-brand-grey leading-relaxed mb-4">
+              How I AI is BSTC&apos;s builder night where real builders share
+              their actual AI workflows: live demos, real tools and real
+              products. The format includes builder spotlights with Q&amp;A, and
+              a roundtable where people share what they are building with AI.
+            </p>
+            <h3 className="text-xl font-display font-bold mb-3">Where and when</h3>
+            <ul className="list-disc pl-5 text-brand-grey space-y-2 mb-4">
+              <li>
+                Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu.
+                Every Wednesday.
+              </li>
+              <li>
+                Locally hosted by Seoul Soul Project and moderated by Bali
+                Startup &amp; Tech Community.
+              </li>
+              {next && (
+                <li>
+                  The next free night is{" "}
+                  <Link href={`/events/${next.slug}`} className="text-brand-red hover:underline">
+                    {next.title}
+                  </Link>
+                  , {when}.
+                </li>
+              )}
+            </ul>
+            <h3 className="text-xl font-display font-bold mb-3">
+              Visa note for visiting speakers
+            </h3>
+            <p className="text-brand-grey leading-relaxed mb-4">
+              The{" "}
+              <Link
+                href="/blog/indonesia-startup-visa-guide"
+                className="text-brand-red hover:underline"
+              >
+                BSTC visa guide
+              </Link>{" "}
+              says the C1 visit visa page states that C1 holders can&apos;t
+              appear as a speaker at an event (Indonesia&apos;s immigration
+              site, read 26 October 2026). If you are visiting, check your visa
+              before agreeing to present. Not legal advice.
+            </p>
+            <p className="text-sm text-brand-grey">
+              Related:{" "}
+              <Link href="/contact" className="text-brand-red hover:underline">
+                Contact
+              </Link>
+              {", "}
+              <Link href="/events" className="text-brand-red hover:underline">
+                Events
+              </Link>
+              {", "}
+              <Link href="/faq" className="text-brand-red hover:underline">
+                FAQ
+              </Link>
+              {", "}
+              <Link
+                href="/blog/indonesia-startup-visa-guide"
+                className="text-brand-red hover:underline"
+              >
+                Indonesia visa guide
+              </Link>
+              {", "}
+              <a href="/join?src=how-i-ai-present" className="text-brand-red hover:underline">
+                Join
+              </a>
+              .
+            </p>
+          </div>
         </div>
       </section>
 
