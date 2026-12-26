@@ -12,7 +12,7 @@ faq:
   - question: "What is the biggest startup community in Bali?"
     answer: "BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed."
   - question: "Are there AI meetups in Bali?"
-    answer: "Yes. BSTC's How I AI runs weekly in Canggu (every Wednesday from 4 November 2026), and GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked."
+    answer: "Yes. BSTC's How I AI runs in Canggu, and the next listed night is Wednesday 3 February 2027. GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked."
   - question: "Is Startup Grind still active in Bali?"
     answer: "Its chapter page is live and describes monthly fireside chats with BWork, but the most recent event we found was a virtual catch-up on 24 February 2026 and no upcoming Bali events were listed on 25 October 2026."
   - question: "Are there tech meetups in Ubud?"
@@ -35,7 +35,7 @@ This is a directory, not a ranking. Every group gets the same template: what it'
 
 | Group | Focus | Area | Most recent dated event we found | Upcoming listed |
 |---|---|---|---|---|
-| Bali Start-ups and Tech Community (BSTC) | Founders, builders, AI | Canggu | How I AI Edition 17, Wed 29 July 2026 | Yes, from 4 Nov 2026 |
+| Bali Start-ups and Tech Community (BSTC) | Founders, builders, AI | Canggu | How I AI Edition 17, Wed 29 July 2026 | Yes, next listed 3 Feb 2027 |
 | GDG Bali | Developers, Google tech, AI | Denpasar | Monthly meetup, 19 July 2026 | None listed |
 | Ubud Tech Meetup | Tech people in Ubud | Ubud | 30 June 2026 | None listed |
 | Founder Institute (Indonesia / Bali) | Pre-seed accelerator | Online | Online events listed 18 Nov and 2 Dec 2026 | Online only |
@@ -51,11 +51,11 @@ All rows last checked 25 Oct 2026. Details and sources below.
 - **What it's for:** networking and learning for people building startups, SaaS and AI products in Bali. The Meetup group describes monthly networking lunches and dinners plus access to mentors, investors and startup leaders ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
 - **Who goes:** founders, engineers, operators and people building with AI. Hosted by Josh Morrow and Lachlan McRitchie.
 - **Where:** Canggu. The weekly How I AI series runs at Seoul Soul Project and the networking dinners at Yema Kitchen ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
-- **How often:** How I AI runs every Wednesday from 4 November 2026, 6 to 9pm, free ([event page](/events/how-i-ai-season-2-edition-18)). The networking drinks and dinner runs monthly on the second Thursday; #39 is on Thursday 12 November 2026 at 6:30pm, then 10 December and 14 January ([event page](/events/networking-drinks-dinner-canggu-39)).
+- **How often:** How I AI is at Seoul Soul Project, 6 to 9pm, free. The next listed night is Wednesday 3 February 2027 ([event page](/events/how-i-ai-edition-29)). The networking drinks and dinner runs monthly on the second Thursday. The next listed dinner is #42 on Thursday 11 February 2027 at 6:30pm ([event page](/events/networking-drinks-dinner-canggu-42)). See upcoming events on the [events page](/events).
 - **Size:** 3,900+ across Meetup and WhatsApp: 2,700+ members on Meetup (2,735 on 27 Oct 2026) and 1,200+ in the WhatsApp community (28 Oct 2026), plus a Telegram member chat. Rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
-- **Most recent dated event:** How I AI Edition 17, Wednesday 29 July (2026) at Seoul Soul Project. Meetup also lists six upcoming events, starting with How I AI Edition 18 on 4 November 2026 ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).
+- **Most recent dated event:** How I AI Edition 17, Wednesday 29 July (2026) at Seoul Soul Project, as checked on 25 Oct 2026. The next listed How I AI is Edition 29 on Wednesday 3 February 2027, and the next listed dinner is #42 on Thursday 11 February 2027. See upcoming events on the [events page](/events).
 - **Join:** [balistartupandtech.com/join](/join?src=blog-tech-communities-in-bali-inline). The Telegram link arrives after you sign up.
-- **Last checked 25 Oct 2026.**
+- **Last checked 25 Oct 2026.** Next listed BSTC dates above are from the event files.
 
 ## GDG Bali (Google Developer Group)
 
@@ -129,7 +129,7 @@ All rows last checked 25 Oct 2026. Details and sources below.
 
 ## How to choose
 
-- **You're a founder or building with AI and based in Canggu:** start with BSTC's weekly How I AI and the monthly dinner. Of the groups in this list, they're the only ones with Canggu dates listed for November 2026.
+- **You're a founder or building with AI and based in Canggu:** start with BSTC's How I AI and the monthly dinner. See upcoming events on the [events page](/events).
 - **You're a developer, or want to meet Indonesian engineers:** watch GDG Bali's chapter page. Its events are developer-focused and run in Denpasar.
 - **You live in Ubud:** the Ubud Tech Meetup is the local one. Check its Luma calendar near the last Tuesday of the month.
 - **You want a structured accelerator:** Founder Institute, knowing it runs online.
@@ -145,7 +145,7 @@ BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus
 
 ### Are there AI meetups in Bali?
 
-Yes. BSTC's How I AI runs weekly in Canggu (every Wednesday from 4 November 2026), and GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked.
+Yes. BSTC's How I AI runs in Canggu, and the next listed night is Wednesday 3 February 2027. GDG Bali runs AI-focused developer events in Denpasar. AI Tinkerers Canggu and Build Club Bali exist but had no dated upcoming events when we checked.
 
 ### Is Startup Grind still active in Bali?
 
