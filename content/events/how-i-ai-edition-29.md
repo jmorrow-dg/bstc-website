@@ -49,4 +49,6 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
+Working remotely from Bali? The [digital nomad community guide](/blog/digital-nomad-community-bali) explains how to compare a workspace with a dated founder gathering.
+
 Free entry. Please order and pay for your own dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/kcx7wddl), then [join the BSTC community](/join?src=event-how-i-ai-edition-29-inline) for the community chat and a free member profile.
