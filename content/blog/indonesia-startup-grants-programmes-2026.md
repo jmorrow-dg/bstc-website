@@ -47,6 +47,8 @@ This guide is for a Bali-based or Southeast Asia founder looking for a credible 
 
 Make four columns: cash grant or research funding, equity investment, cohort mentoring and customer or partner access. Put each opportunity in the right column. A press release reporting aggregate investment attracted by a hub does not mean every participating company received a government cheque. A student competition may provide a prize or programme support but exclude an established company. Research funding may cover a defined technical project and prohibit expenses a commercial team wants to pay.
 
+If equity funding is a better fit, the [Bali angel investor guide](/blog/bali-angel-investors-2026) explains how to check a network's current criteria and keep a community event separate from a formal pitch process.
+
 Then record the exact applicant: individual, student group, university, Indonesian legal entity, research collaborator or existing startup. Add the call year, submission date, language, work location and evidence required. A 2024 “open throughout the year” description is useful background, but it does not prove an unchanged December 2026 window. Use the live programme portal and written organiser response for a real filing decision.
 
 | Route | Applicant and work to check | Status from sources checked 14 to 16 December 2026 |

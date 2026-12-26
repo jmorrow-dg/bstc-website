@@ -58,6 +58,8 @@ We have not verified a currently scheduled Bali pitch night with a named organis
 
 Founders building from Bali may consider angels, networks, accelerators or venture funds, depending on their business and stage. We cannot substantiate a typical Bali raise amount or say that angels are the right route for most founders.
 
+For a separate route, the [Indonesia startup support guide](/blog/indonesia-startup-grants-programmes-2026) distinguishes grants, cohorts and ecosystem programmes. Check each current call and its eligibility before treating it as a funding option.
+
 This guide maps public application routes and questions to ask. It does not claim to represent a sample of BSTC members who closed angel rounds; no member fundraising record is used here.
 
 Nothing here is financial or legal advice. Before you take any money, talk to a lawyer in your incorporation jurisdiction and to founders who have recently raised from the exact people you are approaching.
