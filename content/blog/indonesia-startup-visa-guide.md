@@ -19,7 +19,11 @@ faq:
   - question: "Is there a digital nomad visa for Bali?"
     answer: "Yes. Indonesia's Remote Worker Visa (E33G), often called the digital nomad visa, asks for an employment agreement with a company set up outside Indonesia and at least US$60,000 a year in salary or income, and costs IDR 7,000,000 for a year. Whether a company owner who signs their own contract qualifies is unconfirmed, so check with a licensed visa agent. Shorter stays use the C1 or C2 visit visa, which doesn't list remote work as a permitted activity. Checked on Indonesia's immigration site, 26 October 2026."
   - question: "What visa do I need to work remotely from Bali?"
-    answer: "If you have an employment agreement with a non-Indonesian company and earn at least US$60,000 a year, the Remote Worker Visa (E33G) is the one built for it; any Indonesian income is outside that permit. Whether owner-directors of their own overseas company qualify is unconfirmed. If you own and direct an Indonesian PT PMA, guides point to the Investor KITAS (E28A) instead. The C1 and C2 visit visas don't list remote work and bar pay from anyone in Indonesia. Checked 26 October 2026; not legal advice."
+    answer: "The dedicated option for longer stays is the E33G Remote Worker Visa, for people earning from outside Indonesia. Indonesia's immigration E33G page asks for income of at least US$60,000 a year and an employment agreement with a company set up outside Indonesia. Check the official eVisa portal and a licensed agent before you apply. Not legal advice."
+  - question: "Can I work for an overseas employer on a Bali visit visa?"
+    answer: "This guide records that neither the C1 nor the C2 immigration page lists remote work as a permitted activity, so do not rely on a visit visa for long-term remote work. Check current rules with immigration or a licensed agent."
+  - question: "What is the Indonesia Remote Worker Visa (E33G)?"
+    answer: "A one-year remote worker permit. Indonesia's immigration E33G page asks for income of at least US$60,000 a year and an employment agreement with a company set up outside Indonesia. The official eVisa portal also asks for a personal bank statement of at least US$2,000 for the last three months, a CV and a travel itinerary. Check current rules with immigration or a licensed agent."
   - question: "How long can I stay in Bali on a C1 or C2 visit visa (formerly B211A)?"
     answer: "Both start at 60 days and can be extended up to 180 days in total. The government fee is IDR 1,000,000 for the C1 (tourism, visits, attending meetings) and IDR 2,000,000 for the C2 business visit visa (meetings, negotiations, buying goods, checking goods at a factory). Neither lists remote work as a permitted activity, both bar selling goods or services or taking pay from anyone in Indonesia, and C1 holders can't appear as a speaker at an event. Older guides call these the B211A. Checked on Indonesia's immigration site, 26 October 2026."
   - question: "Do I need a PT PMA to live and work in Bali?"
@@ -40,6 +44,8 @@ seo:
 ---
 
 # Bali Visa Guide for Digital Nomads & Founders (2026)
+
+For longer stays while working for a company outside Indonesia, the dedicated option is Indonesia's E33G Remote Worker Visa. Indonesia's immigration E33G page asks for income of at least US$60,000 a year and an employment agreement with a company set up outside Indonesia ([E33G](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G), read 26 October 2026; rechecked 26 December 2026). The official eVisa portal E33G page asks for a personal bank statement showing at least US$2,000 for the last three months, a CV and a travel itinerary, and says the visa must be used to enter Indonesia within 90 days of issue ([portal E33G](https://evisa.imigrasi.go.id/front/faq/e076131c-0d39-469b-afaf-75fc66aff923), checked 29 November 2026; rechecked 26 December 2026). Visit visas are not designed for long-term remote work. This is not legal advice. Check current rules with immigration or a licensed agent before you apply.
 
 One of the most common questions at BSTC events: "How do I actually set up legally here?" Whether you want a **Bali digital nomad visa**, a longer-term founder base, or simply to work remotely from Bali legally, Indonesia's visa and business landscape has improved dramatically but still requires careful navigation.
 
@@ -224,7 +230,13 @@ Based on hundreds of conversations with founders at BSTC events:
 Yes. Indonesia's Remote Worker Visa (E33G), often called the digital nomad visa, asks for an employment agreement with a company set up outside Indonesia and at least US$60,000 a year in salary or income, and costs IDR 7,000,000 for a year. Whether a company owner who signs their own contract qualifies is unconfirmed, so check with a licensed visa agent. Shorter stays use the C1 or C2 visit visa, which doesn't list remote work as a permitted activity. Checked on Indonesia's immigration site, 26 October 2026.
 
 ### What visa do I need to work remotely from Bali?
-If you have an employment agreement with a non-Indonesian company and earn at least US$60,000 a year, the Remote Worker Visa (E33G) is the one built for it; any Indonesian income is outside that permit. Whether owner-directors of their own overseas company qualify is unconfirmed. If you own and direct an Indonesian PT PMA, guides point to the Investor KITAS (E28A) instead. The C1 and C2 visit visas don't list remote work and bar pay from anyone in Indonesia. Checked 26 October 2026; not legal advice.
+The dedicated option for longer stays is the E33G Remote Worker Visa, for people earning from outside Indonesia. Indonesia's immigration E33G page asks for income of at least US$60,000 a year and an employment agreement with a company set up outside Indonesia. Check the official eVisa portal and a licensed agent before you apply. Not legal advice.
+
+### Can I work for an overseas employer on a Bali visit visa?
+This guide records that neither the C1 nor the C2 immigration page lists remote work as a permitted activity, so do not rely on a visit visa for long-term remote work. Check current rules with immigration or a licensed agent.
+
+### What is the Indonesia Remote Worker Visa (E33G)?
+A one-year remote worker permit. Indonesia's immigration E33G page asks for income of at least US$60,000 a year and an employment agreement with a company set up outside Indonesia. The official eVisa portal also asks for a personal bank statement of at least US$2,000 for the last three months, a CV and a travel itinerary. Check current rules with immigration or a licensed agent.
 
 ### How long can I stay in Bali on a C1 or C2 visit visa (formerly B211A)?
 Both start at 60 days and can be extended up to 180 days in total. The government fee is IDR 1,000,000 for the C1 (tourism, visits, attending meetings) and IDR 2,000,000 for the C2 business visit visa (meetings, negotiations, buying goods, checking goods at a factory). Neither lists remote work as a permitted activity, both bar selling goods or services or taking pay from anyone in Indonesia, and C1 holders can't appear as a speaker at an event. Older guides call these the B211A. Checked on Indonesia's immigration site, 26 October 2026.
@@ -238,6 +250,12 @@ Only if you want to operate commercially in Indonesia, hire local staff or invoi
 - **OSS (Online Single Submission):** Business licensing portal
 - **BKPM (Investment Coordinating Board):** Foreign investment guidance
 - **BSTC Community:** [Join](/join?src=blog-indonesia-startup-visa-guide-inline) and ask in the community chat: founders share real-time visa and entity advice
+- [New to Bali first-week checklist](/blog/new-to-bali-first-week-checklist)
+- [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026)
+- [Bali founder tax guide](/blog/bali-founder-tax-guide-2026)
+- [Living in Bali](/blog/living-in-bali)
+
+BSTC runs free founder and builder nights in Canggu. Join at [/join](/join?src=blog-indonesia-startup-visa-guide-inline).
 
 ---
 
