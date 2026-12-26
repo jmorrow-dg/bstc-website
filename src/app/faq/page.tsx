@@ -32,7 +32,7 @@ export const metadata: Metadata = withShareCard({
 const VENUE_LEAD =
   "Founder events from Bali Startup & Tech Community (BSTC) in Canggu run at Seoul Soul Project and Yema Kitchen: How I AI on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner at Yema Kitchen.";
 const VENUE_DETAIL =
-  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project and moderated by Bali Startup & Tech Community. Seoul Soul Project and Yema Kitchen are the event venues. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC is the largest tech and founder community in Bali, with " + MEMBERS_PLUS + " members on Meetup (" + MEETUP_CHECKED + "), 1,200+ in its WhatsApp community (28 Oct 2026), and members from 100+ countries. The community has run " + STATS.events + "+ events, rated " + STATS.rating + " out of 5 from " + STATS.ratingCount + " Meetup ratings. " + ATTENDEES_LINE + " The next dates are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
+  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu, and moderated by Bali Startup & Tech Community. Yema Kitchen, Jl. Tanah Barak No.31, Canggu, hosts Drinks & Dinner and the BSTC team moderates it. Seoul Soul Project and Yema Kitchen are the event venues. Which coworking spaces in Canggu have founder events? BSTC's own founder events in Canggu run at these venues rather than at coworking spaces. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC has " + MEMBERS_PLUS + " members on Meetup from " + STATS.countries + "+ countries (" + MEETUP_CHECKED + "). The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. Check next dates at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
 const INVESTOR_LEAD =
   "Meet investors and VCs in Bali at BSTC events in Canggu, with 100+ founders, operators, and VCs in the room every week.";
 const INVESTOR_DETAIL =
@@ -96,6 +96,7 @@ const FAQ_SECTIONS: FAQSection[] = [
         links: [
           ...ANSWER_LINKS,
           { href: "/how-i-build-with-ai", label: "How I AI" },
+          { href: "/drinks-and-dinner", label: "Drinks & Dinner" },
           {
             href: "/blog/best-coworking-spaces-bali-founders-2026",
             label: "Coworking spaces in Bali",
