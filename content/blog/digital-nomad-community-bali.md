@@ -8,14 +8,14 @@ category: guide
 excerpt: "Bali has plenty of digital nomad groups, but most are social chats. If you're building a business rather than just travelling, here's where the builders actually meet, what to look for in a community, and how to set yourself up."
 seo:
   title: "Digital Nomad Community in Bali for Founders | BSTC"
-  description: "Most Bali digital nomad groups are social chats. Here's where people building businesses meet in 2026: builder nights, founder dinners and dev meetups."
+  description: "Find Canggu builder nights, founder dinners and coworking connections. Check BSTC's current event calendar for the next listed dates."
 faq:
   - question: "Is there a digital nomad community in Bali for entrepreneurs?"
     answer: "Yes. Beyond the social nomad chats, Bali has in-person builder communities: BSTC in Canggu (weekly How I AI nights and a roughly monthly founder dinner), GDG Bali for developers in Denpasar, and the Ubud Tech Meetup. See our directory for each group's last dated event."
   - question: "What's the difference between a nomad group and a founder community?"
     answer: "Nomad groups are mostly social chats for housing, transport and meetups. Founder and builder communities meet on a schedule and talk about building: customers, pricing, hiring and tools. Most people building a business in Bali use both."
   - question: "Where do digital nomads who run businesses meet in Canggu?"
-    answer: "At scheduled builder events and in coworking spaces. In late 2026, BSTC's How I AI runs every Wednesday from 4 November, 6 to 9pm at Seoul Soul Project, and BWork lists community events on its own calendar."
+    answer: "At scheduled builder events and in coworking spaces. BSTC's How I AI is at Seoul Soul Project, 6 to 9pm. The next listed night is Wednesday 3 February 2027. BWork lists community events on its own calendar."
   - question: "Do I need a special visa to work on my business from Bali?"
     answer: "We don't give visa advice. Our visa guide covers the main options with sources, and you should confirm your situation with a qualified immigration adviser before you rely on it."
   - question: "Is Canggu or Ubud better for builders?"
@@ -28,7 +28,7 @@ Meet founders, engineers and remote builders at Bali Startup & Tech Community's 
 
 
 
-If you're in Bali to build a business rather than just travel, look past the big nomad chats and go where builders meet in person. Most Bali nomad groups are social Telegram, WhatsApp and Facebook chats. The builder communities are smaller and meet on a schedule: in Canggu in late 2026 that means BSTC's weekly How I AI night (Wednesdays from 4 November) and its monthly founder dinner, plus developer meetups like GDG Bali in Denpasar.
+If you're in Bali to build a business rather than just travel, look past the big nomad chats and go where builders meet in person. Most Bali nomad groups are social Telegram, WhatsApp and Facebook chats. The builder communities are smaller and meet on a schedule: in Canggu that means BSTC's How I AI night and its monthly founder dinner, plus developer meetups like GDG Bali in Denpasar. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. See upcoming events on the events page.
 
 Both kinds of community are useful. They're just useful for different things. A social group finds you a scooter, a flatmate or a surf buddy. A builder community finds you a developer, a first customer, an honest read on your pricing, and people at your stage who'll still be answering your messages after you've left the island.
 
@@ -49,9 +49,9 @@ Several others (Startup Grind Bali, AI Tinkerers Canggu, Build Club Bali) had no
 When you're building, a community earns its place if it gives you these. Use them to judge any group, ours included.
 
 1. **People at your stage.** A room where someone has already solved the problem you have this month: first hire, first price rise, first churned customer.
-2. **Real numbers.** You learn more from someone sharing what their AI tool actually costs and earns than from a keynote. BSTC's How I AI opens with a one-minute round where people share what they shipped that week ([event page](/events/how-i-ai-season-2-edition-18)).
+2. **Real numbers.** You learn more from someone sharing what their AI tool actually costs and earns than from a keynote. BSTC's How I AI opens with a one-minute round where people share what they shipped that week ([event page](/events/how-i-ai-edition-29)).
 3. **A rhythm.** Weekly or monthly events you can return to. Relationships come from repetition, not from one big night.
-4. **No pitching.** If every conversation turns into a sales pitch, people stop coming. BSTC's rules are no hard selling and 60-second intros max ([event page](/events/networking-drinks-dinner-canggu-39)).
+4. **No pitching.** If every conversation turns into a sales pitch, people stop coming. BSTC's rules are no hard selling and 60-second intros max ([event page](/events/networking-drinks-dinner-canggu-42)).
 5. **Local knowledge.** Visas, company setup, banking and hiring in Indonesia change often. A community is where you hear what's changed and who to ask, though it's never a substitute for a lawyer or accountant.
 6. **Something that lasts after you leave.** A chat and a network you can still use from Lisbon or Melbourne.
 
@@ -79,7 +79,7 @@ It depends on what you're building and who you sell to. Bali runs on WITA (UTC+8
 1. Sign up at [/join](/join?src=blog-digital-nomad-community-bali-inline) before you land so you're in the chat on day one.
 2. Go to How I AI on Wednesday. Go again the next Wednesday.
 3. Work from a coworking space a few days a week rather than your villa.
-4. Go to the next monthly dinner (the second Thursday of the month at Yema Kitchen, Canggu, 6:30pm; dates on the [Drinks & Dinner page](/drinks-and-dinner)).
+4. Go to the next monthly dinner. The next listed dinner is Thursday 11 February 2027 at Yema Kitchen, Canggu, 6:30pm, per the [event page](/events/networking-drinks-dinner-canggu-42). See upcoming events on the [events page](/events).
 5. Post one specific ask in the chat: a question, an intro you need, or feedback on something you've shipped.
 
 The day-by-day version is in [how to meet founders and tech people in Bali](/blog/meet-founders-in-bali).
@@ -96,7 +96,7 @@ Nomad groups are mostly social chats for housing, transport and meetups. Founder
 
 ### Where do digital nomads who run businesses meet in Canggu?
 
-At scheduled builder events and in coworking spaces. In late 2026, BSTC's How I AI runs every Wednesday from 4 November, 6 to 9pm at Seoul Soul Project, and BWork lists community events on its own calendar.
+At scheduled builder events and in coworking spaces. BSTC's How I AI is at Seoul Soul Project, 6 to 9pm. The next listed night is Wednesday 3 February 2027. BWork lists community events on its own calendar.
 
 ### Do I need a special visa to work on my business from Bali?
 

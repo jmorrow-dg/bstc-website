@@ -35,7 +35,7 @@ faq:
   - question: "Is the internet in Bali good enough for client calls?"
     answer: "Test the exact accommodation connection during your working hours. Keep mobile data on another network and a coworking fallback. Check local notices before Nyepi; a prior year's shutdown does not establish next year's conditions."
   - question: "Where can I meet other agency owners in Bali?"
-    answer: "Check the current BSTC events calendar for a dated AI session or networking dinner. Entry is free; guests pay for their own food and drinks. Joining BSTC gives you the current community route."
+    answer: "BSTC's How I AI is at Seoul Soul Project in Canggu, 6 to 9pm, and it's free. The next listed How I AI is Wednesday 3 February 2027. The next networking drinks and dinner, #42, is on Thursday 11 February 2027 at 6:30pm at Yema Kitchen, Canggu."
 ---
 
 **An agency owner considering Bali should check the exact visa activity, company arrangement and client contracts before working from Indonesia.** [Indonesian Immigration's E33G page](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G) describes an employment agreement with a company established outside Indonesia; it does not resolve whether an owner employed by their own overseas agency qualifies. The visa and client questions need advice for your facts. Official pages and this guide were checked on 14 December 2026.
@@ -127,8 +127,8 @@ An agency lives on calls and deadlines, so plan for the connection to fail.
 
 An in-person event can help you meet collaborators and other agency owners. Check the current listing before travelling:
 
-- **How I AI:** the [events calendar](/events) has dated sessions and venue details. Entry is free; guests pay for their own food and drinks.
-- **Networking drinks and dinner:** the [Drinks & Dinner page](/drinks-and-dinner) has the next listed date and venue. Entry is free; guests pay for their own orders.
+- **How I AI, next listed Wednesday 3 February 2027,** 6 to 9pm at Seoul Soul Project, Canggu. Entry is free; guests pay for their own food and drinks. Check the [events calendar](/events) before travelling.
+- **Networking drinks and dinner #42, Thursday 11 February 2027,** 6:30pm at Yema Kitchen, Canggu. Entry is free; guests pay for their own orders. Check the [Drinks & Dinner page](/drinks-and-dinner) for the current listing.
 - **Read the local guide.** [The rise of AI agencies in Bali](/blog/rise-of-ai-agencies-bali) examines service models and client questions; use your own costs and a qualified adviser to check packaging, pricing and contracts.
 
 BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Don't pitch at the table. Ask what people are building and return for another conversation; that gives someone more context before deciding whether an introduction would be useful. [Join BSTC through the owned signup](/join?src=blog-running-an-agency-from-bali-inline) and check the [current event calendar](/events) before you plan a visit.
@@ -161,7 +161,7 @@ Test the exact accommodation connection during your working hours. Keep mobile d
 
 ### Where can I meet other agency owners in Bali?
 
-Check the current [BSTC events calendar](/events) for a dated AI session or networking dinner. Entry is free; guests pay for their own food and drinks. [Joining BSTC](/join?src=blog-running-an-agency-from-bali-faq) gives you the current community route.
+BSTC's How I AI is at Seoul Soul Project in Canggu, 6 to 9pm, and it's free. The next listed How I AI is Wednesday 3 February 2027. The next networking drinks and dinner, #42, is on Thursday 11 February 2027 at 6:30pm at Yema Kitchen, Canggu.
 
 ## Meet other builders at BSTC events
 

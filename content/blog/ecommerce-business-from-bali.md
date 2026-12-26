@@ -27,7 +27,7 @@ faq:
   - question: "Is it cheaper to ship from Bali or use a 3PL?"
     answer: "It depends on order volume and where your customers are. Shipping each order from Bali avoids holding stock abroad but adds transit time and destination duties per parcel. Bulk shipping to a 3PL in your customer market means one customs entry and faster local delivery, but you pay for storage."
   - question: "Where can I meet other ecommerce operators in Bali?"
-    answer: "BSTC's free events in Canggu: How I AI every Wednesday from 4 November 2026, 6 to 9pm at Seoul Soul Project, and networking drinks and dinner on the second Thursday of every month, 6:30pm at Yema Kitchen, Canggu (dates at /drinks-and-dinner). Sign up at /join to get the community chat."
+    answer: "BSTC's free events in Canggu: How I AI at Seoul Soul Project, 6 to 9pm, and networking drinks and dinner at Yema Kitchen. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is #42 on Thursday 11 February 2027 at 6:30pm. Sign up at /join to get the community chat."
 ---
 
 You can run an ecommerce business from Bali when the store's business is registered abroad, because Shopify Payments and Stripe start from where the business is registered, not where you sit (though Stripe also checks where the people behind the account live). The Bali-specific parts are your visa, which limits selling in Indonesia, and Indonesian export rules, which need a registered exporter, so without a local company you export through your supplier or a forwarder. Get those two right and the rest is ordinary ecommerce.
@@ -135,8 +135,8 @@ You're surrounded by good light and backdrops, which is a real advantage for lif
 
 BSTC's events are free and open to ecom operators as well as tech founders and agency owners:
 
-- **How I AI, every Wednesday from 4 November 2026,** 6 to 9pm at Seoul Soul Project, Canggu. Useful if you're automating listings, customer service or creative.
-- **Networking drinks and dinner, the second Thursday of every month,** 6:30pm at Yema Kitchen, Canggu. Every date is on the [Drinks & Dinner page](/drinks-and-dinner).
+- **How I AI, next listed Wednesday 3 February 2027,** 6 to 9pm at Seoul Soul Project, Canggu. Useful if you're automating listings, customer service or creative.
+- **Networking drinks and dinner #42, Thursday 11 February 2027,** 6:30pm at Yema Kitchen, Canggu. Check the [Drinks & Dinner page](/drinks-and-dinner) for current dates.
 
 RSVP on the [events page](/events), and see [how to meet founders in Bali](/blog/meet-founders-in-bali) for a first-week plan. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). To get the community chat before you land, [sign up here](/join?src=blog-ecommerce-business-from-bali-inline). For tax, start with the [Bali tax guide](/blog/bali-founder-tax-guide-2026) and [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-ecommerce-business-from-bali).
 
@@ -164,7 +164,7 @@ It depends on order volume and where your customers are. Shipping each order fro
 
 ### Where can I meet other ecommerce operators in Bali?
 
-BSTC's free events in Canggu: How I AI every Wednesday from 4 November 2026, 6 to 9pm at Seoul Soul Project, and networking drinks and dinner on the second Thursday of every month, 6:30pm at Yema Kitchen, Canggu (dates at /drinks-and-dinner). Sign up at /join to get the community chat.
+BSTC's free events in Canggu: How I AI at Seoul Soul Project, 6 to 9pm, and networking drinks and dinner at Yema Kitchen. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is #42 on Thursday 11 February 2027 at 6:30pm. Sign up at /join to get the community chat.
 
 ## Join BSTC
 
