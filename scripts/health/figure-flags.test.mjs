@@ -8,7 +8,12 @@ test('does not mistake rupiah or other prices for member figures', () => {
 });
 
 test('does not match the start of a longer comma-separated number', () => {
-  assert.deepEqual(figureFlags('2,700,000 and 2,858,000 and 12,700'), []);
+  assert.deepEqual(figureFlags('2,700,000 and 2,858,000 and 2,100,000 and 12,700'), []);
+});
+
+test('flags the unowned resources member claim without flagging a price', () => {
+  assert.deepEqual(figureFlags('Where our 2,100+ members discover events.'), ['retired-2100-members']);
+  assert.deepEqual(figureFlags('Rp 2,100 for entry and $2,100 monthly.'), []);
 });
 
 test('keeps real retired member figures alongside prices', () => {
