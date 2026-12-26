@@ -39,6 +39,9 @@ export function perksConsistent(c) {
   return c.perksPage !== null && c.perksPage === c.home && c.home === c.llms && c.llmsDirect + c.llmsPartner === c.llms
     && offers.every(k => c.offersPage[k] !== null && c.offersPage[k] === c.offersLlms[k]);
 }
+export function routePath(row) {
+  return new URL(row.url).pathname.replace(/\/+$/, '') || '/';
+}
 // Each issue is checked against the named pages, or every sitemap page when pages is absent.
 export const KNOWN_ISSUES = [
   { id: 'home-hackathons', owner: 'lane 4', pages: ['/'], pattern: /Full-day hackathons/ },
@@ -53,11 +56,10 @@ export const KNOWN_ISSUES = [
   { id: 'retired-2500', owner: 'lane 3', pages: ['/blog/how-to-network-at-tech-events'], pattern: /2,500\+/ },
   { id: 'start-up-in-own-name', owner: 'lane 3', pattern: /Bali Start-ups?\b/i },
 ];
-export function checkIssues(rows, base, issues = KNOWN_ISSUES) {
-  const path = row => row.url.replace(base, '') || '/';
+export function checkIssues(rows, issues = KNOWN_ISSUES) {
   return issues.map(issue => {
-    const pool = issue.pages ? rows.filter(r => issue.pages.includes(path(r))) : rows;
-    const hits = pool.filter(r => issue.pattern.test(r.visibleText ?? '')).map(path);
+    const pool = issue.pages ? rows.filter(r => issue.pages.includes(routePath(r))) : rows;
+    const hits = pool.filter(r => issue.pattern.test(r.visibleText ?? '')).map(routePath);
     return { id: issue.id, owner: issue.owner, status: hits.length ? 'still live' : 'fixed', hits };
   });
 }
@@ -92,10 +94,10 @@ async function run(base, output) {
   const future = entries.filter(e => isFutureLastmod(e.lastmod));
   const linksToArticles = rows.filter(r => (r.internalOutlinks ?? []).some(l => l.replace(/\/$/, '').endsWith('/articles'))).length;
   const robot = robotsSummary(robots.body);
-  const text = path => rows.find(r => (r.url.replace(base, '') || '/') === path)?.visibleText ?? '';
-  const perksRow = rows.find(r => r.url.replace(base, '') === '/perks');
+  const text = path => rows.find(r => routePath(r) === path)?.visibleText ?? '';
+  const perksRow = rows.find(r => routePath(r) === '/perks');
   const perks = perksCounts({ perksText: text('/perks'), homeText: text('/'), llmsText: llms.body, perksDescription: perksRow?.description ?? '' });
-  const issues = checkIssues(rows, base);
+  const issues = checkIssues(rows);
   // Every event page in the sitemap, so new and past events are covered without a slug list.
   const events = [];
   for (const row of rows.filter(r => /\/events\/[^/]+$/.test(r.url))) {

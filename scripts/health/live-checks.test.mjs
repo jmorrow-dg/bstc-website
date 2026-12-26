@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { KNOWN_ISSUES, SOFT_404_PROBES, checkIssues, offerCounts, perksConsistent, perksCounts, robotsSummary, soft404 } from './live-checks.mjs';
+import { KNOWN_ISSUES, SOFT_404_PROBES, checkIssues, offerCounts, perksConsistent, perksCounts, robotsSummary, routePath, soft404 } from './live-checks.mjs';
 
 test('summarises robots groups and Claude agents', () => {
   const r = robotsSummary('User-agent: *\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUSER-AGENT: *\nDisallow: /api/\nSitemap: https://x/s.xml');
@@ -19,10 +19,19 @@ test('reads perks counts and spots a stale surface', () => {
   assert.equal(perksConsistent({ ...c, offersPage: offerCounts('') }), false);
 });
 test('marks issues still live or fixed against named pages only', () => {
-  const base = 'https://x';
   const rows = [{ url: 'https://x', visibleText: 'may have a ticket fee' }, { url: 'https://x/faq', visibleText: 'clean' }, { url: 'https://x/other', visibleText: 'ticket price' }];
   const issues = [{ id: 'a', owner: 'o', pages: ['/'], pattern: /ticket fee/ }, { id: 'b', owner: 'o', pages: ['/faq'], pattern: /ticket price/ }, { id: 'c', owner: 'o', pattern: /ticket price/ }];
-  assert.deepEqual(checkIssues(rows, base, issues).map(i => [i.id, i.status, i.hits]), [['a', 'still live', ['/']], ['b', 'fixed', []], ['c', 'still live', ['/other']]]);
+  assert.deepEqual(checkIssues(rows, issues).map(i => [i.id, i.status, i.hits]), [['a', 'still live', ['/']], ['b', 'fixed', []], ['c', 'still live', ['/other']]]);
+});
+test('finds canonical sitemap rows while the sweep targets a local server', () => {
+  const rows = [
+    { url: 'https://www.balistartupandtech.com/', visibleText: 'known issue' },
+    { url: 'https://www.balistartupandtech.com/perks/', visibleText: 'known issue' },
+  ];
+  const issues = [{ id: 'home', owner: 'o', pages: ['/'], pattern: /known issue/ }, { id: 'perks', owner: 'o', pages: ['/perks'], pattern: /known issue/ }];
+  assert.equal(routePath(rows[0]), '/');
+  assert.equal(routePath(rows[1]), '/perks');
+  assert.deepEqual(checkIssues(rows, issues).map(i => [i.status, i.hits]), [['still live', ['/']], ['still live', ['/perks']]]);
 });
 test('own-name check needs the hyphen, so the correct name is not a hit', () => {
   const { pattern } = KNOWN_ISSUES.find(i => i.id === 'start-up-in-own-name');
