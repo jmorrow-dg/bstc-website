@@ -16,6 +16,7 @@ PR #41 and PR #117 remain the lane's open drafts. This older `measure/site-healt
 | `/sponsors` retains old chat-member placements on main. | `src/app/sponsors/page.tsx:100,254,352` on main. #41's draft removes those placements; #127 also changed this file on main. | #41 owner must reconcile against current main with main's #127 additions preserved. Visitor copy needs typed SHIP. |
 | `/drinks-and-dinner` has an established footer signup tag without a position suffix. | `src/app/drinks-and-dinner/page.tsx:309` uses `/join?src=drinks-and-dinner`; its hero tag has a position suffix. | Unowned page: attribution owner decision. Do not alter the page in this lane. |
 | Shortened article signup aliases differ from #117's full-slug source rule. | Prior lane handoff records #39 and #115 aliases, and #42's bounded footer convention. | Lane 2, lane 3 and lane 5 need one length-safe convention before making #117's audit an integration gate. |
+| #117's inherited-figure allowlist uses exact source line numbers that have moved. | Its source test expects `/faq` findings at lines 35 and 124 and `/sponsors` at lines 100 and 272. Current main has the remaining FAQ community figure at line 125 and sponsor chat figures at lines 100, 254 and 352. | #117 owner should refresh the expected inherited set against current main and keep it explicit. A stale allowlist can produce a test failure without a newly introduced claim. |
 | Historical saved HTML found retired figures, FAQ parity and breadcrumb issues. | 23 Dec capture and 27 Dec lane handoff. The capture predates main #126, #127 and #128. | Lane 2 handles FAQ and breadcrumb templates; lane 3 handles article copy; lane 4 handles homepage counters. Recheck on a permitted exact-head render before reporting a current count. |
 
 ## Measurement frame
@@ -30,6 +31,8 @@ PR #41 and PR #117 remain the lane's open drafts. This older `measure/site-healt
 | B6, homepage and site health | `/` and the sitemap route set | No B6 keyword or competitor page supplied. GSC and GA4: `source needed`. Owned signups: no scoreboard figure yet. | Date from actual #41 merge plus 14 days; no merge date yet. |
 
 The supplied 9 Dec Indonesia desktop SERP sample covered 38 queries, with BSTC appearing organically on 13 and cited inside the AI Overview on 14. That sample is outside its 14-day cache window as of this checkpoint and is historical, not a current rank. The B6 pack is PARTIAL and contains no competitor page for a teardown. Monday 28 Dec's Q01 to Q18 five-engine sheet has 90 pending slots; pending observations are not losses. Recheck the supplied 23 Dec Ahrefs site-level snapshot on 6 Jan 2027 only from an authorised source or a new supplied snapshot. No provider credits were used here.
+
+In the current main files from #127 and #128, source tags for the new links are within the 60-character carry limit. The edited visa, technical cofounder and meet-founders guides reuse one `inline` tag at multiple positions, so those positions cannot be distinguished by the `src` value alone. This is an attribution limitation to review with the content owner; those guides were not edited here.
 
 ## Exact-head source QA
 
