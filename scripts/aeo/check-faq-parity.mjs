@@ -62,7 +62,7 @@ function normalise(value) {
   return visibleText(String(value ?? "")).replace(/\s+/g, "").trim();
 }
 
-function inspectRoute(html, expected, label, minQuestions = 0) {
+export function inspectRoute(html, expected, label, minQuestions = 0, requiredQuestions = []) {
   const problems = [];
   const faqPages = faqNodes(html);
   if (faqPages.length > 1) problems.push(`${label}: ${faqPages.length} FAQPage nodes`);
@@ -75,6 +75,11 @@ function inspectRoute(html, expected, label, minQuestions = 0) {
   }
   if (actual.length < minQuestions) {
     problems.push(`${label}: expected at least ${minQuestions} FAQ answers, found ${actual.length}`);
+  }
+  for (const required of requiredQuestions) {
+    if (!actual.some(({ question }) => question === normalise(required))) {
+      problems.push(`${label}: required FAQ question absent from schema: ${required}`);
+    }
   }
   const visible = normalise(html).replace(/\s+/g, "");
   actual.forEach(({ question, answer }, index) => {
@@ -125,7 +130,15 @@ async function main() {
     ...(await routesFromContent()),
     ...(await routesFromCitySource()),
     ...[
-      { route: "/events", minQuestions: 1 },
+      {
+        route: "/events",
+        minQuestions: 7,
+        requiredQuestions: [
+          "What tech events are on in Bali this week?",
+          "Is there a founder networking event in Canggu this week?",
+          "Are there free startup events in Bali?",
+        ],
+      },
       { route: "/how-i-build-with-ai", minQuestions: 1 },
       { route: "/community", minQuestions: 1 },
       { route: "/sponsors", minQuestions: 1 },
@@ -134,15 +147,15 @@ async function main() {
       { route: "/podcast", minQuestions: 1 },
       { route: "/about", minQuestions: 0 },
       { route: "/", minQuestions: 1 },
-    ].map(({ route, minQuestions }) => ({ route, label: route, expected: null, minQuestions })),
+    ].map(({ route, minQuestions, requiredQuestions }) => ({ route, label: route, expected: null, minQuestions, requiredQuestions })),
   ];
   const problems = [];
   let questions = 0;
-  for (const { route, label, expected, minQuestions } of routes) {
+  for (const { route, label, expected, minQuestions, requiredQuestions } of routes) {
     try {
       const response = await fetch(new URL(route, base), { redirect: "manual", signal: AbortSignal.timeout(30000) });
       if (response.status !== 200) { problems.push(`${label}: HTTP ${response.status}`); continue; }
-      const result = inspectRoute(await response.text(), expected, label, minQuestions);
+      const result = inspectRoute(await response.text(), expected, label, minQuestions, requiredQuestions);
       problems.push(...result.problems);
       questions += result.questions;
     } catch (error) {
