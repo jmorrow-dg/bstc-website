@@ -90,6 +90,25 @@ unowned; this PR changes only its detector and owner record, not visitor copy.
 | Lane 3 | `content/blog/ai-tools-founders-2026.md:107`; `bali-tech-ecosystem-2026-guide.md:93`; `bali-vs-jakarta-for-founders-2026.md:188`; `best-tech-events-bali.md:113`; `digital-nomad-community-bali.md:36`; `ecommerce-business-from-bali.md:143`; `find-technical-cofounder-bali.md:50`; `founder-spotlight-building-from-bali.md:104`; `how-to-network-at-tech-events.md:123`; `new-to-bali-first-week-checklist.md:175`; `rise-of-ai-agencies-bali.md:53`; `running-an-agency-from-bali.md:135`; `singapore-vcs-guide-southeast-asia-founders-2026.md:158`; `state-of-ai-southeast-asia-2026.md:139`; `why-bali-for-startups.md:135` (2,700) | Coordinate #39 with #51, #71 and #102 before integration. Paths in this row are under `content/blog/`. |
 | Lane 3 | `content/blog/tech-communities-in-bali.md:13,55,144` (2,700, 1,200 and 3,900 on each line); `content/blog/what-is-bstc.md:7,10,15` (2,700) | These owner pages overlap #39 and #102; recheck the combined head. |
 
+27 Dec refresh after main `7b0ffba5708e9fcb807c622d6eb614068f1bb502`
+(#126 to #129): the table above is the historical 24 Dec source snapshot.
+The current source scan has 30 inherited findings. Its current app lines are
+`src/app/faq/page.tsx:125` (one `1,200`),
+`src/app/sponsors/page.tsx:100,357` (two `1,200`) and
+`src/app/resources/page.tsx:189` (one `2,100`). The old
+`find-technical-cofounder-bali.md:50` member claim is absent on main. The
+other blog findings remain in their owner files; `tech-communities-in-bali.md`
+now has its three multi-figure lines at 13, 55 and 144. No visitor page was
+edited in this tooling branch.
+
+The source test now allows the recorded number of inherited occurrences per
+file and figure, independent of line number. A new occurrence exceeds that
+allowance and fails; a regression test covers both a moved line and an added
+claim. This preserves Josh's tooling-only default 17 while #41 and the page
+owners handle visible copy. The 27 Dec static source audit passes 4/4 on this
+branch. HTTP, JSON-LD, browser and build gates remain NOT RUN under the
+static-only instruction.
+
 These are source flags, not a fresh live HTML observation. The page sources do
 not include runtime counters; the homepage's observed counters remain a
 separate Josh decision in the lane handoff. #102, #53 and #110 were closed

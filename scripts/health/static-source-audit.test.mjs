@@ -84,36 +84,55 @@ test("the source link audit covers every blog markdown file and the shared CTAs"
   assert.deepEqual(errors, []);
 });
 
-// Josh's 22 Dec default 17 accepts the exact inherited findings below while
-// this tooling PR lands. Keep them visible in the test report, and reject any
-// newly introduced source finding. Remove an entry when its owner fixes it.
-const expectedInherited = new Set([
-  "src/app/faq/page.tsx:35: 1,200",
-  "src/app/faq/page.tsx:124: 1,200",
-  "src/app/sponsors/page.tsx:100: 1,200",
-  "src/app/sponsors/page.tsx:272: 1,200",
-  "src/app/resources/page.tsx:189: 2,100",
+// Josh's 22 Dec default 17 accepts inherited findings while this tooling PR
+// lands. Count by file and figure so unrelated edits do not break the audit by
+// moving a source line. A new occurrence still exceeds the recorded allowance.
+// Reduce an allowance when its owner fixes a claim.
+const expectedInheritedCounts = new Map([
+  ["src/app/faq/page.tsx: 1,200", 1],
+  ["src/app/sponsors/page.tsx: 1,200", 2],
+  ["src/app/resources/page.tsx: 2,100", 1],
   ...[
-    ["ai-tools-founders-2026.md", 107],
-    ["bali-tech-ecosystem-2026-guide.md", 93],
-    ["bali-vs-jakarta-for-founders-2026.md", 188],
-    ["best-tech-events-bali.md", 113],
-    ["digital-nomad-community-bali.md", 36],
-    ["ecommerce-business-from-bali.md", 143],
-    ["find-technical-cofounder-bali.md", 50],
-    ["founder-spotlight-building-from-bali.md", 104],
-    ["how-to-network-at-tech-events.md", 123],
-    ["new-to-bali-first-week-checklist.md", 175],
-    ["rise-of-ai-agencies-bali.md", 53],
-    ["running-an-agency-from-bali.md", 135],
-    ["singapore-vcs-guide-southeast-asia-founders-2026.md", 158],
-    ["state-of-ai-southeast-asia-2026.md", 139],
-    ["why-bali-for-startups.md", 135],
-  ].map(([file, line]) => `content/blog/${file}:${line}: 2,700`),
-  ...[13, 55, 144].flatMap((line) => ["2,700", "1,200", "3,900"]
-    .map((figure) => `content/blog/tech-communities-in-bali.md:${line}: ${figure}`)),
-  ...[7, 10, 15].map((line) => `content/blog/what-is-bstc.md:${line}: 2,700`),
+    "ai-tools-founders-2026.md",
+    "bali-tech-ecosystem-2026-guide.md",
+    "bali-vs-jakarta-for-founders-2026.md",
+    "best-tech-events-bali.md",
+    "digital-nomad-community-bali.md",
+    "ecommerce-business-from-bali.md",
+    "founder-spotlight-building-from-bali.md",
+    "how-to-network-at-tech-events.md",
+    "new-to-bali-first-week-checklist.md",
+    "rise-of-ai-agencies-bali.md",
+    "running-an-agency-from-bali.md",
+    "singapore-vcs-guide-southeast-asia-founders-2026.md",
+    "state-of-ai-southeast-asia-2026.md",
+    "why-bali-for-startups.md",
+  ].map((file) => [`content/blog/${file}: 2,700`, 1]),
+  ...["2,700", "1,200", "3,900"].map((figure) =>
+    [`content/blog/tech-communities-in-bali.md: ${figure}`, 3]),
+  ["content/blog/what-is-bstc.md: 2,700", 3],
 ]);
+
+function unexpectedInheritedFigures(findings, allowances = expectedInheritedCounts) {
+  const observedCounts = new Map();
+  return findings.filter((finding) => {
+    const match = /^(.*):\d+: ([\d,]+)$/.exec(finding);
+    const key = `${match[1]}: ${match[2]}`;
+    const count = (observedCounts.get(key) ?? 0) + 1;
+    observedCounts.set(key, count);
+    return count > (allowances.get(key) ?? 0);
+  });
+}
+
+test("inherited figure allowances survive line moves but reject added occurrences", () => {
+  const findings = [
+    "src/app/faq/page.tsx:500: 1,200",
+    "src/app/sponsors/page.tsx:2: 1,200",
+    "src/app/sponsors/page.tsx:900: 1,200",
+    "src/app/sponsors/page.tsx:901: 1,200",
+  ];
+  assert.deepEqual(unexpectedInheritedFigures(findings), [findings[3]]);
+});
 
 test("public source audit reports inherited figures and rejects new ones", (t) => {
   const errors = [];
@@ -138,7 +157,7 @@ test("public source audit reports inherited figures and rejects new ones", (t) =
       }
     });
   }
-  const inherited = errors.filter((finding) => expectedInherited.has(finding));
-  t.diagnostic(`${inherited.length} known inherited retired-figure findings; owners and lines are in docs/aeo/measure/static-route-audits-2026-12-22.md`);
-  assert.deepEqual(errors.filter((finding) => !expectedInherited.has(finding)), []);
+  const unexpected = unexpectedInheritedFigures(errors);
+  t.diagnostic(`${errors.length - unexpected.length} known inherited retired-figure findings; current lines and owners are in docs/aeo/measure/static-route-audits-2026-12-22.md`);
+  assert.deepEqual(unexpected, []);
 });
