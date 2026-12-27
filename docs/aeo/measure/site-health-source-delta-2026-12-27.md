@@ -19,6 +19,8 @@ PR #41 and PR #117 remain the lane's open drafts. This older `measure/site-healt
 | #117's inherited-figure allowlist uses exact source line numbers that have moved. | Its source test expects `/faq` findings at lines 35 and 124 and `/sponsors` at lines 100 and 272. Current main has the remaining FAQ community figure at line 125 and sponsor chat figures at lines 100, 254 and 352. | #117 owner should refresh the expected inherited set against current main and keep it explicit. A stale allowlist can produce a test failure without a newly introduced claim. |
 | Historical saved HTML found retired figures, FAQ parity and breadcrumb issues. | 23 Dec capture and 27 Dec lane handoff. The capture predates main #126, #127 and #128. | Lane 2 handles FAQ and breadcrumb templates; lane 3 handles article copy; lane 4 handles homepage counters. Recheck on a permitted exact-head render before reporting a current count. |
 
+The nine unowned page sources were hashed into the ignored handoff evidence file `site-health-unowned-source-2026-12-27.csv`. Literal page-specific signup tags appear on `/drinks-and-dinner`, `/perks`, `/podcast` and `/members`. The remaining pages may still inherit the shared layout CTA; source absence is not a rendered no-CTA finding. `/contact` and `/sponsors/apply` each contain two H1 tags in mutually exclusive form states, so their source count is not a two-H1 rendered finding. `/sponsors/apply` and `/contact` have no route-local canonical literal; their resolved metadata needs the rendered gate.
+
 ## Measurement frame
 
 | Cluster and questions | Owner page frame | Current baseline | Follow-up |
