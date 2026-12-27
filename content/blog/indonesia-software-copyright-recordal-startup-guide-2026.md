@@ -2,7 +2,7 @@
 title: "Indonesia Software Copyright Recordal for Founders"
 slug: indonesia-software-copyright-recordal-startup-guide-2026
 date: "2026-12-14"
-updated: "2026-12-16"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -23,7 +23,7 @@ faq:
   - question: "What should a founder check before recording software copyright?"
     answer: "Identify the actual program and version, its creators, the proposed right holder, relevant employment or contractor agreements, and any third-party material. Reconcile those records before making a declaration to DJKI or uploading a copy."
   - question: "Where is a computer-program copyright recordal filed in Indonesia?"
-    answer: "DJKI directs applicants to its online copyright account. Choose the work type, supply creator and right-holder details, upload the required files, and follow the live account's instructions for the current zero-fee application and recordal letter. The older procedure page still describes a payment step."
+    answer: "DJKI directs applicants to its online copyright account. Choose the computer-program work type, supply creator and right-holder details, upload the required files, and follow the live account's instructions. A November 2026 regulation provides a zero government fee for recordal of works other than songs or music, subject to its application requirements."
   - question: "Does a DJKI recordal prove that a startup owns every line of code?"
     answer: "No. An official recordal documents the submitted claim; it does not replace the underlying creation, assignment, employment, licence and contribution records. Ask qualified counsel to resolve disputed ownership or third-party code before relying on the record in a transaction."
   - question: "How long is Indonesian computer-program copyright protected?"
@@ -73,11 +73,11 @@ As checked on 14 December 2026, DJKI's [copyright procedure](https://dgip.go.id/
 
 Prepare the exact work title, creator details, holder details, dates, statement of ownership and submission material from the official list. If the applicant is a company, make sure the company name and authority match its records. If the creator and holder differ, document why. Use the official account rather than a third-party payment link or an old checklist copied from another filing. A second person should compare the final form with the evidence folder before submission.
 
-The [DJKI procedure](https://dgip.go.id/menu-utama/hak-cipta/syarat-prosedur) still describes billing and downloading the letter after payment, while its [current tariff page](https://www.dgip.go.id/menu-utama/hak-cipta/biaya) lists a zero government fee for a work recordal other than a song or music work. Follow the live account's instructions for the computer-program application and letter release. Save the submitted data, acknowledgement, any billing reference, official correspondence and letter together. If a field is wrong or the work changes materially, ask the office or adviser what correction or new submission is appropriate; do not silently edit the internal record and assume the official one follows it.
+The [DJKI procedure](https://dgip.go.id/menu-utama/hak-cipta/syarat-prosedur) still describes billing and downloading the letter after payment. A later rule, [Minister of Law Regulation 26/2026, Articles 40 to 42](https://pasal.id/peraturan/permen/permenkum-26-2026), provides a zero government fee for recordal of works other than songs or music and sets application requirements. Follow the live account's instructions for the computer-program application and letter release. Save the submitted data, acknowledgement, any billing reference, official correspondence and letter together. If a field is wrong or the work changes materially, ask the office or adviser what correction or new submission is appropriate; do not silently edit the internal record and assume the official one follows it.
 
 ## Check the current zero-fee recordal route
 
-DJKI's [current copyright tariff page](https://www.dgip.go.id/menu-utama/hak-cipta/biaya), checked **16 December 2026**, lists **Rp0 per application for recordal of a work other than a song or music work**. That category includes the general work-recordal route, but the founder should confirm the computer-program option, applicant requirements and actual steps in the official account. The same agency's older procedure and FAQ pages still mention payment or earlier amounts. Do not turn those older instructions into a current invoice, or assume a zero fee waives the ownership and document checks.
+[Minister of Law Regulation 26/2026](https://pasal.id/peraturan/permen/permenkum-26-2026), effective **30 November 2026**, provides a **Rp0 government application fee for recordal of works other than songs or music**. Its Articles 40 to 42 cover all such work types and require an electronic application with the specified identity, work and ownership documents. A computer program is one of DJKI's listed work types, but a founder should confirm the current option and steps in the official account. DJKI's [tariff page](https://www.dgip.go.id/menu-utama/hak-cipta/biaya), procedure and FAQ do not all explain this later rule in the same way. Do not turn an older payment instruction into a current invoice, or assume a zero fee waives the ownership and document checks.
 
 The government tariff is distinct from a lawyer's review of chain of title, a contractor assignment or a translation. A founder deciding whether to file should budget for the evidence work even when the application fee is zero. If a service provider offers a filing package, ask what it includes and which claims the provider has actually checked. A recordal cannot cure a missing right to use third-party code.
 
@@ -98,7 +98,7 @@ No. DJKI says copyright arises automatically when an original work is expressed 
 Identify the actual program and version, its creators, the proposed right holder, relevant employment or contractor agreements, and any third-party material. Reconcile those records before making a declaration to DJKI or uploading a copy.
 
 ### Where is a computer-program copyright recordal filed in Indonesia?
-DJKI directs applicants to its online copyright account. Choose the work type, supply creator and right-holder details, upload the required files, and follow the live account's instructions for the current zero-fee application and recordal letter. The older procedure page still describes a payment step.
+DJKI directs applicants to its online copyright account. Choose the computer-program work type, supply creator and right-holder details, upload the required files, and follow the live account's instructions. A November 2026 regulation provides a zero government fee for recordal of works other than songs or music, subject to its application requirements.
 
 ### Does a DJKI recordal prove that a startup owns every line of code?
 No. An official recordal documents the submitted claim; it does not replace the underlying creation, assignment, employment, licence and contribution records. Ask qualified counsel to resolve disputed ownership or third-party code before relying on the record in a transaction.
