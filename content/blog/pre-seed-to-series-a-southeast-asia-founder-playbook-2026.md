@@ -2,7 +2,7 @@
 title: "Pre-Seed to Series A in SEA: Founder Playbook"
 slug: pre-seed-to-series-a-southeast-asia-founder-playbook-2026
 date: "2026-12-14"
-updated: "2026-12-16"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -48,7 +48,7 @@ This playbook helps a founder plan each application and the milestone between ro
 | Working stage and question | Evidence to prepare | Example of published route |
 |---|---|---|
 | Idea or pre-seed: why this team, customer problem and approach? | Founder background, problem interviews, prototype or test plan | [Surge says idea-stage applications are welcome](https://surge.peakxv.com/faqs). |
-| Seed: what has been built or sold, and what should this capital prove next? | Product use, customer commitments, revenue if any, unit assumptions | [BANSEA lists seed operating companies](https://www.bansea.org/invest), while [Jungle First Cheque](https://www.jungle.vc/first-cheque) has its own early-stage process. |
+| Seed: what has been built or sold, and what should this capital prove next? | Product use, customer commitments, revenue if any, unit assumptions | [BANSEA lists seed operating companies](https://www.bansea.org/invest), while [Jungle First Cheque](https://www.jungle.vc/first-cheque) focuses on second-time founders and seasoned operators. |
 | Series A: can a repeatable business plan support the proposed scale? | Cohort or contract evidence, revenue quality where relevant, delivery and governance records | [Vertex describes seed and Series A/B investing](https://www.vertexventures.sg/); fit still depends on the particular fund. |
 
 The table is a planning aid, not a rule imposed by these organisations. One investor's “seed” may overlap another's “pre-seed”. Do not insert a standard monthly recurring revenue or round-size band because an old blog post used one. Ask the investor what it will evaluate for your company and record the answer.
@@ -63,7 +63,7 @@ The [AngelCentral review committee's published expectation](https://www.angelcen
 
 ## At seed: name the milestone the money should buy
 
-Seed-stage investors differ. [BANSEA](https://www.bansea.org/invest) says it reviews operating companies with a clear business model, plan, governance and dedicated team and describes submission, board selection, possible pitch invitation, diligence and decision as separate steps. [Jungle First Cheque](https://www.jungle.vc/first-cheque) says it evaluates technology and tech-enabled companies across India and Southeast Asia and researches the market and potential customers as part of its process. Neither page promises a cheque merely because a company calls itself seed-stage.
+Seed-stage investors differ. [BANSEA](https://www.bansea.org/invest) says it reviews operating companies with a clear business model, plan, governance and dedicated team and describes submission, board selection, possible pitch invitation, diligence and decision as separate steps. [Jungle First Cheque](https://www.jungle.vc/first-cheque) targets second-time founders and seasoned operators, says it evaluates technology and tech-enabled companies across India and Southeast Asia, and researches the market and potential customers as part of its process. Neither page promises a cheque merely because a company calls itself seed-stage.
 
 Write down a single next milestone that would change what you know about the business. Examples are validating paid demand in a defined customer group, improving retention in an observed cohort, or delivering a product that can be reliably sold and supported. These are planning examples, not universal investor requirements. Then build the use-of-funds plan around the people and work needed for that milestone. Check what can be accomplished with existing resources before deciding that outside capital is required.
 
