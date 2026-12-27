@@ -3,7 +3,7 @@
 // --sitemap checks all routes in the base URL's sitemap. Exit 1 means QA failed.
 // Event nodes are counted by field (endDate, isAccessibleForFree, organizer and its url, contributor, offers).
 // --strict-events also requires an organizer and URL, a contributor, free entry,
-// and zero-price offers with a zone-qualified validFrom when offers are present.
+// and zero-price offers with a zone-qualified validFrom before startDate when offers are present.
 import { pathToFileURL } from 'node:url';
 
 const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '\u2013', mdash: '\u2014', rsquo: '\u2019', lsquo: '\u2018', rdquo: '\u201d', ldquo: '\u201c' };
@@ -61,6 +61,12 @@ export function inspect(html) {
           offers: offers.length > 0,
           priceZero: offers.length > 0 && offers.every(offer => String(offer.price) === '0'),
           offerValidFrom: offers.length > 0 && offers.every(offer => hasZoneDateTime(offer.validFrom)),
+          offerValidFromBeforeStart: offers.length > 0 && offers.every(offer =>
+            hasZoneDateTime(offer.validFrom) &&
+            typeof node.startDate === 'string' &&
+            !Number.isNaN(Date.parse(node.startDate)) &&
+            Date.parse(offer.validFrom) <= Date.parse(node.startDate)
+          ),
           currencies: offers.map(offer => offer.priceCurrency).filter(Boolean),
         });
       }
@@ -101,7 +107,7 @@ async function main() {
   }
   if (!routes.length) routes.push('/', '/events', '/blog', '/faq', '/community', '/how-i-build-with-ai', '/leadership');
   const rows = [];
-  const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, offers: 0, priceZero: 0, offerValidFrom: 0 };
+  const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, offers: 0, priceZero: 0, offerValidFrom: 0, offerValidFromBeforeStart: 0 };
   const eventIds = new Set();
   const currencies = {};
   let failed = 0;
@@ -115,7 +121,7 @@ async function main() {
       for (const event of result.events) {
         eventTotals.nodes++;
         if (event.id) eventIds.add(event.id);
-        for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero', 'offerValidFrom']) if (event[key]) eventTotals[key]++;
+        for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero', 'offerValidFrom', 'offerValidFromBeforeStart']) if (event[key]) eventTotals[key]++;
         for (const currency of event.currencies) currencies[currency] = (currencies[currency] ?? 0) + 1;
         if (strictEvents && !event.free) result.errors.push('Event is not isAccessibleForFree');
         if (strictEvents && !event.organizer) result.errors.push('Event has no organizer');
@@ -123,6 +129,7 @@ async function main() {
         if (strictEvents && !event.contributor) result.errors.push('Event has no contributor');
         if (strictEvents && event.offers && !event.priceZero) result.errors.push('Event offer price is not 0');
         if (strictEvents && event.offers && !event.offerValidFrom) result.errors.push('Event offer validFrom missing or invalid');
+        if (strictEvents && event.offers && event.offerValidFrom && !event.offerValidFromBeforeStart) result.errors.push('Event offer validFrom is after startDate');
       }
       if (result.errors.length) failed++;
       rows.push({ route, status: response.status, blocks: result.blocks, breadcrumbs: result.breadcrumbs, answers: result.answers, events: result.events.length, result: result.errors.length ? 'FAIL' : 'PASS' });
@@ -132,7 +139,7 @@ async function main() {
   console.table(rows);
   if (eventTotals.nodes) {
     const t = eventTotals;
-    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; validFrom with zone: ${t.offerValidFrom}; currency ${JSON.stringify(currencies)})`);
+    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; validFrom with zone: ${t.offerValidFrom}; validFrom before start: ${t.offerValidFromBeforeStart}; currency ${JSON.stringify(currencies)})`);
   }
   console.log(`${new Date().toISOString()}: ${rows.length} routes; ${failed} failed`);
   if (failed) process.exitCode = 1;
