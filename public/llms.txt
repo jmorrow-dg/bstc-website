@@ -64,6 +64,7 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [The Rise of AI Agencies in Bali](https://www.balistartupandtech.com/blog/rise-of-ai-agencies-bali): Service business case studies.
 - [What Investors Look for in Southeast Asian Startups](https://www.balistartupandtech.com/blog/what-investors-look-for-southeast-asia): VC POV.
 - [Bali Angel Investors (2026)](https://www.balistartupandtech.com/blog/bali-angel-investors-2026): Operator angels, Singapore networks, syndicates and cheque sizes.
+- [Investor Events in Bali](https://www.balistartupandtech.com/blog/investor-events-in-bali): Where founders meet investors and VCs in Canggu, including BSTC's free How I AI nights and monthly founder dinner. Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit.
 - [Singapore VCs (2026)](https://www.balistartupandtech.com/blog/singapore-vcs-guide-southeast-asia-founders-2026): Stage, cheque sizes, thesis and how to get a meeting.
 - [Claude Code Leaves the Pro Plan](https://www.balistartupandtech.com/blog/end-of-subsidised-ai-claude-code-pricing-sea-founders-2026): What it means for SEA founders building on AI APIs.
 - [Founder Spotlight: Building from Bali](https://www.balistartupandtech.com/blog/founder-spotlight-building-from-bali): Three founders on building revenue-generating companies from Bali.

@@ -40,6 +40,7 @@ import {
 import PerkMark from "@/components/perks/PerkMark";
 import LiveClock, { TimeDiff, VisitorClock } from "@/components/season/LiveClock";
 import { GoingPill } from "@/components/events/Going";
+import { JANUARY_PAUSE_NOTE, showJanuaryPauseNote } from "@/lib/january-pause";
 
 export const metadata: Metadata = {
   alternates: {
@@ -205,7 +206,8 @@ export default async function Home() {
   const latestSignal = orderedPosts.find(
     (p) => p.frontmatter.category === "thought-leadership"
   );
-  const upcomingFixtures = getUpcomingEvents(allEvents)
+  const now = new Date();
+  const upcomingFixtures = getUpcomingEvents(allEvents, now)
     .map(toFixture)
     .filter((f): f is Fixture => f !== null);
   const fixtures = upcomingFixtures.slice(0, 4);
@@ -215,6 +217,8 @@ export default async function Home() {
   const januaryPauseReturn = nextHowIAI?.slug === "how-i-ai-edition-29"
     ? formatBaliDate(nextHowIAI.isoStart)
     : null;
+  // remove from 1 Feb 2027
+  const januaryPause = showJanuaryPauseNote(now);
   const faqSchema = getFAQSchema(HOMEPAGE_FAQS);
 
   // Guides hub: every post, grouped by topic; unlisted posts go last.
@@ -500,6 +504,7 @@ export default async function Home() {
               (WITA). RSVP so we can plan the room.
             </p>
           </div>
+          {januaryPause && <p className="mb-6">{JANUARY_PAUSE_NOTE}</p>}
           {fixtures.length > 0 ? (
             <ol className="gl-board">
               {fixtures.map((f, i) => (
