@@ -2,7 +2,7 @@
 title: "How to Hire Engineers in Vietnam in 2026"
 slug: how-to-hire-engineers-vietnam-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -57,7 +57,7 @@ Separate must-have ability from learnable tools. Ask what the candidate has ship
 
 The overlap and wide gaps show why a simple "Vietnam engineer salary" number is misleading. Role, company, experience and location change the range. The guide's sample is not a census of every Vietnamese engineer. Do not read a city difference in one guide as proof that a comparable candidate will cost less there.
 
-[ITviec's 2025 to 2026 report](https://itviec.com/report/vietnam-it-salary-and-recruitment-market) provides a second lens: its online survey ran in two 2025 periods and lists a monthly median of VND 37.8 million for back-end developers and VND 37.25 million for full-stack developers across its experience categories. The report uses a different population and summary statistic from Adecco's guide. Do not average the two sources or present either as an offer. [ITviec expected its 2026 to 2027 report in December 2026](https://itviec.com/blog/it-salary-and-recruitment-survey-2026-2027/); check for a published report before reusing these older figures.
+[ITviec's archived 2025 to 2026 report](https://itviec.com/report/vietnam-it-salary-and-recruitment-market-2025-2026) provides a second lens: its online survey ran in two 2025 periods and lists a monthly median of VND 37.8 million for back-end developers and VND 37.25 million for full-stack developers across its experience categories. The report uses a different population and summary statistic from Adecco's guide. Do not average the two sources or present either as an offer. [ITviec launched its 2026 to 2027 report in December 2026](https://itviec.com/blog/itviec-launches-the-vietnam-it-salary-recruitment-market-report-2026-2027/); review that newer survey and its role, city and experience definitions before reusing the older figures in a hiring budget.
 
 Budget beyond base pay: lawful employer costs, statutory contributions, benefits, equipment, a recruiter or platform fee, onboarding and management time. Ask the proposed employer or payroll adviser to show a written gross-to-total calculation for the exact role and contract. Agree whether the offer is stated gross or net so both sides are comparing the same thing.
 
