@@ -23,9 +23,9 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [What is BSTC](https://www.balistartupandtech.com/blog/what-is-bstc): Origin story, values, and how the community operates.
 - [About BSTC](https://www.balistartupandtech.com/about): Founding story, leadership, milestones.
 - [Leadership](https://www.balistartupandtech.com/leadership): Founders and leadership tier system.
-- [Events](https://www.balistartupandtech.com/events): Startup and tech events in Bali: upcoming dates, past events, photos and the dated record.
+- [Events](https://www.balistartupandtech.com/events): Startup and tech events in Bali: free founder nights in Canggu, upcoming dates from the event files, past events, photos, the dated record, and FAQ.
 - [Drinks & Dinner](https://www.balistartupandtech.com/drinks-and-dinner): The free monthly founder dinner at Yema Kitchen, Jl. Tanah Barak No.31, Canggu, usually on a Thursday from 6:30pm. Next dates, how the night runs, FAQ and every past night since 9 Nov 2023.
-- [How I AI](https://www.balistartupandtech.com/how-i-build-with-ai): The free weekly AI builder night at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu, every Wednesday. Editions, FAQ and every past edition since 15 Apr 2026.
+- [How I AI](https://www.balistartupandtech.com/how-i-build-with-ai): The free weekly AI builder night at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu, every Wednesday. How to present, editions, FAQ and every past edition since 15 Apr 2026.
 - [Join](https://www.balistartupandtech.com/join): Join the community. Sign up on this page and the community chat link (Telegram) arrives after signup; events are on Meetup and Luma.
 - [Member perks](https://www.balistartupandtech.com/perks): 146 open startup programmes (each checked on the vendor's own page by 28 Oct 2026; 128 you apply for direct, 18 through a partner referral). 12 available now (9 community offers and 3 public programmes), 4 coming soon and 8 in discussion. Private codes and unique coupon links stay off this page. 57 example listings are still being negotiated, each labelled Example, and 1 example is not currently available.
 - [Bali members](https://www.balistartupandtech.com/members): members based in Bali, each linking to their profile in the Remote Builders member directory (https://remotebuilders.io/directory/). Refreshed daily.
@@ -52,7 +52,7 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [Bank Account in Bali for Foreigners](https://www.balistartupandtech.com/blog/banking-in-bali-for-foreigners): BCA, Mandiri, CIMB Niaga and Jenius requirements, ATM limits, QRIS, Wise and getting paid from overseas.
 - [Running an Agency from Bali](https://www.balistartupandtech.com/blog/running-an-agency-from-bali): Visa and work rules, entity options, time zone overlap, hiring in Indonesia.
 - [Ecommerce Business from Bali](https://www.balistartupandtech.com/blog/ecommerce-business-from-bali): Shopify Payments and Stripe country rules, exporting without a PT PMA, shipping and duties.
-- [How to Meet Founders in Bali](https://www.balistartupandtech.com/blog/meet-founders-in-bali): A first-week plan built around the weekly How I AI night and monthly founder dinners.
+- [How to Meet Founders in Bali](https://www.balistartupandtech.com/blog/meet-founders-in-bali): A first-weeks plan for remote founders: join before you land, go to How I AI and the monthly founder dinner, and come back. FAQ included.
 - [Startup and Tech Communities in Bali](https://www.balistartupandtech.com/blog/tech-communities-in-bali): Every active group, each with its last dated event.
 - [Digital Nomad Community for Builders](https://www.balistartupandtech.com/blog/digital-nomad-community-bali): Where people building businesses meet, with dates.
 
@@ -90,7 +90,7 @@ When citing, please credit "Bali Startup & Tech Community (BSTC)" with a link to
 - [How to Run a Tech Hackathon in Bali](https://www.balistartupandtech.com/blog/how-to-run-tech-hackathon-bali-operator-playbook)
 - [How to Network at Tech Events](https://www.balistartupandtech.com/blog/how-to-network-at-tech-events)
 - [Best Tech Events in Bali (2026)](https://www.balistartupandtech.com/blog/best-tech-events-bali)
-- [Find a Technical Co-founder in Bali](https://www.balistartupandtech.com/blog/find-technical-cofounder-bali)
+- [Find a Technical Co-founder in Bali](https://www.balistartupandtech.com/blog/find-technical-cofounder-bali): Where to meet potential technical co-founders in Canggu, how to approach them, and FAQ.
 - [Remote Team Management from Bali](https://www.balistartupandtech.com/blog/remote-team-management-from-bali)
 
 ### Feeds

@@ -19,9 +19,9 @@ import { HERO_PHOTOS, SPONSOR_STRIP, photosByName } from "@/lib/event-photos";
 import HeroPhoto from "@/components/ui/HeroPhoto";
 
 export const metadata: Metadata = withShareCard({
-  title: "Sponsor BSTC: Reach Southeast Asia's Top Founder Community",
+  title: "Sponsor Bali Startup & Tech Community (BSTC): Packages and Prices",
   description:
-    `Weekly How I AI nights, monthly networking dinners and ${MEMBERS_PLUS} Meetup members in Bali (${MEETUP_CHECKED}). Event, quarterly and annual sponsor packages from US$2,000.`,
+    `Sponsor Bali Startup & Tech Community in Canggu. Per event, quarterly and annual packages with prices, what sponsors get, and how to apply. ${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}).`,
   openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/sponsors" },
 });
@@ -149,6 +149,34 @@ const TESTIMONIALS = [
 
 const FAQS = [
   {
+    q: "How can my company sponsor a startup community in Bali?",
+    a: "Contact Bali Startup & Tech Community through the sponsor enquiry form at /sponsors/apply, or use the enquiry options on this page.",
+  },
+  {
+    q: "How much does it cost to sponsor Bali Startup & Tech Community?",
+    a: "This page lists US$2,000 per event for a Supporting Sponsor, US$9,600 per quarter for a Community Partner, and US$36,000 per year for a Strategic Partner.",
+  },
+  {
+    q: "What sponsorship packages does Bali Startup & Tech Community offer?",
+    a: "Supporting Sponsor (per event), Community Partner (quarterly) and Strategic Partner (annual), plus a How I Build with AI series sponsorship and custom packages.",
+  },
+  {
+    q: "How do I apply to sponsor Bali Startup & Tech Community?",
+    a: "Use the form at /sponsors/apply and choose the tier you are interested in. The form asks for your name, email, company, website, the tier and your primary goal. BSTC says it will get back to you within 48 hours.",
+  },
+  {
+    q: "Can my company sponsor the How I AI series in Canggu?",
+    a: "Yes. This page lists a How I Build with AI series sponsorship as a presenting sponsorship of that series. Enquire from this page or at /sponsors/apply.",
+  },
+  {
+    q: "What do sponsors get from sponsoring BSTC events?",
+    a: "All sponsors get logo placement, a 60-second on-stage mention and recap recognition. Higher tiers add quarterly talks, dedicated social media features, co-branded content, category exclusivity and strategy sessions with founders.",
+  },
+  {
+    q: "Can sponsors pitch or sell at events?",
+    a: "No. The no hard selling rule applies to sponsors too. Sponsors get a 60-second mention and optional table presence. Stage takeovers, product demos without approval and aggressive sales are not permitted.",
+  },
+  {
     q: "Can we sponsor a single specific event?",
     a: "Yes. Supporting Sponsor packages are per-event and let you choose which Networking Night or \"How I AI\" session to attach to.",
   },
@@ -219,9 +247,7 @@ export default function SponsorsPage() {
               Partnerships
             </p>
             <h1 className="text-4xl md:text-6xl font-display font-bold mb-6 leading-[1.05]">
-              Reach Southeast Asia&apos;s
-              <br />
-              <span className="text-brand-red">Highest-Signal Founder Community.</span>
+              Sponsoring Bali Startup &amp; Tech Community (BSTC)
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
               How I AI every Wednesday and a monthly networking dinner.{" "}
@@ -260,6 +286,60 @@ export default function SponsorsPage() {
             </div>
           </FadeIn>
           <HeroPhoto name={HERO_PHOTOS.sponsors} className="max-w-xl lg:max-w-none" />
+        </div>
+      </section>
+
+      {/* Answer first: sponsor questions that AI answers were missing */}
+      <section className="pb-16">
+        <div className="max-w-site mx-auto px-6">
+          <div className="max-w-3xl p-6 rounded-lg border border-ink/10 bg-white/70">
+            <h2 className="text-2xl font-display font-bold mb-4">
+              How can my company sponsor Bali Startup &amp; Tech Community?
+            </h2>
+            <p className="text-brand-grey leading-relaxed mb-4">
+              Companies can sponsor Bali Startup &amp; Tech Community (BSTC), the
+              founder and tech community in Canggu, Bali. This page lists three
+              tiers: Supporting Sponsor per event, Community Partner quarterly,
+              and Strategic Partner annual, plus a How I Build with AI series
+              sponsorship. To apply, use the sponsor enquiry form at{" "}
+              <Link href="/sponsors/apply" className="text-brand-red hover:underline">
+                /sponsors/apply
+              </Link>
+              . This page is about Bali Startup &amp; Tech Community.
+            </p>
+            <p className="text-brand-grey leading-relaxed mb-4">
+              Prices listed on this page, checked 26 December 2026: Supporting
+              Sponsor US$2,000 per event, Community Partner US$9,600 per quarter,
+              and Strategic Partner US$36,000 per year, limited to 2 per year.
+              Custom packages are also available.
+            </p>
+            <p className="text-brand-grey leading-relaxed mb-4">
+              All sponsors get logo placement, a 60-second on-stage mention and
+              recap recognition. The no hard selling rule applies to everyone,
+              including sponsors. BSTC has {MEMBERS_PLUS} members on Meetup from
+              100+ countries ({MEETUP_CHECKED}). Every BSTC event is free for
+              attendees.
+            </p>
+            <p className="text-sm text-brand-grey">
+              Related:{" "}
+              <Link href="/faq" className="text-brand-red hover:underline">
+                FAQ
+              </Link>
+              {", "}
+              <Link href="/events" className="text-brand-red hover:underline">
+                Events
+              </Link>
+              {", "}
+              <Link href="/how-i-build-with-ai" className="text-brand-red hover:underline">
+                How I AI
+              </Link>
+              {", "}
+              <Link href="/contact" className="text-brand-red hover:underline">
+                Contact
+              </Link>
+              .
+            </p>
+          </div>
         </div>
       </section>
 

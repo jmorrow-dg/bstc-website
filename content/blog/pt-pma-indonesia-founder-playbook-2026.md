@@ -8,6 +8,13 @@ category: guide
 readTime: "10 min"
 tags: ["PT PMA", "indonesia", "founders", "incorporation", "bali", "legal", "company setup"]
 excerpt: "The step-by-step playbook for foreign founders setting up an Indonesian PT PMA in 2026. Capital requirements, timelines, KBLI codes, the pitfalls that catch everyone, and when PT PMA is actually the right answer."
+faq:
+  - question: "How do I set up a PT PMA in Indonesia?"
+    answer: "Check your KBLI codes and foreign ownership limits, prepare shareholders and capital, sign a notary deed, then register tax and licensing through OSS. Use a lawyer or setup agent. This is not legal advice. Check current rules with an adviser before you act."
+  - question: "Do I need a PT PMA to run an online business from Bali?"
+    answer: "Not always. This guide says a PT PMA makes sense when you have local operations, local customers, local hires, or need a KITAS sponsored by your own company. Many founders selling only to overseas customers do not set one up. Get advice for your situation."
+  - question: "How do I register a business in Bali as a foreigner?"
+    answer: "Foreign-owned businesses in Indonesia typically use a PT PMA. Check whether your activity is open to foreign ownership, then follow the setup steps in this guide with a lawyer or setup agent. Check current rules with an adviser. This is not legal advice."
 seo:
   title: "PT PMA Indonesia 2026: Complete Founder Setup Guide (Cost, Timeline, Process)"
   description: "How to set up a PT PMA in Indonesia in 2026. Capital requirements, KBLI codes, the full step-by-step process, real costs, timelines, and when it's the right structure."
@@ -15,6 +22,8 @@ seo:
 ---
 
 # Setting Up a PT PMA in Indonesia: The Real Founder Playbook (2026)
+
+A PT PMA (Penanaman Modal Asing) is the standard Indonesian limited liability company for foreign-owned businesses. Setting one up means checking whether your business activity is open to foreign ownership, preparing shareholders, capital and documents, signing a deed with an Indonesian notary, and registering through the OSS licensing system. This is not legal advice. Check current rules with an Indonesian corporate lawyer or a reputable setup agent before acting.
 
 If you are seriously building a business in Indonesia, **PT PMA (Penanaman Modal Asing, foreign-owned limited liability company)** is the default legal structure. It lets you operate legally, hire Indonesian staff, open local bank accounts, sign contracts, and apply for work visas (KITAS).
 
@@ -207,3 +216,20 @@ Many BSTC members run global businesses through Singapore Pte Ltd or Delaware st
 Set up right, a PT PMA unlocks everything you need to build a real business in Indonesia: hiring, banking, visas, local credibility, and contracts. Set up wrong, it becomes a paperwork drag that distracts from the business itself.
 
 Do it once, do it properly, then forget about it and go build.
+
+## Where to meet other founders who have done it
+
+BSTC runs free founder nights in Canggu where founders, operators and builders share practical experience. Join at [/join](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-inline). Related reading: [Bali founder tax guide](/blog/bali-founder-tax-guide-2026), [Indonesia visa guide](/blog/indonesia-startup-visa-guide), [hiring developers in Indonesia](/blog/hiring-developers-indonesia-founders-guide-2026) and [banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners).
+
+## Frequently asked questions
+
+### How do I set up a PT PMA in Indonesia?
+Check your KBLI codes and foreign ownership limits, prepare shareholders and capital, sign a notary deed, then register tax and licensing through OSS. Use a lawyer or setup agent. This is not legal advice. Check current rules with an adviser before you act.
+
+### Do I need a PT PMA to run an online business from Bali?
+Not always. This guide says a PT PMA makes sense when you have local operations, local customers, local hires, or need a KITAS sponsored by your own company. Many founders selling only to overseas customers do not set one up. Get advice for your situation.
+
+### How do I register a business in Bali as a foreigner?
+Foreign-owned businesses in Indonesia typically use a PT PMA. Check whether your activity is open to foreign ownership, then follow the setup steps in this guide with a lawyer or setup agent. Check current rules with an adviser. This is not legal advice.
+
+Check current rules with an adviser before you act. Figures and steps in this guide can change.
