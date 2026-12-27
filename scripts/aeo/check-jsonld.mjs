@@ -2,7 +2,7 @@
 // Usage: node scripts/aeo/check-jsonld.mjs --base http://localhost:3000 / /faq
 // --sitemap checks all routes in the base URL's sitemap. Exit 1 means QA failed.
 // Event nodes are counted by field (endDate, isAccessibleForFree, organizer and its url, contributor, offers).
-// --strict-events also requires an organizer and URL, a contributor, free entry,
+// --strict-events also requires a venue organizer and URL, the BSTC contributor, free entry,
 // and zero-price offers with a zone-qualified validFrom before startDate when offers are present.
 import { pathToFileURL } from 'node:url';
 
@@ -51,13 +51,20 @@ export function inspect(html) {
       }
       if (types.includes('Event')) {
         const offers = [].concat(node.offers ?? []);
+        const organizerName = node.organizer?.name ?? '';
+        const organizerUrl = node.organizer?.url ?? '';
         events.push({
           id: typeof node['@id'] === 'string' ? node['@id'] : '',
           endDate: Boolean(node.endDate),
           free: node.isAccessibleForFree === true,
-          organizer: Boolean(node.organizer?.name),
-          organizerUrl: /^https?:\/\//.test(node.organizer?.url ?? ''),
+          organizer: Boolean(organizerName),
+          organizerUrl: /^https?:\/\//.test(organizerUrl),
+          organizerIsBstc: organizerName === 'Bali Startup & Tech Community' || organizerName === 'BSTC' ||
+            String(organizerUrl).includes('balistartupandtech.com') ||
+            node.organizer?.['@id'] === 'https://www.balistartupandtech.com#organization',
           contributor: Boolean(node.contributor),
+          contributorIsBstc: node.contributor?.['@id'] === 'https://www.balistartupandtech.com#organization' &&
+            node.contributor?.name === 'Bali Startup & Tech Community',
           offers: offers.length > 0,
           priceZero: offers.length > 0 && offers.every(offer => String(offer.price) === '0'),
           offerValidFrom: offers.length > 0 && offers.every(offer => hasZoneDateTime(offer.validFrom)),
@@ -107,7 +114,7 @@ async function main() {
   }
   if (!routes.length) routes.push('/', '/events', '/blog', '/faq', '/community', '/how-i-build-with-ai', '/leadership');
   const rows = [];
-  const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, offers: 0, priceZero: 0, offerValidFrom: 0, offerValidFromBeforeStart: 0 };
+  const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, contributorIsBstc: 0, offers: 0, priceZero: 0, offerValidFrom: 0, offerValidFromBeforeStart: 0 };
   const eventIds = new Set();
   const currencies = {};
   let failed = 0;
@@ -121,12 +128,13 @@ async function main() {
       for (const event of result.events) {
         eventTotals.nodes++;
         if (event.id) eventIds.add(event.id);
-        for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero', 'offerValidFrom', 'offerValidFromBeforeStart']) if (event[key]) eventTotals[key]++;
+        for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'contributorIsBstc', 'offers', 'priceZero', 'offerValidFrom', 'offerValidFromBeforeStart']) if (event[key]) eventTotals[key]++;
         for (const currency of event.currencies) currencies[currency] = (currencies[currency] ?? 0) + 1;
         if (strictEvents && !event.free) result.errors.push('Event is not isAccessibleForFree');
         if (strictEvents && !event.organizer) result.errors.push('Event has no organizer');
         if (strictEvents && !event.organizerUrl) result.errors.push('Event organizer has no URL');
-        if (strictEvents && !event.contributor) result.errors.push('Event has no contributor');
+        if (strictEvents && event.organizerIsBstc) result.errors.push('Event organizer must be the venue, not BSTC');
+        if (strictEvents && !event.contributorIsBstc) result.errors.push('Event contributor must identify BSTC');
         if (strictEvents && event.offers && !event.priceZero) result.errors.push('Event offer price is not 0');
         if (strictEvents && event.offers && !event.offerValidFrom) result.errors.push('Event offer validFrom missing or invalid');
         if (strictEvents && event.offers && event.offerValidFrom && !event.offerValidFromBeforeStart) result.errors.push('Event offer validFrom is after startDate');
@@ -139,7 +147,7 @@ async function main() {
   console.table(rows);
   if (eventTotals.nodes) {
     const t = eventTotals;
-    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; validFrom with zone: ${t.offerValidFrom}; validFrom before start: ${t.offerValidFromBeforeStart}; currency ${JSON.stringify(currencies)})`);
+    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor} (BSTC identity ${t.contributorIsBstc}), offers ${t.offers} (price 0: ${t.priceZero}; validFrom with zone: ${t.offerValidFrom}; validFrom before start: ${t.offerValidFromBeforeStart}; currency ${JSON.stringify(currencies)})`);
   }
   console.log(`${new Date().toISOString()}: ${rows.length} routes; ${failed} failed`);
   if (failed) process.exitCode = 1;
