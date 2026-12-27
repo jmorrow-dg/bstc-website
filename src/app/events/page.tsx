@@ -14,6 +14,7 @@ import {
 import { getEventItemListSchema, getFAQSchema, schemaEventFromListing } from "@/lib/schema";
 import { formatBaliDate, formatTime } from "@/lib/fixtures";
 import { getEventState } from "@/lib/event-status";
+import { JANUARY_PAUSE_NOTE, showJanuaryPauseNote } from "@/lib/january-pause";
 import { goingKeyFor } from "@/lib/going-key";
 import { GoingPill } from "@/components/events/Going";
 import PhotoGallery from "@/components/events/PhotoGallery";
@@ -150,6 +151,8 @@ export default async function EventsPage() {
   const now = new Date();
   const upcoming = getUpcomingEvents(allEvents, now);
   const past = getPastEvents(allEvents, now);
+  // remove from 1 Feb 2027
+  const januaryPause = showJanuaryPauseNote(now);
   const next = upcoming[0]?.frontmatter;
   const nextHowIAi = upcoming.find((event) => event.frontmatter.type === "how-i-build-with-ai")
     ?.frontmatter;
@@ -242,6 +245,11 @@ export default async function EventsPage() {
               runs every Wednesday at Seoul Soul Project. Come to one, meet the
               room, then join the community.
             </p>
+            {januaryPause && (
+              <p className="text-brand-grey max-w-2xl text-lg mt-4">
+                {JANUARY_PAUSE_NOTE}
+              </p>
+            )}
             {next && (
               <p className="text-brand-grey max-w-2xl text-lg mt-4">
                 Next free night:{" "}
@@ -307,6 +315,10 @@ export default async function EventsPage() {
               {", "}
               <Link href="/blog/tech-communities-in-bali" className="text-brand-red hover:underline">
                 Startup and tech communities in Bali
+              </Link>
+              {", "}
+              <Link href="/blog/investor-events-in-bali" className="text-brand-red hover:underline">
+                Investor events in Bali
               </Link>
               {", "}
               <a href="/join?src=events-answer" className="text-brand-red hover:underline">
@@ -405,6 +417,9 @@ export default async function EventsPage() {
         <section className="pb-16">
           <div className="max-w-site mx-auto px-6">
             <h2 className="text-2xl font-display font-bold mb-4">Upcoming dates</h2>
+            {januaryPause && (
+              <p className="text-brand-grey mb-4">{JANUARY_PAUSE_NOTE}</p>
+            )}
             <p className="text-brand-grey mb-4">
               Dates below come from the event files on this site. Check each night before you go.
             </p>
