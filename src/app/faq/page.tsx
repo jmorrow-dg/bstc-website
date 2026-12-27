@@ -125,6 +125,11 @@ const FAQ_SECTIONS: FAQSection[] = [
           `BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. Its ${MEMBERS_PLUS} Meetup members (${MEETUP_CHECKED}) and 1,200+ WhatsApp community members (${WHATSAPP_CHECKED}) are founders, engineers, investors, and operators, brought together through high-signal events, a private Telegram member chat, and curated content.`,
       },
       {
+        question: "Does BSTC here mean Bali Startup & Tech Community?",
+        answer:
+          "BSTC here means Bali Startup & Tech Community in Bali. It is not related to BSTC training courses in Batam or the BSTC teaching certificate in India.",
+      },
+      {
         question: "Who founded BSTC?",
         answer:
           `BSTC was founded in October 2023 by Lachlan McRitchie, Josh Morrow, and Matthew Carr. It started with a 20-person networking night in Canggu and has grown to ${MEMBERS_PLUS} members on Meetup (${MEETUP_CHECKED}). ${ATTENDEES_LINE}`,

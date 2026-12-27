@@ -147,6 +147,14 @@ const TESTIMONIALS = [
   },
 ];
 
+const formatPrice = (n: number) =>
+  `${SPONSOR_CONFIG.currency}${n.toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
+
+// Rechecked against the live /sponsors tier cards on 27 Dec 2026.
+// FAQ and FAQ JSON-LD read the same SPONSOR_CONFIG.tiers values as the cards.
+const SPONSOR_PRICES_CHECKED = "27 Dec 2026";
+const SPONSOR_PRICE_FAQ = `This page lists ${formatPrice(SPONSOR_CONFIG.tiers.event.price)} ${SPONSOR_CONFIG.tiers.event.period} for a Supporting Sponsor, ${formatPrice(SPONSOR_CONFIG.tiers.quarterly.price)} ${SPONSOR_CONFIG.tiers.quarterly.period} for a Community Partner, and ${formatPrice(SPONSOR_CONFIG.tiers.annual.price)} ${SPONSOR_CONFIG.tiers.annual.period} for a Strategic Partner, limited to 2 per year. Prices checked ${SPONSOR_PRICES_CHECKED}.`;
+
 const FAQS = [
   {
     q: "How can my company sponsor a startup community in Bali?",
@@ -154,7 +162,7 @@ const FAQS = [
   },
   {
     q: "How much does it cost to sponsor Bali Startup & Tech Community?",
-    a: "This page lists US$2,000 per event for a Supporting Sponsor, US$9,600 per quarter for a Community Partner, and US$36,000 per year for a Strategic Partner.",
+    a: SPONSOR_PRICE_FAQ,
   },
   {
     q: "What sponsorship packages does Bali Startup & Tech Community offer?",
@@ -209,9 +217,6 @@ const FAQS = [
     a: "Anything outside these tiers: book an intro call and we'll tailor it.",
   },
 ];
-
-const formatPrice = (n: number) =>
-  `${SPONSOR_CONFIG.currency}${n.toLocaleString("en-US", { maximumFractionDigits: 0 })}`;
 
 const ctaHref = (tierSlug?: string) => {
   if (SPONSOR_CONFIG.calUrl) return SPONSOR_CONFIG.calUrl;
@@ -308,9 +313,9 @@ export default function SponsorsPage() {
               . This page is about Bali Startup &amp; Tech Community.
             </p>
             <p className="text-brand-grey leading-relaxed mb-4">
-              Prices listed on this page, checked 26 December 2026: Supporting
-              Sponsor US$2,000 per event, Community Partner US$9,600 per quarter,
-              and Strategic Partner US$36,000 per year, limited to 2 per year.
+              Prices listed on this page, checked {SPONSOR_PRICES_CHECKED}: Supporting
+              Sponsor {formatPrice(SPONSOR_CONFIG.tiers.event.price)} {SPONSOR_CONFIG.tiers.event.period}, Community Partner {formatPrice(SPONSOR_CONFIG.tiers.quarterly.price)} {SPONSOR_CONFIG.tiers.quarterly.period},
+              and Strategic Partner {formatPrice(SPONSOR_CONFIG.tiers.annual.price)} {SPONSOR_CONFIG.tiers.annual.period}, limited to 2 per year.
               Custom packages are also available.
             </p>
             <p className="text-brand-grey leading-relaxed mb-4">
