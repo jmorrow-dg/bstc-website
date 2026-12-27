@@ -4,7 +4,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { resolve } from 'node:path';
-import { attrs, inspect, decode, isFutureLastmod, requestUrlForSitemapLoc, sitemapEntries, witaDate } from './crawl.mjs';
+import { attrs, inspect, decode, isFutureLastmod, requestUrlForSitemapLoc, sitemapEntries, sitemapHasPath, witaDate } from './crawl.mjs';
 import { figureFlags } from './figure-flags.mjs';
 
 const base = (process.argv[2] ?? 'https://www.balistartupandtech.com').replace(/\/$/, '');
@@ -111,7 +111,7 @@ const removedResults = [];
 for (const path of removed) {
   try {
     const { response } = await request(`${base}${path}`, 'manual');
-    removedResults.push({ path, status: response.status, location: response.headers.get('location'), inSitemap: urls.includes(`${base}${path}`) });
+    removedResults.push({ path, status: response.status, location: response.headers.get('location'), inSitemap: sitemapHasPath(urls, path) });
   } catch (error) { removedResults.push({ path, status: 0, error: error.message }); }
 }
 const result = { startedAt, finishedAt: new Date().toISOString(), targetBase: base, sitemapStatus: sitemapResponse.status,

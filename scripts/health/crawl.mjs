@@ -86,6 +86,9 @@ export function requestUrlForSitemapLoc(loc, base) {
   const canonical = new URL(loc);
   return new URL(`${canonical.pathname}${canonical.search}`, `${base.replace(/\/$/, '')}/`).href;
 }
+export function sitemapHasPath(locations, path) {
+  return locations.some(location => new URL(location).pathname === path);
+}
 export function isFutureLastmod(lastmod, now = new Date()) {
   return Boolean(lastmod) && !Number.isNaN(Date.parse(lastmod)) && witaDate(new Date(lastmod)) > witaDate(now);
 }
