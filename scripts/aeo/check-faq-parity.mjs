@@ -125,7 +125,7 @@ async function main() {
     ...(await routesFromContent()),
     ...(await routesFromCitySource()),
     ...[
-      { route: "/events", minQuestions: 0 },
+      { route: "/events", minQuestions: 1 },
       { route: "/how-i-build-with-ai", minQuestions: 1 },
       { route: "/community", minQuestions: 1 },
       { route: "/sponsors", minQuestions: 1 },
