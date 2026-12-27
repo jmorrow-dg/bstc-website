@@ -2,7 +2,7 @@
 title: "Multilingual SaaS Onboarding in Southeast Asia"
 slug: multilingual-saas-onboarding-southeast-asia-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -97,6 +97,12 @@ Include a first-time user, an invited colleague and a returning user if those pa
 Have the local reviewer inspect the same sessions. A participant who completes a step may still misunderstand a permission or the consequence of submitting data. Ask them to paraphrase sensitive instructions. Treat wrong comprehension as a product defect even if the completion metric is high. Do not publish a claim that a translation is “native” or “fully localised” without checking the full journey it describes.
 
 For Indonesian, Filipino and Vietnamese versions, give comparable users the same first-value task. Trigger a validation error, then ask “What happened?” and “What would you do next?” without suggesting the expected fix. Check whether the user finds the field and understands the correction; [W3C's form checks](https://www.w3.org/WAI/test-evaluate/preliminary/) call for clear, specific error guidance. Log each misunderstanding, revise with a local reviewer and retest by locale.
+
+## Rehearse an urgent support handoff in each language
+
+Use a test account to report a possible account takeover or loss of access through the actual support entry point in each launch language. Check whether the user can describe the issue in that language, see the staffed hours and find the urgent route. Follow the case to a named on-duty owner, preserving the original message, language choice and relevant account context. The responder should use the approved identity-check workflow before changing access, without asking for a password or verification code in chat. Record the handoff, acknowledgement, next action and the fallback when the first owner is unavailable; stop before making a live customer-account change.
+
+Repeat outside staffed hours and with an interrupted connection. If the case is lost, silently translated into a different meaning or sent to a queue without an owner, fix the route and run the exercise again before promising urgent coverage. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) explains how to publish staffed hours and test escalation. This exercise is a proposed check for a product team, not a result that BSTC has measured for a particular service.
 
 ## Measure first value and support load
 
