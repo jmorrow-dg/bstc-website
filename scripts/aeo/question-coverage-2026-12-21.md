@@ -1,5 +1,7 @@
 # BSTC question coverage, static review, 21 Dec 2026
 
+**27 Dec resumed Markdown parity sample:** A package-free source scan read all 73 blog and event Markdown files and all 85 FAQ frontmatter pairs. After normalising whitespace, Markdown link labels and formatting marks, every question and answer appeared in its file's visible body (zero mismatches). This includes the newly merged guides. It is source parity only; generated FAQPage HTML and exact visible rendering remain NOT RUN under static-only.
+
 **27 Dec 2026 afternoon main sync:** `origin/main` at `6fc3fd37c` now includes #127 and #128. The lane branch merged that head with main's `public/llms.txt` version for the only conflict. The historical Q05 to Q08 rows below no longer describe the current `/events` source. Main #128 adds a seven-question visible FAQ rendered from the same array passed to `getFAQSchema`, an answer-first section, event-file next-date links and tagged `/join` paths. Targeted phase 1, 2 and 4 source tests pass (4, 6 and 5 tests respectively). Rendered parity and current search results remain NOT RUN or `source needed`. The merged main routes and long-tail guides were not edited in this lane.
 
 | Question | Current `/events` source after #128 | Remaining gap or hold |
