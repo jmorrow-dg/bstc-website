@@ -2,7 +2,7 @@
 title: "Indonesia E-commerce 2026: Founder Market Map"
 slug: indonesia-ecommerce-2026-founder-market-map
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -81,6 +81,8 @@ These are test ideas, not claims that a category is underserved. Validate the sp
 ## Compare channels using contribution, not reach
 
 A marketplace can offer search and payment infrastructure, but the seller must accept its current fees, policies and limits on customer relationships. A direct store can give more control, but the founder must earn trust and organise discovery, payment and support. Social content can introduce a product; it still needs a lawful checkout and fulfilment path. Check each platform's current seller terms and your entity's eligibility rather than assuming a 2025 guide is current.
+
+For an Indonesian QRIS checkout, the [merchant-payment guide](/blog/indonesia-saas-qris-merchant-payments-guide-2026) provides a separate provider and settlement checklist. Test that path for the actual entity and customer rather than inferring payment availability from market size.
 
 Use one product and a comparable buyer segment to test channels. For each order, calculate the money received after discounts, platform or payment fees, product cost, packaging, fulfilment, returns, support and the cost of acquiring that order. Include taxes and duties as applicable to the actual transaction, with professional advice on the correct treatment. Track repeat orders only when observed, not as a forecast that rescues a losing first order.
 

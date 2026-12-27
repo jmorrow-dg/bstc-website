@@ -1,7 +1,7 @@
 ---
 title: "Startup and tech communities in Bali"
 slug: tech-communities-in-bali
-updated: "2026-12-23"
+updated: "2026-12-27"
 date: "2026-10-26"
 author: Lachlan McRitchie
 category: guide
@@ -140,8 +140,8 @@ Other-group rows last checked 25 October 2026; BSTC's February event dates check
 - **Bali Tech Week.** A pre-event [Katadata report dated 14 October 2026](https://katadata.co.id/digital/startup/6acec689c818b/investasi-startup-hanya-rp-7-triliun-komdigi-genjot-lewat-bali-tech-week) described a 19 to 23 October conference plan in Sanur. That preview does not verify attendance or that the programme ran as planned. It is a conference listing, not a recurring community.
 - **BWork founder events.** A [BWork event record](https://bwork.id/canggu/bali-founders-startup-growth-mastermind-8/) advertised a founder mastermind for 2 December 2026 at BWork Canggu (checked 14 Dec 2026). It is a past listing; check the venue's current calendar for another dated session.
 - **Agentic Engineering and Vibe Coding Meetup (Bitcoin House Bali, Canggu).** Listed as monthly on the 4th Tuesday, but the 25 August 2026 session was marked cancelled on Meetup ([Meetup](https://www.meetup.com/bitcoin-builders-association-indonesia/events/315840520/)), the Eventbrite listing says postponed ([Eventbrite](https://www.eventbrite.com/e/agentic-engineering-workshop-tickets-1991299805322)), and the Meetup group page returned "Group not found" (all checked 25 Oct 2026). Treat as paused.
-- **Web3.** Crypto Community Bali co-hosted Bali Web3 Connect on 23 May 2026 in Kuta ([Luma](https://luma.com/92p39e2f), checked 25 Oct 2026). If Web3 is your thing there are more groups than this; we haven't covered them.
-- **Social nomad groups.** [Freaking Nomads](https://freakingnomads.com/communities/bali) listed Bali chat groups when checked on 25 October 2026. A chat listing does not establish a dated builder event; see the [digital nomad community guide](/blog/digital-nomad-community-bali) for that distinction.
+- **Web3.** Crypto Community Bali co-hosted Bali Web3 Connect on 23 May 2026 in Kuta ([Luma](https://luma.com/92p39e2f), checked 25 Oct 2026). The [Bali Web3 founder guide](/blog/crypto-web3-bali-2026-founder-guide) separates dated event records from current group and regulatory checks.
+- **Social nomad groups.** [Freaking Nomads](https://freakingnomads.com/communities/bali) listed Bali chat groups when checked on 25 October 2026. A chat listing does not establish a dated builder event; see the [digital nomad community guide](/blog/digital-nomad-community-bali) for that distinction. Founders organising a group can use the [Discord and WhatsApp comparison](/blog/discord-vs-whatsapp-founder-community-southeast-asia-2026) to choose a follow-up channel and set consent rules.
 
 ## How to choose
 

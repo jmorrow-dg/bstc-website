@@ -2,7 +2,7 @@
 title: "Bali vs Jakarta for Founders: A Decision Guide"
 slug: bali-vs-jakarta-for-founders-2026
 date: "2026-04-20"
-updated: "2026-12-14"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
@@ -63,6 +63,8 @@ Keep one worksheet with the quote date, currency, what is included and the lengt
 ## Customers and regulatory meetings
 
 Map where your current and near-term customers are and which meetings need to happen face to face. If you sell to Indonesian enterprises, ask buyers where decisions, procurement and implementation take place. If your customers are elsewhere, calculate the cost of reaching them from each base. Do not assume every Indonesian enterprise buys in Jakarta or that every global business can operate without local meetings.
+
+If you are testing an online consumer product, the [Indonesia e-commerce market map](/blog/indonesia-ecommerce-2026-founder-market-map) separates a national estimate from the category and customer evidence you need for a city decision.
 
 Regulatory obligations depend on the activity, sector and entity, not a city's marketing label. Get qualified advice about any required licences and the authority that handles them. The [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) is a question list for company setup, not a substitute for advice.
 
