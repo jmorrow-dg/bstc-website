@@ -1,7 +1,7 @@
 ---
 title: "Canggu for Founders: Coworking and Community"
 slug: canggu-founders-neighbourhood-guide
-updated: "2026-12-25"
+updated: "2026-12-27"
 date: "2026-03-20"
 author: Josh Morrow
 authorRole: Founder, BSTC
@@ -117,7 +117,6 @@ If you need confidential conversations, a guaranteed desk or a booked room, comp
 
 - **Yema Kitchen:** the [BSTC calendar](/events) lists networking drinks and dinner editions there; check the next date before visiting. Ask the organiser whether the setting fits your conversation; this guide has not checked the acoustics.
 - **Seoul Soul Project:** the [BSTC calendar](/events) lists How I AI editions there; check the current event page for venue and time. Ask the organiser about the equipment you need; this guide has not tested it.
-- **Outpost event space:** contact the venue directly about current event-space availability and equipment.
 
 ## Where to live near your work
 
