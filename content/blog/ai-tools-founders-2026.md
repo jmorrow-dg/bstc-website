@@ -1,7 +1,7 @@
 ---
 title: "AI Tools for Founders in 2026: Choose a Working Stack"
 slug: ai-tools-founders-2026
-updated: "2026-12-16"
+updated: "2026-12-27"
 date: "2026-04-03"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
@@ -79,7 +79,7 @@ Before connecting a repository, inbox or customer database, list the information
 
 Automation raises a second question: what can the system do without review? A draft that a person reads is different from a tool that can send messages or modify production data. [OWASP's 2026 LLM risks](https://genai.owasp.org/top-10-for-llm-applications-2026/) includes prompt injection and sensitive information disclosure. Treat documents, websites and incoming messages as untrusted inputs, and test how your workflow behaves when they contain instructions aimed at the assistant.
 
-For a team considering its own deployment, [Thunderbolt's April 2026 announcement](https://www.thunderbolt.io/blog/mozilla-introduces-thunderbolt/) describes an open-source, self-hostable AI client. Its [current FAQ](https://www.thunderbolt.io/docs/faq), checked 16 December, says its preview end-to-end encryption has not yet had a cryptography audit. That is a specific limitation, not proof that the whole product has or lacks a broader security review. Test the actual hosting, data flow, security review, support arrangement and total operating cost before putting customer information into it.
+For a team considering its own deployment, [Thunderbolt's April 2026 announcement](https://www.thunderbolt.io/blog/mozilla-introduces-thunderbolt) describes an open-source, self-hostable AI client. Its [current FAQ](https://www.thunderbolt.io/docs/faq), checked 27 December, describes local and synced storage, model connections and data flows. Test the actual hosting, data flow, security review, support arrangement and total operating cost before putting customer information into it.
 
 Keep a short record of the tool, connected accounts, owner, approval step and rollback route. Revisit that record when a feature changes, a teammate leaves or the task volume rises. This gives a small team a way to stop a broken workflow without relying on the person who first assembled it.
 
