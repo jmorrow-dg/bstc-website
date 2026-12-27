@@ -2,7 +2,7 @@
 title: "How to Plan a Tech Hackathon in Bali"
 slug: how-to-run-tech-hackathon-bali-operator-playbook
 date: "2026-04-16"
-updated: "2026-12-24"
+updated: "2026-12-27"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -104,6 +104,21 @@ Send a preparation note with the prompt, team rules, submission format and judgi
 Tell judges what they are scoring before anyone builds. A simple rubric might cover usefulness to a named user, evidence from testing and quality of the demo. Set the same demo time for every team and decide in advance how ties and conflicts of interest are handled. Confirm each judge's availability and any compensation in writing.
 
 If prizes include introductions, credits or services, secure those offers before publication and explain the conditions. Do not imply an investor meeting or funding decision is guaranteed.
+
+## Assign a run sheet and owners
+
+Write one run sheet for the organisers, venue, suppliers and judges. Give each handoff an owner, a contact method and a fallback if that person is unavailable. Check the times against the venue booking and supplier agreements before sharing it with participants.
+
+| Checkpoint | Owner to name | What to confirm |
+|---|---|---|
+| Before doors open | Venue and operations leads | Access, room layout, power, connection, signs, water and a private support contact. |
+| Registration | Welcome lead | The attendee list, consent notices, team formation and any accessibility requests. |
+| Build period | Participant support lead | Help requests, food delivery, quiet work space and changes to the programme. |
+| Submissions | Technical lead | Deadline, accepted format, backup collection method and a complete list for judges. |
+| Demos and judging | Stage and judging leads | Equal demo time, working equipment, scoring sheets, tie process and judge conflicts. |
+| Close and follow-up | Operations lead | Safe departure, supplier handover, outstanding prize terms and consent for any recap. |
+
+Keep the latest version where every organiser can reach it, including if the venue connection fails. Brief volunteers on their own handoff and the person who can make a decision when the schedule slips.
 
 ## Rehearse the failure points
 
