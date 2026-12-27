@@ -61,6 +61,8 @@ Roasted and LOOP publish laptop, WiFi and seating information, but their cited w
 
 For a group buyer call, the [BWork Canggu plan page](https://bwork.id/membership/canggu/) and [PUCO coworking page](https://pucorooftop.com/coworking-space/) list separate meeting-room sizes and prices. Ask which room is available at your date and hour, whether a day pass is also required, what equipment works, and whether the door and acoustics meet the buyer's confidentiality needs. BWork's published membership terms restrict refunds after payment and activation; ask how the specific room booking can be changed or cancelled. PUCO's public page does not settle a booking's cancellation terms. Get those terms and the total price in writing, then test the connection and identify a backup contact before the buyer joins.
 
+To test the room for a real call, use the laptop, video app, camera and headset you plan to bring. Run a trial call from the booked room at the hour you expect to meet, checking whether your voice and video stay clear while you share a screen. Try your tested mobile-data connection from the same seat, and agree how you will reach the buyer if the room connection fails. An advertised WiFi speed does not establish that your call will work in that room on your date.
+
 ## Test a Bali villa before relying on it for calls
 
 A villa with an office in its listing still needs a test at the exact property. Ask the host for the current connection type, upload and download evidence, power backup, where the work room is and whether other guests or staff will use it during your call. Ask about mobile coverage at that address and the terms for a trial or short stay. A speed or quietness claim for an unnamed villa cannot tell you what will happen at this property.
