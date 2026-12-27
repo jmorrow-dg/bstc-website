@@ -1,5 +1,5 @@
 ---
-title: "Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39"
+title: "BSTC Networking Drinks & Dinner #39, Canggu"
 slug: networking-drinks-dinner-canggu-39
 date: "2026-11-12"
 time: "18:30"
