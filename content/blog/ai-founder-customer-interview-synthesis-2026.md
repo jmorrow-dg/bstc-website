@@ -55,7 +55,7 @@ Set the use boundary. Did participants agree to note taking, recording, internal
 
 ## Build a traceable evidence table
 
-Keep raw recordings and detailed notes in a restricted location with a retention plan. Create a working table that references them by participant code and time or note section. Separate what happened from what the team thinks it means. “Participant could not find the export button” is an observation; “all users need a new dashboard” is an inference that needs more evidence. Keep the exact task and surrounding context.
+Keep raw recordings and detailed notes in a restricted location with a retention plan. Create a working table that references them by participant code and time or note section. Separate what happened from what the team thinks it means. “Participant could not find the export button” is an observation; “all users need a new reporting view” is an inference that needs more evidence. Keep the exact task and surrounding context.
 
 | Field | Record | Example of a safe distinction |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Do not put a customer email address, private contract, payment detail or sensiti
 
 Group observations by the task or barrier rather than by how memorable the speaker was. The [GOV.UK analysis process](https://www.gov.uk/service-manual/user-research/analyse-a-research-session) recommends having observers extract evidence, group similar items, name themes and then write findings and actions. A small team can do this in a spreadsheet or shared board. Include a product person and a researcher or note taker so one founder's favourite idea does not dominate the interpretation.
 
-Write each finding as a statement with a boundary. For example: “In this round, several invited operations users could not tell whether the export was complete after clicking the button.” Then list which sessions support it, which did not and whether the same issue appeared in both languages or account types. Avoid a universal claim such as “Southeast Asian users hate dashboards” based on a small, mixed sample.
+Write each finding as a statement with a boundary. For example: “In this round, several invited operations users could not tell whether the export was complete after clicking the button.” Then list which sessions support it, which did not and whether the same issue appeared in both languages or account types. Avoid a universal claim such as “Southeast Asian users dislike reporting tools” based on a small, mixed sample.
 
 Look actively for counterexamples. A participant who completed the task may reveal a different mental model, prior training or a shortcut. A buyer who praises the idea but will not pay may expose a gap between user pain and purchase authority. A team member should challenge the proposed theme by returning to the original notes. If the interpretation depends on one outlier, state that and plan another test.
 

@@ -79,7 +79,7 @@ Do not use an allocation estimate to claim an exact customer invoice cost. The b
 
 ## Watch for delayed and hidden usage
 
-Cost dashboards are useful but can lag the work. [Google Cloud's billing documentation](https://docs.cloud.google.com/billing/docs/how-to/view-history) says usage and cost reporting can be delayed and that this affects alerts and exported billing data. A provider bill may also include charges the product log missed, such as retained storage, idle development resources or network transfer. Compare yesterday's operational job count with the eventual billed period rather than assuming a real-time dashboard is final.
+Cost reports are useful but can lag the work. [Google Cloud's billing documentation](https://docs.cloud.google.com/billing/docs/how-to/view-history) says usage and cost reporting can be delayed and that this affects alerts and exported billing data. A provider bill may also include charges the product log missed, such as retained storage, idle development resources or network transfer. Compare yesterday's operational job count with the eventual billed period rather than assuming a live report is final.
 
 Set an alert for a meaningful budget or anomalous change, with a named person who will inspect it. The [Google Cloud budgets guide](https://docs.cloud.google.com/billing/docs/how-to/budgets) explicitly says an alerts-only budget does not automatically cap usage or spending. Check whether the chosen account has a genuine cap, a quota or only a notification. Test that the alert reaches the responder and write the first actions: identify the workload, compare job count and unit usage, pause an experiment if appropriate, and check for an unexpected access or retry loop.
 

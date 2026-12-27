@@ -85,7 +85,7 @@ Use Bahasa Indonesia when the newsroom's audience and desk call for it, and have
 
 The [Press Council statement](https://jdih.dewanpers.or.id/dokumen/peraturan/pernyataan-dewan-pers-tentang-praktek-jurnalistik-yang-tidak-etis) is explicit about not bribing journalists. Tech in Asia's [coverage guidance](https://help.techinasia.com/support/solutions/articles/17000012882-how-do-i-get-covered-by-tech-in-asia-) distinguishes its editorial team from a separate paid-content operation. A distribution or advertising service may be legitimate if the offer and label are clear. Ask what is purchased, where it appears, how it will be labelled and who retains editorial control. Do not present paid placement as independent reporting.
 
-If someone asks for money while claiming to be a reporter, verify their identity through the publication's official route. Do not exchange gifts for favourable coverage. If an outlet declines or does not respond, keep serving its readers through accurate, accessible first-party information rather than trying to pressure a journalist.
+If someone asks for money while claiming to be a reporter, verify their identity and the publication's editorial policy through its official route. If an outlet declines or does not respond, keep serving its readers through accurate, accessible first-party information rather than trying to pressure a journalist.
 
 ## Measure the useful outcome
 

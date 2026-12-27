@@ -10,7 +10,7 @@ readTime: "9 min"
 tags: ["product analytics", "pre-seed", "metrics", "customer discovery", "southeast asia", "startup"]
 excerpt: "A small-team product analytics plan covering one value event, a short event dictionary, cohort review and privacy checks."
 keyTakeaways:
-  - "Define the customer action that shows delivered value before choosing a dashboard."
+  - "Define the customer action that shows delivered value before choosing a reporting view."
   - "Use a small event dictionary with trigger, owner and QA rules so charts can be trusted."
   - "Read activation and retention by acquisition cohort and customer segment, with denominators visible."
   - "Join quantitative signals to interviews and decide one product change per review cycle."
@@ -35,7 +35,7 @@ faq:
     answer: "Record the old and new event definitions, code release time, affected cohorts and reason for the change. Mark a break in the activation series. Recalculate both periods from the same retained raw events only if the data and rules allow it; otherwise start a new baseline and do not claim a before-and-after lift."
 ---
 
-**At pre-seed, product analytics should answer whether a defined customer reached a defined value, then what the team should change.** A dashboard full of page views cannot answer that by itself. The [analytics event guidance](https://support.google.com/analytics/answer/9267735), checked 14 December 2026, distinguishes a `sign_up` from later actions such as `generate_lead` or `purchase`, and says recommended events require implementation rather than appearing automatically. Those names are examples, not a universal product metric. The founder must decide which action proves the product's promise was delivered.
+**At pre-seed, product analytics should answer whether a defined customer reached a defined value, then what the team should change.** A page-view report cannot answer that by itself. The [analytics event guidance](https://support.google.com/analytics/answer/9267735), checked 14 December 2026, distinguishes a `sign_up` from later actions such as `generate_lead` or `purchase`, and says recommended events require implementation rather than appearing automatically. Those names are examples, not a universal product metric. The founder must decide which action proves the product's promise was delivered.
 
 This is a small-team measurement plan for a startup serving Southeast Asian buyers across languages and markets. It assumes limited engineering time and a need to combine product behaviour with customer conversations. For the interview process, see the [customer-discovery guide](/blog/customer-discovery-southeast-asia-founders). For a paid B2B test, use the [first enterprise-pilot guide](/blog/first-enterprise-pilot-southeast-asia-founder-guide).
 
@@ -101,7 +101,7 @@ Use the [customer-interview synthesis guide](/blog/ai-founder-customer-interview
 
 Collect the minimum data needed to answer the product question. Separate product events from interview notes, health details, payment data and other sensitive material. Keep an owner for permissions, retention and deletion. The [Singapore privacy regulator's analytics guidance](https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-selected-topics/advisory-guidelines-on-the-pdpa-for-selected-topics-4-oct-2021.pdf) recommends anonymised data where possible and describes how personal-data rules apply to analytics. The [Philippine privacy regulator's notice guidance](https://privacy.gov.ph/the-right-to-be-informed/) sets out information people should receive about personal-data processing. The relevant rule depends on where the people and business operate; get qualified review for the actual collection and vendors.
 
-Do not place names, email addresses, raw interview transcripts or confidential customer content into an event property merely because a tool accepts a string. Use an access list, remove staff and test traffic from business metrics, and document which provider receives each field. If a founder needs an account-level sales view, link a restricted operational record to aggregate product measures through a deliberate process rather than exposing every note in a dashboard.
+Do not place names, email addresses, raw interview transcripts or confidential customer content into an event property merely because a tool accepts a string. Use an access list, remove staff and test traffic from business metrics, and document which provider receives each field. If a founder needs an account-level sales view, link a restricted operational record to aggregate product measures through a deliberate process rather than exposing every note in a broad report.
 
 ### Document Singapore consent and notice by purpose
 
@@ -113,7 +113,7 @@ Keep a small record for each signup, invite, analytics or marketing purpose: not
 
 Set one short review meeting. Bring the event-QA status, a table of new eligible accounts, first-value actions, return actions and the key segments, plus three recent customer observations. Write down what is known, what is ambiguous and which event may be wrong. Avoid comparing a partial week with a full week or a campaign cohort with an organic one without labelling it.
 
-Choose one decision: improve a setup step, change a customer segment, test a new onboarding explanation or stop a feature that nobody uses. State the predicted effect and when it will be checked. Keep a decision log with the previous metric definition. If the metric changes, mark a break in the series. Otherwise a dashboard can appear to improve simply because the event trigger was renamed or duplicated.
+Choose one decision: improve a setup step, change a customer segment, test a new onboarding explanation or stop a feature that nobody uses. State the predicted effect and when it will be checked. Keep a decision log with the previous metric definition. If the metric changes, mark a break in the series. Otherwise a chart can appear to improve simply because the event trigger was renamed or duplicated.
 
 ### Preserve the cohort break when activation changes
 
