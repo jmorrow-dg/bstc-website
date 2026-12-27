@@ -1,20 +1,39 @@
 ---
-title: "How to Find a Technical Co-founder in Bali"
+title: "How to find a technical co-founder in Bali"
 slug: find-technical-cofounder-bali
-date: "2026-04-10"
+date: "2026-12-26"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
 readTime: "8 min"
 tags: ["co-founder", "bali", "founders", "hiring", "technical", "startup"]
-excerpt: "Bali has one of the highest concentrations of senior engineers and technical founders in Southeast Asia. Here's where to find them, how to approach them, and what they're actually looking for."
+excerpt: "Where to meet potential technical co-founders in Bali, how to approach them, and how BSTC's free builder nights and founder dinners help you build the relationship first."
+keyTakeaways:
+  - "Spend time where engineers and builders already meet, build the relationship before talking about working together, and lead with traction rather than an idea."
+  - "In Canggu, BSTC's free How I AI builder night and monthly Drinks & Dinner are regular places to meet people who are already building."
+  - "This site does not list a co-founder matching service. Treat early conversations as peer conversations."
+faq:
+  - question: "How do I find a technical co-founder in Bali?"
+    answer: "Meet builders where they already gather, such as BSTC's free How I AI night in Canggu, build the relationship over several meetings, and lead with traction. The next listed How I AI is Wednesday 3 February 2027."
+  - question: "Where can I meet potential co-founders in Canggu?"
+    answer: "BSTC's How I AI at Seoul Soul Project and the monthly Drinks & Dinner at Yema Kitchen, plus coworking spaces where you work regularly."
+  - question: "Can I find a co-founder through the BSTC community?"
+    answer: "You can meet potential co-founders at BSTC events and in the community chat. This site does not list a co-founder matching service."
+  - question: "How do I find a business or marketing co-founder in Bali?"
+    answer: "The same rooms work in reverse. Go to BSTC's free How I AI night and the monthly Drinks & Dinner, show what you can build, and look for someone who already sells, runs operations or raises. Lead with what you have shipped."
+  - question: "Where do solo founders in Bali find collaborators or early hires?"
+    answer: "Start with the same recurring BSTC nights and the community chat, then coworking spaces where you work regularly. If you need someone to build an MVP first, see the hiring developers in Indonesia guide."
+  - question: "Does BSTC charge to join?"
+    answer: "No. Joining is free and every BSTC event is free."
 seo:
-  title: "How to Find a Technical Co-founder in Bali (2026): The Real Playbook"
-  description: "Where senior engineers and technical founders actually hang out in Bali, how to approach them, what they want, and the mistakes non-technical founders keep making."
+  title: "How to Find a Technical Co-founder in Bali | BSTC"
+  description: "Where to meet potential technical co-founders in Bali, how to approach them, and how BSTC's free builder nights and founder dinners help you build the relationship first."
   keywords: ["find technical co-founder bali", "bali co-founder", "technical co-founder southeast asia", "find CTO bali", "startup co-founder bali", "engineer bali", "co-founder matching"]
 ---
 
-# How to Find a Technical Co-founder in Bali
+# How to find a technical co-founder in Bali
+
+To find a technical co-founder in Bali, spend time where engineers and builders already meet, build the relationship before talking about working together, and lead with traction rather than an idea. In Canggu, BSTC's free How I AI builder night and monthly Drinks & Dinner are regular places to meet people who are already building. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. Check the [events page](/events). This site does not list a co-founder matching service.
 
 The good news: Bali has one of the highest concentrations of senior engineers, ex-FAANG builders, and technical founders of any city in Southeast Asia. On any given Tuesday in Canggu, there are dozens of people who could build your product sitting in coworking spaces within a 2km radius.
 
@@ -28,6 +47,12 @@ This guide is for non-technical founders who want to find a technical co-founder
 - **How to approach:** Lead with traction, not ideas. Show customers, revenue, waitlists, or deep domain expertise. They've heard a thousand pitches.
 - **What they want:** Equity that matters, a non-technical co-founder who handles everything they hate (sales, ops, fundraising), and a problem worth solving.
 - **Timeline:** 2 to 6 months of relationship-building before the conversation turns serious. This is not a transaction.
+
+## Where to meet potential co-founders in Canggu
+
+- **BSTC events.** How I AI at Seoul Soul Project is the builder night, with live demos of what people ship. Drinks & Dinner at Yema Kitchen is the monthly founder night. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027.
+- **Coworking spaces.** Working from the same space regularly helps you meet technical people through proximity. See the [coworking guide](/blog/best-coworking-spaces-bali-founders-2026).
+- **The community chat.** Join at [/join](/join?src=blog-find-technical-cofounder-bali-inline) to get the Telegram member chat, where members talk between events.
 
 ## Where technical co-founders actually are in Bali
 
@@ -47,19 +72,28 @@ The key word is consistently. Dropping in for one day and scanning the room for 
 
 ### 3. Niche online groups
 
-BSTC has 2,700+ members on Meetup (25 Oct 2026) and a Telegram member chat. There are also smaller, higher-signal groups on Telegram and Discord focused on specific stacks (AI/ML, Web3, SaaS infra). These groups are where engineers share what they are working on and occasionally signal openness to new projects.
+BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026) and a Telegram member chat. There are also smaller, higher-signal groups on Telegram and Discord focused on specific stacks (AI/ML, Web3, SaaS infra). These groups are where engineers share what they are working on and occasionally signal openness to new projects.
 
 **How to find them:** Ask at BSTC events. The people who know about these groups are the people who attend in person.
 
-### 4. Open source and hackathons
+### 4. Open source
 
-Engineers who contribute to open source or show up to hackathons are self-selecting for the "I like building things" trait. Hackathons compress a month of co-founder chemistry testing into a single weekend.
+Engineers who contribute to open source are self-selecting for the "I like building things" trait.
 
 ### Where they are NOT
 
 - **Co-founder matching platforms.** Y Combinator's co-founder matching, CoFoundersLab, and similar platforms have low signal-to-noise for Bali specifically. The best engineers in Bali are not on these platforms because they do not need to be.
 - **LinkedIn "open to opportunities" searches.** Senior engineers in Bali rarely update their LinkedIn status. Outbound messages from strangers with pitch decks get ignored.
 - **Freelancer platforms.** If you find someone on Upwork or Toptal, they are a contractor, not a co-founder. The incentive structures are completely different.
+
+## How to approach it
+
+From the existing guide:
+
+- Show up several times before raising working together. Relationships come first.
+- Lead with traction, not the idea: customers, revenue, a waitlist or deep domain expertise.
+- Show what you bring that a technical co-founder cannot easily do alone, such as sales, operations or fundraising.
+- Expect relationship-building to take time. It is not a transaction.
 
 ## How to approach a technical co-founder
 
@@ -111,6 +145,10 @@ If you have not quit your job, invested your own money, or spent meaningful time
 
 "I'm thinking of maybe starting something in the next few months" is not a co-founder conversation. It is a daydream. Engineers want to know: when do we start, what does full-time look like, and what is the plan for the first 90 days.
 
+## Can I find a co-founder through BSTC?
+
+You can meet potential co-founders at BSTC events and in the community chat. This site does not list a co-founder matching service. Treat early conversations as peer conversations.
+
 ## The realistic timeline
 
 Most non-technical founders in the BSTC community who successfully found a technical co-founder describe a timeline like this:
@@ -121,7 +159,7 @@ Most non-technical founders in the BSTC community who successfully found a techn
 
 **Month 3 to 4:** One or two of those conversations will naturally deepen. You start talking about "what if we..." without forcing it. This is where chemistry either exists or does not.
 
-**Month 4 to 6:** If the chemistry is real, you start working on something together, often a small project or hackathon first. You test the working relationship before committing to it formally.
+**Month 4 to 6:** If the chemistry is real, you start working on something together, often a small project first. You test the working relationship before committing to it formally.
 
 **Month 6:** You either formalise the co-founder relationship or you do not. Both outcomes are fine. The process was worth it either way because you now have a strong network of technical people in Bali.
 
@@ -142,7 +180,35 @@ This works because you arrive at the co-founder conversation with proof that the
 
 1. **Join BSTC** at [/join](/join?src=blog-find-technical-cofounder-bali-inline) and introduce yourself in the Telegram member chat. Say what you are working on. Do not pitch.
 2. **RSVP for the next event** at [/events](/events). Plan to attend at least 3 events before you think about approaching anyone.
-3. **Read the companion guides:** [best coworking spaces in Bali](/blog/best-coworking-spaces-bali-founders-2026) for where to sit, and [why Bali for startups](/blog/why-bali-for-startups) for the broader context.
+3. **Read the companion guides:** [how to meet founders in Bali](/blog/meet-founders-in-bali), [best coworking spaces in Bali](/blog/best-coworking-spaces-bali-founders-2026) for where to sit, and [why Bali for startups](/blog/why-bali-for-startups) for the broader context.
 4. **Get your traction in order.** Before you look for a co-founder, make sure you have something to show. Revenue, waitlist, LOIs, domain expertise, customer interviews. Something real.
 
 The technical co-founder you are looking for is already in Bali. They are already building. The question is whether you are the kind of non-technical partner they have been looking for too.
+
+## FAQ
+
+### How do I find a technical co-founder in Bali?
+
+Meet builders where they already gather, such as BSTC's free How I AI night in Canggu, build the relationship over several meetings, and lead with traction. The next listed How I AI is Wednesday 3 February 2027.
+
+### Where can I meet potential co-founders in Canggu?
+
+BSTC's How I AI at Seoul Soul Project and the monthly Drinks & Dinner at Yema Kitchen, plus coworking spaces where you work regularly.
+
+### Can I find a co-founder through the BSTC community?
+
+You can meet potential co-founders at BSTC events and in the community chat. This site does not list a co-founder matching service.
+
+### How do I find a business or marketing co-founder in Bali?
+
+The same rooms work in reverse. Go to BSTC's free How I AI night and the monthly Drinks & Dinner, show what you can build, and look for someone who already sells, runs operations or raises. Lead with what you have shipped.
+
+### Where do solo founders in Bali find collaborators or early hires?
+
+Start with the same recurring BSTC nights and the community chat, then coworking spaces where you work regularly. If you need someone to build an MVP first, see the [hiring developers in Indonesia guide](/blog/hiring-developers-indonesia-founders-guide-2026).
+
+### Does BSTC charge to join?
+
+No. Joining is free and every BSTC event is free.
+
+Related: [How I AI](/how-i-build-with-ai), [Drinks & Dinner](/drinks-and-dinner), [Join](/join?src=blog-find-technical-cofounder-bali-inline).
