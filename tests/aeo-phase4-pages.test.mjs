@@ -28,7 +28,7 @@ test("meet founders guide has an answer-first block, first-weeks FAQ, and Februa
   assert.doesNotMatch(page, /vendor-blind/);
 });
 
-test("events page answers free founder nights with FAQ schema and no January pause line", () => {
+test("events page answers free founder nights with FAQ schema and the approved January pause line", () => {
   const page = read("src/app/events/page.tsx");
   assert.match(page, /Free startup and tech events in Canggu/);
   assert.match(page, /Are there free startup events in Bali\?/);
@@ -36,7 +36,8 @@ test("events page answers free founder nights with FAQ schema and no January pau
   assert.match(page, /Are there AI events in Canggu\?/);
   assert.match(page, /getFAQSchema\(faqs\)/);
   assert.match(page, /\/join\?src=events-answer/);
-  assert.doesNotMatch(page, /There are no BSTC nights in January 2027/);
+  assert.match(page, /JANUARY_PAUSE_NOTE/);
+  assert.match(page, /remove from 1 Feb 2027/);
   assert.doesNotMatch(page, /not the Bali Tech and Startup Summit/);
   assert.doesNotMatch(page, /vendor-blind/);
 });
@@ -69,7 +70,7 @@ test("How I AI page explains how to present and keeps the visa note sourced to t
   assert.doesNotMatch(page, /Meetup messages/);
 });
 
-test("phase 4 copy does not add the summit disambiguation or a new investor events FAQ", () => {
+test("phase 4 copy does not add the summit disambiguation on pages other than the investor events guide", () => {
   for (const rel of [
     "content/blog/meet-founders-in-bali.md",
     "content/blog/find-technical-cofounder-bali.md",

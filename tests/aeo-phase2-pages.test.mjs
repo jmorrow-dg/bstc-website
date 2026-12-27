@@ -12,14 +12,17 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), "utf8");
 const MEMBER_STAT = "2,850+ members on Meetup from 100+ countries (28 Nov 2026)";
 const DASH = /[\u2013\u2014]/;
 
-test("investor events page exists with FAQ, no Q14 disambiguation, and the approved member stat", () => {
+test("investor events page exists with FAQ, the approved Summit line, and the approved member stat", () => {
   const page = read("content/blog/investor-events-in-bali.md");
   assert.match(page, /slug: investor-events-in-bali/);
   assert.match(page, /Are there VCs or investor events in Bali\?/);
   assert.match(page, /Are there investor events in Canggu\?/);
   assert.match(page, /faq:/);
   assert.match(page, new RegExp(MEMBER_STAT.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
-  assert.doesNotMatch(page, /not the Bali Tech and Startup Summit/);
+  assert.match(
+    page,
+    /Bali Startup & Tech Community \(BSTC\) is a free founder community in Canggu\. It is separate from the Bali Tech and Startup Summit\./,
+  );
   assert.doesNotMatch(page, /Bali Startup & Tech Summit/);
   assert.doesNotMatch(page, DASH);
 });
@@ -56,9 +59,12 @@ test("sponsors page uses the full name, listed prices, and no gifting copy", () 
   assert.match(page, /Sponsoring Bali Startup &amp; Tech Community \(BSTC\)/);
   assert.match(page, /How much does it cost to sponsor Bali Startup & Tech Community\?/);
   assert.match(page, /How do I apply to sponsor Bali Startup & Tech Community\?/);
-  assert.match(page, /US\$2,000/);
-  assert.match(page, /US\$9,600/);
-  assert.match(page, /US\$36,000/);
+  assert.match(page, /SPONSOR_CONFIG\.tiers\.event\.price/);
+  assert.match(page, /SPONSOR_CONFIG\.tiers\.quarterly\.price/);
+  assert.match(page, /SPONSOR_CONFIG\.tiers\.annual\.price/);
+  assert.match(read("src/lib/constants.ts"), /price: 2000/);
+  assert.match(read("src/lib/constants.ts"), /price: 9600/);
+  assert.match(read("src/lib/constants.ts"), /price: 36000/);
   assert.match(page, /\/sponsors\/apply/);
   assert.doesNotMatch(page, /gift/i);
   assert.doesNotMatch(page, /swag/i);
