@@ -1,5 +1,31 @@
 # BSTC schema gap review, 22 Dec 2026
 
+## 27 Dec 2026 resumed main and #39 integration checkpoint
+
+`origin/main` advanced to `7b0ffba5708e9fcb807c622d6eb614068f1bb502` with #129 while this lane was active. It was fetched and merged cleanly at `e3190501568f687fd3a7e63d336c1b6dcedafa63`, then pushed normally. Main's #126, #127, #128 and #129 content remains. #129 supplies an approved, time-bounded January pause notice on `/events`, a source-derived sponsor FAQ price and the investor/brand FAQ updates; those main files were not edited here after the branch merge. The `/events` hero and metadata still carry the uninterrupted Wednesday wording, so that separate copy hold remains. The earlier proposal to add a January pause notice and Q14 investor disambiguation is now superseded by main #129; do not apply it again. The exact Q05/Q07 week-aware answer and Q06 tracked wording remain held. Phase 1, 2, 4 and 5 targeted source tests passed 21/21; rendered QA remains NOT RUN.
+
+A read-only merge simulation at this lane's `e319050` and open #39 `df452bd829c50c351a7d1e74d66290241ec0f916` found **14 content conflicts and one checker modify/delete conflict**. This is a virtual merge result, not a worktree change or an authorised PR merge. #39's current diff against main changes source code only for the positive numeric event-capacity guard and optional frontmatter type; its large Markdown set still needs content-owner review. Multiple merge bases produce historical virtual conflicts even where #39's final file equals main, so resolve against final source. Main wins for any conflict in files #127/#128 touched.
+
+| Current conflicting path | Integrator decision |
+|---|---|
+| `public/robots.txt` | Retain #42 crawler rules and public share-image exception. |
+| `scripts/aeo/check-jsonld.mjs` | Retain #42 checker; #39's virtual deletion would also break the FAQ checker import. |
+| `src/app/bali-vs/[city]/page.tsx` | Retain one breadcrumb, shared FAQ source, canonical and tagged join path; review any other claim against sources. |
+| `src/app/blog/[slug]/page.tsx` | Retain Article identity, sourced dates, one breadcrumb and tagged join path. |
+| `src/app/blog/page.tsx` | Retain #42 ItemList, Australian dates and tagged footer. |
+| `src/app/events/[slug]/page.tsx` | Retain #42 Event identity, venue credit, source image and join path; add #39's positive numeric capacity guard. |
+| `src/app/events/page.tsx` | Keep main #128/#129 answers, January notice and layout in conflicting content; retain #42 schema and join changes only where they compose. |
+| `src/app/how-i-build-with-ai/[slug]/page.tsx` | Retain canonical Event identity, source alt, schema guard and tagged footer. |
+| `src/app/how-i-build-with-ai/page.tsx` | Keep main #128 speaker answer; retain #42 EventSeries identity and listed-date wiring. |
+| `src/app/sitemap.ts` | Retain canonical entries and verified last-modified rule. |
+| `src/components/ui/Breadcrumbs.tsx` | Retain one shared schema emitter and visible navigation. |
+| `src/data/city-comparisons.ts` | Retain source-neutral cadence corrections; claims remain held for dated evidence. |
+| `src/lib/content.ts` | Retain #42 event fields and #39's optional capacity type. |
+| `src/lib/schema.ts` | Retain #42 venue organiser, contributor, Article and EventSeries identities. |
+| `tests/event-schema.test.mjs` | Retain canonical event and series assertions, then rerun on the integrated exact head when allowed. |
+
+`public/llms.txt` auto-merges and is identical to the current main version on this lane. The old 25-path table below is a historical simulation at older heads and must not be used as the current conflict count. No #39 branch or protected long-tail route was edited.
+
 **27 Dec 2026 resumed static gate:** `check-jsonld.mjs --strict-events` now fails an Event whose present Offer lacks a valid, zone-qualified `validFrom`. It still permits omitted Offers on past events; future-offer presence remains a separate rendered check. A package-free fixture passed for a valid timestamp and rejected a missing offset, absent timestamp and impossible calendar date. Script syntax passed. The rendered checker was NOT RUN under static-only, and no Event JSON-LD output or event content was changed.
 
 **27 Dec 2026 next-page source audit after main #127/#128:** The two merged event hubs retain #128's answer and FAQ arrays; the lane diff against main changes their schema image selection, archive/series wiring and tagged join links without removing those arrays. This is source inspection, not exact-head rendered parity. `/blog` has one source H1, a post ItemList, a canonical and a tagged footer join path; its visible event link points to `/events`. `/community` uses the approved dated member wording in its metadata and fact block, and visible FAQs share their schema array. `/leadership` links its three visible founder cards to matching Person fragments and has a tagged join footer; its inherited tier counts and feedback threshold still need a source and Josh's copy review. `/about` and `/faq` still contain retired or unsupported figures and claims in main/in-flight copy; #80 and the newly merged work overlap those routes, so this lane made no edit. The fourteen `/bali-vs/{city}` variants share one template, one H1, a canonical, two visible questions from the FAQPage source array, a single explicit breadcrumb schema and a tagged join footer. All fourteen slugs are unique, and their source descriptions and resolved titles are within the 155/60-character limits. The comparison data has no source URL fields for its cost, tax, visa or density claims, so these variants remain held for dated evidence and Josh's review; no comparison answer or new hub was added. Live routes, schema and responsive layout remain NOT RUN under static-only.
