@@ -17,6 +17,12 @@ faq:
     answer: "The highest founder density is at Tropical Nomad and BWork. Dojo Bali closed in December 2022, and Outpost no longer lists a Canggu location, although both still appear on some 2026 lists. Many founders mix two or three days at a coworking space with cafe days at Crate, Milu or Quince."
   - question: "Is coworking in Bali worth it versus working from a cafe?"
     answer: "Yes, if you take calls or want to meet other builders. A good coworking space gives you reliable redundant wifi, quiet call booths and high founder density - the main reasons to pay for one over a cafe."
+  - question: "Which coworking spaces in Canggu have founder events?"
+    answer: "BSTC's own founder events in Canggu run at venues rather than coworking spaces: How I AI at Seoul Soul Project, and Networking Drinks & Dinner at Yema Kitchen. This guide covers coworking spaces in Bali. Check a space's own calendar before you go."
+  - question: "Which venues in Canggu host founder events?"
+    answer: "Seoul Soul Project hosts How I AI, and Yema Kitchen hosts Drinks & Dinner. The venue organises each night and BSTC moderates it. Both nights are free to attend."
+  - question: "Which coworking space in Bali is best for meeting other founders?"
+    answer: "For founder density in Canggu, this guide ranks Tropical Nomad first, then BWork. Confirm a space is open before you go. For founder events, BSTC's free nights run at Seoul Soul Project and Yema Kitchen."
 seo:
   title: "Best Coworking Spaces in Bali (2026): Honest Rankings & Real Wifi Speeds"
   description: "The best coworking spaces in Bali, tested by founders over 6 months. Real wifi speeds, monthly costs, founder density and which spaces to avoid across Canggu, Ubud, Sanur & Uluwatu."
@@ -32,6 +38,12 @@ We've spent six months sitting in twelve different coworking spaces across Cangg
 This is the honest version. No affiliate links. No paid placements.
 
 > **Update, 26 October 2026:** **Dojo Bali** and the original **Outpost Canggu** coworking floor have closed, as two 2026 coworking guides first reported and each space's own site now confirms ([Finns, updated 21 Jul 2026](https://finnsbeachclub.com/guides/best-coworking-in-canggu/); [Tunextravels, 4 Jul 2026](https://www.tunextravels.com/canggu-digital-nomad-guide-coworking-villa-rentals-2026/)). Check a space is open before you go. For spaces confirmed open this year, see [how to meet founders in Bali](/blog/meet-founders-in-bali).
+
+## Founder events and coworking in Canggu
+
+Coworking spaces and founder event venues are different questions. BSTC's founder events in Canggu run at two venues: How I AI at Seoul Soul Project, Jl. Canggu Padang Linjong No.61, and the monthly Networking Drinks & Dinner at Yema Kitchen, Jl. Tanah Barak No.31. The local venue is the organiser and BSTC is the moderator. Both nights are free to attend. You order and pay for your own food and drinks.
+
+The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. Check the [events page](/events) before you go. The same answer is on the [FAQ](/faq#founder-event-venues). This guide does not list which coworking spaces currently run their own founder events. Check each space's own calendar.
 
 ## The TL;DR ranking
 
@@ -182,6 +194,15 @@ The highest founder density is at Tropical Nomad and BWork. Dojo Bali closed in 
 
 ### Is coworking in Bali worth it versus working from a cafe?
 Yes, if you take calls or want to meet other builders. A good coworking space gives you reliable redundant wifi, quiet call booths and high founder density - the main reasons to pay for one over a cafe.
+
+### Which coworking spaces in Canggu have founder events?
+BSTC's own founder events in Canggu run at venues rather than coworking spaces: How I AI at Seoul Soul Project, and Networking Drinks & Dinner at Yema Kitchen. This guide covers coworking spaces in Bali. Check a space's own calendar before you go.
+
+### Which venues in Canggu host founder events?
+Seoul Soul Project hosts How I AI, and Yema Kitchen hosts Drinks & Dinner. The venue organises each night and BSTC moderates it. Both nights are free to attend.
+
+### Which coworking space in Bali is best for meeting other founders?
+For founder density in Canggu, this guide ranks Tropical Nomad first, then BWork. Confirm a space is open before you go. For founder events, BSTC's free nights run at Seoul Soul Project and Yema Kitchen.
 
 ## Come work with us
 
