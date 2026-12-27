@@ -2,7 +2,8 @@
 // Usage: node scripts/aeo/check-jsonld.mjs --base http://localhost:3000 / /faq
 // --sitemap checks all routes in the base URL's sitemap. Exit 1 means QA failed.
 // Event nodes are counted by field (endDate, isAccessibleForFree, organizer and its url, contributor, offers).
-// --strict-events also requires an organizer and URL, a contributor, free entry and zero-price offers when present.
+// --strict-events also requires an organizer and URL, a contributor, free entry,
+// and zero-price offers with a zone-qualified validFrom when offers are present.
 import { pathToFileURL } from 'node:url';
 
 const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '\u2013', mdash: '\u2014', rsquo: '\u2019', lsquo: '\u2018', rdquo: '\u201d', ldquo: '\u201c' };
@@ -20,6 +21,16 @@ function* nodes(value) {
   if (!value || typeof value !== 'object') return;
   if (!Array.isArray(value)) yield value;
   for (const child of Object.values(value)) yield* nodes(child);
+}
+export function hasZoneDateTime(value) {
+  if (typeof value !== 'string') return false;
+  const match = value.match(/^(\d{4})-(\d{2})-(\d{2})T([01]\d|2[0-3]):[0-5]\d(?::[0-5]\d(?:\.\d+)?)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/);
+  if (!match || Number.isNaN(Date.parse(value))) return false;
+  const [year, month, day] = match.slice(1, 4).map(Number);
+  const calendarDate = new Date(Date.UTC(year, month - 1, day));
+  return calendarDate.getUTCFullYear() === year &&
+    calendarDate.getUTCMonth() + 1 === month &&
+    calendarDate.getUTCDate() === day;
 }
 export function inspect(html) {
   const errors = [];
@@ -49,6 +60,7 @@ export function inspect(html) {
           contributor: Boolean(node.contributor),
           offers: offers.length > 0,
           priceZero: offers.length > 0 && offers.every(offer => String(offer.price) === '0'),
+          offerValidFrom: offers.length > 0 && offers.every(offer => hasZoneDateTime(offer.validFrom)),
           currencies: offers.map(offer => offer.priceCurrency).filter(Boolean),
         });
       }
@@ -89,7 +101,7 @@ async function main() {
   }
   if (!routes.length) routes.push('/', '/events', '/blog', '/faq', '/community', '/how-i-build-with-ai', '/leadership');
   const rows = [];
-  const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, offers: 0, priceZero: 0 };
+  const eventTotals = { nodes: 0, routes: 0, endDate: 0, free: 0, organizer: 0, organizerUrl: 0, contributor: 0, offers: 0, priceZero: 0, offerValidFrom: 0 };
   const eventIds = new Set();
   const currencies = {};
   let failed = 0;
@@ -103,13 +115,14 @@ async function main() {
       for (const event of result.events) {
         eventTotals.nodes++;
         if (event.id) eventIds.add(event.id);
-        for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero']) if (event[key]) eventTotals[key]++;
+        for (const key of ['endDate', 'free', 'organizer', 'organizerUrl', 'contributor', 'offers', 'priceZero', 'offerValidFrom']) if (event[key]) eventTotals[key]++;
         for (const currency of event.currencies) currencies[currency] = (currencies[currency] ?? 0) + 1;
         if (strictEvents && !event.free) result.errors.push('Event is not isAccessibleForFree');
         if (strictEvents && !event.organizer) result.errors.push('Event has no organizer');
         if (strictEvents && !event.organizerUrl) result.errors.push('Event organizer has no URL');
         if (strictEvents && !event.contributor) result.errors.push('Event has no contributor');
         if (strictEvents && event.offers && !event.priceZero) result.errors.push('Event offer price is not 0');
+        if (strictEvents && event.offers && !event.offerValidFrom) result.errors.push('Event offer validFrom missing or invalid');
       }
       if (result.errors.length) failed++;
       rows.push({ route, status: response.status, blocks: result.blocks, breadcrumbs: result.breadcrumbs, answers: result.answers, events: result.events.length, result: result.errors.length ? 'FAIL' : 'PASS' });
@@ -119,7 +132,7 @@ async function main() {
   console.table(rows);
   if (eventTotals.nodes) {
     const t = eventTotals;
-    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; currency ${JSON.stringify(currencies)})`);
+    console.log(`Events: ${t.nodes} nodes (${eventIds.size} distinct @ids) on ${t.routes} routes; endDate ${t.endDate}, isAccessibleForFree ${t.free}, organizer ${t.organizer} (with url ${t.organizerUrl}), contributor ${t.contributor}, offers ${t.offers} (price 0: ${t.priceZero}; validFrom with zone: ${t.offerValidFrom}; currency ${JSON.stringify(currencies)})`);
   }
   console.log(`${new Date().toISOString()}: ${rows.length} routes; ${failed} failed`);
   if (failed) process.exitCode = 1;
