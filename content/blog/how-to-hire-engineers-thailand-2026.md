@@ -65,7 +65,7 @@ The [Jobsdb role page](https://th.jobsdb.com/career-advice/role/software-develop
 
 Compare at least the role title, seniority, city, on-site or remote expectations, currency, whether benefits are included and the date. A “software developer” ad may cover a different job from a lead engineer who owns architecture. Ask local recruiters or candidates for current ranges for your exact brief. Keep every quote and exclusion in the worksheet so a low salary figure does not hide tax, equipment, provider fees or management time.
 
-If you cannot find a comparable advertised range, write “source needed” and build the budget from live offers. Do not convert a salary in another country into a Thai offer by exchange rate alone.
+If you cannot find a comparable advertised range, leave the benchmark blank and build the budget from live offers. Do not convert a salary in another country into a Thai offer by exchange rate alone.
 
 ## Choose the employer arrangement before an offer
 

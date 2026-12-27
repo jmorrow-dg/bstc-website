@@ -73,7 +73,7 @@ Talk to a small set of prospective customers who share a recognisable workflow. 
 
 Choose a pilot that can be judged without exposing high-risk data or making a promise the system cannot support. For example, an agency might prepare a draft research brief from public sources, then have a human check each claim before delivery. An internal support workflow might suggest answers for staff to review rather than automatically send replies. Ask the client what an acceptable result looks like and how many corrections they would tolerate. A pilot is evidence only if you preserve the original brief, the delivered work, the review notes and the client's decision.
 
-Do not create a public “case study” from a private conversation or imply that a BSTC member bought the service. Source needed for any named customer, revenue or measured gain. A practical discovery goal is to learn whether the customer will fund the next, clearly scoped test, not to maximise a meeting count.
+Do not create a public “case study” from a private conversation or imply that a BSTC member bought the service. Verify any named customer, revenue or measured gain with records and permission before publication. A practical discovery goal is to learn whether the customer will fund the next, clearly scoped test, not to maximise a meeting count.
 
 ## Run a small delivery experiment
 

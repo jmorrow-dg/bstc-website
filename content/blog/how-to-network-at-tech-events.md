@@ -47,7 +47,7 @@ faq:
 
 To network at a tech event in Bali, ask what someone is building, listen for a specific problem, and share your own work briefly. Make a relevant introduction only if it is welcome. Bali Startup & Tech Community had [2,850+ members on Meetup from 100+ countries (28 Nov 2026)](https://www.meetup.com/bali-start-ups-tech-community/), but a member count does not tell you whom you will meet at a particular event. Check the [current event calendar](/events) and come ready for a conversation rather than a pitch.
 
-This is a practical conversation guide. Source needed for the previous claims about a specific number of hosted events or introductions, so the advice below is presented as suggestions rather than a measured result.
+This is a practical conversation guide. The earlier counts of hosted events and introductions could not be verified, so the advice below is presented as suggestions rather than a measured result.
 
 ## TL;DR
 
@@ -79,7 +79,7 @@ If a BSTC night includes an open mic, keep your introduction short and follow th
 
 ### 1. Give Before You Ask
 
-Try to help before making a request. The earlier claim that this is the single biggest predictor of networking success was not backed by evidence; source needed for any measured ranking.
+Try to help before making a request. We have not measured which behaviour best predicts a useful long-term connection.
 
 **In practice:**
 - "You should talk to Sarah: she's building something similar and might have insights on your pricing model."

@@ -16,7 +16,7 @@ seo:
   description: "Compare Bali founder and developer groups using dated listings. Check BSTC's January pause and next confirmed Canggu events in February 2027."
 faq:
   - question: "What is the biggest startup community in Bali?"
-    answer: "The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Current comparable figures for other groups are source needed. Membership is not the same as activity, so check each group's current event calendar before choosing where to go."
+    answer: "The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). We have not verified current comparable figures for other groups. Membership is not the same as activity, so check each group's current event calendar before choosing where to go."
   - question: "What are the best tech communities in Bali for founders?"
     answer: "Choose by the work and event format you need. BSTC lists free founder and builder gatherings in Canggu, with the next confirmed How I AI night on 3 February 2027. Other groups in this directory focus on developers, technical AI or an accelerator; their details were last checked on 25 October 2026, so verify their current calendars."
   - question: "Is there a startup or founder community in Canggu?"
@@ -38,8 +38,6 @@ faq:
 Bali Startup & Tech Community lists free founder and builder events in Canggu. Its January 2027 nights are cancelled; the next confirmed [How I AI listing is Wednesday 3 February](/events/how-i-ai-edition-29), followed by a [networking dinner on Thursday 11 February](/events/networking-drinks-dinner-canggu-42). BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Use the current calendar and [join BSTC for free](/join?src=blog-tech-communities-in-bali-answer) before attending.
 
 **Check the next date:** The February listings show How I AI at 6:00 PM WITA at Seoul Soul Project and Networking Drinks & Dinner at 6:30 PM WITA at Yema Kitchen. Joining and attendance are free; guests order and pay for their own food and drinks. Verify the [events page](/events) before travelling.
-
-
 
 This directory's other-group entries reflect the pages checked on 25 October 2026. They are historical snapshots, so check each group's own calendar for a new date. BSTC's January cancellation and February listings were checked against its event pages on 23 December 2026.
 
@@ -68,7 +66,7 @@ Other-group rows last checked 25 October 2026; BSTC's February event dates check
 - **Who goes:** founders, engineers, operators and people building with AI. Hosted by Josh Morrow and Lachlan McRitchie.
 - **Where:** Canggu. The next [How I AI listing](/events/how-i-ai-edition-29) is at Seoul Soul Project and the next [networking dinner listing](/events/networking-drinks-dinner-canggu-42) is at Yema Kitchen (site event pages checked 23 December 2026).
 - **How often:** Check each dated listing. The January 2027 nights are cancelled; Edition 29 is listed for 3 February at 6pm and dinner #42 for 11 February at 6:30pm. Both are free to attend, and guests pay for their own food and drinks.
-- **Size:** 2,850+ members on Meetup from 100+ countries (28 Nov 2026), plus a Telegram member chat. Source needed for a current rating or completed-event count, so neither is used here.
+- **Size:** 2,850+ members on Meetup from 100+ countries (28 Nov 2026), plus a Telegram member chat. We have not verified a current rating or completed-event count.
 - **Most recent dated listing before the pause:** How I AI Edition 24 was listed for 16 December 2026. Its elapsed listing does not establish that the session took place. See the [edition history](/blog/how-i-ai-editions-history) and the [current calendar](/events).
 - **Join:** [balistartupandtech.com/join](/join?src=blog-tech-communities-in-bali-inline). The Telegram link arrives after you sign up.
 - **BSTC dates last checked 23 Dec 2026; member snapshot 28 Nov 2026.**
@@ -76,7 +74,7 @@ Other-group rows last checked 25 October 2026; BSTC's February event dates check
 ## GDG Bali (Google Developer Group)
 
 - **What it's for:** developer meetups, talks and workshops, lately with a strong AI focus. The chapter page says it's an independent group, not affiliated with Google ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026).
-- **Who goes:** the chapter page describes software developers and students. Source needed for a current attendee mix or member figure.
+- **Who goes:** the chapter page describes software developers and students. We have not verified a current attendee mix or member figure.
 - **Where:** Denpasar. The July 2026 meetup was at INSTIKI ([event](https://gdg.community.dev/events/details/google-gdg-bali-presents-july-2026-monthly-gdg-meetup/)) and Build with AI Bali 2026 was at Primakara University ([event](https://gdg.community.dev/events/details/google-gdg-bali-presents-build-with-ai-bali-2026/)).
 - **How often:** the checked history contains meetups and larger events, but those dates do not establish a current monthly rhythm. The chapter's past listings include DevFest Bali on 6 December 2025, a meetup on 7 March 2026, Build with AI Bali on 25 April 2026 and a meetup on 19 July 2026.
 - **Most recent dated event:** July 2026 Monthly GDG Meetup, Sunday 19 July 2026, 2 to 5pm WITA, on AI in backend development ([event](https://gdg.community.dev/events/details/google-gdg-bali-presents-july-2026-monthly-gdg-meetup/), checked 25 Oct 2026). The chapter page said "There are currently no upcoming events."
@@ -111,7 +109,7 @@ Other-group rows last checked 25 October 2026; BSTC's February event dates check
 
 ## AI Tinkerers Canggu
 
-- **What it's for:** a hands-on technical AI meetup: live demos of working systems, technical Q&A and networking with no sales pitches. It is part of the wider [AI Tinkerers network](https://canggu.aitinkerers.org), checked 25 October 2026. Source needed for a current network size.
+- **What it's for:** a hands-on technical AI meetup: live demos of working systems, technical Q&A and networking with no sales pitches. It is part of the wider [AI Tinkerers network](https://canggu.aitinkerers.org), checked 25 October 2026. We have not verified a current network size.
 - **Who goes:** engineers, founders, researchers and product builders working on agents, RAG, evals and AI infrastructure, per the chapter page.
 - **Where:** Canggu.
 - **How often:** the page says most chapters meet monthly but frequency varies by city.
@@ -157,7 +155,7 @@ Then read [how to meet founders and tech people in Bali](/blog/meet-founders-in-
 
 ### What is the biggest startup community in Bali?
 
-The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Current comparable figures for other groups are source needed. Membership is not the same as activity, so check each group's current event calendar before choosing where to go.
+The available snapshots do not establish a current size ranking. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). We have not verified current comparable figures for other groups. Membership is not the same as activity, so check each group's current event calendar before choosing where to go.
 
 ### What are the best tech communities in Bali for founders?
 

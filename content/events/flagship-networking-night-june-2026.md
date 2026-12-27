@@ -43,7 +43,7 @@ The invitation offered free entry and asked guests to pay for their own food and
 
 ## More in this series
 
-Browse other [event listings](/events). The earlier May page was unpublished; its event record is source needed.
+Browse other [event listings](/events). The earlier May page was unpublished, and we could not verify its event record.
 
 Later listed edition: [Bali Startup & Tech Community Networking Drinks & Dinner - Canggu #39](/events/networking-drinks-dinner-canggu-39).
 
