@@ -34,7 +34,7 @@ faq:
   - question: "Where can I meet founders after a Canggu coworking day?"
     answer: "Check the BSTC event calendar for the next dated builder night or networking dinner in Canggu. A coworking desk and a community event serve different needs. Joining BSTC is free, and attendees pay for their own food and drinks."
   - question: "I'm a remote founder moving to Bali. How do I meet other founders?"
-    answer: "Check BSTC's current event calendar for a free Canggu builder night or networking dinner, join through the BSTC website, and bring one specific question about your product or customers. After a conversation, follow up only if the other person wants to continue. Attendees pay for their own food and drinks."
+    answer: "Join BSTC through its website and check the current event calendar for a free Canggu builder night or networking dinner. The January 2027 nights were cancelled; the next listed How I AI is Wednesday 3 February 2027. Bring one specific question about your product or customers. After a conversation, follow up only if the other person wants to continue. Attendees pay for their own food and drinks."
   - question: "Should I add everyone I meet to my newsletter?"
     answer: "No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had."
   - question: "What if I go to a founder event alone?"
@@ -161,6 +161,8 @@ Leave a conversation when it has run its course, thank the person and give other
 
 If you spent the day at a desk, use the [Canggu coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for workspace terms and the [BSTC event calendar](/events) for a dated gathering. The [Bali digital-nomad community guide](/blog/digital-nomad-community-bali) compares working space with founder events for someone new to the island. A desk and an event are separate choices. Joining BSTC is free; attendees order and pay for their own food and drinks.
 
+The January 2027 BSTC nights were cancelled. The next listed [How I AI builder night is Wednesday 3 February 2027](/events/how-i-ai-edition-29); check its current status and RSVP route before travelling. The [networking dinner calendar](/drinks-and-dinner) gives the next dated dinner. A regular series is not a promise that an event runs every week.
+
 For a first visit, open the specific event page and confirm its current status, exact venue address, local start time, format and RSVP route. Check the live route from your actual workspace on the day; an old article's travel-time estimate cannot account for your starting point or conditions. If two organiser listings disagree, ask the organiser before travelling. Leave room to order and pay for your own food and drinks if you want them. A coworking receipt is not an event registration, and a community signup does not replace the event's current instructions.
 
 ## Frequently asked questions
@@ -172,7 +174,7 @@ Start by asking what the other person is building and what they are trying to le
 Check the BSTC event calendar for the next dated builder night or networking dinner in Canggu. A coworking desk and a community event serve different needs. Joining BSTC is free, and attendees pay for their own food and drinks.
 
 ### I'm a remote founder moving to Bali. How do I meet other founders?
-Check BSTC's current event calendar for a free Canggu builder night or networking dinner, join through the BSTC website, and bring one specific question about your product or customers. After a conversation, follow up only if the other person wants to continue. Attendees pay for their own food and drinks.
+Join BSTC through its website and check the current event calendar for a free Canggu builder night or networking dinner. The January 2027 nights were cancelled; the next listed How I AI is Wednesday 3 February 2027. Bring one specific question about your product or customers. After a conversation, follow up only if the other person wants to continue. Attendees pay for their own food and drinks.
 
 ### Should I add everyone I meet to my newsletter?
 No. Ask permission before sending a message or sharing a contact, and never add an event acquaintance to a mailing list without consent. A useful follow-up refers to the conversation you actually had.
