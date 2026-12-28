@@ -81,3 +81,21 @@ The B1 community guide still says the Startup Grind Bali chapter lists no dated 
 At about 15:57 AEDT, this worktree had 30 GiB free disk and swap below 85%, so the brief's own-worktree install gate allowed `npm ci`. It installed 517 packages and left tracked files unchanged. `npx tsc --noEmit` passed, `npm run lint` passed with no warnings, and the previously blocked `tests/home-credibility.test.mjs` passed 7/7. This resolves that earlier missing-dependency test failure on the current code. The full `npm test` run had 194 passes and three failures, all in the previously known lane-3 event-photo assertions: two display-photo coverage cases and one unused cover-list entry. The same failing suite was not repeated and no lane-3 file was edited.
 
 The direct no-build instruction still applies. Build, local server, rendered JSON-LD and FAQ parity, HTTP routes, redirects, internal-link navigation and 375px/1280px render remain NOT RUN on this head. The installed dependencies are local and ignored; `package.json` and `package-lock.json` were not changed. The earlier source checks are not presented as rendered passes.
+
+## 28 Dec 2026 exact-head static recheck
+
+At 15:27 AEDT, draft PR #40 was open, draft, CLEAN and already contained `origin/main` at `7b0ffba5708e9fcb807c622d6eb614068f1bb502`. Main had changed the homepage and `public/llms.txt` within the prior 24 hours, and open PR #69 still overlaps the homepage source, data and CSS. This unit therefore changed no visitor copy, shared text, schema, metadata, join form or other lane's source. The current branch already contains the approved January pause note from main and the existing #40 answer-first homepage work. The two January explanations in the held draft still need Josh's copy review before a typed SHIP on the final head.
+
+At the start of this recheck the Mac had 15 GiB free disk and 2,729.31 of 4,096 MiB swap in use. Existing worktree dependencies were present. The 28 Dec brief still directs static-only work: no exact-head build, local server, rendered JSON-LD, HTTP route request, redirect test or 375px/1280px render was run. A skipped check is not a pass.
+
+| Static check on `c64bc219fa63a2311e40360d64b1cab53f752bdb` | Result |
+|---|---|
+| `npx tsc --noEmit` | PASSED |
+| `npm run lint` | PASSED, no warnings or errors |
+| Homepage and phase source tests | PASSED, 25/25 |
+| `npm test` | FAILED, 194/197 passed. The same three event-photo assertions failed in `tests/event-display-photos.test.mjs` and `tests/event-share-images.test.mjs`, owned by lane 3. The command was not repeated. |
+| `node ~/orca/evidence/bstc/homepage-source-audit-2026-12-27.mjs` | PASSED: one source H1, 18 tagged literal join links, 35 guide slugs, five literal images, nine member portraits, eight band photos and 17 static internal href targets; no missing source target. |
+| `git diff --check origin/main` and added-line source grep | PASSED; no whitespace, dash, banned phrase, retired member figure or audience-percentage hit in added homepage source/data/CSS/test lines. |
+| Exact-head build, rendered FAQ/schema, HTTP routes, redirects, links and viewport renders | NOT RUN under the brief's static-only direction. |
+
+The public pages read on 28 Dec show the live BSTC homepage still uses its previous first-screen wording and historical counters, while #40 remains an unmerged draft. The separate 28 Dec handoff records the competitor teardown and source links; no current ranking, AI citation gain or owned-signup count is claimed. The cached Indonesia keyword pack is **PARTIAL**. The 23 Dec Ahrefs baseline recheck remains due 6 Jan 2027; post-merge comparison remains merge date plus 14 calendar days. No scoreboard figure yet.
