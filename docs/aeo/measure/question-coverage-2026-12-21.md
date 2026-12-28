@@ -1,12 +1,49 @@
 # BSTC question coverage, 21 December 2026
 
+## 28 Dec 2026 source and public-page check
+
+The B6 assignment has no target keyword or query-specific competitor SERP, so
+the top-three page teardown, secondary-keyword gaps and competitor proof are
+`source needed`. The supplied 9 Dec cross-query sample is historical and past
+its 14-day cache window. No ranking change, citation gain or signup result is
+inferred from it. The Monday 28 Dec citation sheet still has 90 pending slots
+and no collected answer; pending is not a loss. GSC clicks and impressions are
+`source needed`, and there is no owned-signups scoreboard figure yet.
+
+Main at `7b0ffba5708e9fcb807c622d6eb614068f1bb502` changed homepage,
+event, FAQ and sponsor source through #129. The homepage remains lane 4's page
+and is also in open drafts; this lane did not edit its opening, H2s, metadata,
+FAQ, schema or links. A read-only public homepage view on 28 Dec showed the
+approved dated member sentence in the hero and older dynamic counters in the
+numbers block. The scanner in #41 now flags any visible “new members” count,
+including a changed counter value, while leaving visitor copy untouched.
+This public-page observation is not exact-head rendered QA.
+
+The #41 source diff against current main still contains only the approved
+404 recovery controls, two footer guide links, first-paint change and narrow
+retired chat-count correction on `/sponsors` in visitor files. Main's #129
+sponsor FAQ additions are preserved. The sponsor copy, 404 and footer wording
+remain held for Josh's typed SHIP on the final head. The `/resources` member
+claim is unowned and must go to Josh for an owner and copy decision; lane 2
+owns FAQ parity and breadcrumb templates, lane 3 owns blog wording, and lane 4
+owns homepage counters. No other owner's file was edited here.
+
+Join attribution still needs an owner convention before #117's full-slug
+source check becomes an integration gate: #39 and #115 use shortened article
+aliases, while #42 proposes bounded footer aliases for long slugs. The
+receiver's final attribution behaviour is untested in this lane. The 14-day
+measurement check remains the actual merge date plus 14 calendar days; there
+is no merge date yet. Static source checks can run today. Current-head HTTP,
+JSON-LD, mobile and desktop renders, Lighthouse and the full suite are NOT RUN
+under today's static-only instruction.
+
 ## 27 Dec 2026 source addendum after main PR #126
 
 This addendum is a source review at `origin/main` `3af180eea4a048d2aa210d804758fa8d279532d2`, merged into the lane branch. It does not change the dated 21 Dec table or establish a fresh answer-engine observation. PR #126 changed the `/faq` membership questions to the frozen Q16 wording, “How do I join Bali Startup & Tech Community?”, and Q17 wording, “Is BSTC free?”. The Q17 visible answer explicitly says joining and every BSTC event are free and that people pay for their own food and drinks. The FAQ data feeds the visible answer and `getFAQSchema`; rendered word-for-word parity is still NOT RUN under the static-only Mac guard. This is a source-level improvement for Q16 and Q17, not a new citation or signup result.
 
 PR #126 also updated six existing guides' stale event dates and the approved member figure. The next listed event files on main still date How I AI Edition 29 to 3 Feb 2027 and dinner #42 to 11 Feb 2027. These files are date evidence only, not proof of external RSVP availability. Q05 to Q08 and Q18 still need a dated answer-engine check, and the 28 Dec five-engine sheet remains 90 pending slots. The 9 Dec DataForSEO SERP sample has aged beyond the 14-day cache window; no fresh ranking or competitor claim is made. GSC clicks and impressions are `source needed`; owned signups are “no scoreboard figure yet” pending TODO(lachlan). The 14-day review date is the actual merge date plus 14 calendar days, still unknown for PR #41.
 
-Static review by lane 4 - SITE HEALTH & MEASUREMENTS (handover BSTC-5), 21 December 2026 AEDT. The question set is the frozen Q01-Q18 `prompt-map.csv`. Source baseline is `origin/main` at `bc0bee7193524ff241eda4accf9b45d1794758a8`, with open drafts #39, #42, #49, #51 and #102 checked at their fetched heads. This is a source review, not a live page or rendered JSON-LD check: swap was above 85%, so browser, capture, build and full test work were barred. Every live-page result below remains **unverified**.
+Static review by lane 5 - SITE HEALTH & MEASUREMENTS (handover BSTC-5), 21 December 2026 AEDT. The question set is the frozen Q01-Q18 `prompt-map.csv`. Source baseline is `origin/main` at `bc0bee7193524ff241eda4accf9b45d1794758a8`, with open drafts #39, #42, #49, #51 and #102 checked at their fetched heads. This is a source review, not a live page or rendered JSON-LD check: swap was above 85%, so browser, capture, build and full test work were barred. Every live-page result below remains **unverified**.
 
 For blog pages, `src/app/blog/[slug]/page.tsx` emits `getFAQSchema(p.faq)` when frontmatter has `faq`; the content is rendered from Markdown. This supports a source-level parity check, not a rendered parity pass. The `/events` page emits an upcoming Event ItemList but no FAQPage. `/faq` and `/how-i-build-with-ai` build FAQPage data from the same answer values rendered visibly. “Near top” means the page introduction or first roughly 200 body words, not a buried FAQ. Exact means the frozen prompt appears verbatim in the owner page source, ignoring case.
 
