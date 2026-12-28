@@ -51,4 +51,6 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
 Working remotely from Bali? The [digital nomad community guide](/blog/digital-nomad-community-bali) explains how to compare a workspace with a dated founder gathering.
 
+Coming to your first builder night? The [guide to meeting founders in Bali](/blog/meet-founders-in-bali) covers how to prepare for a conversation and follow up afterwards.
+
 Free entry. Please order and pay for your own dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/kcx7wddl), then [join the BSTC community](/join?src=event-how-i-ai-edition-29-inline) for the community chat and a free member profile.
