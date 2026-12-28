@@ -102,6 +102,21 @@ export default function CommunityPage() {
               Every BSTC event is free, and joining is free. You order and pay
               for your own food and drinks at the venue.
             </p>
+            <p className="mt-5 text-sm text-brand-grey leading-relaxed">
+              Start with the{" "}
+              <Link href="/" className="text-brand-red hover:underline">
+                Bali Startup &amp; Tech Community overview
+              </Link>
+              , check{" "}
+              <Link href="/events" className="text-brand-red hover:underline">
+                upcoming tech events in Bali
+              </Link>
+              , or read the{" "}
+              <Link href="/faq" className="text-brand-red hover:underline">
+                joining and event FAQs
+              </Link>
+              .
+            </p>
           </div>
           <HeroPhoto name={HERO_PHOTOS.community} className="max-w-xl lg:max-w-none" />
         </div>
