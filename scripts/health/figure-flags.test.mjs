@@ -22,6 +22,8 @@ test('keeps real retired member figures alongside prices', () => {
     ['retired-2700', 'retired-2858'],
   );
   assert.deepEqual(figureFlags('4,500 members on Meetup and +315 new members'), [
-    'retired-4500-members', 'retired-315-new-members',
+    'retired-4500-members', 'unapproved-new-member-count',
   ]);
+  assert.deepEqual(figureFlags('+322 new members in the last 30 days'), ['unapproved-new-member-count']);
+  assert.deepEqual(figureFlags('Rp 322 for entry and 322 new members'), ['unapproved-new-member-count']);
 });

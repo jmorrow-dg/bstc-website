@@ -14,7 +14,7 @@ export function figureFlags(text) {
     ['retired-2500', /(?<![0-9,$])(?:2,500|2500)(?:\+|-plus|(?=\s+members?\b))(?![0-9,])/],
     ['retired-1300', /(?<![0-9,$])(?:1,300|1300)\+(?![0-9,])/],
     ['retired-4500-members', /(?<![0-9,$])(?:4,500|4500)\s+(?:members?|founders?|people)\b/i],
-    ['retired-315-new-members', /(?<![0-9,$])\+?\s*315\s+new\s+members?\b/i],
+    ['unapproved-new-member-count', /(?<![0-9,$])\+?\s*\d[\d,]*\s+new\s+members?\b/i],
     ['retired-4400-attendees', /(?<![0-9,$])(?:4,400|4400)\+\s+attendees\b/i],
     ['retired-3400-attendees', /(?<![0-9,$])(?:3,400|3400)\+\s+attendees\b/i],
     ['retired-60-events', /(?<![0-9,$])60\+\s+events\b/i],
