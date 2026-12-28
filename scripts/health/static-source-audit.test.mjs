@@ -84,54 +84,33 @@ test("the source link audit covers every blog markdown file and the shared CTAs"
   assert.deepEqual(errors, []);
 });
 
-// Josh's 22 Dec default 17 accepts inherited findings while this tooling PR
-// lands. Count by file and figure so unrelated edits do not break the audit by
-// moving a source line. A new occurrence still exceeds the recorded allowance.
-// Reduce an allowance when its owner fixes a claim.
-const expectedInheritedCounts = new Map([
-  ["src/app/faq/page.tsx: 1,200", 1],
-  ["src/app/sponsors/page.tsx: 1,200", 2],
-  ["src/app/resources/page.tsx: 2,100", 1],
-  ...[
-    "ai-tools-founders-2026.md",
-    "bali-tech-ecosystem-2026-guide.md",
-    "bali-vs-jakarta-for-founders-2026.md",
-    "best-tech-events-bali.md",
-    "digital-nomad-community-bali.md",
-    "ecommerce-business-from-bali.md",
-    "founder-spotlight-building-from-bali.md",
-    "how-to-network-at-tech-events.md",
-    "new-to-bali-first-week-checklist.md",
-    "rise-of-ai-agencies-bali.md",
-    "running-an-agency-from-bali.md",
-    "singapore-vcs-guide-southeast-asia-founders-2026.md",
-    "state-of-ai-southeast-asia-2026.md",
-    "why-bali-for-startups.md",
-  ].map((file) => [`content/blog/${file}: 2,700`, 1]),
-  ...["2,700", "1,200", "3,900"].map((figure) =>
-    [`content/blog/tech-communities-in-bali.md: ${figure}`, 3]),
-  ["content/blog/what-is-bstc.md: 2,700", 3],
-]);
+// Josh's 22 Dec default 17 accepts only the recorded inherited source lines.
+// Line numbers can move, but a changed or added claim needs fresh owner review.
+// Remove an entry when its owner fixes the claim.
+const expectedInheritedLines = new Map(Object.entries(
+  JSON.parse(read("scripts/health/inherited-figure-lines.json")),
+));
+const normaliseLine = (line) => line.trim().replace(/\s+/g, " ");
 
-function unexpectedInheritedFigures(findings, allowances = expectedInheritedCounts) {
-  const observedCounts = new Map();
+function unexpectedInheritedFigures(findings, allowances = expectedInheritedLines) {
+  const remaining = new Map([...allowances].map(([key, lines]) => [key, [...lines]]));
   return findings.filter((finding) => {
-    const match = /^(.*):\d+: ([\d,]+)$/.exec(finding);
-    const key = `${match[1]}: ${match[2]}`;
-    const count = (observedCounts.get(key) ?? 0) + 1;
-    observedCounts.set(key, count);
-    return count > (allowances.get(key) ?? 0);
+    const key = `${finding.file}: ${finding.figure}`;
+    const lines = remaining.get(key) ?? [];
+    const index = lines.indexOf(normaliseLine(finding.line));
+    if (index < 0) return true;
+    lines.splice(index, 1);
+    return false;
   });
 }
 
-test("inherited figure allowances survive line moves but reject added occurrences", () => {
-  const findings = [
-    "src/app/faq/page.tsx:500: 1,200",
-    "src/app/sponsors/page.tsx:2: 1,200",
-    "src/app/sponsors/page.tsx:900: 1,200",
-    "src/app/sponsors/page.tsx:901: 1,200",
-  ];
-  assert.deepEqual(unexpectedInheritedFigures(findings), [findings[3]]);
+test("inherited figure allowances survive line moves but reject replacement or duplicate claims", () => {
+  const allowances = new Map([["src/app/faq/page.tsx: 1,200", ["Known 1,200 members."]]]);
+  const moved = { file: "src/app/faq/page.tsx", lineNumber: 500, figure: "1,200", line: "  Known 1,200 members.  " };
+  const replacement = { ...moved, lineNumber: 501, line: "New 1,200 members." };
+  assert.deepEqual(unexpectedInheritedFigures([moved], allowances), []);
+  assert.deepEqual(unexpectedInheritedFigures([moved, moved], allowances), [moved]);
+  assert.deepEqual(unexpectedInheritedFigures([replacement], allowances), [replacement]);
 });
 
 test("public source audit reports inherited figures and rejects new ones", (t) => {
@@ -152,12 +131,12 @@ test("public source audit reports inherited figures and rejects new ones", (t) =
         if (/(?:\bRp\s*|[$€])$/i.test(line.slice(Math.max(0, match.index - 8), match.index))) continue;
         const after = line.slice(match.index + match[0].length, match.index + match[0].length + 45).split(/[.!?]/)[0];
         if (/\b(?:members?|founders?|builders?|WhatsApp|Meetup|across)\b/i.test(after)) {
-          errors.push(`${file}:${index + 1}: ${match[0]}`);
+          errors.push({ file, lineNumber: index + 1, figure: match[0], line });
         }
       }
     });
   }
   const unexpected = unexpectedInheritedFigures(errors);
   t.diagnostic(`${errors.length - unexpected.length} known inherited retired-figure findings; current lines and owners are in docs/aeo/measure/static-route-audits-2026-12-22.md`);
-  assert.deepEqual(unexpected, []);
+  assert.deepEqual(unexpected.map(({ file, lineNumber, figure }) => `${file}:${lineNumber}: ${figure}`), []);
 });

@@ -101,13 +101,19 @@ other blog findings remain in their owner files; `tech-communities-in-bali.md`
 now has its three multi-figure lines at 13, 55 and 144. No visitor page was
 edited in this tooling branch.
 
-The source test now allows the recorded number of inherited occurrences per
-file and figure, independent of line number. A new occurrence exceeds that
-allowance and fails; a regression test covers both a moved line and an added
-claim. This preserves Josh's tooling-only default 17 while #41 and the page
-owners handle visible copy. The 27 Dec static source audit passes 4/4 on this
-branch. HTTP, JSON-LD, browser and build gates remain NOT RUN under the
-static-only instruction.
+The 27 Dec source test allowed the recorded number of inherited occurrences
+per file and figure, independent of line number. It passed 4/4 on that head.
+HTTP, JSON-LD, browser and build gates remained NOT RUN under the static-only
+instruction.
+
+28 Dec refinement: `scripts/health/inherited-figure-lines.json` records each
+of the 30 inherited source lines by file and figure. The source audit now
+accepts a recorded line after a line-number move but rejects a changed line,
+an added occurrence or a replacement claim with the same figure. Its focused
+test covers all three cases. The snapshot is an exception for tooling only;
+it does not approve any public claim. Remove an entry when the page owner
+fixes the corresponding claim. Current-head rendered and browser checks
+remain NOT RUN under today's static-only instruction.
 
 These are source flags, not a fresh live HTML observation. The page sources do
 not include runtime counters; the homepage's observed counters remain a
