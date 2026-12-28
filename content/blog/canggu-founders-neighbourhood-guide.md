@@ -154,6 +154,8 @@ Choose a dated event and arrive ready to talk. This guide does not rank Canggu b
 
 If you are working remotely while building a company, the [Bali digital-nomad community guide](/blog/digital-nomad-community-bali) compares a workspace with a founder gathering. Check its event links against the current calendar before travelling.
 
+For a first visit, the [guide to meeting founders in Bali](/blog/meet-founders-in-bali) covers how to choose a listed Canggu night, prepare a useful question and follow up with people you meet.
+
 ## Practical checks before a longer stay
 
 1. **Test a mobile data backup.** Coverage varies by address; test the provider at the place you expect to work.
