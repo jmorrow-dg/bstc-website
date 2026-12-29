@@ -8,6 +8,11 @@ GA4 read access are source needed.
 
 ## Current records
 
+- `baseline-2026-12-30.md`: existing local and repository measurements
+  refreshed without treating missing values as losses.
+- `site-health-source-2026-12-30.md`: offline link, redirect, sitemap and 404
+  review, dated inherited FAQ and breadcrumb classification, and a proposed
+  bounded join-tag convention.
 - `baseline-2026-12-22.md`: B1 to B5 assigned page and query register, with a
   23 Dec continuation. The supplied B6 keyword pack is PARTIAL and has no
   returned keyword or competitor SERP.
@@ -31,6 +36,7 @@ full QA:
 
 ```sh
 node --test scripts/health/*.test.mjs scripts/measure/*.test.mjs
+node scripts/health/offline-source-audit.mjs
 node scripts/health/audit-captured-html.mjs /path/to/manifest.json
 ```
 
