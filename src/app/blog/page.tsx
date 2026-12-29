@@ -4,6 +4,7 @@ import { Calendar, ArrowRight, Clock } from "lucide-react";
 import { getAllBlogPosts, ContentItem, BlogFrontmatter } from "@/lib/content";
 import { withShareCard } from "@/lib/og";
 import { getItemListSchema } from "@/lib/schema";
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 export const metadata: Metadata = withShareCard({
   title: "Bali Tech and Founder Guides",
@@ -136,6 +137,12 @@ export default async function BlogPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(postListSchema) }}
       />
+      <div className="max-w-site mx-auto px-6 pt-6">
+        <Breadcrumbs
+          currentUrl="/blog"
+          items={[{ label: "Home", href: "/" }, { label: "Blog" }]}
+        />
+      </div>
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6">

@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { getPersonSchema, personSlug } from "@/lib/schema";
 import { FOUNDERS, initials } from "@/data/founders";
 import { withShareCard } from "@/lib/og";
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 export const metadata: Metadata = withShareCard({
   title: "Leadership",
@@ -62,6 +63,13 @@ export default function LeadershipPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchemas) }}
       />
+
+      <div className="max-w-site mx-auto px-6 pt-6">
+        <Breadcrumbs
+          currentUrl="/leadership"
+          items={[{ label: "Home", href: "/" }, { label: "Leadership" }]}
+        />
+      </div>
 
       {/* Hero */}
       <section className="py-16 md:py-24">

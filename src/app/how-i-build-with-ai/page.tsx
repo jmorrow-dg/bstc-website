@@ -36,6 +36,7 @@ import {
 } from "@/lib/event-history";
 import { roomShareImage, withShareCard } from "@/lib/og";
 import HeroPhoto from "@/components/ui/HeroPhoto";
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
@@ -242,6 +243,12 @@ export default async function HIWAPage() {
           __html: JSON.stringify(jsonLd),
         }}
       />
+      <div className="max-w-site mx-auto px-6 pt-6">
+        <Breadcrumbs
+          currentUrl="/how-i-build-with-ai"
+          items={[{ label: "Home", href: "/" }, { label: "How I AI" }]}
+        />
+      </div>
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">

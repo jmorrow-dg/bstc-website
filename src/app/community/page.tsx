@@ -15,6 +15,7 @@ import { getFAQSchema } from "@/lib/schema";
 import { getEventPhotos, PHOTO_CAPTION, HERO_PHOTOS } from "@/lib/event-photos";
 import { roomShareImage, withShareCard } from "@/lib/og";
 import HeroPhoto from "@/components/ui/HeroPhoto";
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 export const metadata: Metadata = withShareCard({
   title: "Community",
@@ -81,6 +82,13 @@ export default function CommunityPage() {
           __html: JSON.stringify(getFAQSchema(COMMUNITY_FAQS)),
         }}
       />
+
+      <div className="max-w-site mx-auto px-6 pt-6">
+        <Breadcrumbs
+          currentUrl="/community"
+          items={[{ label: "Home", href: "/" }, { label: "Community" }]}
+        />
+      </div>
 
       {/* Hero */}
       <section className="py-16 md:py-24">
