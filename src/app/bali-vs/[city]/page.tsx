@@ -260,6 +260,16 @@ export default async function BaliVsCityPage({
             </h2>
             <ul className="space-y-2 mb-12">
               <li>
+                <Link href="/community" className="text-brand-red hover:text-brand-white">
+                  Bali Startup &amp; Tech Community
+                </Link>
+              </li>
+              <li>
+                <Link href="/events" className="text-brand-red hover:text-brand-white">
+                  BSTC events in Bali
+                </Link>
+              </li>
+              <li>
                 <Link
                   href="/blog/cost-of-living-bali-founder-2026"
                   className="text-brand-red hover:text-brand-white"
