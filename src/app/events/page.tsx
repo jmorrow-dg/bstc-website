@@ -23,6 +23,7 @@ import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import { HISTORY_CHECKED, getHistoryStats, shortDate } from "@/lib/event-history";
 import { roomShareImage, withShareCard } from "@/lib/og";
 import HeroPhoto from "@/components/ui/HeroPhoto";
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 const HISTORY = getHistoryStats();
 
@@ -229,6 +230,12 @@ export default async function EventsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(getFAQSchema(faqs)) }}
       />
+      <div className="max-w-site mx-auto px-6 pt-6">
+        <Breadcrumbs
+          currentUrl="/events"
+          items={[{ label: "Home", href: "/" }, { label: "Events" }]}
+        />
+      </div>
       {/* Hero */}
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-center">
