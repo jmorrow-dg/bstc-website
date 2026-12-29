@@ -449,9 +449,9 @@ export default async function EventPage({
           >
             {canRsvp ? "RSVP Now": "See Upcoming Events"}
           </Link>
-          <Link href={`/join?src=event-${e.slug}-footer`} className="block mt-4 text-sm text-brand-red hover:text-brand-white">
+          <a href={`/join?src=event-${e.slug}-footer`} className="block mt-4 text-sm text-brand-red hover:text-brand-white">
             Join BSTC for free
-          </Link>
+          </a>
         </div>
       </section>
     </>
