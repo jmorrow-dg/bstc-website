@@ -179,7 +179,7 @@ This works because you arrive at the co-founder conversation with proof that the
 
 ## What to do this week
 
-1. **Join BSTC** at [/join](/join?src=blog-find-technical-cofounder-bali-inline) and introduce yourself in the Telegram member chat. Say what you are working on. Do not pitch.
+1. **Join BSTC** at [/join](/join?src=blog-find-technical-cofounder-bali-next-steps) and introduce yourself in the Telegram member chat. Say what you are working on. Do not pitch.
 2. **RSVP for the next event** at [/events](/events). Plan to attend at least 3 events before you think about approaching anyone.
 3. **Read the companion guides:** [how to meet founders in Bali](/blog/meet-founders-in-bali), [best coworking spaces in Bali](/blog/best-coworking-spaces-bali-founders-2026) for where to sit, and [why Bali for startups](/blog/why-bali-for-startups) for the broader context.
 4. **Get your traction in order.** Before you look for a co-founder, make sure you have something to show. Revenue, waitlist, LOIs, domain expertise, customer interviews. Something real.
@@ -212,4 +212,4 @@ Start with the same recurring BSTC nights and the community chat, then coworking
 
 No. Joining is free and every BSTC event is free.
 
-Related: [How I AI](/how-i-build-with-ai), [Drinks & Dinner](/drinks-and-dinner), [Join](/join?src=blog-find-technical-cofounder-bali-inline).
+Related: [How I AI](/how-i-build-with-ai), [Drinks & Dinner](/drinks-and-dinner), [Join](/join?src=blog-find-technical-cofounder-bali-related).
