@@ -22,6 +22,7 @@ import EventProof from "@/components/events/EventProof";
 import { getEventPhotos, HERO_PHOTOS } from "@/lib/event-photos";
 import { HISTORY_CHECKED, getHistoryStats, shortDate } from "@/lib/event-history";
 import { roomShareImage, withShareCard } from "@/lib/og";
+import { pageTitle } from "@/lib/seo";
 import HeroPhoto from "@/components/ui/HeroPhoto";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
@@ -31,7 +32,7 @@ const HISTORY = getHistoryStats();
 export const revalidate = 3600;
 
 export const metadata: Metadata = withShareCard({
-  title: "Startup and Tech Events in Bali: Free Founder Nights in Canggu | BSTC",
+  title: pageTitle("Startup and Tech Events in Bali: Free Founder Nights in Canggu | BSTC"),
   description: `Free startup and tech events in Bali from BSTC: How I AI every Wednesday at Seoul Soul Project and a monthly founder dinner at Yema Kitchen, both in Canggu. Next dates listed. ${HISTORY.nights} nights since ${shortDate(HISTORY.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
   keywords: [
     "Bali tech events",

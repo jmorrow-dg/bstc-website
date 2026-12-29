@@ -37,12 +37,13 @@ import {
 import { roomShareImage, withShareCard } from "@/lib/og";
 import HeroPhoto from "@/components/ui/HeroPhoto";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
+import { pageTitle } from "@/lib/seo";
 
 // Upcoming vs past is derived from the current Bali date, so re-render hourly.
 export const revalidate = 3600;
 
 export const metadata: Metadata = withShareCard({
-  title: "How I Build with AI: Present at How I AI in Canggu | BSTC",
+  title: pageTitle("How I Build with AI: Present at How I AI in Canggu | BSTC"),
   description:
     "Want to present at How I AI in Canggu? How Builder Spotlights work, what to share, and how to contact BSTC through the contact page. How I AI is free to attend.",
   openGraph: { images: [roomShareImage()] },
