@@ -32,6 +32,27 @@ against the www metadata base. The dated 23 Dec HTML capture found the
 FAQ and breadcrumb failures below, so a source pass is not a rendered pass.
 The known inherited event-photo full-suite failure was not repeated.
 
+## Unowned page inventory, source only
+
+These pages are measured by lane 5. Any visitor-page change beyond #41's
+narrow sponsor figure correction needs an owner assignment and Josh's review.
+
+| Route | Source observation | Owner routing |
+| --- | --- | --- |
+| `/drinks-and-dinner` | Canonical and two literal tagged join links present. One FAQ schema call and a `Breadcrumbs` component whose final item has no source URL. The dated HTML capture flagged the final breadcrumb URL. | Lane 2 for shared breadcrumb behaviour; page assignment and any copy decision through Josh. |
+| `/sponsors` | Main still has three retired WhatsApp count placements. #41 replaces them with count-free wording while keeping the approved Meetup figure. | #41 remains draft and held for typed SHIP; no further sponsor edit here. |
+| `/sponsors/apply` | Canonical is in its layout. Two H1 source tags belong to alternate form states, so source alone does not establish a rendered duplicate. | Page assignment needed for any change; form behaviour was not tested. |
+| `/perks` | Canonical, breadcrumb schema call and two tagged join links present. | Open #69 holds this page; skip edits. |
+| `/podcast` | Canonical and FAQ schema call present. Two tagged join links use `podcast` and `podcast-secondary`; the first is a legacy tag without a position. | Page assignment needed before changing copy or tags. |
+| `/resources` | Canonical present. One literal `2,100+ members` claim remains in a tool description; no page-specific literal join link. | Assign a page owner and obtain Josh's typed SHIP for the retired-figure correction. Shared layout links are outside this source-only row. |
+| `/members` | Canonical and two tagged join links present. Sitemap inclusion depends on member directory data, so it cannot be proved offline. | Dynamic route review belongs to an assigned owner; do not access member data. |
+| `/contact` | Canonical is in its layout. Two H1 source tags belong to alternate form states; no page-specific literal join link. | Page assignment needed; form behaviour was not tested. |
+| `/privacy` | Canonical present; no page-specific literal join link. | Page assignment needed for any copy change; shared layout link remains available in source. |
+
+No row above is a new rendered observation. The `/sponsors` and `/resources`
+retired claims are owner findings, not approved figures or a licence to edit
+another page. No source-only H1 count was treated as a rendered duplicate.
+
 ## Inherited rendered findings
 
 The 23 Dec #117 capture at `203fa368290b4dd9a2849aaf93e3b621450008a3`
