@@ -1,5 +1,11 @@
 # BSTC schema gap review, 22 Dec 2026
 
+## 30 Dec 2026 #39/#42 reconciliation checkpoint
+
+`origin/main` is `7b0ffba5708e9fcb807c622d6eb614068f1bb502` and is already in #42. A read-only `git merge-tree --write-tree --name-only` compared #42 at `50893c4420ce94e00e50199833d25b331f1986f3` with open #39 at `a83876c17abb521db9ce9e028ffc79724e00b3b6`. It still reports the same 14 content paths and one checker modify/delete path in the 27 Dec table below. The source diff for #39 against main has only two technical changes outside its Markdown: optional event capacity and a positive numeric guard before showing spots. Both are now carried into #42's owned files, alongside #42's Event schema, source covers, breadcrumbs and join tags. The virtual merge can still report historical conflicts; neither #39 nor main was changed.
+
+Keep main's corrected dates, seven `/events` FAQs and January pause. Retain #42's checker because the FAQ checker imports it. The other twelve content-conflict paths need final-head review against the choices in the table below. Do not apply the held Q05 to Q08 wording or add another Q14 answer. The photo/cover tests have two stale minimum counts after the cancelled January event files were removed; their checks of every pictured event and adjacent edition photos remain. The unused share-image manifest entry belongs to the event asset owner and remains a test failure. The phase-one `14 January` assertion now targets the cancelled 2027 event date, allowing a clearly historical 2026 programme period in #39's Vietnam guide.
+
 ## 28 Dec 2026 late-start static checkpoint
 
 Lever: acquisition through accurate event answers and internal routes to tagged owned signups; measurement after an authorised merge. Main remains `7b0ffba5708e9fcb807c622d6eb614068f1bb502` and is already in this branch. It changed `/events` within the last 24 hours, so no new edit was made to that target. Main #129's January notice, #128's seven visible/schema-shared event FAQs and #126's date and member corrections stay intact. The exact Q05/Q07 current-week answer and Q06 Bali wording still need Josh's copy review, and the earlier held event patches remain unapplied. The source title/description and hero cadence still need a separate held correction after the overlapping draft is reconciled.
