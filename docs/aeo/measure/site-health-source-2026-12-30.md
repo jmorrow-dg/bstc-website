@@ -84,3 +84,14 @@ manual aliases; #42 has a sliced footer tag. Their owners should agree on a
 shared convention and verify collisions across the combined route set before
 #117's full-slug source rule becomes an integration gate. Until then, their
 known aliases are an integration gap, not an attribution result.
+
+A read-only follow-up on #39's current worktree found 82 blog routes and
+105 literal join tags. None of those literal tags exceeded 60 characters or
+collided across article files. Applying the proposed algorithm to four
+positions on those 82 routes produced 328 tags, all at most 60 characters,
+with no collisions. Applying #42's current sliced footer expression to the
+same slugs produced no collision and no tag over 60, but five tags contained
+double hyphens and fail the segmented-shape rule. The summary is under
+`~/orca/evidence/bstc/site-health-2026-12-30/join-tag-review.json`.
+This is a source calculation on separate draft heads, not a combined rendered
+or receiver test. #115's page and its aliases remain untouched.
