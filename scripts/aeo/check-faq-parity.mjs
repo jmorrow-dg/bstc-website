@@ -2,6 +2,7 @@
 // Compare source FAQs, rendered FAQPage nodes and visible answers on every
 // blog and event route, then check comparison and main FAQ-capable pages. No packages.
 // Usage: node scripts/aeo/check-faq-parity.mjs --base http://localhost:3000
+//        node scripts/aeo/check-faq-parity.mjs --source-only
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -96,13 +97,31 @@ export function inspectRoute(html, expected, label, minQuestions = 0, requiredQu
   return { problems, questions: actual.length };
 }
 
+// This is a source-only check. Markdown links render as their labels, so
+// compare that visible label with frontmatter while preserving the wording.
+function sourceText(value) {
+  return normalise(value.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[\*_`]/g, ""));
+}
+
+export function inspectSourceFaqs(source, faqs, label) {
+  const frontmatter = source.match(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/);
+  if (!frontmatter) throw new Error(`${label}: missing frontmatter`);
+  const body = sourceText(source.slice(frontmatter[0].length));
+  const problems = [];
+  faqs.forEach(({ question, answer }, index) => {
+    if (!body.includes(sourceText(question))) problems.push(`${label}: question ${index + 1} absent from source body`);
+    if (!body.includes(sourceText(answer))) problems.push(`${label}: answer ${index + 1} absent from source body`);
+  });
+  return problems;
+}
+
 async function routesFromContent() {
   const routes = [];
   for (const family of ["blog", "events"]) {
     const dir = join(process.cwd(), "content", family);
     for (const file of (await readdir(dir)).filter((name) => name.endsWith(".md")).sort()) {
       const source = await readFile(join(dir, file), "utf8");
-      routes.push({ route: `/${family}/${file.slice(0, -3)}`, label: `content/${family}/${file}`, expected: sourceFaqs(source) });
+      routes.push({ route: `/${family}/${file.slice(0, -3)}`, label: `content/${family}/${file}`, expected: sourceFaqs(source), source });
     }
   }
   return routes;
@@ -119,10 +138,18 @@ async function routesFromCitySource() {
 
 async function main() {
   const args = process.argv.slice(2);
+  if (args.length === 1 && args[0] === "--source-only") {
+    const routes = await routesFromContent();
+    const problems = routes.flatMap(({ source, expected, label }) => inspectSourceFaqs(source, expected, label));
+    for (const problem of problems) console.error(problem);
+    console.log(`SOURCE ONLY: ${routes.length} content files; ${routes.reduce((sum, route) => sum + route.expected.length, 0)} FAQ pairs; ${problems.length} mismatch(es). Rendered parity not checked.`);
+    if (problems.length) process.exitCode = 1;
+    return;
+  }
   let base = "http://localhost:3000";
   if (args.length) {
     if (args.length !== 2 || args[0] !== "--base" || !args[1]) {
-      throw new Error("Usage: node scripts/aeo/check-faq-parity.mjs [--base URL]");
+      throw new Error("Usage: node scripts/aeo/check-faq-parity.mjs [--base URL | --source-only]");
     }
     base = args[1];
   }
