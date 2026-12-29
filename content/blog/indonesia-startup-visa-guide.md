@@ -255,8 +255,8 @@ Only if you want to operate commercially in Indonesia, hire local staff or invoi
 - [Bali founder tax guide](/blog/bali-founder-tax-guide-2026)
 - [Living in Bali](/blog/living-in-bali)
 
-BSTC runs free founder and builder nights in Canggu. Join at [/join](/join?src=blog-indonesia-startup-visa-guide-inline).
+BSTC runs free founder and builder nights in Canggu. Join at [/join](/join?src=blog-indonesia-startup-visa-guide-events).
 
 ---
 
-*This guide is informational, not legal advice. Always consult a qualified immigration lawyer and tax advisor for your specific situation. [Join the BSTC community](/join?src=blog-indonesia-startup-visa-guide-inline) to connect with founders who've navigated the process.*
+*This guide is informational, not legal advice. Always consult a qualified immigration lawyer and tax advisor for your specific situation. [Join the BSTC community](/join?src=blog-indonesia-startup-visa-guide-footer) to connect with founders who've navigated the process.*
