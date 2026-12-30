@@ -12,15 +12,14 @@ registerUrls: # from Remote Builders' content/events.json listings, read 30 Nov 
   balisquad: https://balisquad.com/event/bali-startup-tech-community-ohp3r5
   nomeo: https://nomeo.io/m/Ji9OZ
 status: upcoming
-capacity: 50
 announced: "2026-11-13T19:30:00+08:00"
 rsvpUrl: https://luma.com/y66fvo1g
 coverImage: /images/photos/events/undated_bstc_night-09.jpg
 coverImageAlt: "An audience watching a presentation at a past Bali Startup & Tech night, some taking photos"
-description: "BSTC's weekly builder night: builders share the AI tools, workflows and revenue behind what they ship. Money Round, AI Intel Drop and two Builder Spotlights. Real numbers, no theory."
+description: "How I AI builder night at Seoul Soul Project, Canggu. Planned Money Round, AI Intel Drop and Builder Spotlights. Check the dated RSVP listing."
 seo:
   title: "How I AI | Edition 34 | BSTC Bali"
-  description: "Wednesday 10 March, 6pm at Seoul Soul Project, Canggu. Edition 34 of BSTC's weekly builder night about making money with AI. Free entry, dinner & drinks at the venue."
+  description: "Wednesday 10 March 2027, 6pm at Seoul Soul Project, Canggu. How I AI Edition 34 is free to attend; guests pay for the food and drinks they order."
   keywords:
     - How I AI
     - AI builder event Bali
@@ -28,9 +27,9 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI, Edition 34.** BSTC's weekly builder series at Seoul Soul Project, every Wednesday.
+**How I AI, Edition 34.** The listing is for Wednesday 10 March 2027 at Seoul Soul Project, Canggu. Check the current RSVP page before travelling.
 
-Locally hosted by Seoul Soul Project · Moderated by Bali Start-Up & Tech Community.
+Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
@@ -48,4 +47,4 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-Free entry. Please order dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/y66fvo1g), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry. Guests order and pay for their own food and drinks to support the venue. [RSVP on Luma](https://luma.com/y66fvo1g), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-how-i-ai-edition-34-body) for the community chat and a free member profile.
