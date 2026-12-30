@@ -6,9 +6,9 @@ import { withShareCard } from "@/lib/og";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 export const metadata: Metadata = withShareCard({
-  title: "Leadership",
+  title: "Bali Startup & Tech Community Leadership",
   description:
-    "Meet BSTC's co-founders and see how the community's leadership works in Bali.",
+    "Meet the co-founders of Bali Startup & Tech Community (BSTC) and see how its leadership works in Bali.",
   keywords: [
     "BSTC founders",
     "Bali Startup and Tech Community leadership",
@@ -53,9 +53,10 @@ const TIERS = [
 ];
 
 export default function LeadershipPage() {
-  const personSchemas = FOUNDERS.map((f) =>
-    getPersonSchema({ name: f.name, role: f.role, bio: f.bio })
-  );
+  const personSchemas = FOUNDERS.map((f) => {
+    const person = getPersonSchema({ name: f.name, role: f.role, bio: f.bio });
+    return { ...person, sameAs: [f.profileUrl] };
+  });
 
   return (
     <>
@@ -112,6 +113,12 @@ export default function LeadershipPage() {
                 <p className="text-sm text-brand-grey leading-relaxed">
                   {person.bio}
                 </p>
+                <a
+                  href={person.profileUrl}
+                  className="inline-block text-sm text-brand-red hover:underline mt-3"
+                >
+                  View Remote Builders profile
+                </a>
               </div>
             ))}
           </div>
