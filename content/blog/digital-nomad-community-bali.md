@@ -11,7 +11,7 @@ seo:
   description: "Find Canggu builder nights, founder dinners and coworking connections. Check BSTC's current event calendar for the next listed dates."
 faq:
   - question: "Is there a digital nomad community in Bali for entrepreneurs?"
-    answer: "Yes. Beyond the social nomad chats, Bali has in-person builder communities: BSTC in Canggu (weekly How I AI nights and a roughly monthly founder dinner), GDG Bali for developers in Denpasar, and the Ubud Tech Meetup. See our directory for each group's last dated event."
+    answer: "Yes. Beyond the social nomad chats, Bali has in-person builder communities: BSTC in Canggu (How I AI builder nights and a roughly monthly founder dinner), GDG Bali for developers in Denpasar, and the Ubud Tech Meetup. The next listed BSTC How I AI night is Wednesday 3 February 2027. See our directory for each group's last dated event."
   - question: "What's the difference between a nomad group and a founder community?"
     answer: "Nomad groups are mostly social chats for housing, transport and meetups. Founder and builder communities meet on a schedule and talk about building: customers, pricing, hiring and tools. Most people building a business in Bali use both."
   - question: "Where do digital nomads who run businesses meet in Canggu?"
@@ -19,7 +19,7 @@ faq:
   - question: "Do I need a special visa to work on my business from Bali?"
     answer: "We don't give visa advice. Our visa guide covers the main options with sources, and you should confirm your situation with a qualified immigration adviser before you rely on it."
   - question: "Is Canggu or Ubud better for builders?"
-    answer: "Canggu has the weekly builder events, and Finns' guide (updated 21 July 2026) lists 15 coworking spaces in and around it (Finns). Ubud has its own monthly tech meetup. The Canggu neighbourhood guide goes deeper."
+    answer: "Canggu has BSTC builder nights and founder dinners, and Finns' guide (updated 21 July 2026) lists 15 coworking spaces in and around it (Finns). The next listed BSTC How I AI night is Wednesday 3 February 2027. Ubud has its own monthly tech meetup. The Canggu neighbourhood guide goes deeper."
 ---
 
 Meet founders, engineers and remote builders at Bali Startup & Tech Community's free events in Canggu. [Join BSTC for free](/join?src=blog-digital-nomad-community-bali-answer) to connect with the community before your first event.
@@ -38,7 +38,7 @@ Both kinds of community are useful. They're just useful for different things. A 
 
 **Builder communities.** These meet in person on a schedule and the conversation is about what people are building. The ones with dated events in 2026:
 
-- **Bali Startup & Tech Community (BSTC), Canggu.** How I AI nights and a roughly monthly networking drinks and dinner. The next listed How I AI night is Wednesday 3 February 2027. The approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Its [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) showed a 4.7 rating from 155 ratings and 54 past events when checked on 25 Oct 2026. Hosted by Josh Morrow and Lachlan McRitchie.
+- **Bali Startup & Tech Community (BSTC), Canggu.** How I AI nights and a roughly monthly networking drinks and dinner. The next listed How I AI night is Wednesday 3 February 2027. BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Hosted by Josh Morrow and Lachlan McRitchie.
 - **GDG Bali, Denpasar.** Developer meetups and AI workshops; last listed meetup 19 July 2026 ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026).
 - **Ubud Tech Meetup, Ubud.** Last Tuesday of the month; last listed event 30 June 2026 ([Luma](https://luma.com/bp7doqpy), checked 25 Oct 2026).
 
@@ -88,7 +88,7 @@ The day-by-day version is in [how to meet founders and tech people in Bali](/blo
 
 ### Is there a digital nomad community in Bali for entrepreneurs?
 
-Yes. Beyond the social nomad chats, Bali has in-person builder communities: BSTC in Canggu (weekly How I AI nights and a roughly monthly founder dinner), GDG Bali for developers in Denpasar, and the Ubud Tech Meetup. See our [directory](/blog/tech-communities-in-bali) for each group's last dated event.
+Yes. Beyond the social nomad chats, Bali has in-person builder communities: BSTC in Canggu (How I AI builder nights and a roughly monthly founder dinner), GDG Bali for developers in Denpasar, and the Ubud Tech Meetup. The next listed BSTC How I AI night is Wednesday 3 February 2027. See our [directory](/blog/tech-communities-in-bali) for each group's last dated event.
 
 ### What's the difference between a nomad group and a founder community?
 
@@ -104,7 +104,7 @@ We don't give visa advice. Our [visa guide](/blog/indonesia-startup-visa-guide) 
 
 ### Is Canggu or Ubud better for builders?
 
-Canggu has the weekly builder events, and Finns' guide (updated 21 July 2026) lists 15 coworking spaces in and around it ([Finns](https://finnsbeachclub.com/guides/best-coworking-in-canggu/)). Ubud has its own monthly tech meetup. The [Canggu neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) goes deeper.
+Canggu has BSTC builder nights and founder dinners, and Finns' guide (updated 21 July 2026) lists 15 coworking spaces in and around it ([Finns](https://finnsbeachclub.com/guides/best-coworking-in-canggu/)). The next listed BSTC How I AI night is Wednesday 3 February 2027. Ubud has its own monthly tech meetup. The [Canggu neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) goes deeper.
 
 ## Join BSTC
 
