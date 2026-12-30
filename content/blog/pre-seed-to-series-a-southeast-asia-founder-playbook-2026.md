@@ -119,3 +119,10 @@ A Bali address alone does not decide eligibility or the right company structure.
 
 ### What records should be ready before investor diligence?
 Keep current company and ownership records, founder agreements, customer and revenue evidence, product and intellectual-property records, financial statements, material contracts and a clear use-of-funds plan. Give investors only authorised access and ask counsel which jurisdiction-specific filings and disclosures apply.
+
+## Related reading
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [State of Southeast Asia venture capital (2026)](/blog/state-of-southeast-asia-venture-capital-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)

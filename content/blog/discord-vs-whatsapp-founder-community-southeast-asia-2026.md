@@ -117,3 +117,10 @@ Only if each has a distinct job and an owner. Duplicate announcements and conver
 
 ### Can I import an event attendee list into a community?
 Do not add people from an event, RSVP or member list to a platform without their clear choice. Explain the purpose, visibility and rules before they join. Keep the owned signup separate from platform membership and use contact data only as authorised.
+
+## Related reading
+
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Digital nomad community in Bali](/blog/digital-nomad-community-bali)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Upcoming BSTC events](/events)

@@ -188,6 +188,13 @@ Open the specific dated event listing and verify its live status, venue address,
 ### When does an event introduction become a lead?
 A conversation alone is an introduction. For your company, record the problem discussed, who agreed to follow up, the permitted contact route and the next action before calling it a qualified opportunity. For BSTC measurement, only a completed owned signup through /join counts as a signup; attendance and informal introductions are separate facts.
 
+## Related reading
+
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)
+
 ---
 
 *[See upcoming BSTC events](/events) and [join the community](/join?src=blog-how-to-network-at-tech-events-inline) to meet builders in Bali.*

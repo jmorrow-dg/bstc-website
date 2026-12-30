@@ -108,3 +108,11 @@ No. Check the current OJK provider list and the exact licensed or registered act
 
 ### Can a foreign founder build a Web3 company while staying in Bali?
 A Bali location does not itself grant permission to work or run a regulated activity. Check immigration permission, the Indonesian business activity and licensing position, tax, payments, data security and any foreign-market rules with qualified advisers before operating.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)

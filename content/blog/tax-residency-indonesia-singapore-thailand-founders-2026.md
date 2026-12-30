@@ -115,3 +115,11 @@ No. A company's incorporation and an individual's tax residence are separate que
 
 ### What should a founder bring to a cross-border tax adviser?
 Bring passport and travel dates, homes and family ties, employment and customer contracts, income and remittance records, company decision records, prior filings, and the visas or permits used. Ask advisers in each relevant country to document the assumptions and applicable treaty position.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Bali founder tax guide (2026)](/blog/bali-founder-tax-guide-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [BSTC FAQ](/faq)

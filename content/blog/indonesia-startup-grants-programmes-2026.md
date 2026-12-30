@@ -121,3 +121,11 @@ BRIN describes RIIM Startup as support for ventures commercialising research res
 ### Can a foreign founder use an Indonesian programme through a Bali presence?
 
 A Bali address alone does not establish eligibility. Check the current programme's applicant, Indonesian entity, ownership, research or student status and work-permission rules with the organiser and qualified local advisers.
+
+## Related reading
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)

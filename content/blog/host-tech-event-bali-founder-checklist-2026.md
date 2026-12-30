@@ -129,3 +129,12 @@ State the date, venue, format and only outcomes you can verify. Distinguish regi
 
 ### How should a Bali event organiser plan accessibility and photo consent?
 Ask the venue to verify entry, seating, toilets, sound and an access contact; publish confirmed details and a way to request help. State where photos may appear, give guests a practical no-photo route, and obtain specific permission before posting identifiable close-ups or named quotes. Review the applicable privacy rules with qualified advice.
+
+## Related reading
+
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [How to network at tech events](/blog/how-to-network-at-tech-events)
+- [Sponsor Bali Startup & Tech Community (BSTC)](/sponsors)
+- [BSTC community overview](/community)
+- [BSTC FAQ](/faq)

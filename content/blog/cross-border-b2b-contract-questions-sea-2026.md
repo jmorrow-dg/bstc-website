@@ -148,3 +148,11 @@ Identify the seller, buyer and place of use; check whether the supply is a taxab
 ### Which payment, FX and renewal terms should a SaaS founder review?
 
 Confirm invoice and settlement currencies, who bears conversion and bank charges, the exchange-rate source and date, payment due date, failed-payment process, renewal notice, price-change notice and cancellation route. Test the actual provider flow and have counsel review the clauses for the parties involved.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [QRIS payments for Indonesian SaaS founders](/blog/indonesia-saas-qris-merchant-payments-guide-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Upcoming BSTC events](/events)
+- [BSTC FAQ](/faq)

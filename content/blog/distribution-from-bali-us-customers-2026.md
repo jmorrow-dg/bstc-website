@@ -130,3 +130,10 @@ US commercial email can trigger CAN-SPAM duties, including truthful sender and s
 
 ### How should a founder measure a US distribution test?
 Record the audience, offer, channel, spend or time, qualified conversations, next steps and resulting customers. Compare outcomes against the same definition of a qualified buyer. Do not treat reach, clicks or booked meetings alone as proof of demand.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners: getting paid by overseas clients](/blog/banking-in-bali-for-foreigners)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)

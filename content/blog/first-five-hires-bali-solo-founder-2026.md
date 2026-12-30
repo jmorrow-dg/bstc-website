@@ -113,3 +113,10 @@ No. Request a role-specific total-cost estimate covering lawful pay, employer co
 
 ### Can a founder hire a remote engineer in another SEA country?
 Yes only through an arrangement lawful for the worker's actual country and role. Check the legal employer, contract, payroll, benefits, work permission, tax and data access with advisers there. A Bali company or an EOR label does not automatically settle another country's rules.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)

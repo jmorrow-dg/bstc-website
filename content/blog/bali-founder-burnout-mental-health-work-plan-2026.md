@@ -111,3 +111,10 @@ No. Peers can offer connection and practical help, but they should not diagnose 
 
 ### How should a founder plan for mental-health care in Bali?
 Identify a licensed local clinician or healthcare route that fits your language and needs, check insurance coverage and payment terms, and keep a way to get urgent local help. Availability varies, so confirm current access directly before relying on a plan.
+
+## Related reading
+
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Digital nomad community in Bali](/blog/digital-nomad-community-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)

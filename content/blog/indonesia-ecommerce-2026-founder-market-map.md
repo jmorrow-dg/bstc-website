@@ -122,3 +122,11 @@ Choose by the buyer's discovery path, required trust, fulfilment and ability to 
 
 ### What should a founder test before selling online in Indonesia?
 Test a defined product and customer, discovery channel, payment path, delivery promise, return process and full unit economics. Confirm current platform terms, local licensing, tax and consumer obligations for the actual business before scaling.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [QRIS payments for Indonesian SaaS founders](/blog/indonesia-saas-qris-merchant-payments-guide-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Upcoming BSTC events](/events)
+- [BSTC FAQ](/faq)

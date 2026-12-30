@@ -124,3 +124,10 @@ There is no reliable universal cheapest route. Compare a current role-specific q
 
 ### What ACRA filings and officers should a new Singapore company plan for?
 ACRA requires a company secretary within six months of registration and a qualifying resident director. A non-listed company generally files its annual return within seven months after its financial year-end. Confirm the actual financial year-end, financial-statement duties and any exception with ACRA or a qualified secretary.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Tax residency for Indonesia, Singapore and Thailand founders](/blog/tax-residency-indonesia-singapore-thailand-founders-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Upcoming BSTC events](/events)

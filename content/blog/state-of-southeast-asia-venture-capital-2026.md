@@ -108,3 +108,11 @@ A Bali base alone does not decide fund eligibility. Check whether the fund's pub
 
 ### How should a founder use a regional funding statistic?
 Check the source, period, geography, deal type and treatment of large rounds before comparing figures. A total raised by other companies is not a likely cheque, valuation or fundraising timeline for yours. Use fund-specific criteria and your own milestone plan.
+
+## Related reading
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Pre-seed to Series A Southeast Asia founder playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)

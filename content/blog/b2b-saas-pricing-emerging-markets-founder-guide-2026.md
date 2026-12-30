@@ -147,3 +147,10 @@ That depends on the buyer's procurement process, the selling entity, supported p
 
 ### When should a SaaS startup offer an annual plan?
 Offer an annual term when the buyer can approve it, the product can deliver reliably and the contract explains payment, renewal, cancellation and support. Compare the full cash and service obligation with a monthly plan before offering a discount.
+
+## Related reading
+
+- [QRIS payments for Indonesian SaaS founders](/blog/indonesia-saas-qris-merchant-payments-guide-2026)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [BSTC FAQ](/faq)
