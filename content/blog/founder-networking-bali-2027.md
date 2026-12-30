@@ -17,7 +17,7 @@ seo:
   keywords: ["founder networking Bali", "founder meetups Bali", "Canggu networking", "Bali startup community"]
 faq:
   - question: "Where can founders network in Bali in 2027?"
-    answer: "BSTC lists free builder meetups and networking dinners in Canggu. Its next confirmed How I AI night is Wednesday 3 February 2027 at 6pm, and its next networking dinner is Thursday 11 February. Check the events calendar for current details before travelling."
+    answer: "BSTC lists free builder meetups and networking dinners in Canggu. Its next confirmed How I AI night is Wednesday 3 February 2027 at 6pm, and its next networking dinner is Thursday 11 February 2027. Check the events calendar for current details before travelling."
   - question: "Are Bali Startup & Tech Community events free?"
     answer: "Yes. BSTC events and joining the community are free. At venue events, guests order and pay for their own food and drinks."
   - question: "Are there confirmed BSTC founder events in Ubud or Uluwatu?"
@@ -28,7 +28,7 @@ faq:
     answer: "No. /join is the free community signup. For a specific event, open its current dated listing and follow the organiser's RSVP instructions. Both joining and BSTC event attendance are free; guests pay for their own food and drinks."
 ---
 
-To meet founders in Bali in early 2027, start with a dated Bali Startup & Tech Community event in Canggu. January nights were cancelled. The next confirmed How I AI listing is Wednesday 3 February at 6pm at Seoul Soul Project; the next networking dinner is Thursday 11 February. Check the [current event calendar](/events) before travelling, then [join the community](/join?src=founder-networking-top) to meet builders between events.
+To meet founders in Bali in early 2027, start with a dated Bali Startup & Tech Community event in Canggu. January nights were cancelled. The next confirmed How I AI listing is Wednesday 3 February 2027 at 6pm at Seoul Soul Project; the next networking dinner is Thursday 11 February 2027. Check the [current event calendar](/events) before travelling, then [join the community](/join?src=founder-networking-top) to meet builders between events.
 
 The dates above come from the [How I AI Edition 29 listing](/events/how-i-ai-edition-29) and the [networking dinner #42 listing](/events/networking-drinks-dinner-canggu-42), checked against the BSTC event files on 22 December 2026. Both events are free to attend; guests pay for their own food and drinks. Check the [current events calendar](/events) before making plans.
 
@@ -62,7 +62,7 @@ How I AI is the builder meetup; the networking dinner is a broader conversation 
 
 ### Where can founders network in Bali in 2027?
 
-BSTC lists free builder meetups and networking dinners in Canggu. Its next confirmed How I AI night is Wednesday 3 February 2027 at 6pm, and its next networking dinner is Thursday 11 February. Check the events calendar for current details before travelling.
+BSTC lists free builder meetups and networking dinners in Canggu. Its next confirmed How I AI night is Wednesday 3 February 2027 at 6pm, and its next networking dinner is Thursday 11 February 2027. Check the events calendar for current details before travelling.
 
 ### Are Bali Startup & Tech Community events free?
 
