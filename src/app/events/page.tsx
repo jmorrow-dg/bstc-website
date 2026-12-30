@@ -33,7 +33,7 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = withShareCard({
   title: pageTitle("Startup and Tech Events in Bali: Free Founder Nights in Canggu | BSTC"),
-  description: `Free startup and tech events in Bali from BSTC: How I AI every Wednesday at Seoul Soul Project and a monthly founder dinner at Yema Kitchen, both in Canggu. Next dates listed. ${HISTORY.nights} nights since ${shortDate(HISTORY.firstDate)} (Meetup, ${HISTORY_CHECKED}).`,
+  description: `Free startup and tech events in Bali from BSTC: How I AI at Seoul Soul Project and a monthly founder dinner at Yema Kitchen, both in Canggu. Next listed How I AI night: Wednesday 3 February 2027.`,
   keywords: [
     "Bali tech events",
     "startup events Bali",
@@ -49,7 +49,7 @@ export const metadata: Metadata = withShareCard({
     images: [roomShareImage()],
     title: "Startup and tech events in Bali | Bali Startup & Tech Community",
     description:
-      "Free founder and builder nights in Canggu, Bali: the monthly Drinks & Dinner and How I AI every Wednesday.",
+      "Free founder and builder nights in Canggu, Bali: the monthly Drinks & Dinner and How I AI. Next listed How I AI night: Wednesday 3 February 2027.",
     type: "website",
   },
   alternates: { canonical: "/events" },
@@ -188,7 +188,7 @@ export default async function EventsPage() {
     {
       question: "Are there AI events in Canggu?",
       answer:
-        "Yes. How I AI is BSTC's free weekly AI builder night at Seoul Soul Project, Canggu.",
+        "Yes. How I AI is BSTC's free AI builder night at Seoul Soul Project, Canggu. The next listed night is Wednesday 3 February 2027.",
     },
     {
       question: "Is there a founder networking event in Canggu this week?",
@@ -250,8 +250,8 @@ export default async function EventsPage() {
             <p className="text-brand-grey max-w-2xl text-lg">
               Free nights for founders and builders in Canggu. Drinks &amp;
               Dinner is the monthly founder dinner at Yema Kitchen, and How I AI
-              runs every Wednesday at Seoul Soul Project. Come to one, meet the
-              room, then join the community.
+              is at Seoul Soul Project. The next listed night is Wednesday 3
+              February 2027. Come to one, meet the room, then join the community.
             </p>
             {januaryPause && (
               <p className="text-brand-grey max-w-2xl text-lg mt-4">
@@ -351,9 +351,9 @@ export default async function EventsPage() {
             },
             {
               href: "/how-i-build-with-ai",
-              kicker: "Every Wednesday",
+              kicker: "Next listed night: 3 February 2027",
               title: "How I AI",
-              text: "The weekly AI builder night at Seoul Soul Project, Canggu. Builders show the AI tools and workflows behind what they ship. Free.",
+              text: "The AI builder night at Seoul Soul Project, Canggu. Builders show the AI tools and workflows behind what they ship. Free.",
               count: `${HISTORY.howIAi} editions since ${shortDate(getHistoryStats("how-i-ai").firstDate)}`,
             },
           ].map((s) => (
@@ -394,7 +394,7 @@ export default async function EventsPage() {
               <tbody>
                 <tr className="border-t border-ink/10">
                   <td className="p-3">How I AI</td>
-                  <td className="p-3">Every Wednesday, from 6pm</td>
+                  <td className="p-3">Next listed night: Wednesday 3 February 2027, from 6pm</td>
                   <td className="p-3">Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu</td>
                   <td className="p-3">
                     Builders show the AI tools and workflows behind what they ship: Money Round, AI

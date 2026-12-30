@@ -413,7 +413,7 @@ export default async function HIWAPage() {
             <ul className="list-disc pl-5 text-brand-grey space-y-2 mb-4">
               <li>
                 Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu.
-                Every Wednesday.
+                The next listed night is Wednesday 3 February 2027.
               </li>
               <li>
                 Locally hosted by Seoul Soul Project and moderated by Bali
