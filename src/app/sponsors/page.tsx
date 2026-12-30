@@ -98,31 +98,31 @@ const CHANNELS = [
     icon: MessageCircle,
     title: "WhatsApp Community",
     metric: "Member chat",
-    body: "Daily-active group of SEA-based founders, engineers, and investors.",
+    body: "Member chat for founders, engineers and investors. The chat link arrives after signup.",
   },
   {
     icon: Mic,
     title: "Podcast",
-    metric: "Coming soon",
-    body: "Remote Builders: founder interviews, some recorded live at BSTC events. Pre-roll and per-episode placements available.",
+    metric: "Ask for dates",
+    body: "Remote Builders founder interviews. Ask for current recording and placement details.",
   },
   {
     icon: Mail,
     title: "BSTC Weekly",
-    metric: "Launching November 2026",
-    body: "A short Sunday email: what's on for builders in Bali, one member win and one ask. One sponsor slot per issue.",
+    metric: "Ask for dates",
+    body: "A short email for builders in Bali. Ask for the current issue schedule and sponsor slot.",
   },
   {
     icon: FileText,
     title: "Blog & SEO",
-    metric: "35 founder guides",
+    metric: "Founder guides",
     body: "Guides for founders in SEA researching VCs, taxes, visas, hiring and more.",
   },
   {
     icon: Utensils,
     title: "Founder Dinners",
-    metric: "Invite-only",
-    body: "Small dinners with post-revenue founders. Co-host slots reserved for partners.",
+    metric: "See dates",
+    body: "Networking drinks and dinner in Canggu. Check the events page for the next listed date.",
   },
 ];
 
@@ -257,9 +257,7 @@ export default function SponsorsPage() {
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
               How I AI builder nights and a monthly networking dinner. The next listed How I AI night is Wednesday 3 February 2027.{" "}
               {MEMBERS_PLUS} members on Meetup from 100+ countries ({MEETUP_CHECKED}).
-              BSTC Weekly launches in November 2026 and the Remote Builders podcast
-              is coming soon. Founders, engineers and investors building in Bali
-              and across SEA.
+              Founders, engineers and investors building in Bali and across SEA.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <a
