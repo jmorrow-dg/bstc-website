@@ -3,17 +3,61 @@
 // says otherwise. Lachlan confirmed the carried-over claims true on 28 Oct 2026;
 // keep them.
 
+import { MEETUP_CHECKED, MEMBERS_PLUS, SITE, STATS } from "@/lib/constants";
+
+// Answer-first summary under the hero. Keep the approved member figure and its date together.
+export const ENTITY = {
+  text: `${SITE.fullName} (${SITE.name}) is Southeast Asia's largest tech community, built in Bali, with ${MEMBERS_PLUS} members on Meetup from ${STATS.countries}+ countries (${MEETUP_CHECKED}). Every BSTC event and joining are free. Join at`,
+  joinLabel: `${SITE.domain}/join`,
+  joinHref: `${SITE.joinForm}?src=home-entity`,
+};
+
+// Short answers for the community head terms. These use approved facts only.
+export const HOME_ANSWERS: {
+  question: string;
+  answer: string;
+  href?: string;
+  linkLabel?: string;
+}[] = [
+  {
+    question: "Who is BSTC for?",
+    answer:
+      "Bali Startup & Tech Community (BSTC) brings founders, entrepreneurs, engineers, operators, investors and remote builders together around tech in Bali.",
+  },
+  {
+    question: "Where do founders meet in Bali?",
+    answer:
+      "BSTC meets in Canggu, Bali, at builder nights and networking drinks and dinner. See the next gathering on the events page.",
+    href: "/events",
+    linkLabel: "See upcoming BSTC events",
+  },
+  {
+    question: "What does it cost?",
+    answer:
+      "Joining BSTC and attending every BSTC event are free. You order and pay for your own food and drinks at the venue.",
+    href: "/join?src=home-answers",
+    linkLabel: "Join BSTC for free",
+  },
+];
+
+// Live routes checked on 14 Dec 2026. Keep this row focused on the cluster hubs.
+export const HOME_GUIDE_LINKS: { href: string; label: string }[] = [
+  { href: "/events", label: "Upcoming tech events in Bali" },
+  { href: "/blog/cost-of-living-bali-founder-2026", label: "Cost of living in Bali for founders" },
+  { href: "/blog/best-coworking-spaces-bali-founders-2026", label: "Coworking spaces in Bali for founders" },
+  { href: "/blog/bali-angel-investors-2026", label: "Meeting angel investors in Bali" },
+  { href: "/bali-vs/chiang-mai", label: "Compare Bali with Chiang Mai" },
+];
+
 export const FORMATS = [
   {
     title: "Networking Night",
-    // Confirmed true by Lachlan, 28 Oct 2026
-    // ("40-80"). 2nd Thursday of the month: Meetup's dinner series, read 4 Nov 2026
-    desc: "40-80 founders, engineers, and VCs. Open mic intros. Host-facilitated connections. 2nd Thursday of every month.",
+    desc: "Founders, engineers and investors meet for introductions and conversations over drinks and dinner. Check the event calendar for the next date.",
     image: "/images/photos/events/2024-08_bstc_full-venue-wide.jpg",
     alt: "A packed room at a Bali Startup & Tech night in Canggu",
     href: "/events",
     linkLabel: "See upcoming dinners",
-    badge: "Monthly",
+    badge: "See dates",
     imagePosition: "50% 50%",
   },
   {
@@ -24,19 +68,14 @@ export const FORMATS = [
     alt: "A speaker talking to a packed garden of founders at a Bali Startup & Tech night",
     href: "/how-i-build-with-ai",
     linkLabel: "About How I AI",
-    badge: "Every Wednesday",
+    badge: "See dates",
     imagePosition: "50% 50%",
   },
 ] as const;
 
-// Confirmed true by Lachlan, 28 Oct 2026
-// (the whole "Who's in the room" breakdown: 40 / 25 / 10 / 25)
-export const ROOM_MIX = [
-  { label: "Startup founders", pct: 40, className: "gl-c-founders" },
-  { label: "Engineers & devs", pct: 25, className: "gl-c-engineers" },
-  { label: "Investors & VCs", pct: 10, className: "gl-c-investors" },
-  { label: "Operators", pct: 25, className: "gl-c-operators" },
-] as const;
+// Approved replacement for the retired audience percentages.
+export const ROOM_MIX =
+  "Funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders.";
 
 export const VALUES = [
   {
