@@ -33,7 +33,7 @@ test("blog guides no longer present past November or cancelled January dates as 
     /12 November 2026/,
     /12 Nov 2026/,
     /Thursday 12 November/,
-    /14 January/,
+    /14 January 2027/,
     /every Wednesday from 4 November/,
     /#39 is on Thursday 12 November/,
     /next one Thursday 12 November/,

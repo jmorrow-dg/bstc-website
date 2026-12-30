@@ -3,76 +3,146 @@
 
 User-agent: *
 Allow: /
+# Keep generated share images crawlable; block form APIs.
+Allow: /api/og
 Disallow: /api/
 
 # Explicitly welcome search engines
 User-agent: Googlebot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Googlebot-Image
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Bingbot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: DuckDuckBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 # Explicitly welcome AI crawlers (AEO)
 # We want our founder guides cited in AI answers.
 User-agent: GPTBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: ClaudeBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Claude-Web
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: anthropic-ai
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Perplexity-User
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Google-Extended
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: CCBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Bytespider
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Applebot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Applebot-Extended
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: MistralAI-User
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: cohere-ai
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
 User-agent: DiffBot
 Allow: /
+Allow: /api/og
+Disallow: /api/
 
-# Block paths that add no citation or ranking value
-User-agent: *
+User-agent: Claude-SearchBot
+Allow: /
+Allow: /api/og
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Allow: /api/og
+Disallow: /api/
+
+User-agent: Google-CloudVertexBot
+Allow: /
+Allow: /api/og
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Allow: /api/og
+Disallow: /api/
+
+User-agent: YouBot
+Allow: /
+Allow: /api/og
+Disallow: /api/
+
+User-agent: Amazonbot
+Allow: /
+Allow: /api/og
 Disallow: /api/
 
 Sitemap: https://www.balistartupandtech.com/sitemap.xml
