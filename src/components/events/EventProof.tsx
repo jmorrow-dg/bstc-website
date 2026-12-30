@@ -1,5 +1,4 @@
 import {
-  EVENT_HISTORY,
   HISTORY_CHECKED,
   MEETUP_GROUP_URL,
   SeriesSlug,
@@ -7,6 +6,7 @@ import {
   getHistoryStats,
   shortDate,
 } from "@/lib/event-history";
+import { MEETUP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
 
 // Dated proof from the BSTC Meetup group. Every figure shows the date it was
 // checked and its source. The RSVP total is Meetup's alone; each night's row in
@@ -26,7 +26,6 @@ export default function EventProof({
 }) {
   const all = getHistoryStats();
   const own = series ? getHistoryStats(series) : all;
-  const { group } = EVENT_HISTORY;
   const Heading = headingLevel;
 
   const nightsLabel =
@@ -51,13 +50,8 @@ export default function EventProof({
       note: "Meetup RSVPs alone. A night's registrations add every platform it was on.",
     },
     {
-      value: `${group.ratingAverage}`,
-      label: `out of 5, from ${formatCount(group.ratingCount)} Meetup ratings`,
-      note: "Across all BSTC nights.",
-    },
-    {
-      value: formatCount(group.members),
-      label: "Meetup group members",
+      value: MEMBERS_PLUS,
+      label: `members on Meetup from 100+ countries (${MEETUP_CHECKED})`,
       note: "The BSTC group on Meetup.",
     },
   ];
@@ -73,7 +67,7 @@ export default function EventProof({
       >
         {title}
       </Heading>
-      <dl className={`grid grid-cols-2 gap-4 ${compact ? "md:grid-cols-4" : "lg:grid-cols-4 md:gap-6"}`}>
+      <dl className={`grid grid-cols-2 gap-4 ${compact ? "md:grid-cols-3" : "lg:grid-cols-3 md:gap-6"}`}>
         {stats.map((s) => (
           <div key={s.label} className="min-w-0 flex flex-col">
             <dt className="order-2 text-sm text-brand-white">{s.label}</dt>

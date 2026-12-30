@@ -24,7 +24,7 @@ faq:
 
 Meet founders, engineers and remote builders at Bali Startup & Tech Community's free events in Canggu. [Join BSTC for free](/join?src=blog-digital-nomad-community-bali-answer) to connect with the community before your first event.
 
-**BSTC's regular events:** How I AI runs every Wednesday, 6:00 to 9:00 PM WITA at Seoul Soul Project, and Networking Drinks & Dinner runs on the second Thursday of every month, from 6:30 PM WITA at Yema Kitchen. Both are free; order and pay for your own food and drinks. Every upcoming date is on the [events page](/events).
+**BSTC's regular events:** How I AI is at Seoul Soul Project, and Networking Drinks & Dinner is at Yema Kitchen. The next listed How I AI night is Wednesday 3 February 2027. Both are free; order and pay for your own food and drinks. Every upcoming date is on the [events page](/events).
 
 
 
@@ -38,7 +38,7 @@ Both kinds of community are useful. They're just useful for different things. A 
 
 **Builder communities.** These meet in person on a schedule and the conversation is about what people are building. The ones with dated events in 2026:
 
-- **Bali Startup & Tech Community (BSTC), Canggu.** Weekly How I AI nights and a roughly monthly networking drinks and dinner. The approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Its [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) showed a 4.7 rating from 155 ratings and 54 past events when checked on 25 Oct 2026. Hosted by Josh Morrow and Lachlan McRitchie.
+- **Bali Startup & Tech Community (BSTC), Canggu.** How I AI nights and a roughly monthly networking drinks and dinner. The next listed How I AI night is Wednesday 3 February 2027. The approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Its [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) showed a 4.7 rating from 155 ratings and 54 past events when checked on 25 Oct 2026. Hosted by Josh Morrow and Lachlan McRitchie.
 - **GDG Bali, Denpasar.** Developer meetups and AI workshops; last listed meetup 19 July 2026 ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026).
 - **Ubud Tech Meetup, Ubud.** Last Tuesday of the month; last listed event 30 June 2026 ([Luma](https://luma.com/bp7doqpy), checked 25 Oct 2026).
 

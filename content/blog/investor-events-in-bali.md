@@ -31,7 +31,7 @@ seo:
 
 # Are there investor events in Bali?
 
-Yes. Bali has investor-focused groups and forums, and Canggu has free founder nights where investors are in the room. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night every Wednesday at Seoul Soul Project, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. BSTC's FAQ says founders, operators and VCs are in the room every week. All BSTC events are free.
+Yes. Bali has investor-focused groups and forums, and Canggu has free founder nights where investors are in the room. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night at Seoul Soul Project, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. The next listed How I AI night is Wednesday 3 February 2027. BSTC's FAQ says founders, operators and VCs are in the room every week. All BSTC events are free.
 
 Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit.
 
@@ -45,7 +45,7 @@ This page covers the regular Canggu nights BSTC moderates. It does not list name
 
 | Night | When | Where | Cost |
 |---|---|---|---|
-| How I AI | Every Wednesday, from 6pm | Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu | Free |
+| How I AI | Next listed night: Wednesday 3 February 2027, from 6pm | Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu | Free |
 | Drinks & Dinner | Monthly, usually a Thursday, from 6:30pm | Yema Kitchen, Jl. Tanah Barak No.31, Canggu | Free; you order and pay for your own food and drinks |
 
 - The local venue organises each night and BSTC moderates it.

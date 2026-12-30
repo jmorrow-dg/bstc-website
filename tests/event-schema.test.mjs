@@ -28,9 +28,29 @@ for (const name of ["schema", "constants", "event-status", "venues", "og"]) {
   out = out.replace(/require\("(?:\.\.|@)\/data\/([\w-]+\.json)"\)/g, (_, f) => `require(${JSON.stringify(path.join(root, "src/data", f))})`);
   fs.writeFileSync(path.join(tmp, `${name}.cjs`), out);
 }
-const { getEventSchema, getEventOrganizer, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
+const { getArticleSchema, getEventSchema, getEventOrganizer, getEventSeriesSchema, isIsoDateTimeWithZone } = require(path.join(tmp, "schema.cjs"));
 const { SITE } = require(path.join(tmp, "constants.cjs"));
 const { organizerWebsite } = require(path.join(tmp, "venues.cjs"));
+
+test("Article schema distinguishes the BSTC organisation from a founder byline", () => {
+  const post = {
+    slug: "founder-networking-bali-2027",
+    title: "Founder Networking in Bali",
+    excerpt: "A dated guide to founder networking.",
+    date: "2026-12-22",
+    author: SITE.fullName,
+  };
+  const organisationArticle = getArticleSchema(post, [{ name: "Josh Morrow" }]);
+  assert.equal(organisationArticle.author["@type"], "Organization");
+  assert.equal(organisationArticle.author["@id"], `${SITE.url}#organization`);
+  assert.equal(organisationArticle.publisher["@id"], `${SITE.url}#organization`);
+
+  const personArticle = getArticleSchema({ ...post, author: "Josh Morrow", authorRole: "Co-founder" }, [{ name: "Josh Morrow" }]);
+  assert.equal(personArticle.author["@type"], "Person");
+  assert.equal(personArticle.author["@id"], `${SITE.url}/leadership#josh-morrow`);
+  assert.equal(personArticle.author.url, personArticle.author["@id"]);
+  assert.equal(personArticle.author.jobTitle, "Co-founder");
+});
 
 // Official organiser sites, checked 15 Nov 2026. A name with no entry must not
 // gain a made-up url, and the community homepage is not a stand-in.
@@ -59,7 +79,7 @@ function schemaFor(e, now = NOW) {
       time: e.time,
       endTime: e.endTime,
       venueAddress: e.venueAddress,
-      series: e.series,
+      series: e.type === "how-i-build-with-ai" ? "how-i-ai" : e.series,
       venue: e.venue,
       url: `${SITE.url}/events/${e.slug}`,
       image: e.coverImage,
@@ -131,6 +151,14 @@ test("getEventSchema fills a missing organiser url, and an explicit url wins", (
   assert.equal(unknown.organizer.url, undefined);
 });
 
+test("an unmapped venue does not gain an invented address", () => {
+  const e = events.find((x) => x.status === "upcoming");
+  const schema = schemaFor({ ...e, venue: "Unmapped Room, Ubud" });
+  assert.equal(schema.location.name, "Unmapped Room, Ubud");
+  assert.equal(schema.location.address, undefined);
+  assert.equal(schema.location.geo, undefined);
+});
+
 test("every Event has the BSTC team as contributor (Organization, name and url)", () => {
   for (const e of events) {
     const s = schemaFor(e);
@@ -161,6 +189,20 @@ test("every event that offers an RSVP has offers.validFrom (ISO 8601 with offset
   assert.ok(withOffers >= 16, `expected the 16 open events to carry offers, got ${withOffers}`);
 });
 
+test("every 23 Dec future RSVP listing emits a free offer", () => {
+  const checkpoint = new Date("2026-12-23T12:00:00+08:00");
+  const future = events.filter((e) => e.date > "2026-12-23" && e.status === "upcoming" && e.rsvpUrl);
+  assert.equal(future.length, 18, "review the future source set when the calendar changes");
+  for (const e of future) {
+    const offer = schemaFor(e, checkpoint)?.offers;
+    assert.ok(offer, `${e.slug}: future RSVP listing has no Offer`);
+    assert.equal(offer.url, e.rsvpUrl, `${e.slug}: Offer URL`);
+    assert.equal(offer.price, "0", `${e.slug}: Offer price`);
+    assert.equal(offer.priceCurrency, "USD", `${e.slug}: Offer currency`);
+    assert.ok(isIsoDateTimeWithZone(offer.validFrom), `${e.slug}: Offer validFrom`);
+  }
+});
+
 test("upcoming events with an RSVP link all have an announced date in frontmatter", () => {
   for (const e of events.filter((x) => x.status === "upcoming" && x.rsvpUrl)) {
     assert.ok(isIsoDateTimeWithZone(e.announced), `${e.slug}: frontmatter "announced" missing or invalid`);
@@ -179,6 +221,19 @@ test("How I AI edition 22 schema is Wednesday 2 December 2026, free, at Seoul So
   assert.equal(s.offers.priceCurrency, "USD");
   assert.equal(s.url, `${SITE.url}/events/how-i-ai-edition-22`);
   assert.equal(s.organizer.name, "Seoul Soul Project");
+});
+
+test("next listed How I AI night is Edition 29 on 3 February 2027, with a series back-link", () => {
+  const e = events.find((event) => event.slug === "how-i-ai-edition-29");
+  assert.ok(e, "Edition 29 markdown is missing");
+  const s = schemaFor(e, new Date("2026-12-22T08:00:00+08:00"));
+  assert.equal(s.startDate, "2027-02-03T18:00:00+08:00");
+  assert.equal(s.eventStatus, "https://schema.org/EventScheduled");
+  assert.equal(s.superEvent?.["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
+  assert.equal(s.url, `${SITE.url}/events/how-i-ai-edition-29`);
+  for (const slug of ["how-i-ai-edition-25", "how-i-ai-edition-26", "how-i-ai-edition-27", "how-i-ai-edition-28", "networking-drinks-dinner-canggu-41"]) {
+    assert.ok(!events.some((event) => event.slug === slug), `${slug}: cancelled January file returned`);
+  }
 });
 
 test("on 1 Dec 2026 the next How I AI is edition 22 and the next dinner is Canggu #40", () => {
@@ -202,6 +257,49 @@ test("validFrom is omitted, never invented, when no valid announced date is give
   assert.equal(s.offers.validFrom, undefined);
   const s2 = schemaFor({ ...e, announced: "2026-11-02" });
   assert.equal(s2.offers.validFrom, undefined);
+});
+
+test("zoned announcement timestamps reject impossible calendar dates", () => {
+  assert.equal(isIsoDateTimeWithZone("2027-02-31T18:00:00+08:00"), false);
+  assert.equal(isIsoDateTimeWithZone("2028-02-29T18:00:00+08:00"), true);
+});
+
+test("the How I AI EventSeries organiser is the venue with its url, so the built-page check passes", async () => {
+  const { organizerProblems } = await import("../scripts/check-event-jsonld.mjs");
+  const edition = events.find((event) => event.slug === "how-i-ai-edition-22");
+  const next = schemaFor(edition, new Date("2026-12-01T08:00:00+08:00"));
+  const followingEdition = events.find((event) => event.slug === "how-i-ai-edition-23");
+  const following = schemaFor(followingEdition, new Date("2026-12-01T08:00:00+08:00"));
+  const series = getEventSeriesSchema({
+    name: "How I AI",
+    description: "BSTC builder night",
+    url: `${SITE.url}/how-i-build-with-ai`,
+    next,
+    following: [following],
+  });
+  assert.ok(series);
+  assert.equal(series.organizer.name, "Seoul Soul Project");
+  assert.equal(series.organizer.url, ORGANIZER_URLS["Seoul Soul Project"]);
+  assert.equal(series["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
+  assert.deepEqual(series.subEvent, [next, following]);
+  assert.equal(series.subEvent[1].url, `${SITE.url}/events/how-i-ai-edition-23`);
+  assert.deepEqual(organizerProblems(series, { requireName: true }), []);
+});
+
+test("the How I AI EventSeries retains its ID during a gap with only archived editions", () => {
+  const edition = events.find((event) => event.slug === "how-i-ai-edition-22");
+  const archived = schemaFor(edition, new Date("2027-04-01T08:00:00+08:00"));
+  const series = getEventSeriesSchema({
+    name: "How I AI",
+    description: "BSTC builder night",
+    url: `${SITE.url}/how-i-build-with-ai`,
+    archived: [archived],
+  });
+  assert.ok(series);
+  assert.equal(series["@id"], `${SITE.url}/how-i-build-with-ai#how-i-ai`);
+  assert.deepEqual(series.subEvent, [archived]);
+  assert.equal(series.location, undefined);
+  assert.equal(series.organizer.url, ORGANIZER_URLS["Seoul Soul Project"]);
 });
 
 test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
