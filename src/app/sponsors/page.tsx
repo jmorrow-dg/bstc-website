@@ -91,8 +91,8 @@ const CHANNELS = [
   {
     icon: Users,
     title: "Live Events",
-    metric: "2× weekly",
-    body: "100+ founders, operators, and VCs in the room every week: Networking Nights and \"How I AI\" sessions.",
+    metric: "See dates",
+    body: "Networking drinks and dinner, and How I AI builder nights in Canggu. Check the events page for the next listed date.",
   },
   {
     icon: MessageCircle,
@@ -255,8 +255,8 @@ export default function SponsorsPage() {
               Sponsoring Bali Startup &amp; Tech Community (BSTC)
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
-              How I AI every Wednesday and a monthly networking dinner.{" "}
-              {STATS.members.toLocaleString()}+ Meetup members ({MEETUP_CHECKED}).
+              How I AI builder nights and a monthly networking dinner. The next listed How I AI night is Wednesday 3 February 2027.{" "}
+              {MEMBERS_PLUS} members on Meetup from 100+ countries ({MEETUP_CHECKED}).
               BSTC Weekly launches in November 2026 and the Remote Builders podcast
               is coming soon. Founders, engineers and investors building in Bali
               and across SEA.
@@ -279,14 +279,7 @@ export default function SponsorsPage() {
               </a>
             </div>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mt-8 text-xs text-brand-grey">
-              <span className="flex items-center gap-1">
-                <span className="text-brand-red">★★★★★</span>
-                <span>{STATS.rating}/5 from {STATS.ratingCount} Meetup ratings</span>
-              </span>
-              <span>·</span>
-              <span>100+ attendees / week</span>
-              <span>·</span>
-              <span>{STATS.countries}+ countries represented</span>
+              <span>{MEMBERS_PLUS} members on Meetup from {STATS.countries}+ countries ({MEETUP_CHECKED})</span>
             </div>
           </FadeIn>
           <HeroPhoto name={HERO_PHOTOS.sponsors} className="max-w-xl lg:max-w-none" />
@@ -352,10 +345,10 @@ export default function SponsorsPage() {
         <div className="max-w-site mx-auto px-6">
           <FadeInStagger className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { num: `${STATS.members.toLocaleString()}+`, label: `Meetup Members, ${MEETUP_CHECKED}` },
-              { num: "Member chat", label: "WhatsApp Community" },
-              { num: "100+", label: "Per-Week Attendance" },
-              { num: `${STATS.rating}★`, label: `from ${STATS.ratingCount} Meetup Ratings` },
+              { num: MEMBERS_PLUS, label: `members on Meetup from 100+ countries (${MEETUP_CHECKED})` },
+              { num: "Free", label: "to join the community" },
+              { num: "Free", label: "to attend a BSTC event" },
+              { num: "Canggu", label: "Bali event home base" },
             ].map((s) => (
               <FadeInItem key={s.label}>
                 <div className="p-6 rounded-lg border border-ink/10 bg-white/70 text-center hover:border-brand-red/20 transition-colors h-full">
