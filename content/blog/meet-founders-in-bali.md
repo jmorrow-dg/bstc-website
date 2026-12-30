@@ -11,17 +11,17 @@ keyTakeaways:
   - "Join at /join before you land so you are in the community chat from day one. Check the events page for the next listed dates."
 faq:
   - question: "What's the best way to meet other founders in Bali?"
-    answer: "Go to the same weekly event several times and follow up with the people you talked to. In Canggu, BSTC's How I AI is at Seoul Soul Project, 6 to 9pm, free entry. The next listed night is Wednesday 3 February 2027. See upcoming events on the events page."
+    answer: "Go to a dated event more than once and follow up with the people you talked to. In Canggu, BSTC's How I AI is a free builder night at Seoul Soul Project. The January 2027 nights are cancelled; the next listed night is Wednesday 3 February 2027. See upcoming events on the events page."
   - question: "I'm a remote founder moving to Bali. How do I meet other founders?"
     answer: "Join BSTC at /join, go to the free How I AI night at Seoul Soul Project in Canggu, go to the monthly Drinks & Dinner at Yema Kitchen, and come back more than once. The next listed How I AI is Wednesday 3 February 2027."
   - question: "What should a founder moving to Bali do in their first week to meet people?"
-    answer: "Join the community chat, pick one coworking space, go to a weekly builder night, and follow up with the people you met."
+    answer: "Join the community chat, pick one coworking space, check the calendar for a dated builder night, and follow up with the people you met."
   - question: "I'm visiting Bali for a month as a founder. How do I plug into the startup scene?"
-    answer: "RSVP before you land, base yourself near the recurring Canggu nights, and go to more than one. A month gives you a few weekly nights and, depending on dates, one monthly dinner."
+    answer: "RSVP before you land, base yourself near the listed Canggu nights, and go to more than one if the dates fit. Check the calendar for the next builder night and networking dinner."
   - question: "How do I meet other SaaS founders in Bali?"
     answer: "There is no separate SaaS-only night listed on the BSTC site. How I AI is the builder night, and Drinks & Dinner mixes SaaS builders, agency owners and operators."
   - question: "How do I meet AI founders and builders in Bali?"
-    answer: "How I AI is BSTC's free weekly AI builder night at Seoul Soul Project, Canggu. The next listed night is Wednesday 3 February 2027."
+    answer: "How I AI is BSTC's free AI builder night at Seoul Soul Project, Canggu. The January 2027 nights are cancelled; the next listed night is Wednesday 3 February 2027."
   - question: "Where can I meet other entrepreneurs in Canggu?"
     answer: "Go to BSTC's free How I AI night at Seoul Soul Project and the monthly Drinks & Dinner at Yema Kitchen, then pick one coworking space and go back to it. Check the events page for the next listed dates."
   - question: "How do I make friends with other founders in Bali when I first arrive?"
@@ -39,19 +39,19 @@ faq:
   - question: "Can I pitch my startup at these events?"
     answer: "Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. How I AI has a one-minute round to share what you've built that week, which is the right place to say what you're working on."
 seo:
-  title: "How to Meet Founders in Bali: A First-Weeks Plan for Remote Founders"
-  description: "Moving to or visiting Bali as a founder? A simple plan to meet other founders: join the BSTC community before you land, go to the free How I AI night and the monthly founder dinner, and come back."
+  title: "How to Meet Founders in Bali | BSTC"
+  description: "Meet founders in Bali through dated builder nights, coworking and follow-up. Check BSTC's free Canggu events and join the community before you arrive."
 ---
 
-# How to meet founders and tech people in Bali
+The fastest way to meet founders in Bali is to go to the same recurring event more than once, then follow up. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night at Seoul Soul Project in Canggu, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. Join at [/join](/join?src=blog-meet-founders-in-bali-answer) before you land so you are in the community chat from day one. The next listed How I AI is Edition 29 on Wednesday 3 February 2027, and the next listed Drinks & Dinner is Thursday 11 February 2027. See upcoming events on the [events page](/events).
 
-The fastest way to meet founders in Bali is to go to the same recurring event more than once, then follow up. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night at Seoul Soul Project in Canggu, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. Join at [/join](/join?src=blog-meet-founders-in-bali-inline) before you land so you are in the community chat from day one. The next listed How I AI is Edition 29 on Wednesday 3 February 2027, and the next listed Drinks & Dinner is Thursday 11 February 2027. See upcoming events on the [events page](/events).
+Repetition beats volume. Return to a listed gathering when its next date fits, then follow up with someone you met.
 
-Most people do it the other way round: they join five WhatsApp groups, lurk, go to one event, and leave Bali knowing nobody. Repetition beats volume. People here remember the face they've seen three Wednesdays running, not the one who turned up once.
+The January 2027 BSTC nights are cancelled. Use the dated [How I AI Edition 29 listing](/events/how-i-ai-edition-29) and the [current events calendar](/events) to confirm the next event before travelling. The dates above were checked on 26 December 2026.
 
 ## Before you land
 
-- Sign up at [balistartupandtech.com/join](/join?src=blog-meet-founders-in-bali-inline). The Telegram community link arrives straight after signup.
+- Sign up at [balistartupandtech.com/join](/join?src=blog-meet-founders-in-bali-before-land). The Telegram community link arrives straight after signup.
 - Check the next dates on the [events page](/events). Checked on 26 December 2026: the next How I AI is Edition 29 on Wednesday 3 February 2027, and the next Drinks & Dinner is Thursday 11 February 2027.
 - Write one line on what you are building and one line on what you need.
 
@@ -67,15 +67,15 @@ Plan adapted from the existing guide, which was checked on 25 October 2026. Date
 
 ## If you are only here for a month
 
-RSVP before you land, go to the first weekly night you can, and go back the following week. A month gives you a few weekly nights and, depending on dates, one monthly dinner.
+RSVP before you land, go to a listed night that fits your visit, and return if another date is available. Check the calendar for the next builder night and networking dinner rather than assuming a weekly schedule.
 
 ## Meeting SaaS founders and AI builders
 
 There is no separate SaaS-only night listed on the BSTC site. How I AI is the builder night, built around live AI demos and what builders ship, and Drinks & Dinner mixes SaaS builders, agency owners and operators.
 
-## The weekly rhythm
+## Next listed Canggu dates
 
-BSTC dates below are from the event files. See upcoming events on the [events page](/events).
+BSTC dates below are from the event files, checked 26 December 2026. The January 2027 nights are cancelled. See upcoming events on the [events page](/events).
 
 | When | What | Where | Cost |
 |---|---|---|---|
@@ -84,7 +84,7 @@ BSTC dates below are from the event files. See upcoming events on the [events pa
 | Last Tuesday of the month, 6:30pm | Ubud Tech Meetup | Last held at Outpost Ubud Penestanan | Check its calendar |
 | Roughly monthly, weekends | GDG Bali developer meetups | Denpasar | Check its chapter page |
 
-**How I AI** is BSTC's weekly builder night. The format is a one-minute "Money Round" where people share what they've built or shipped with AI that week, a short AI news rundown from Josh Morrow, then two builder spotlights of ten minutes each with Q&A, and open networking over dinner ([event page](/events/how-i-ai-edition-29); [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/)). The next listed night is Wednesday 3 February 2027.
+**How I AI** is BSTC's builder night. The listed format is a one-minute "Money Round" where people share what they've built or shipped with AI that week, a short AI news rundown, builder spotlights and open networking over dinner ([event page](/events/how-i-ai-edition-29); [Meetup listing](https://www.meetup.com/bali-start-ups-tech-community/)). The January 2027 nights are cancelled; the next listed night is Wednesday 3 February 2027.
 
 **The networking drinks and dinner** is the broader room: founders, indie hackers, agency owners, solo devs and a few investors. A short open mic, a couple of founder talks, then networking. The next listed dinner is #42 on Thursday 11 February 2027 at 6:30pm ([event page](/events/networking-drinks-dinner-canggu-42)).
 
@@ -99,17 +99,21 @@ BSTC dates below are from the event files. See upcoming events on the [events pa
 
 This assumes you land early in the week and base yourself in or near Canggu.
 
-1. **Before you land:** sign up at [/join](/join?src=blog-meet-founders-in-bali-inline) so you're in the Telegram chat from day one, and RSVP for the next How I AI on the [events page](/events). Write one line on what you're building and one line on what you need. You'll use it all week.
+1. **Before you land:** sign up at [/join](/join?src=blog-meet-founders-in-bali-first-week) so you're in the Telegram chat from day one, and RSVP for the next How I AI on the [events page](/events). Write one line on what you're building and one line on what you need. You'll use it all week.
 2. **Day 1 to 2:** pick a coworking space (see below) and buy a few day passes rather than a month. Say hello in the community chat with your two lines.
-3. **Wednesday:** go to How I AI. Arrive at 6pm when doors open. It's the easiest hour to talk to people, before the programme starts. In the Money Round, say what you've built this week in one minute.
+3. **On the listed event date:** go to How I AI. Check the event page for its start time and format. Arrive ready to say what you've built and ask a specific question.
 4. **Thursday or Friday:** message the two or three people you had a real conversation with. Suggest a coffee or a coworking day, not a call.
 5. **Weekend:** if you're a developer, check GDG Bali for a weekend meetup in Denpasar.
-6. **Second Wednesday:** go back. This is the one most people skip, and it's the one that counts.
+6. **At the next listed gathering:** go back if its date fits your stay. Follow up with people who want to continue the conversation.
 7. **The monthly dinner:** go to the next one. See upcoming events on the [events page](/events). By now you'll recognise faces, which makes a bigger room much easier.
 
 ## Where people actually work
 
 Coworking is where the follow-up coffees happen. We only list spaces with a dated source showing they're operating, and Bali spaces close often, so check before you pay for a month.
+
+### Which coworking spaces in Canggu have founder events?
+
+A workspace pass and an event RSVP are different decisions. The [BWork community calendar](https://bwork.id/community), checked 25 October 2026, listed dated community events, but a past listing does not confirm a founder event during your stay. Check the venue's current calendar for the event topic, date and registration route. Compare that with a dated [BSTC builder or networking event](/events) if your aim is to meet other founders; the BSTC events are free and guests pay for their own food and drinks. The [Canggu neighbourhood guide](/blog/canggu-founders-neighbourhood-guide) covers workspace terms and call-room questions.
 
 - **BWork, Canggu and Uluwatu.** Its own site lists both locations, 24/7 member access and community events, including events at BWork Canggu on 30 October and BWork Uluwatu on 31 October ([bwork.id](https://bwork.id), [community calendar](https://bwork.id/community), checked 25 Oct 2026). It's also where Startup Grind Bali says it holds its fireside chats.
 - **Tropical Nomad, Canggu.** Listed as open by two independent guides: Finns' coworking guide updated 21 July 2026 ([Finns](https://finnsbeachclub.com/guides/best-coworking-in-canggu/)) and a Canggu nomad guide dated 4 July 2026 that says it's open 24/7 ([Tunextravels](https://www.tunextravels.com/canggu-digital-nomad-guide-coworking-villa-rentals-2026/)). We couldn't load its own website on 25 Oct 2026.
@@ -149,7 +153,7 @@ More detail in [how to network at tech events](/blog/how-to-network-at-tech-even
 
 ### What's the best way to meet other founders in Bali?
 
-Go to the same weekly event several times and follow up with the people you talked to. In Canggu, BSTC's How I AI is at Seoul Soul Project, 6 to 9pm, free entry. The next listed night is Wednesday 3 February 2027. See upcoming events on the events page.
+Go to a dated event more than once and follow up with the people you talked to. In Canggu, BSTC's How I AI is a free builder night at Seoul Soul Project. The January 2027 nights are cancelled; the next listed night is Wednesday 3 February 2027. See upcoming events on the events page.
 
 ### I'm a remote founder moving to Bali. How do I meet other founders?
 
@@ -157,11 +161,11 @@ Join BSTC at /join, go to the free How I AI night at Seoul Soul Project in Cangg
 
 ### What should a founder moving to Bali do in their first week to meet people?
 
-Join the community chat, pick one coworking space, go to a weekly builder night, and follow up with the people you met.
+Join the community chat, pick one coworking space, check the calendar for a dated builder night, and follow up with the people you met.
 
 ### I'm visiting Bali for a month as a founder. How do I plug into the startup scene?
 
-RSVP before you land, base yourself near the recurring Canggu nights, and go to more than one. A month gives you a few weekly nights and, depending on dates, one monthly dinner.
+RSVP before you land, base yourself near the listed Canggu nights, and go to more than one if the dates fit. Check the calendar for the next builder night and networking dinner.
 
 ### How do I meet other SaaS founders in Bali?
 
@@ -169,7 +173,7 @@ There is no separate SaaS-only night listed on the BSTC site. How I AI is the bu
 
 ### How do I meet AI founders and builders in Bali?
 
-How I AI is BSTC's free weekly AI builder night at Seoul Soul Project, Canggu. The next listed night is Wednesday 3 February 2027.
+How I AI is BSTC's free AI builder night at Seoul Soul Project, Canggu. The January 2027 nights are cancelled; the next listed night is Wednesday 3 February 2027.
 
 ### Where can I meet other entrepreneurs in Canggu?
 
@@ -205,6 +209,6 @@ Not as a hard sell. BSTC's rules are no hard selling and 60-second intros. How I
 
 ## Join BSTC
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-meet-founders-in-bali-inline). The Telegram link arrives straight after you sign up, so you can say hello before your first Wednesday.
+Sign up at [balistartupandtech.com/join](/join?src=blog-meet-founders-in-bali-closing). The Telegram link arrives straight after you sign up, so you can say hello before your next listed event.
 
 Related: [How I AI](/how-i-build-with-ai), [Drinks & Dinner](/drinks-and-dinner), [Events](/events).

@@ -1,228 +1,149 @@
 ---
-title: "Cost of Living in Bali in 2026: Real Monthly Numbers from Founders & Builders"
+title: "Cost of Living in Bali for Founders (2026)"
 slug: cost-of-living-bali-founder-2026
 date: "2026-04-08"
+updated: "2026-12-16"
 author: Josh Morrow
-authorRole: Founder, BSTC
+authorRole: Co-founder, BSTC
 category: guide
-readTime: "10 min"
+readTime: "8 min"
 tags: ["bali", "cost of living", "founders", "remote work", "canggu", "ubud", "budget"]
-excerpt: "What does it actually cost to live in Bali in 2026? Three real monthly budgets — lean ($1,800), comfortable ($3,500), and senior operator ($6,500+) — sourced from 30+ builders in the BSTC community. No tourist math."
+excerpt: "Build a Bali founder budget from dated rent and workspace prices, then add your own food, transport, insurance, visa and business costs."
+keyTakeaways:
+  - "There is no verified single monthly cost for every founder in Bali; budget for the housing and work routine you will actually use."
+  - "A crowdsourced Bali price page updated 14 December 2026 listed one-bedroom rent outside the city centre at about Rp10.67 million a month; it is an indicative apartment figure, not a villa quote."
+  - "BWork's Canggu membership page listed a Rp299,000 day pass and Rp3.85 million unlimited month on 14 December 2026; confirm current terms before paying."
+  - "Add deposits, insurance, visa and company costs separately instead of hiding them in an average monthly figure."
 faq:
   - question: "How much does it cost to live in Bali per month in 2026?"
-    answer: "Most builders and remote workers spend between $1,800 and $6,500 a month depending on lifestyle. A lean budget is around $1,800, a comfortable budget around $3,500 (where most BSTC members sit), and a senior-operator budget $6,500+."
+    answer: "There is no verified single monthly amount for every founder. Add current rent, workspace, food, transport, utilities, insurance and permit quotes for your own circumstances, plus a buffer."
   - question: "How much is rent for a villa in Bali?"
-    answer: "A studio or one-bedroom rented monthly direct from the owner runs around $600. A modern one-to-two-bedroom villa with a private pool in Canggu or Pererenan is around $1,400/month, and a 3-4 bedroom villa with staff can be $3,000+. Renting monthly direct is 40-60% cheaper than daily Airbnb rates."
+    answer: "A villa price depends on location, size, dates, contract length and what is included. Get a written quote for the property you want. The crowdsourced apartment figure on this page is not a villa quote."
   - question: "Is Bali expensive for digital nomads and remote workers?"
-    answer: "No - Bali offers one of the best lifestyle-to-cost ratios of any founder hub. A comfortable lifestyle costs around $3,500/month, cheaper than Lisbon, Singapore, Dubai or major US cities, while offering a high density of other founders working in English."
+    answer: "Compare your own total with other possible bases. Housing, workspace, insurance and travel can change the answer more than a single meal or cafe price."
   - question: "What is a realistic monthly budget for a founder living in Bali?"
-    answer: "Budget around $3,000-$4,000/month for a comfortable, productive setup with a private-pool villa, premium coworking, good food and a health/wellness buffer. Add international health insurance ($80-$300) and tax/accounting costs, which most cheap guides leave out."
+    answer: "Use a worksheet with recurring rent, utilities, food, transport, workspace and insurance. Add one-off deposits and any business, tax or visa costs separately, then check the total against your income and runway."
+  - question: "What is the average monthly cost of living in Bali?"
+    answer: "An average is not a reliable personal budget. A crowdsourced Bali price page updated 14 December 2026 listed one-bedroom apartment rent outside the city centre at about Rp10.67 million a month, before other costs. Get a quote for your own stay."
+  - question: "How much is a can of coke in Bali?"
+    answer: "The crowdsourced Bali price page updated 14 December 2026 listed a small restaurant soft drink at about Rp22,844. That is an indicative bottle price in a restaurant, not a fixed price for a can in a shop."
+  - question: "How far does $100 USD go in Indonesia?"
+    answer: "There is no reliable number of days without a current exchange rate and a spending plan. Convert at the rate you can actually get, then compare your accommodation, food and transport quotes in rupiah."
+  - question: "Can I live in Bali permanently?"
+    answer: "Your ability to stay depends on the current Indonesian immigration rules and the permit you qualify for. Check the official immigration site and obtain qualified advice before planning a long stay."
 seo:
-  title: "Cost of Living in Bali 2026: Real Monthly Numbers & 3 Honest Budgets"
-  description: "What it actually costs to live in Bali in 2026 - three real monthly budgets ($1,800 / $3,500 / $6,500+) covering villa, food, scooter, coworking, visa & healthcare. Sourced from 30+ builders in the BSTC community."
+  title: "Cost of Living in Bali for Founders (2026) | BSTC"
+  description: "Plan a Bali founder budget with dated rent and coworking prices, a practical cost worksheet, and separate checks for insurance, visas and company costs."
   keywords: ["cost of living in bali", "cost of living bali", "cost of living in bali 2026", "living in bali cost", "bali cost of living", "cost of living bali per month", "bali monthly budget", "canggu cost of living"]
 ---
 
-# Cost of Living in Bali in 2026: Real Monthly Numbers
+**What does living in Bali cost a founder?** There is no verified single monthly amount: start with current quotes for your accommodation and work setup, then add the rest of your spending. A [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali), updated 14 December 2026 and checked 16 December, listed a one-bedroom apartment outside the city centre at **Rp10,666,433.69 per month**. The page reported 611 entries from 24 contributors in the preceding 12 months. That figure is an indicative apartment entry, not a villa quote or a complete founder budget.
 
-The honest answer to **what the cost of living in Bali really is** for someone here to build: **between $1,800 and $6,500 a month**, depending on how and where you live. Most builders in our community spend around $3,000 to $4,000 a month for a comfortable, productive life with no compromises on the things that matter for building.
+Use the categories below and replace every price with a quote for your own dates and needs. Keep business setup, tax and immigration decisions separate from living expenses.
 
-This guide gives you three real budgets sourced from 30+ founders in the BSTC community: a **lean** budget ($1,800/month), a **comfortable** budget ($3,500/month), and a **senior operator** budget ($6,500+/month). We'll break down every line item and tell you where the money actually goes.
+## Two dated price checks, not a monthly total
 
-## TL;DR
+*Sources checked 14 December 2026.*
 
-| Category | Lean | Comfortable | Senior Operator |
-|----------|------|-------------|-----------------|
-| Villa / accommodation | $600 | $1,400 | $3,000 |
-| Coworking / office | $140 | $200 | $400 |
-| Scooter or car | $80 | $130 | $700 (car) |
-| Food | $400 | $700 | $1,200 |
-| Health, gym, wellness | $120 | $250 | $500 |
-| Visa & legal | $80 | $150 | $300 |
-| Phone, wifi, utilities | $80 | $150 | $250 |
-| Social, travel, buffer | $300 | $520 | $1,150 |
-| **Total / month** | **~$1,800** | **~$3,500** | **~$6,500+** |
+| Item | Published price | Meaning and source |
+|---|---:|---|
+| One-bedroom apartment outside centre | Rp10,666,433.69 per month | Crowdsourced indicator, not a rental offer. [Numbeo Bali](https://www.numbeo.com/cost-of-living/in/Bali), updated 14 Dec 2026. |
+| Canggu coworking day pass | Rp299,000 | Check access hours and room terms. [BWork Canggu](https://bwork.id/membership/canggu/). |
+| Canggu unlimited month | Rp3,850,000 | Separate membership option, not a required expense. [BWork Canggu](https://bwork.id/membership/canggu/). |
 
-All numbers in USD, sourced April 2026, normalised against IDR/USD ~16,000.
+Prices can change. The apartment entry comes from a small, self-selected contributor set; it cannot establish a market average for your neighbourhood. BWork's own page is a listed price, not evidence that a pass will be available on every date. See our [coworking comparison](/blog/best-coworking-spaces-bali-founders-2026) for access terms and other options.
 
-## The lean budget: $1,800/month
+## Build a monthly Bali budget from quotes
 
-This is "I am here to focus, ship product, and not waste money." It's not survival mode. You'll live well by Western standards. But you'll make conscious tradeoffs.
+Use rupiah first and record the quote date, supplier, term and what is included. Your monthly total is the sum of the lines you will actually pay:
 
-### Villa: $600
+| Category | Quote to obtain | Check before adding it |
+|---|---|---|
+| Housing | Your intended room, apartment or villa | Deposit, upfront rent, utilities, cleaning, internet and cancellation |
+| Workspace | Day passes or a plan for the days you will use | Access hours, call rooms, tax and extra charges |
+| Food and drinks | A realistic week of your own spending | Home cooking, cafes and meals at free events |
+| Local transport | Routes you will actually take | Rental terms, rides, fuel, licence and insurance |
+| Phone and connectivity | Mobile plan and any fixed connection | Whether housing includes the line and what backup you need |
+| Health and insurance | Cover for your stay and activities | Exclusions, excess and care access for your needs |
+| Other recurring costs | Gym, childcare, travel, subscriptions | Costs that are easy to miss in a rent comparison |
+| Buffer | An amount you choose | Delays, repairs and changes to plans |
 
-A studio or one-bedroom in Pererenan, Berawa, Tibubeneng, or further inland. Often part of a small compound. AC, hot water, fast wifi. Usually no pool, or a shared one.
+Keep **one-off cash needs** in a separate column: rental deposits, flights, furnishing, initial permits and any setup fees. A monthly average can hide the cash due before the first month starts. Ask for written terms before sending a deposit.
 
-The trick: rent monthly directly from the owner, not via Airbnb or short-stay platforms. Monthly direct rentals are 40 to 60 percent cheaper than the daily-rate equivalent. Use Facebook groups (Bali Housing, Canggu Community) and ask in the BSTC WhatsApp.
+## Housing: compare the exact contract
 
-### Coworking: $140
+An apartment index does not price a private villa, a serviced room or a long lease. Ask for the location, dates, total charge, deposit, utilities, internet speed, cancellation rule and who handles repairs. Visit or arrange a trustworthy inspection, especially if the connection and noise level matter to your work. Compare two offers on the same term before deciding which is cheaper.
 
-Genesis or a similar mid-tier space in Canggu. Or, a hybrid setup: 2 days at a coworking space, 3 days from a cafe with good wifi. Crate, Milu, and Quince in Canggu all work for half-day deep work sessions.
+If you plan to host calls or team meetings at home, check that the work setup actually fits. A lower rent with frequent coworking passes may cost more than a more suitable place with a reliable desk.
 
-### Scooter: $80
+## Workspace and local transport
 
-Long-term scooter rental, monthly rate. Add ~$20/month for petrol if you're commuting daily.
+Check the [current Canggu coworking terms](/blog/best-coworking-spaces-bali-founders-2026) for pass hours and call-room access, and verify the operator's price before purchase. A day pass or month plan only makes sense after you estimate how many days you will use it. Test a working day before committing to a long plan.
 
-### Food: $400
+Map the trip from the housing you are considering to the workspace, groceries and any [BSTC event](/events) you want to attend. Price the travel mode you will actually use. If riding, check local licence and insurance conditions and read [current travel advice](https://www.smartraveller.gov.au/destinations/asia/indonesia) for road risks.
 
-Mostly local warungs ($2 to $4 per meal), occasional Western cafes, cooking dinner at home twice a week. You eat well: Indonesian food at this price point is some of the best in the world.
+## Insurance, visa and business expenses
 
-### Health, gym, wellness: $120
+Get a current health or travel insurance quote that covers your activities and conditions. Ask about care and evacuation limits. Do not substitute a generic wellness allowance for an insurance quote.
 
-Gym membership ($40 to $70/month) plus the occasional massage. International health insurance is the missing line item here, see "what's missing" below.
+For immigration, compare the [official Indonesian visa categories](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) with the [BSTC visa guide](/blog/indonesia-startup-visa-guide), then obtain qualified advice for your activities. A founder also considering local invoicing, employees or an Indonesian company should read the [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) and [tax guide](/blog/bali-founder-tax-guide-2026). These are business decisions and may create costs that a household budget does not capture. The [banking guide](/blog/banking-in-bali-for-foreigners) covers payment questions.
 
-### Visa & legal: $80
+## Match the worksheet to your stay
 
-Annualised cost of a B211A (visit visa) with extensions, or a portion of a longer-term visa amortised across the year. See our [Indonesia startup visa guide](/blog/indonesia-startup-visa-guide) for the full breakdown.
+The earlier guide offered lean, comfortable and senior-operator monthly totals without dated receipts for the underlying housing, transport and other prices. The categories are still useful if you fill them from your own quotes.
 
-### Phone, wifi, utilities: $80
+**Short solo trial.** Price a cancellable room or apartment for the actual dates, a few workspace days, mobile data, local trips and your normal food routine. Add flights and a deposit as upfront cash, not a monthly expense. A short stay is a way to test the daily work setup; it is not evidence that a long lease will cost the same per day.
 
-A local SIM with data ($10 to $15/month), villa wifi (often included in rent), and basic utilities.
+**Longer solo work stay.** Compare the full lease terms, utilities, fixed internet, a mobile backup, insurance and the workspace plan you would really use. Include visa and tax advice as separate lines. If you mostly work from home, check the desk, call privacy and connection before treating a cheaper room as a saving.
 
-### Social, travel, buffer: $300
+**Founder with a team or family.** Use the right housing size, school or childcare requirements if relevant, insurance cover, transport for every person and any meeting space the team needs. Keep company payroll, staff travel and an offsite venue outside the personal living budget. That separation shows whether a change is a household cost or a business cost.
 
-Coffees, dinners out, the occasional weekend trip to Uluwatu or Nusa Lembongan, and unexpected expenses. This is the line item that protects you from feeling broke.
+For each scenario, write the quote date and the assumption that would change it. Compare cash needed on arrival with recurring monthly spending. Do not choose a published "Bali average" as a target and then force your actual needs into it.
 
-**Lean total: ~$1,800/month.** Realistic for a solo founder pre-revenue or bootstrapped.
+## How to test your number
 
-## The comfortable budget: $3,500/month
+1. Gather dated quotes for the housing and workspace you would use, plus insurance and transport.
+2. Record a realistic week of food and other recurring spending in rupiah.
+3. Add the recurring costs for a monthly plan, then list deposits and setup cash separately.
+4. Convert only at the exchange rate you can actually use; record fees and the date.
+5. Recheck the plan after a short stay. Replace estimates with your own receipts before a longer lease.
 
-This is where most BSTC founders sit. You're not optimising for cheapness, but you're also not wasting money. You have a nice place, a productive workspace, eat well, and never have to think twice about a $30 dinner.
+For comparison with other bases, use the same basket of expenses in each place. Our [Bali, Chiang Mai and Lisbon guide](/blog/bali-vs-chiang-mai-vs-lisbon-founders-2026) provides a decision worksheet without claiming a city-wide fixed monthly price.
 
-### Villa: $1,400
+## Meet people while you test the budget
 
-A one or two-bedroom modern villa with private pool in Canggu, Berawa, or Pererenan. Private parking, garden, fast wifi, AC throughout. This is the standard "founder villa" most people picture when they think of Bali.
-
-If you're hiring locally or hosting calls, this matters. Background, lighting, and acoustics are part of how you show up to your customers and team.
-
-### Coworking: $200
-
-Tropical Nomad, B Work, or Outpost. Premium coworking with reliable wifi, phone booths, and high founder density. See our [Bali coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for the full ranking.
-
-### Scooter or shared car: $130
-
-Scooter monthly plus occasional GoCar or Grab rides on rainy days or for airport runs.
-
-### Food: $700
-
-Mix of warungs, mid-range Western cafes ($8 to $15 per meal), and 1 to 2 nicer dinners per week. Includes coffee runs, which are a real line item in Canggu (good coffee is $3 to $5 per cup and you'll have one or two a day).
-
-### Health, gym, wellness: $250
-
-Premium gym (Body Factory, S2S Bali, Nirvana), weekly massage, occasional yoga class, and a basic monthly health buffer.
-
-### Visa & legal: $150
-
-Amortised cost of a longer-term visa (KITAS work or investor) plus a small budget for extensions, agents, and immigration runs.
-
-### Phone, wifi, utilities: $150
-
-Better wifi (often Biznet fibre at the villa), a higher data plan, and full utilities including AC running 24/7.
-
-### Social, travel, buffer: $520
-
-Regular dinners with friends, networking event tickets, weekend trips, the occasional flight to Singapore or Jakarta for meetings. The buffer here is what makes Bali life feel sustainable.
-
-**Comfortable total: ~$3,500/month.** This is the modal BSTC member spend.
-
-## The senior operator budget: $6,500+/month
-
-This is what it looks like when you're running a real company, your time is genuinely expensive, and you optimise for productivity over savings.
-
-### Villa: $3,000
-
-A 3 to 4 bedroom villa with full staff (cleaner, pool maintenance, sometimes a chef one or two days a week), private pool, dedicated office space, fast fibre internet, and proper power backup. Often with a separate guest room because you have visitors from your team or investors monthly.
-
-### Coworking + private office: $400
-
-Premium coworking membership plus the option of a private office a few days a week, or a private day office for specific weeks when you need to host calls or close deals without distraction.
-
-### Car (not scooter): $700
-
-Long-term rental of a car (Innova, HRV, or similar) plus driver if you don't want to drive in Bali traffic. Some founders skip the driver and just rent the car. A driver runs $400 to $600/month full-time.
-
-### Food: $1,200
-
-Daily restaurant meals or a part-time chef. Includes regular dinners hosting team or investors. Premium cafes, wine, and the occasional Michelin-style night out at one of Bali's high-end venues.
-
-### Health, gym, wellness: $500
-
-Premium international health insurance (this is the line item lean budgets skip), private trainer, regular massage, and proper preventative care.
-
-### Visa & legal: $300
-
-KITAS investor visa amortised, plus PT PMA company maintenance, accountant retainer, and legal buffer.
-
-### Phone, wifi, utilities: $250
-
-Two SIMs (one local, one international roaming for travel), enterprise-grade fibre, full villa utilities.
-
-### Social, travel, buffer: $1,150
-
-Regular international travel for board meetings, conferences, customer visits. Hosting investors when they visit. Networking dinners that are part of how you do business.
-
-**Senior operator total: ~$6,500+/month.** Many BSTC members in this bracket run between $7,000 and $10,000/month when international travel is in season.
-
-## What's missing from these budgets
-
-A few line items the public "cost of living in Bali" articles always skip:
-
-- **International health insurance.** Add $80 to $300/month depending on age and coverage. SafetyWing, Cigna Global, or IMG. Not optional for founders.
-- **Emergency medical evacuation.** A few hundred dollars a year. Bali medical care is good for routine issues, but for anything serious you fly to Singapore or Jakarta.
-- **Tax compliance.** If you're earning income in Indonesia or have a PT PMA, budget for an accountant. $100 to $300/month.
-- **Annual setup amortisation.** Visas, scooter deposits, villa deposits, furniture: factor in roughly $2,000 to $5,000 in year-one setup costs that don't show up in monthly numbers.
-- **Currency risk.** Rent and visa fees are often quoted in USD or pegged to it. Local food and transport are in IDR. A 5 to 10 percent IDR move year over year is normal.
-
-## A crowd-sourced cross-check from Numbeo
-
-For a second opinion that isn't from our community, [Numbeo's Bali page](https://www.numbeo.com/cost-of-living/in/Bali) (last updated 25 November 2026, checked 29 November 2026) estimates a single person's monthly costs at about Rp10,415,799, not counting rent. It lists a one-bedroom apartment at Rp17,129,325 a month in the city centre and Rp10,533,870 outside it. The page says it draws on 437 entries from the past 12 months from 16 contributors, so treat it as a rough guide. Its single-person figure leaves out rent and doesn't map onto the three budgets above, which include a villa, coworking, health and travel.
-
-## How Bali compares to other founder hubs
-
-Rough monthly comparisons for a comfortable founder lifestyle in 2026:
-
-| City | Monthly cost | Notes |
-|------|--------------|-------|
-| Bali (Canggu) | $3,500 | Best lifestyle-to-cost ratio |
-| Chiang Mai | $2,800 | Cheaper, fewer founders |
-| Lisbon | $4,500 | EU access, growing scene |
-| Mexico City | $3,800 | US time zones |
-| Singapore | $7,500 | Premium, infrastructure |
-| Dubai | $6,500 | Tax advantages, less community |
-| Austin | $6,000 | US tax burden on top |
-
-Bali wins on lifestyle per dollar and on density of serious founders working in English. It loses on infrastructure (occasional power cuts, traffic) and on direct flight access to the US.
-
-## How to pressure-test your own number
-
-The single most useful exercise: track every IDR you spend for the first 60 days, then annualise it. Most founders are off by 30 to 50 percent on their first month's estimate, almost always to the low side.
-
-A few rules of thumb from BSTC members:
-
-- **Whatever you think your villa will cost, add 20 percent.** Furnishing, deposits, and the AC bill always run higher than expected.
-- **Whatever you think you'll spend on food, add 30 percent.** Western cafes in Canggu add up faster than you think.
-- **Build a 15 percent buffer for the unexpected.** Scooter accidents, visa runs, dental work, and the friend who flies in unannounced.
-
-## Where to get real numbers
-
-The fastest way to get unfiltered, current numbers is to talk to founders who are already here. The BSTC community is full of operators willing to share exactly what they spend and where they spend it.
-
-- Join the [BSTC community](/community) and ask in the Telegram member chat
-- Come to the next [Networking Night](/events) and meet 60+ founders in person
-- Read our companion guides on [why founders are choosing Bali](/blog/why-bali-for-startups) and the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide)
+Joining [BSTC](/join?src=blog-cost-of-living-bali-founder-2026-budget) and attending its [founder events](/events) are free. Guests pay for their own food and drinks. A current event is a way to ask other builders how they price a workspace or plan a move, then check any suggestions against live quotes.
 
 ## Frequently asked questions
 
 ### How much does it cost to live in Bali per month in 2026?
-Most builders and remote workers spend between $1,800 and $6,500 a month depending on lifestyle. A lean budget is around $1,800, a comfortable budget around $3,500 (where most BSTC members sit), and a senior-operator budget $6,500+.
+
+There is no verified single monthly amount for every founder. Add current rent, workspace, food, transport, utilities, insurance and permit quotes for your own circumstances, plus a buffer.
 
 ### How much is rent for a villa in Bali?
-A studio or one-bedroom rented monthly direct from the owner runs around $600. A modern one-to-two-bedroom villa with a private pool in Canggu or Pererenan is around $1,400/month, and a 3-4 bedroom villa with staff can be $3,000+. Renting monthly direct is 40-60% cheaper than daily Airbnb rates.
+
+A villa price depends on location, size, dates, contract length and what is included. Get a written quote for the property you want. The crowdsourced apartment figure on this page is not a villa quote.
 
 ### Is Bali expensive for digital nomads and remote workers?
-No - Bali offers one of the best lifestyle-to-cost ratios of any founder hub. A comfortable lifestyle costs around $3,500/month, cheaper than Lisbon, Singapore, Dubai or major US cities, while offering a high density of other founders working in English.
+
+Compare your own total with other possible bases. Housing, workspace, insurance and travel can change the answer more than a single meal or cafe price.
 
 ### What is a realistic monthly budget for a founder living in Bali?
-Budget around $3,000-$4,000/month for a comfortable, productive setup with a private-pool villa, premium coworking, good food and a health/wellness buffer. Add international health insurance ($80-$300) and tax/accounting costs, which most cheap guides leave out.
 
-Bali is not the cheapest place in the world to build, but for the lifestyle, the community, and the productive environment, the math makes sense for thousands of founders in 2026. We'll see you here.
+Use a worksheet with recurring rent, utilities, food, transport, workspace and insurance. Add one-off deposits and any business, tax or visa costs separately, then check the total against your income and runway.
+
+### What is the average monthly cost of living in Bali?
+
+An average is not a reliable personal budget. A [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) updated 14 December 2026 listed one-bedroom apartment rent outside the city centre at about Rp10.67 million a month, before other costs. Get a quote for your own stay.
+
+### How much is a can of coke in Bali?
+
+The [crowdsourced Bali price page](https://www.numbeo.com/cost-of-living/in/Bali) updated 14 December 2026 listed a small restaurant soft drink at about Rp22,844. That is an indicative bottle price in a restaurant, not a fixed price for a can in a shop.
+
+### How far does $100 USD go in Indonesia?
+
+There is no reliable number of days without a current exchange rate and a spending plan. Convert at the rate you can actually get, then compare your accommodation, food and transport quotes in rupiah.
+
+### Can I live in Bali permanently?
+
+Your ability to stay depends on the current Indonesian immigration rules and the permit you qualify for. Check the [official immigration site](https://www.imigrasi.go.id/wna/daftar-visa-indonesia) and obtain qualified advice before planning a long stay.

@@ -2,234 +2,122 @@
 title: "Setting Up a PT PMA in Indonesia: The Real Founder Playbook (2026)"
 slug: pt-pma-indonesia-founder-playbook-2026
 date: "2026-04-14"
+updated: "2026-12-30"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
 readTime: "10 min"
 tags: ["PT PMA", "indonesia", "founders", "incorporation", "bali", "legal", "company setup"]
-excerpt: "The step-by-step playbook for foreign founders setting up an Indonesian PT PMA in 2026. Capital requirements, timelines, KBLI codes, the pitfalls that catch everyone, and when PT PMA is actually the right answer."
+excerpt: "A source-checked 2026 playbook for foreign founders setting up an Indonesian PT PMA: shareholders, capital, notary, OSS licensing, and when a PT PMA is a separate decision from a visa."
 faq:
   - question: "How do I set up a PT PMA in Indonesia?"
-    answer: "Check your KBLI codes and foreign ownership limits, prepare shareholders and capital, sign a notary deed, then register tax and licensing through OSS. Use a lawyer or setup agent. This is not legal advice. Check current rules with an adviser before you act."
+    answer: "Check your KBLI codes and foreign ownership limits, prepare at least two shareholders and the required capital, sign a notary deed, get Ministry of Law approval, register for a tax ID, then complete licensing through OSS. Use a lawyer or setup agent. This is not legal advice. Check current rules with an adviser before you act."
   - question: "Do I need a PT PMA to run an online business from Bali?"
-    answer: "Not always. This guide says a PT PMA makes sense when you have local operations, local customers, local hires, or need a KITAS sponsored by your own company. Many founders selling only to overseas customers do not set one up. Get advice for your situation."
+    answer: "Not always. A PT PMA is the usual Indonesian company for foreign ownership when you will operate, invoice or hire in Indonesia. A visa is a separate stay decision. Many founders selling only to overseas customers still need a matching stay permit. Get advice for your situation."
   - question: "How do I register a business in Bali as a foreigner?"
-    answer: "Foreign-owned businesses in Indonesia typically use a PT PMA. Check whether your activity is open to foreign ownership, then follow the setup steps in this guide with a lawyer or setup agent. Check current rules with an adviser. This is not legal advice."
+    answer: "Foreign-owned businesses in Indonesia typically use a PT PMA. Check whether your activity is open to foreign ownership, then follow the official company and OSS steps with a lawyer or setup agent. Check current rules with an adviser. This is not legal advice."
 seo:
-  title: "PT PMA Indonesia 2026: Complete Founder Setup Guide (Cost, Timeline, Process)"
-  description: "How to set up a PT PMA in Indonesia in 2026. Capital requirements, KBLI codes, the full step-by-step process, real costs, timelines, and when it's the right structure."
+  title: "PT PMA Indonesia 2026: Founder Setup Guide (Capital, OSS, Process)"
+  description: "How to set up a PT PMA in Indonesia in 2026: shareholders, paid-up capital, investment value, notary, tax ID and OSS licensing, checked against BKPM and OSS pages."
   keywords: ["PT PMA setup", "indonesia company registration", "PT PMA cost", "foreign company indonesia", "bali incorporation", "PT PMA timeline", "KBLI codes", "indonesia business license"]
 ---
 
 # Setting Up a PT PMA in Indonesia: The Real Founder Playbook (2026)
 
-A PT PMA (Penanaman Modal Asing) is the standard Indonesian limited liability company for foreign-owned businesses. Setting one up means checking whether your business activity is open to foreign ownership, preparing shareholders, capital and documents, signing a deed with an Indonesian notary, and registering through the OSS licensing system. This is not legal advice. Check current rules with an Indonesian corporate lawyer or a reputable setup agent before acting.
+A PT PMA is the Indonesian limited liability company used for foreign investment. BKPM's published procedures say you define the business activity, form the company, then obtain investment licences through OSS. This is not legal advice. Check current rules with an Indonesian corporate lawyer or a setup agent before acting.
 
-If you are seriously building a business in Indonesia, **PT PMA (Penanaman Modal Asing, foreign-owned limited liability company)** is the default legal structure. It lets you operate legally, hire Indonesian staff, open local bank accounts, sign contracts, and apply for work visas (KITAS).
+Sources checked 30 December 2026: [BKPM Sydney investment procedures](https://sydney.bkpm.go.id/invesment-procedures), [BKPM New York business guideline](https://newyork.bkpm.go.id/support/business-guideline), [BKPM New York licensing process](https://newyork.bkpm.go.id/online-single-submission), and [OSS](https://oss.go.id/).
 
-It is also slower, more expensive, and more paperwork-heavy than most founders expect. This guide is the honest playbook, written with input from BSTC members who have been through the process in the last 18 months.
+## What the official pages confirm
 
-This is not legal advice. Hire an Indonesian corporate lawyer or a reputable setup agent before acting on any of this. But this will give you the full picture so you know what to ask and what to budget for.
+- A PT PMA is formed under Law No. 40 of 2007 on limited liability companies.
+- It needs a minimum of 2 shareholders, who may be individuals or companies.
+- The company is set up by a notarial deed, then legalised through the Ministry of Law.
+- The company registers for a taxpayer ID (NPWP).
+- Business licensing runs through OSS, including the Business Identification Number (NIB) and any risk-based or supporting licences.
+- Foreign ownership follows Presidential Regulation 10 of 2021 as amended by Presidential Regulation 49 of 2021. Check the current KBLI list for your activity. This guide does not list ownership percentages for individual codes, because those lists change and need a live check.
 
-## TL;DR
+## Capital and investment value
 
-- **Total cost to set up:** $1,500 to $4,500 depending on agent and complexity
-- **Total timeline:** 6 to 10 weeks from start to fully operational
-- **Minimum paid-up capital:** IDR 2.5 billion (~USD $150K to $160K) since 2 October 2025, held in the company account for at least 12 months; the total investment plan must still exceed IDR 10 billion (see Step 2)
-- **Corporate tax rate:** 22 percent on net profit
-- **When PT PMA makes sense:** You have local operations, local customers, local hires, or need KITAS for yourself. If you don't, consider offshore structures instead (see our [Bali founder tax guide](/blog/bali-founder-tax-guide-2026)).
+BKPM's New York guideline, describing Minister of Investment and Downstream Industry / Head of BKPM Regulation No. 5 of 2025, states:
 
-## What PT PMA actually is
+- For a PT PMA, total investment must generally exceed IDR 10 billion, excluding land and buildings, for each five-digit KBLI at each project location.
+- A PT PMA must also have at least IDR 2.5 billion in paid-up capital.
+- That paid-up capital must remain in the company's bank account for at least 12 months, subject to the regulation's conditions.
+- Some sectors use different counting rules, including wholesale trade, food and beverage, and construction. Property, rental and accommodation businesses can count land and buildings towards the investment value when the investment is directly related to the permitted activity.
 
-PT PMA is the standard Indonesian legal entity for foreign-owned companies. It's a limited liability company where 1 percent to 100 percent of the shares can be held by foreign individuals or entities, depending on the business activity.
+BKPM Sydney's procedure page states the same headline figures: minimum investment IDR 10 billion and minimum paid-up capital IDR 2.5 billion.
 
-Key characteristics:
+Older OSS guidance for changing a domestic company to PMA status still refers to issued and paid-up capital of at least IDR 10 billion. Treat that as a reason to confirm the live OSS rule for your filing, not as a reason to ignore Regulation No. 5 of 2025.
 
-- **Separate legal entity** from its owners (limited liability)
-- **Can hire Indonesian employees** legally and provide BPJS (social security)
-- **Can sponsor KITAS work visas** for foreign directors and key staff
-- **Subject to Indonesian corporate tax** at 22 percent on net profit
-- **Reports to multiple authorities:** BKPM (investment board), tax office, social security, immigration
+This guide does not convert those rupiah amounts to US dollars. Exchange rates move, and the official pages state the requirement in rupiah.
 
-If you're used to setting up a Delaware LLC online in 10 minutes, recalibrate. PT PMA is a real company setup in a real emerging market. It takes weeks, not minutes.
+## The official setup sequence
 
-## The full step-by-step process
+### 1. Define the business activity
 
-### Step 1: Pick your KBLI codes (week 1)
+BKPM Sydney says to check the Indonesian Standard Industrial Classification (KBLI), confirm foreign ownership against the presidential regulations, and prepare the company name, domicile and capital structure. Government Regulation No. 43 of 2011 governs PT naming.
 
-KBLI (Klasifikasi Baku Lapangan Usaha) is Indonesia's business activity classification system. Every PT PMA must declare the specific KBLI codes it will operate under. This matters enormously because:
+Each extra KBLI can change the investment-value test. Choose codes that match the real activity, and confirm the current list with your adviser.
 
-- Some codes are **fully open** to foreign ownership (100 percent)
-- Some have **foreign ownership caps** (often 49 percent, 67 percent, or require local partners)
-- Some are **closed** to foreign investment entirely
-- The 2021 Positive Investment List expanded foreign-open sectors significantly, but every sector has specific rules
+### 2. Form the company
 
-**Examples of typical BSTC founder codes:**
-- 62011 (computer programming activities): 100 percent foreign ownership allowed
-- 62019 (other software activities): 100 percent allowed
-- 73100 (advertising activities): 100 percent allowed
-- 70209 (other management consulting): 100 percent allowed
-- 47919 (e-commerce retail): has restrictions, check current rules
+Prepare at least 2 shareholders, the directors and commissioners, identity documents, the proposed name and the registered details your notary requires. Sign the deed of establishment before an Indonesian notary. If a founder cannot sign in Indonesia, BKPM New York says execution may use a power of attorney, with legalisation or apostille as required.
 
-**The catch:** each KBLI code also has its own minimum capital requirement. Picking too many codes inflates your declared capital. Pick too few and you can't legally do what you want to do. Your setup agent should help you choose 2 to 5 codes that match your real activity without over-declaring.
+After the deed, the notary submits it through the Ministry of Law system. On approval, the company has legal-entity status. BKPM New York also notes beneficial-ownership disclosure under Minister of Law Regulation No. 2 of 2025.
 
-### Step 2: Prepare founders, shares, and capital (week 1 to 2)
+### 3. Tax ID and OSS licensing
 
-You need:
+Register for an NPWP. Then use OSS for the NIB and any further licences. BKPM's licensing pages describe risk levels:
 
-- **At least 2 shareholders** (can be individuals or entities, foreign or mixed)
-- **At least 1 director** (resident in Indonesia once KITAS is issued, but can be foreign)
-- **At least 1 commissioner** (can be foreign, no residency requirement)
-- **Passport copies** of all directors, commissioners, and shareholders
-- **Proposed company name** (with 2 to 3 backups, Indonesian spelling rules apply)
-- **Registered office address** (must be a commercial zoning, not residential)
+- Low risk: NIB
+- Medium-low risk: NIB and a standard certificate
+- Medium-high risk: NIB and a verified standard certificate
+- High risk: NIB and a business licence
 
-**Capital requirements in 2026:**
+Basic requirements can include land-use approval, environmental approval, and building approval where they apply. Quarterly investment activity reports (LKPM) are filed through OSS.
 
-*Updated 26 October 2026 with the sources below. Not legal advice.*
+### 4. Stay permits for foreign directors or investors
 
-The rules changed on **2 October 2025** under BKPM (Minister of Investment) Regulation No. 5 of 2025:
+A company registration is not a visa. If a foreign founder will stay and work in Indonesia, check the matching immigration category.
 
-- **Minimum paid-up capital: IDR 2.5 billion** (~USD $150K to $160K), down from IDR 10 billion (Article 26(10)).
-- **It stays in the company's bank account for at least 12 months** after it's deposited (Article 27(1)). You can still spend it on operating costs, assets and building, but you can't move it out.
-- **Total investment plan: still more than IDR 10 billion** (~USD $640K) per KBLI code and location, generally excluding land and buildings. Property, rental and accommodation businesses can count land and buildings towards it.
-- **Enforcement:** non-compliance can bring warnings, licence suspension or withdrawal of incentives (ASEAN Briefing).
-- **Existing companies:** a PT PMA already set up with IDR 10 billion stays compliant, and can apply to amend its capital down to IDR 2.5 billion (Emerhub).
+The E28A investor page requires share ownership of at least IDR 10 billion in the sponsoring company registered with BKPM. If the shares are below that amount and the person also holds a director or commissioner role, the page says to apply for a work visa that matches the role. See the [visa guide](/blog/indonesia-startup-visa-guide) and [E28A](https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E28A).
 
-Older advice, including earlier versions of this guide, described declaring paid-up capital on paper and wiring in only a small part. The 2025 rule ties the minimum to money held in the company account, so budget for depositing the full IDR 2.5 billion. Neither source states a deposit deadline, so confirm timing with your agent and lawyer.
+## Tax
 
-Sources (read 26 October 2026): [Emerhub, updated 20 Jun 2026](https://emerhub.com/news/indonesia-lowers-minimum-paid-up-capital-for-foreign-owned-companies/), [ASEAN Briefing, 6 Oct 2025](https://www.aseanbriefing.com/news/indonesia-lowers-paid-up-capital-for-foreign-investors-to-idr-2-5-billion/), [Withers](https://www.withersworldwide.com/en-gb/insight/read/indonesia-eases-foreign-capital-rules-key-takeaways-from-bkpm-regulation-no-5-of-2025).
+Directorate General of Taxes states that the corporate income tax rate for a domestic corporate taxpayer and a permanent establishment is 22 percent from tax year 2022, under Law No. 7 of 2021. Some companies can use a lower rate or a final regime if they meet the published conditions, including the IDR 4.8 billion turnover threshold for certain facilities. Sources: [Law No. 7 of 2021](https://pajak.go.id/sites/default/files/2021-12/Salinan%20UU%20Nomor%207%20Tahun%202021.pdf) and [DGT corporate taxpayer note](https://www.pajak.go.id/sites/default/files/2026-07/Aspek%20Perpajakan%20WP%20Baru%20Terdaftar%20%28Badan%20dan%20OP%29.pdf), checked 30 December 2026.
 
-### Step 3: Notarial deed and company incorporation (week 2 to 3)
+Personal tax residence is separate. See the 183-day rule in the [visa guide](/blog/indonesia-startup-visa-guide) and the [Bali founder tax guide](/blog/bali-founder-tax-guide-2026).
 
-Your agent or lawyer prepares the Articles of Association (Akta Pendirian), all founders sign at a notary (in person or via POA if outside Indonesia), and the Ministry of Law approves the company. You'll receive:
+## Costs and timelines
 
-- **Notarial deed** (Akta Pendirian)
-- **SK Kemenkumham** (Ministry of Law approval letter)
-- **NPWP** (corporate tax ID)
-- **NIB** (business identification number, the umbrella license)
+Official BKPM and OSS pages checked for this update do not publish setup-agent fees, notary fee ranges, virtual-office prices or a standard number of weeks. Those figures are omitted. Ask for written quotes, and confirm current government fees on the live portals.
 
-Timeline: typically 1 to 2 weeks if no document issues.
+## When a PT PMA is a separate decision
 
-### Step 4: Sector-specific licenses (week 3 to 5)
-
-Depending on your KBLI codes, you may need additional licenses:
-
-- **Standard Certification (SS)**: for low-risk activities (most tech, consulting, SaaS)
-- **OSS-RBA permits**: for medium-risk activities
-- **Sector-specific permits**: for fintech (OJK), healthcare, education, etc.
-
-Most software and consulting businesses only need the NIB. If you're in a regulated sector, budget an extra 4 to 8 weeks.
-
-### Step 5: Tax registration and bank accounts (week 5 to 7)
-
-- **Register for VAT (PKN)** if you expect turnover above IDR 4.8 billion/year
-- **Open corporate bank accounts:** BCA and Mandiri are worth asking first. Jenius often gets mentioned too, but its help pages verify identity with an Indonesian KTP and we couldn't confirm that it opens business accounts for foreign founders (checked 26 October 2026), so ask before you plan around it. Expect 2 to 4 weeks and multiple in-person visits. Our [banking guide for foreigners in Bali](/blog/banking-in-bali-for-foreigners) covers personal accounts.
-- **Set up BPJS Kesehatan and Ketenagakerjaan** (mandatory social security) once you hire employees
-
-### Step 6: KITAS for foreign directors (week 7 to 10)
-
-If you (as a foreign founder) will work for the PT PMA in Indonesia, you need a KITAS (work and residence permit). The PT PMA sponsors it.
-
-- **KITAS investor (E28A):** your shares must be worth at least IDR 10 billion **in your own name**, each applicant needs their own stake, and you serve as director or commissioner ([Emerhub](https://emerhub.com/bali/visas/investor-kitas/), read 26 Oct 2026). This is separate from the company's IDR 2.5 billion paid-up minimum; a minority of guides cite lower figures, so confirm with your agent.
-- **KITAS work (RPTKA-based):** for directors/employees. Requires the PT PMA to commit to local employment (typically 1 Indonesian hire per foreign KITAS).
-
-Timeline: 4 to 6 weeks from approval to hand on passport. Covered in detail in our [Indonesia startup visa guide](/blog/indonesia-startup-visa-guide).
-
-## Real costs in 2026
-
-From BSTC members who set up in the last 12 months:
-
-| Line item | Cost (USD) |
-|-----------|-----------|
-| Setup agent / lawyer (end-to-end package) | $1,500 - $3,500 |
-| Notary fees | $200 - $400 |
-| Registered office (virtual, annual) | $300 - $800 |
-| Domicile letter and zoning | $100 - $200 |
-| Tax consultant retainer (first 6 months) | $600 - $1,500 |
-| Bank account opening | $0 (but multiple trips needed) |
-| KITAS investor (per director) | $1,500 - $2,500 |
-| BPJS setup | $0 (ongoing contributions once hiring) |
-| **Total to operational** | **$4,200 - $9,100** |
-
-Ongoing costs:
-
-- **Annual accounting and tax filing:** $1,500 to $4,000/year depending on complexity
-- **Virtual office / registered address:** $300 to $800/year
-- **Annual compliance filings:** $500 to $1,000/year
-- **KITAS renewal:** $1,500 to $2,500/year per director
-
-## The pitfalls that catch everyone
-
-### 1. Picking the wrong KBLI codes
-
-Too few and you can't legally do what you need. Too many and your declared capital balloons. Agents sometimes over-declare KBLI codes to pad invoice totals. Push back. Ask for the minimum viable set of codes for your actual operations.
-
-### 2. Registered office in a residential zone
-
-Your registered office must be in a commercial zoning area. Using a villa address is a common rejection reason. Use a real commercial virtual office (dozens of providers in Canggu, Seminyak, Jakarta). Budget $300 to $800/year.
-
-### 3. Underestimating the bank account step
-
-Opening a corporate bank account in Indonesia as a foreign-owned company takes multiple in-person visits, a lot of paperwork, and often feels stuck. BCA is the most foreign-friendly mainstream bank. Budget 3 to 5 site visits and ~4 weeks.
-
-### 4. Hiring before BPJS and payroll are set up
-
-You cannot legally hire an Indonesian employee before BPJS Kesehatan and Ketenagakerjaan registration is complete. Doing it anyway (paying under the table) creates future liability when the employee eventually files for benefits.
-
-### 5. Ignoring the THR (13th-month bonus)
-
-Indonesian labour law requires a religious holiday bonus equal to one month's salary, paid before Eid. If you hire in, say, December and don't budget for the April THR, you have a compliance problem on top of a cashflow problem.
-
-### 6. Using a low-quality agent
-
-The difference between a good PT PMA setup agent and a bad one is enormous. Good agents (ILA Global Consulting, Emerhub, Permitindo, Bali Solo Legal, and several local firms with good reputations in the BSTC community) flag issues early and guide you through compliance. Bad agents disappear after you wire the money and leave you with half-completed documents.
-
-**How to pick:** get 3 quotes, ask each one which KBLI codes they recommend and why, and ask for 2 BSTC member references. Good agents will provide references immediately.
-
-## When PT PMA is NOT the right answer
-
-Setting up a PT PMA is the right move if:
-
-- You have or plan to have Indonesian operations (team, office, local revenue)
-- You need KITAS for yourself or co-founders
-- Your customers are Indonesian or SEA-based and want to invoice a local entity
-- You're hiring local employees
-
-It is probably **not** the right move if:
-
-- Your customers are global and you have no Indonesian-specific operations
-- You're a solo founder with no hires planned in the next 12 months
-- You want simple, clean tax residency (consider Singapore, Estonia, or UAE instead)
-- You just want a visa to live in Bali (look at Second Home Visa or investor visa into existing PT PMAs instead)
-
-Many BSTC members run global businesses through Singapore Pte Ltd or Delaware structures and use personal visas (B211A, Golden Visa, Second Home) to spend time in Bali. No PT PMA required.
+A PT PMA is the usual vehicle if the company will operate, invoice or hire in Indonesia. It is not required merely to attend events or to stay on a visit visa. If you sell only to overseas customers, you still need a stay permit that matches what you will do in Indonesia. Do not treat a visit visa as a work permit.
 
 ## What to do next
 
-1. **Clarify your answer to "why PT PMA?"** If the answer is vague, talk to an advisor before committing. An offshore structure plus a long-stay visa may serve you better.
-2. **Get 3 quotes** from reputable setup agents. The [BSTC member chat](/community) has vetted referrals.
-3. **Budget realistically:** $5K to $10K for year one including setup, compliance, and accountant. Plan for 2 to 3 months before you're fully operational.
-4. **Read the companion guides:** the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide) and the [Bali founder tax guide](/blog/bali-founder-tax-guide-2026) complete the picture.
-5. **Talk to 3 founders who have done it** before you sign anything. BSTC members who run PT PMAs are generally happy to share what they wish they'd known.
+1. Write down the activity, customers and whether anyone will be hired in Indonesia.
+2. Check the current KBLI and foreign-ownership rule for that activity.
+3. Confirm the live capital, paid-up capital and 12-month holding rule on BKPM and OSS pages.
+4. Get advice before signing a deed or applying for a stay permit.
+5. Read the [visa guide](/blog/indonesia-startup-visa-guide) and [tax guide](/blog/bali-founder-tax-guide-2026).
 
-Set up right, a PT PMA unlocks everything you need to build a real business in Indonesia: hiring, banking, visas, local credibility, and contracts. Set up wrong, it becomes a paperwork drag that distracts from the business itself.
+## Where to meet other founders
 
-Do it once, do it properly, then forget about it and go build.
-
-## Where to meet other founders who have done it
-
-BSTC runs free founder nights in Canggu where founders, operators and builders share practical experience. Join at [/join](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-inline). Related reading: [Bali founder tax guide](/blog/bali-founder-tax-guide-2026), [Indonesia visa guide](/blog/indonesia-startup-visa-guide), [hiring developers in Indonesia](/blog/hiring-developers-indonesia-founders-guide-2026) and [banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners).
+BSTC runs free founder nights in Canggu. Join at [/join](/join?src=blog-pt-pma-indonesia-founder-playbook-2026-inline). Related reading: [Bali founder tax guide](/blog/bali-founder-tax-guide-2026), [Indonesia visa guide](/blog/indonesia-startup-visa-guide), [hiring developers in Indonesia](/blog/hiring-developers-indonesia-founders-guide-2026) and [banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners).
 
 ## Frequently asked questions
 
 ### How do I set up a PT PMA in Indonesia?
-Check your KBLI codes and foreign ownership limits, prepare shareholders and capital, sign a notary deed, then register tax and licensing through OSS. Use a lawyer or setup agent. This is not legal advice. Check current rules with an adviser before you act.
+Check your KBLI codes and foreign ownership limits, prepare at least two shareholders and the required capital, sign a notary deed, get Ministry of Law approval, register for a tax ID, then complete licensing through OSS. Use a lawyer or setup agent. This is not legal advice. Check current rules with an adviser before you act.
 
 ### Do I need a PT PMA to run an online business from Bali?
-Not always. This guide says a PT PMA makes sense when you have local operations, local customers, local hires, or need a KITAS sponsored by your own company. Many founders selling only to overseas customers do not set one up. Get advice for your situation.
+Not always. A PT PMA is the usual Indonesian company for foreign ownership when you will operate, invoice or hire in Indonesia. A visa is a separate stay decision. Many founders selling only to overseas customers still need a matching stay permit. Get advice for your situation.
 
 ### How do I register a business in Bali as a foreigner?
-Foreign-owned businesses in Indonesia typically use a PT PMA. Check whether your activity is open to foreign ownership, then follow the setup steps in this guide with a lawyer or setup agent. Check current rules with an adviser. This is not legal advice.
+Foreign-owned businesses in Indonesia typically use a PT PMA. Check whether your activity is open to foreign ownership, then follow the official company and OSS steps with a lawyer or setup agent. Check current rules with an adviser. This is not legal advice.
 
 Check current rules with an adviser before you act. Figures and steps in this guide can change.

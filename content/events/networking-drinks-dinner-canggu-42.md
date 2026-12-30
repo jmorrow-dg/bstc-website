@@ -41,4 +41,4 @@ Our 42nd Community Networking Dinner/Drinks Event, 6:30 pm on Thursday 11 Februa
 
 Hosted at Yema Kitchen, Canggu · Moderated by Bali Start-Up & Tech Community.
 
-Free entry. [RSVP on Luma](https://luma.com/h18isps4?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-website) for the community chat and a free member profile.
+Free entry. [RSVP on Luma](https://luma.com/h18isps4?utm_source=website), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-networking-drinks-dinner-canggu-42-body) for the community chat and a free member profile.

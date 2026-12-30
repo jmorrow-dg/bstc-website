@@ -1,13 +1,15 @@
 // Ported (minimal subset) from src/lib/event-status.ts on draft PR #6
 // (codex/bstc-community-rollout-20261010). Event state is derived from the
-// Bali calendar date so past events never render as "Upcoming", even when a
-// frontmatter `status: upcoming` was never flipped.
+// Bali calendar date and verified finish time so elapsed events never render
+// as "Upcoming", even when frontmatter `status: upcoming` was never flipped.
 
 export const EVENT_TIME_ZONE = "Asia/Makassar";
 
 type EventSchedule = {
   date: string;
   status?: string;
+  time?: string;
+  endTime?: string;
 };
 
 export type EventState = "upcoming" | "past" | "unavailable";
@@ -44,6 +46,22 @@ export function getEventState(
 
   // An elapsed date is historical; it does not prove that the event took place.
   if (event.status === "completed" || event.date < today) return "past";
+
+  // Only a sourced, valid finish time after the start can close a night on
+  // its Bali date. An unknown finish time stays open until the next day.
+  const clock = /^([01]\d|2[0-3]):[0-5]\d$/;
+  if (
+    event.date === today &&
+    event.time &&
+    event.endTime &&
+    clock.test(event.time) &&
+    clock.test(event.endTime) &&
+    event.endTime > event.time
+  ) {
+    const endAt = Date.parse(`${event.date}T${event.endTime}:00+08:00`);
+    if (!Number.isNaN(endAt) && now.getTime() >= endAt) return "past";
+  }
+
   return event.status === "upcoming" ? "upcoming" : "unavailable";
 }
 

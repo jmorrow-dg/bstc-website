@@ -1,184 +1,135 @@
 ---
-title: "The Bali Founder's Tax Guide: Residency, Structures, and Staying Compliant (2026)"
+title: "Bali Founder Tax Guide: Residency Questions (2026)"
 slug: bali-founder-tax-guide-2026
 date: "2026-04-09"
+updated: "2026-12-16"
 author: Josh Morrow
-authorRole: Founder, BSTC
+authorRole: Co-founder, BSTC
 category: guide
-readTime: "11 min"
+readTime: "7 min"
 tags: ["bali", "tax", "founders", "indonesia", "residency", "PT PMA", "compliance"]
-excerpt: "The honest, founder-written guide to tax in Bali in 2026. Indonesian tax residency rules, the structures BSTC members actually use, the NHR-replacement options, and the mistakes that get expensive."
+excerpt: "A source-led checklist of Indonesian tax-residency, company-management and cross-border questions for founders to take to qualified advisers."
+keyTakeaways:
+  - "Indonesia's tax authority lists residence, presence for more than 183 days in 12 months and intention to reside as domestic tax-subject tests."
+  - "A visa label or a short stay alone does not settle a founder's tax position."
+  - "The tax authority also discusses where a company is established or managed; an offshore registration alone does not settle the company question."
+  - "Get country-specific advice before choosing an entity, claiming a treaty benefit or estimating tax."
+faq:
+  - question: "Does a Bali visa decide my Indonesian tax residency?"
+    answer: "No. Indonesia's tax authority describes residence, physical presence and intention tests for domestic tax-subject status. Ask a qualified Indonesian tax adviser to assess your facts and any applicable treaty."
+  - question: "How does the 183-day test work in Indonesia?"
+    answer: "Indonesia's tax authority says presence for more than 183 days in a 12-month period is one domestic tax-subject test. Residence or intention to reside can matter too, so counting days alone is not a complete assessment."
+  - question: "Does setting up a PT PMA settle a founder's personal tax position?"
+    answer: "No. Company tax, personal tax residency and immigration permission are separate questions. Obtain advice on the company and your individual position before choosing a structure."
+  - question: "Does registering an agency offshore avoid Indonesian tax?"
+    answer: "Registration alone does not answer the question. The Indonesian tax authority's domestic-subject guidance discusses where a body is established or domiciled, including its management and control. Ask advisers in every relevant country to assess your actual operations."
 seo:
-  title: "Bali Founder Tax Guide 2026: Indonesian Residency, PT PMA, Compliance"
-  description: "How founders living in Bali handle tax in 2026. Indonesian tax residency, PT PMA, offshore structures, US/UK/EU founder considerations, and what to actually do."
-  keywords: ["bali tax founder", "indonesia tax residency", "PT PMA tax", "expat tax bali", "indonesia 183 day rule", "founder tax indonesia", "bali tax 2026", "offshore structure bali"]
+  title: "Bali Founder Tax Guide: Residency Questions (2026)"
+  description: "Indonesia's tax-residency tests and company-management questions for Bali founders, with official sources and a checklist for qualified advisers."
+  keywords: ["bali tax founder", "indonesia tax residency", "PT PMA tax", "expat tax bali", "indonesia 183 day rule", "founder tax indonesia", "bali tax 2026"]
 ---
 
-# The Bali Founder's Tax Guide: Residency, Structures, and Staying Compliant (2026)
+**A Bali founder's visa does not by itself decide Indonesian tax residence.** In guidance published 26 November 2026, [Indonesia's tax authority](https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) described domestic tax-subject tests that include living in Indonesia, being present for **more than 183 days in a 12-month period**, or intending to reside there during a tax year (checked 14 December 2026). One threshold does not replace the other tests or any relevant treaty assessment.
 
-This is the question every founder asks within their first month in Bali: **how does tax actually work here, and what do I need to do?**
-
-The honest answer is that it depends on five things: where you're a citizen, where you're earning income, how long you spend in Indonesia each year, what entities you operate through, and how clean you want your structure to be in five years when you sell or raise. Get any of those wrong and you create a future problem you don't need.
-
-This guide is written from the perspective of founders in the BSTC community who have actually navigated this. It is not legal or tax advice. Hire a real advisor in your home jurisdiction and a real Indonesian tax professional before making decisions. But this will give you the lay of the land so you know what to ask.
+This guide helps you prepare facts and questions for qualified Indonesian and home-country tax advisers. It cannot calculate what you owe or recommend an entity for your circumstances. Keep the [living-cost budget](/blog/cost-of-living-bali-founder-2026) separate from business and tax decisions. For a three-country comparison, read the [Indonesia, Singapore and Thailand residency playbook](/blog/tax-residency-indonesia-singapore-thailand-founders-2026).
 
 ## TL;DR
 
-- **Indonesia's 183-day rule:** Spend more than 183 days in Indonesia in any 12-month rolling window and you become an Indonesian tax resident, taxed on **worldwide income**. This is the single biggest trap.
-- **Most BSTC founders structure to avoid Indonesian tax residency** unless they have a specific reason to be one (e.g. running a PT PMA with local revenue).
-- **Common structures:** Singapore Pte Ltd, US Delaware C-corp or LLC, Estonia e-Residency OÜ, UAE free zone, BVI / Cayman holding. Each has tradeoffs.
-- **Indonesia's Golden Visa and Second Home Visa** give long stays without automatic tax residency, but the 183-day rule still applies regardless of visa type.
-- **The expensive mistakes:** assuming "I'm not earning IDR so Indonesia doesn't care" (wrong), letting your home country quietly assume you're still tax resident there (often expensive), and waiting until exit to clean it up (always more expensive).
+- Log all travel dates across the relevant 12-month periods and keep supporting records.
+- Ask about residence and intention as well as physical presence; a visa label is a separate matter.
+- Map where company decisions, contracts and work actually happen before relying on an overseas registration.
+- Seek written advice in each relevant country before estimating tax or using a treaty.
 
-## How Indonesian tax residency actually works
+## The official residency tests to discuss
 
-Indonesian tax residency is not based on visa type. It is based on three tests, any one of which makes you a tax resident:
+The [tax-authority explainer](https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) describes residence, presence and intention as separate ways an individual may be treated as a domestic tax subject. It says a part-day counts as a full day when assessing the presence test. Record your dates accurately, but do not treat a day count below the threshold as an automatic exemption.
 
-1. **You spend more than 183 days in Indonesia within any 12-month period.**
-2. **You reside in Indonesia with the intention to stay.**
-3. **You have your "centre of vital interests" in Indonesia** (family, primary economic ties, primary home).
+Ask an adviser when the relevant period begins for your facts, how residence and intention are assessed, what income or assets must be reported, and whether a tax treaty affects the result. If you have ties to another country, get advice there as well. Keep the written advice with your travel and company records.
 
-The law's own wording, checked 29 November 2026 on the [Audit Board of Indonesia's legal database](https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023): Article 2 of the Income Tax Law, as Law No. 6 of 2023 last rewrote it, makes a foreign national a domestic taxpayer if they live in Indonesia, are in Indonesia for more than 183 days in 12 months, or are there during a tax year intending to live there. A foreign national who is there 183 days or fewer in 12 months is a foreign taxpayer.
+## Keep a useful presence record
 
-If you trip any of these, you are an Indonesian tax resident and Indonesia taxes your **worldwide income** at progressive rates topping out at 35 percent on income above IDR 5 billion (~USD $315,000).
+The official guidance counts more than 183 days in a 12-month period and says a part-day counts as a full day for this test. A calendar-year total alone may therefore miss the relevant window. Keep a dated travel log with arrivals, departures and the documents that support them, such as passport stamps, tickets and accommodation records. Ask your adviser how to treat a disputed or incomplete record; do not guess a date to make the total fit a preferred outcome.
 
-The 183-day test is the one most foreign founders trip without realising. It's a rolling 12-month window, not a calendar year. If you arrive in Bali in March and stay through October, you've already crossed it. Visa type does not matter. Tourist visa, KITAS, Golden Visa, all the same. The immigration system and the tax system run on different tracks.
+Add a note about facts that may bear on residence or intention, such as a long lease, family move or the location of normal work. The [tax authority's current regulation page](https://www.pajak.go.id/id/peraturan/Ar1PvQwleX-per-23-pj-2025) sets out the residence, presence and intention criteria. Use those criteria to frame questions for an adviser; they do not resolve a founder's case by themselves.
 
-### What "worldwide income" actually means
+Review the log before a long stay, a company change or a return trip. If another country may also claim you as a resident, ask advisers to examine both systems and any treaty in the right order. The number of days is evidence, not a universal “tax-free Bali” rule.
 
-If you become an Indonesian tax resident and you operate a Singapore Pte Ltd or a Delaware LLC with no Indonesian operations, Indonesia still expects you to declare and pay tax on the income you draw from those entities (salary, dividends, distributions). They credit foreign taxes paid under double tax treaties, but the net effect is that you owe Indonesia the difference up to Indonesian rates.
+## A company has its own question
 
-The law makes one exception for foreign nationals, checked 29 November 2026 on the [Audit Board of Indonesia's legal database](https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021). Under Article 4 of the Income Tax Law, as Law No. 7 of 2021 rewrote it, a foreign national with expertise recognised under Indonesian rules is taxed only on income from Indonesia for their first four tax years as a resident, unless they use a tax treaty for their foreign income. Pay for work done in Indonesia still counts as income from Indonesia, even when it's paid abroad. Ask an Indonesian tax professional whether your expertise qualifies before you rely on it.
+The same tax-authority guidance discusses bodies established or domiciled in Indonesia and refers to the place of management and control, where strategic investment or operating decisions are made. Registering a company elsewhere does not, by itself, answer where it is managed or taxed. A founder who directs an overseas company while living in Bali should ask advisers in both jurisdictions about management, permanent establishment, payroll, transfer pricing and reporting as relevant.
 
-This is why almost every BSTC founder we know who plans to be in Bali long-term either:
+The [PT PMA guide](/blog/pt-pma-indonesia-founder-playbook-2026) explains questions for an Indonesian company. It does not decide whether one is needed for a particular founder. The [visa guide](/blog/indonesia-startup-visa-guide) addresses permission to stay and work, which is a separate assessment.
 
-- Stays under 183 days per year (uses Bali as a base, not a residence), or
-- Becomes a tax resident deliberately and structures around it, or
-- Picks a different country to be tax resident in (Singapore, UAE, Cyprus, Malta, Portugal, Estonia)
+For a company discussion, draw a simple map of who signs client agreements, where strategic decisions are recorded, where staff perform work and where payments flow. An overseas bank account or registration certificate answers only part of that picture. Bring the map to both Indonesian and other relevant advisers before acting on a claim that the business is “offshore.” If the actual arrangement changes, ask whether the earlier advice still applies.
 
-There is no fourth option that's clean.
+Keep advice tied to its assumptions. A written opinion about a solo founder working for foreign clients may no longer cover local employees, an Indonesian customer contract or a new director. Note the date and facts used so the next review is a real update, not a fresh guess.
 
-## The structures BSTC founders actually use
+## Four founder situations to map before choosing an entity
 
-Five structures cover ~95 percent of what founders in the community run.
+The older edition suggested a preferred company structure for each founder profile without the facts needed for tax advice. These situations are useful as preparation, provided the answer stays open until qualified advisers examine the real arrangement.
 
-### 1. Singapore Pte Ltd
+**A solo founder serving customers outside Indonesia.** List where you live, how long you stay, where you do the work, who signs each contract and where payments arrive. Ask an Indonesian adviser and an adviser in the company's jurisdiction whether your actual presence or management affects the personal or company position. A foreign customer address does not answer those questions on its own.
 
-The most common structure for founders selling to global customers from Bali. Singapore has a flat 17 percent corporate tax (with effective rates often lower for small companies), no capital gains tax, strong banking, and a deep founder ecosystem.
+**An agency founder adding Indonesian customers or staff.** Draw separate paths for customer contracts, employees or contractors, payroll and local service delivery. Ask which entity and work permissions fit each activity, and whether the earlier tax advice assumed foreign customers only. The [agency operations guide](/blog/running-an-agency-from-bali) keeps the immigration, hiring and client questions separate.
 
-**Best for:** B2B SaaS, agencies, AI products, anyone selling globally. Works particularly well if you're not US-based, since the US has additional reporting requirements that complicate non-US entities for US persons.
+**A funded founder with an overseas company.** Bring formation documents, board minutes, investor agreements, decision records and the location of each director's work to an adviser. Ask which company bears the product's costs and revenue, where management decisions occur, and what a move to Bali changes. Funding or an overseas registration does not automatically determine the founder's residence or the company's Indonesian obligations.
 
-**Setup cost:** $1,500 to $3,500 via a local agent. Maintenance ~$2,000/year.
+**A founder building a long-term Indonesia operation.** Describe the proposed local customers, team, premises, management and visa activity before selecting a company route. The [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) gives an entity checklist, but personal tax residence and work permission still need their own advice. Revisit the advice as operations, directors and ownership change.
 
-**Watch out for:** Singapore requires substance (a local director, real operations, real meetings). Buying a "Singapore company in a box" with no substance is a long-term audit risk.
+These are question sets, not tax categories or recommendations. A founder can move between them during a year, which is why each written opinion needs a date and an accurate fact pattern.
 
-### 2. US Delaware C-corp or LLC
+## Documents that do not settle the answer alone
 
-Best if your customers are primarily in the US or you intend to fundraise from US VCs.
+- **A visa approval** permits only the activities in its terms; it does not replace the tax authority's residence tests.
+- **A registration certificate** records where an entity was formed; it does not show where all management and work occur.
+- **A bank statement** shows an account and payments; it does not establish where services were performed or decisions made.
+- **A travel-day total** helps with the presence test; it does not rule out residence or intention tests.
+- **An old adviser letter** depends on its stated assumptions; it may need updating after a move, new customers or a hire.
 
-**Delaware C-corp** is the standard if you plan to raise institutional money. Pre-seed and seed VCs almost universally invest into Delaware C-corps via SAFEs or priced rounds.
+Keep these documents because they are evidence. Ask advisers to explain how each is weighed with the rest of the record, including any relevant treaty. Do not choose an entity by copying a founder whose home country, clients and work are different from yours.
 
-**Delaware LLC** is fine if you're bootstrapped and revenue-generating. Pass-through taxation, simple structure, low overhead.
+## Facts to bring to an adviser
 
-**Best for:** US-customer-facing startups, fundraising plans, ecommerce.
+| Record | Why it matters to the discussion |
+|---|---|
+| Passport and travel dates | Evidence of presence in each country over the relevant periods |
+| Homes, family and personal ties | Facts that may bear on residence and treaty analysis |
+| Contracts and payment flows | Who pays for work, where customers are and which entity signs |
+| Company formation and decision records | Where the entity is formed and where key management decisions occur |
+| Work and visa activities | What you actually do while in Indonesia, beyond the label on a permit |
+| Existing filings and advice | What positions have already been taken in each jurisdiction |
 
-**Watch out for:** US tax obligations follow US persons everywhere. If you're a US citizen or green card holder, you owe US taxes on worldwide income regardless of where you live. Bali, Singapore, Mars, doesn't matter. Talk to a US international tax specialist (not a generic accountant).
+Do not publish private tax records in a community chat. Share sensitive documents only with a qualified adviser through a suitable channel.
 
-### 3. Estonia e-Residency OÜ
+## Questions to ask before choosing a structure
 
-Estonia's digital residency program lets you incorporate and run an Estonian company entirely online, with corporate tax only on distributed profits (0 percent on retained earnings).
+1. Which Indonesian domestic tax-subject tests could apply to me, and when?
+2. Which other country may consider me resident, and is a treaty relevant?
+3. How will my actual work and company management affect the entity's position?
+4. What payroll, reporting or registration duties arise from employees or local clients?
+5. What records should I keep, and when do I need to file or review the advice?
+6. Which assumptions in the advice would change if I move, hire or raise capital?
 
-**Best for:** Solo founders and small teams, digital products, founders not yet at scale, founders who value simplicity.
+Get written, current advice before relying on a projected rate, a visa category or a forum example. Tax rules and interpretations can change; the official source above was checked 14 December 2026.
 
-**Setup cost:** ~€500 to set up plus ~€1,500/year for accounting and reporting.
+## Related founder decisions
 
-**Watch out for:** Estonia is great for the operational simplicity but the substance question matters here too. If you run the company entirely from Bali with no Estonian presence, your home country (or Indonesia) may argue the company is effectively managed and controlled from elsewhere.
+A tax assessment should be made alongside your immigration and company plans. Read the [Indonesian visa guide](/blog/indonesia-startup-visa-guide), [PT PMA playbook](/blog/pt-pma-indonesia-founder-playbook-2026) and [banking guide](/blog/banking-in-bali-for-foreigners) for separate question lists. If you want to meet founders who can describe the questions they took to advisers, [join BSTC](/join?src=blog-bali-founder-tax-guide-2026-advisers) and check the [current events](/events). Joining and event attendance are free; guests pay for food and drinks.
 
-### 4. UAE Free Zone (Dubai)
+## Frequently asked questions about founder tax in Bali
 
-The UAE introduced a 9 percent corporate tax in 2023 but it still has zero personal income tax and remains an attractive structure for founders willing to spend real time there.
+### Does a Bali visa decide my Indonesian tax residency?
 
-**Best for:** Founders willing to establish actual UAE residency and substance, often as the primary tax residency rather than Indonesia.
+No. Indonesia's tax authority describes residence, physical presence and intention tests for domestic tax-subject status. Ask a qualified Indonesian tax adviser to assess your facts and any applicable treaty.
 
-**Setup cost:** $5,000 to $15,000 depending on free zone and visa.
+### How does the 183-day test work in Indonesia?
 
-**Watch out for:** Real substance is now required. The UAE has tightened economic substance regulations and added corporate tax. The "I have a UAE company but I live in Bali" structure is much weaker than it was three years ago.
+Indonesia's tax authority says presence for more than 183 days in a 12-month period is one domestic tax-subject test. Residence or intention to reside can matter too, so counting days alone is not a complete assessment.
 
-### 5. PT PMA (Indonesian foreign-owned company)
+### Does setting up a PT PMA settle a founder's personal tax position?
 
-If you have actual Indonesian operations (a team, an office, local revenue, local customers), incorporating an Indonesian PT PMA is the right answer. You pay Indonesian corporate tax (22 percent flat) on Indonesian-sourced income and become a real local business.
+No. Company tax, personal tax residency and immigration permission are separate questions. Obtain advice on the company and your individual position before choosing a structure.
 
-**Best for:** Founders building businesses with local Indonesian operations, hiring locally, or generating Indonesian revenue.
+### Does registering an agency offshore avoid Indonesian tax?
 
-**Setup cost:** $1,500 to $4,000.
-
-**Watch out for:** Operating a PT PMA generally requires you to hold a KITAS (work visa), which makes you a tax resident in Indonesia. This is fine if it's your structure, but it has to be deliberate. We covered this in our [Indonesia startup visa guide](/blog/indonesia-startup-visa-guide).
-
-## The four common founder profiles
-
-Real BSTC examples (anonymised). These are not legal recommendations. They're descriptions of what founders in the community actually do.
-
-### Profile 1: The bootstrapped global SaaS founder
-
-- Citizen of: EU country with reasonable exit
-- Customers: Global, mostly US and EU
-- Structure: Estonia OÜ for the company, personal tax residency in a low-tax EU jurisdiction (Cyprus, Malta, sometimes Bulgaria)
-- Bali presence: 5 to 6 months a year, well under the 183-day threshold
-- Annual tax cost: ~10 to 15 percent effective
-
-**Why it works:** No Indonesian tax exposure. EU residency gives Schengen access. Estonia OÜ is cheap and simple to operate.
-
-### Profile 2: The US founder running an AI agency
-
-- Citizen of: USA
-- Customers: Mostly US enterprises
-- Structure: Delaware LLC (or S-corp), files US taxes on worldwide income, claims Foreign Earned Income Exclusion (FEIE) on a portion of personal salary, uses housing exclusion
-- Bali presence: 7 to 9 months a year (so they trip the Indonesian 183-day rule)
-- Bali tax: Files in Indonesia as a resident, claims foreign tax credit for US taxes paid, net additional tax is small but compliance overhead is real
-
-**Why it works:** US persons can't escape US tax obligations regardless of where they live. The structure embraces this and uses the FEIE to reduce US tax on the first ~$130,000 of foreign-earned income.
-
-### Profile 3: The funded startup founder (raised seed round)
-
-- Citizen of: UK
-- Customers: Global B2B SaaS
-- Structure: Delaware C-corp (raised from US VCs), personally a UK non-domiciled tax resident or recent expatriation, salary paid through a UK or Singapore arrangement
-- Bali presence: 3 to 5 months a year only (deliberately under 183 days)
-- Annual tax cost: Depends heavily on UK domicile status, often 15 to 25 percent effective
-
-**Why it works:** The Delaware C-corp is required by US VCs. The personal tax residency stays in a clean, treaty-friendly jurisdiction. Bali is a base, not a home.
-
-### Profile 4: The full-commitment Indonesia founder
-
-- Citizen of: Australia
-- Customers: Indonesian and SEA businesses
-- Structure: Indonesian PT PMA, KITAS investor visa, full Indonesian tax residency
-- Bali presence: Year-round
-- Annual tax cost: Indonesian personal income tax + 22 percent corporate tax on PT PMA profits
-
-**Why it works:** Indonesia is the primary market. There's no point pretending otherwise. The structure embraces full Indonesian compliance and the founder benefits from local credibility, banking access, and the ability to hire and operate locally without friction.
-
-## The five most expensive mistakes
-
-1. **Assuming "I don't earn IDR so Indonesia doesn't care."** Wrong. Indonesian tax residency is about your physical presence and economic centre, not about where the money is paid. Crossing 183 days exposes worldwide income.
-2. **Letting your home country quietly assume you're still resident.** If you moved out of the UK, Canada, Australia, Germany, or France, you have to actively establish non-residency. Most countries presume continued residency unless you affirmatively prove otherwise. Founders who skip this step get audited years later for unpaid taxes.
-3. **Operating a "Singapore company" with zero substance.** Singapore enforces substance now. If your company has no local director time, no local meetings, no local activity, you may be challenged on tax residency or transfer pricing.
-4. **Waiting until exit to clean it up.** When you sell your company, the lawyers will diligence every entity in your structure. Sloppy historical compliance becomes either a price haircut, an indemnity holdback, or a deal-breaker. The cleanup cost at exit is always 5 to 20 times what it would have cost to do correctly from day one.
-5. **Trusting forum advice over professional advice.** The cost of a good international tax advisor for a one-hour consultation is $300 to $800. The cost of getting it wrong is six figures. The math is not subtle.
-
-## What to actually do
-
-1. **Track your days in Indonesia precisely.** Use a simple spreadsheet or an app like Pebbles. Know exactly where you stand against the 183-day threshold at all times.
-2. **Pick a tax residency deliberately.** Don't drift into Indonesian residency by accident. Either commit to it or structure to avoid it.
-3. **Establish non-residency in your home country if you've left.** Get the paperwork done. File the exit return. Get the certificate.
-4. **Pick a structure that matches your customers and your fundraising plans.** Not the cheapest one, the right one.
-5. **Hire a tax advisor in your home country and an Indonesian tax advisor.** Yes, both. They will not talk to each other unless you make them.
-6. **Document your substance.** Keep records of where you work, where you hold meetings, where you make decisions. If you're ever challenged, this is the difference between a clean answer and an expensive one.
-
-## Where to get real help
-
-- Talk to other founders in the BSTC community who have already navigated this. The [Telegram member chat](/community) is the fastest way to get warm referrals to trusted Indonesian tax advisors and international tax specialists.
-- Read our companion guides on the [Indonesia startup visa setup](/blog/indonesia-startup-visa-guide) and the [hiring developers in Indonesia playbook](/blog/hiring-developers-indonesia-founders-guide-2026).
-- Come to the next [Builder Session](/events) where founder tax structuring is a topic that comes up regularly.
-
-This is the area where most founders look back and wish they'd spent two days and a few thousand dollars early on. Don't be one of them. Get the structure right, then forget about it and go build.
+Registration alone does not answer the question. The [Indonesian tax authority's domestic-subject guidance](https://www.pajak.go.id/id/edukasi-pajak/sumber-belajar-pajak/per-23-tahun-2025-penentuan-subjek-pajak-dalam-negeri-spdn-dan-subjek-pajak-luar-negeri-spln-20261103) discusses where a body is established or domiciled, including its management and control. Ask advisers in every relevant country to assess your actual operations.

@@ -30,8 +30,6 @@ faq:
     answer: "In Canggu, BSTC runs How I AI at Seoul Soul Project, 6 to 9pm, free, and Networking Drinks & Dinner at Yema Kitchen. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. Coworking spaces are where the follow-up coffees happen."
 ---
 
-# New to Bali? The first-week checklist for remote entrepreneurs (2026)
-
 Your first week in Bali comes down to five jobs: arrive on the right visa, get through the airport with the arrival card and tourist levy done, get a working phone and a legal way to get around, set up money that doesn't bleed fees, and get into a room with people building what you're building. This moving to Bali checklist puts those jobs in order, with every rule and fee linked to the page we checked it on (26 October 2026). It's for SaaS founders, agency owners, ecom operators, freelancers turning into businesses and creators with products, not just startup founders.
 
 Rules here change often, sometimes with little notice. This guide isn't legal, tax or immigration advice; for that, start with our [visa guide](/blog/indonesia-startup-visa-guide) and [tax guide](/blog/bali-founder-tax-guide-2026), then talk to a licensed agent or adviser.
@@ -172,7 +170,7 @@ The fastest way to know people is to go to the same weekly event two or three ti
 | Wednesday 3 Feb 2027, 6 to 9pm | How I AI Edition 29 (BSTC) | Seoul Soul Project, Canggu | Free |
 | Thursday 11 Feb 2027, 6:30pm | Networking Drinks & Dinner #42 (BSTC) | Yema Kitchen, Canggu | Free entry |
 
-Bali Startup & Tech (BSTC) is a founder-led community for startup founders, builders and tech people in Bali, with 2,700+ on Meetup (25 Oct 2026). RSVP on the [events page](/events), and [sign up](/join?src=blog-new-to-bali-first-week-checklist-inline) before you land so you can say hello in the community chat. For a day-by-day plan see [how to meet founders in Bali](/blog/meet-founders-in-bali), and for every other group, [startup and tech communities in Bali](/blog/tech-communities-in-bali).
+Bali Startup & Tech (BSTC) is a founder-led community for startup founders, builders and tech people in Bali. Its approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). RSVP on the [events page](/events), and [sign up](/join?src=blog-new-to-bali-first-week-checklist-inline) before you land so you can say hello in the community chat. For a day-by-day plan see [how to meet founders in Bali](/blog/meet-founders-in-bali), and for every other group, [startup and tech communities in Bali](/blog/tech-communities-in-bali).
 
 ## Weeks two to four
 
@@ -217,4 +215,4 @@ In Canggu, BSTC runs How I AI at Seoul Soul Project, 6 to 9pm, free, and Network
 
 ## Join BSTC before you land
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-new-to-bali-first-week-checklist-inline). The Telegram community link arrives straight after you sign up, so you can ask your first-week questions before your first Wednesday. Free events are on the [events page](/events).
+Sign up at [balistartupandtech.com/join](/join?src=blog-new-to-bali-first-week-checklist-closing). The Telegram community link arrives straight after you sign up, so you can ask your first-week questions before your first Wednesday. Free events are on the [events page](/events).

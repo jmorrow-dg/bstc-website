@@ -30,8 +30,6 @@ faq:
     answer: "BSTC's free events in Canggu: How I AI at Seoul Soul Project, 6 to 9pm, and networking drinks and dinner at Yema Kitchen. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is #42 on Thursday 11 February 2027 at 6:30pm. Sign up at /join to get the community chat."
 ---
 
-# Running an ecommerce business from Bali: payments, sourcing, shipping and visas
-
 You can run an ecommerce business from Bali when the store's business is registered abroad, because Shopify Payments and Stripe start from where the business is registered, not where you sit (though Stripe also checks where the people behind the account live). The Bali-specific parts are your visa, which limits selling in Indonesia, and Indonesian export rules, which need a registered exporter, so without a local company you export through your supplier or a forwarder. Get those two right and the rest is ordinary ecommerce.
 
 This page is for Shopify, Amazon and DTC operators. It isn't legal, tax or immigration advice: read our [visa guide](/blog/indonesia-startup-visa-guide) and [tax guide](/blog/bali-founder-tax-guide-2026), then check your own case with a lawyer.
@@ -138,9 +136,9 @@ You're surrounded by good light and backdrops, which is a real advantage for lif
 BSTC's events are free and open to ecom operators as well as tech founders and agency owners:
 
 - **How I AI, next listed Wednesday 3 February 2027,** 6 to 9pm at Seoul Soul Project, Canggu. Useful if you're automating listings, customer service or creative.
-- **Networking drinks and dinner #42, Thursday 11 February 2027,** 6:30pm at Yema Kitchen, Canggu.
+- **Networking drinks and dinner #42, Thursday 11 February 2027,** 6:30pm at Yema Kitchen, Canggu. Check the [Drinks & Dinner page](/drinks-and-dinner) for current dates.
 
-RSVP on the [events page](/events), and see [how to meet founders in Bali](/blog/meet-founders-in-bali) for a first-week plan. BSTC's Meetup group has 2,700+ members (25 Oct 2026). To get the community chat before you land, [sign up here](/join?src=blog-ecommerce-business-from-bali-inline). For tax, start with the [Bali tax guide](/blog/bali-founder-tax-guide-2026) and [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-ecommerce-business-from-bali).
+RSVP on the [events page](/events), and see [how to meet founders in Bali](/blog/meet-founders-in-bali) for a first-week plan. BSTC's approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). To get the community chat before you land, [sign up here](/join?src=blog-ecommerce-business-from-bali-inline). For tax, start with the [Bali tax guide](/blog/bali-founder-tax-guide-2026) and [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-ecommerce-business-from-bali).
 
 ## Frequently asked questions
 
@@ -170,4 +168,4 @@ BSTC's free events in Canggu: How I AI at Seoul Soul Project, 6 to 9pm, and netw
 
 ## Join BSTC
 
-Sign up at [balistartupandtech.com/join](/join?src=blog-ecommerce-business-from-bali-inline). The Telegram community link arrives straight after you sign up, so you can ask other operators about suppliers, forwarders and payments before you land. Our [events](/events) are free.
+Sign up at [balistartupandtech.com/join](/join?src=blog-ecommerce-business-from-bali-closing). The Telegram community link arrives straight after you sign up, so you can ask other operators about suppliers, forwarders and payments before you land. Our [events](/events) are free.

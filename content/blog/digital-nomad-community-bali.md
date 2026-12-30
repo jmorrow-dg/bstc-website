@@ -1,13 +1,14 @@
 ---
 title: "Digital nomad community in Bali for people building a business"
 slug: digital-nomad-community-bali
+updated: "2026-11-05"
 date: "2026-10-26"
 author: Lachlan McRitchie
 category: guide
 excerpt: "Bali has plenty of digital nomad groups, but most are social chats. If you're building a business rather than just travelling, here's where the builders actually meet, what to look for in a community, and how to set yourself up."
 seo:
-  title: "Digital Nomad Community in Bali for Builders and Founders (2026)"
-  description: "Most Bali digital nomad groups are social chats. Here's where people building businesses meet in 2026: weekly builder nights, founder dinners and developer meetups. See upcoming events for the next listed BSTC dates."
+  title: "Digital Nomad Community in Bali for Founders | BSTC"
+  description: "Find Canggu builder nights, founder dinners and coworking connections. Check BSTC's current event calendar for the next listed dates."
 faq:
   - question: "Is there a digital nomad community in Bali for entrepreneurs?"
     answer: "Yes. Beyond the social nomad chats, Bali has in-person builder communities: BSTC in Canggu (weekly How I AI nights and a roughly monthly founder dinner), GDG Bali for developers in Denpasar, and the Ubud Tech Meetup. See our directory for each group's last dated event."
@@ -21,7 +22,11 @@ faq:
     answer: "Canggu has the weekly builder events, and Finns' guide (updated 21 July 2026) lists 15 coworking spaces in and around it (Finns). Ubud has its own monthly tech meetup. The Canggu neighbourhood guide goes deeper."
 ---
 
-# Digital nomad community in Bali for people building a business
+Meet founders, engineers and remote builders at Bali Startup & Tech Community's free events in Canggu. [Join BSTC for free](/join?src=blog-digital-nomad-community-bali-answer) to connect with the community before your first event.
+
+**BSTC's regular events:** How I AI is at Seoul Soul Project, and Networking Drinks & Dinner is at Yema Kitchen. The next listed How I AI night is Wednesday 3 February 2027. Both are free; order and pay for your own food and drinks. Every upcoming date is on the [events page](/events).
+
+
 
 If you're in Bali to build a business rather than just travel, look past the big nomad chats and go where builders meet in person. Most Bali nomad groups are social Telegram, WhatsApp and Facebook chats. The builder communities are smaller and meet on a schedule: in Canggu that means BSTC's How I AI night and its monthly founder dinner, plus developer meetups like GDG Bali in Denpasar. The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. See upcoming events on the events page.
 
@@ -33,7 +38,7 @@ Both kinds of community are useful. They're just useful for different things. A 
 
 **Builder communities.** These meet in person on a schedule and the conversation is about what people are building. The ones with dated events in 2026:
 
-- **Bali Start-ups and Tech Community (BSTC), Canggu.** Weekly How I AI nights and a roughly monthly networking drinks and dinner. 2,700+ members on Meetup, rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026). Hosted by Josh Morrow and Lachlan McRitchie.
+- **Bali Startup & Tech Community (BSTC), Canggu.** How I AI nights and a roughly monthly networking drinks and dinner. The next listed How I AI night is Wednesday 3 February 2027. The approved snapshot is 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Its [Meetup group](https://www.meetup.com/bali-start-ups-tech-community/) showed a 4.7 rating from 155 ratings and 54 past events when checked on 25 Oct 2026. Hosted by Josh Morrow and Lachlan McRitchie.
 - **GDG Bali, Denpasar.** Developer meetups and AI workshops; last listed meetup 19 July 2026 ([GDG Bali](https://gdg.community.dev/gdg-bali/), checked 25 Oct 2026).
 - **Ubud Tech Meetup, Ubud.** Last Tuesday of the month; last listed event 30 June 2026 ([Luma](https://luma.com/bp7doqpy), checked 25 Oct 2026).
 
@@ -103,4 +108,4 @@ Canggu has the weekly builder events, and Finns' guide (updated 21 July 2026) li
 
 ## Join BSTC
 
-If you're building a business from Bali, sign up at [balistartupandtech.com/join](/join?src=blog-digital-nomad-community-bali-inline). The Telegram link arrives straight after you sign up, and you'll get the next event dates with it.
+If you're building a business from Bali, sign up at [balistartupandtech.com/join](/join?src=blog-digital-nomad-community-bali-closing). The Telegram link arrives straight after you sign up, and you'll get the next event dates with it.
