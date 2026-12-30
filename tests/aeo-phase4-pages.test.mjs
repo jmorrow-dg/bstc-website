@@ -14,7 +14,7 @@ const DASH = /[\u2013\u2014]/;
 
 test("meet founders guide has an answer-first block, first-weeks FAQ, and February 2027 dates", () => {
   const page = read("content/blog/meet-founders-in-bali.md");
-  assert.match(page, /How to Meet Founders in Bali: A First-Weeks Plan for Remote Founders/);
+  assert.match(page, /How to meet founders and tech people in Bali/);
   assert.match(page, /The fastest way to meet founders in Bali is to go to the same recurring event more than once/);
   assert.match(page, /I'm a remote founder moving to Bali\. How do I meet other founders\?/);
   assert.match(page, /How do I meet AI founders and builders in Bali\?/);
