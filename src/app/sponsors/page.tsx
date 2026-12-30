@@ -12,7 +12,7 @@ import {
   Utensils,
   ExternalLink,
 } from "lucide-react";
-import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, WHATSAPP_CHECKED, MEMBERS_PLUS } from "@/lib/constants";
+import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, MEMBERS_PLUS } from "@/lib/constants";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/ui/AnimatedSection";
 import { roomShareImage, withShareCard } from "@/lib/og";
 import { HERO_PHOTOS, SPONSOR_STRIP, photosByName } from "@/lib/event-photos";
@@ -91,38 +91,38 @@ const CHANNELS = [
   {
     icon: Users,
     title: "Live Events",
-    metric: "2× weekly",
-    body: "100+ founders, operators, and VCs in the room every week: Networking Nights and \"How I AI\" sessions.",
+    metric: "See dates",
+    body: "Networking drinks and dinner, and How I AI builder nights in Canggu. Check the events page for the next listed date.",
   },
   {
     icon: MessageCircle,
     title: "WhatsApp Community",
-    metric: `1,200+ members (${WHATSAPP_CHECKED})`,
-    body: "Daily-active group of SEA-based founders, engineers, and investors.",
+    metric: "Member chat",
+    body: "Member chat for founders, engineers and investors. The chat link arrives after signup.",
   },
   {
     icon: Mic,
     title: "Podcast",
-    metric: "Coming soon",
-    body: "Remote Builders: founder interviews, some recorded live at BSTC events. Pre-roll and per-episode placements available.",
+    metric: "Ask for dates",
+    body: "Remote Builders founder interviews. Ask for current recording and placement details.",
   },
   {
     icon: Mail,
     title: "BSTC Weekly",
-    metric: "Launching November 2026",
-    body: "A short Sunday email: what's on for builders in Bali, one member win and one ask. One sponsor slot per issue.",
+    metric: "Ask for dates",
+    body: "A short email for builders in Bali. Ask for the current issue schedule and sponsor slot.",
   },
   {
     icon: FileText,
     title: "Blog & SEO",
-    metric: "35 founder guides",
+    metric: "Founder guides",
     body: "Guides for founders in SEA researching VCs, taxes, visas, hiring and more.",
   },
   {
     icon: Utensils,
     title: "Founder Dinners",
-    metric: "Invite-only",
-    body: "Small dinners with post-revenue founders. Co-host slots reserved for partners.",
+    metric: "See dates",
+    body: "Networking drinks and dinner in Canggu. Check the events page for the next listed date.",
   },
 ];
 
@@ -255,12 +255,9 @@ export default function SponsorsPage() {
               Sponsoring Bali Startup &amp; Tech Community (BSTC)
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed mb-8">
-              How I AI every Wednesday and a monthly networking dinner.{" "}
-              {STATS.members.toLocaleString()}+ Meetup members ({MEETUP_CHECKED}). 1,200+ on
-              WhatsApp ({WHATSAPP_CHECKED}).
-              BSTC Weekly launches in November 2026 and the Remote Builders podcast
-              is coming soon. Founders, engineers and investors building in Bali
-              and across SEA.
+              How I AI builder nights and a monthly networking dinner. The next listed How I AI night is Wednesday 3 February 2027.{" "}
+              {MEMBERS_PLUS} members on Meetup from 100+ countries ({MEETUP_CHECKED}).
+              Founders, engineers and investors building in Bali and across SEA.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <a
@@ -280,14 +277,7 @@ export default function SponsorsPage() {
               </a>
             </div>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mt-8 text-xs text-brand-grey">
-              <span className="flex items-center gap-1">
-                <span className="text-brand-red">★★★★★</span>
-                <span>{STATS.rating}/5 from {STATS.ratingCount} Meetup ratings</span>
-              </span>
-              <span>·</span>
-              <span>100+ attendees / week</span>
-              <span>·</span>
-              <span>{STATS.countries}+ countries represented</span>
+              <span>{MEMBERS_PLUS} members on Meetup from {STATS.countries}+ countries ({MEETUP_CHECKED})</span>
             </div>
           </FadeIn>
           <HeroPhoto name={HERO_PHOTOS.sponsors} className="max-w-xl lg:max-w-none" />
@@ -353,10 +343,10 @@ export default function SponsorsPage() {
         <div className="max-w-site mx-auto px-6">
           <FadeInStagger className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { num: `${STATS.members.toLocaleString()}+`, label: `Meetup Members, ${MEETUP_CHECKED}` },
-              { num: "1,200+", label: `WhatsApp Members, ${WHATSAPP_CHECKED}` },
-              { num: "100+", label: "Per-Week Attendance" },
-              { num: `${STATS.rating}★`, label: `from ${STATS.ratingCount} Meetup Ratings` },
+              { num: MEMBERS_PLUS, label: `members on Meetup from 100+ countries (${MEETUP_CHECKED})` },
+              { num: "Free", label: "to join the community" },
+              { num: "Free", label: "to attend a BSTC event" },
+              { num: "Canggu", label: "Bali event home base" },
             ].map((s) => (
               <FadeInItem key={s.label}>
                 <div className="p-6 rounded-lg border border-ink/10 bg-white/70 text-center hover:border-brand-red/20 transition-colors h-full">

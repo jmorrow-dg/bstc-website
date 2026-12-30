@@ -62,6 +62,8 @@ export default function Navbar() {
           </a>
         )}
 
+        {/* /join is another app behind a rewrite: a plain link loads it in full.
+            A Next Link would prefetch it and get a 404. */}
         <a href="/join?src=nav" className="gl-btn gl-btn-red gl-top-join">
           Join the community
         </a>
