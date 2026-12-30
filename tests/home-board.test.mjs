@@ -42,6 +42,7 @@ function frontmatter(text) {
     const m = /^([A-Za-z][\w]*):\s*(.*)$/.exec(line);
     if (!m) continue;
     let value = m[2].replace(/\s+#.*$/, "").trim();
+    // Keep endTime so the board can close a night at its verified finish.
     if (/^(["']).*\1$/.test(value)) value = value.slice(1, -1);
     data[m[1]] = value;
   }
@@ -87,9 +88,10 @@ test("26 Nov 2026: Edition 21 has left and the board rolls forward to Edition 24
   assert.equal(rows[0].longDate, "Wednesday 2 December");
 });
 
-test("an edition stays on the board through its own Bali day and leaves the next day", () => {
-  // 11:30pm Bali time on 25 Nov is still 25 Nov in Bali (3:30pm UTC).
-  assert.equal(board(new Date("2026-11-25T23:30:00+08:00"))[0].slug, "how-i-ai-edition-21");
+test("an edition stays on the board until its verified finish time, then leaves", () => {
+  // Edition 21 finishes at 21:00 Bali time on 25 Nov.
+  assert.equal(board(new Date("2026-11-25T20:59:00+08:00"))[0].slug, "how-i-ai-edition-21");
+  assert.equal(board(new Date("2026-11-25T21:00:00+08:00"))[0].slug, "how-i-ai-edition-22");
   // 12:30am Bali time on 26 Nov is still 25 Nov in UTC; Bali's date wins.
   assert.equal(board(new Date("2026-11-26T00:30:00+08:00"))[0].slug, "how-i-ai-edition-22");
 });
