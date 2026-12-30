@@ -1,0 +1,43 @@
+name: Tier 1 batch
+
+# Collect ready Tier 1 pull requests at 4:00pm Australia/Melbourne.
+# GitHub cron is UTC, so this runs at 05:00 and 06:00 UTC and exits unless
+# Melbourne local time is 16:00. Never merges. Never enables auto-merge.
+# Josh still types SHIP. GitHub-hosted runners only: this repository is public.
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+jobs:
+  batch:
+    name: Tier 1 SHIP batch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the default branch only
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Write the 4:00pm Melbourne batch card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            node scripts/tier1-batch.mjs --force
+          else
+            node scripts/tier1-batch.mjs
+          fi

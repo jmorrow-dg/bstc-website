@@ -1,0 +1,71 @@
+name: Tier 0 auto-merge
+
+# Trusted context: default-branch workflow. Never checks out pull-request or
+# fork code. Never merges immediately. Enables GitHub squash auto-merge, pinned
+# to the current head SHA, only when AUTO_MERGE_ENABLED is on, the PR is Tier 0
+# and not a draft, a trusted reviewer JSON verdict matches the current head,
+# and every check is green. Tier 1, 2 and 3 are never auto-merged.
+# AUTO_MERGE_ENABLED defaults to off. GitHub-hosted runners only.
+
+on:
+  workflow_run:
+    workflows: ["Risk tier", "CI"]
+    types: [completed]
+  issue_comment:
+    types: [created, edited]
+  check_suite:
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+  statuses: read
+
+concurrency:
+  group: tier0-automerge-${{ github.event.issue.number || github.event.workflow_run.id || github.event.check_suite.id || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  enable:
+    name: Enable Tier 0 auto-merge
+    if: github.event_name != 'issue_comment' || github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the default branch only
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Resolve the pull request number
+        id: pr
+        env:
+          EVENT_JSON: ${{ toJSON(github.event) }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$EVENT_JSON" > /tmp/event.json
+          NUM=$(node -e '
+            const event = JSON.parse(require("fs").readFileSync("/tmp/event.json", "utf8"));
+            const name = process.env.EVENT_NAME;
+            let number = "";
+            if (name === "issue_comment") number = event.issue && event.issue.number;
+            else if (name === "workflow_run") number = event.workflow_run && event.workflow_run.pull_requests && event.workflow_run.pull_requests[0] && event.workflow_run.pull_requests[0].number;
+            else if (name === "check_suite") number = event.check_suite && event.check_suite.pull_requests && event.check_suite.pull_requests[0] && event.check_suite.pull_requests[0].number;
+            if (number) process.stdout.write(String(number));
+          ')
+          echo "number=${NUM}" >> "$GITHUB_OUTPUT"
+
+      - name: Decide and maybe enable squash auto-merge
+        if: steps.pr.outputs.number != ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTO_MERGE_ENABLED: ${{ vars.AUTO_MERGE_ENABLED }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+        run: node scripts/tier0-automerge.mjs --pr "$PR_NUMBER"

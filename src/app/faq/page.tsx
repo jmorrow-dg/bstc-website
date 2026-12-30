@@ -9,7 +9,7 @@ import { withShareCard } from "@/lib/og";
 export const metadata: Metadata = withShareCard({
   title: "FAQ: Everything You Need to Know About BSTC",
   description:
-    "Founder events in Canggu run at Seoul Soul Project (How I AI, Wednesdays) and Yema Kitchen (Networking Drinks & Dinner). Meet investors and VCs at BSTC events in Canggu. All events are free.",
+    "How to join Bali Startup & Tech Community (BSTC). Joining is free, every BSTC event is free, and the Telegram member chat link arrives after signup. Founder events in Canggu run at Seoul Soul Project and Yema Kitchen.",
   keywords: [
     "BSTC FAQ",
     "Bali tech community FAQ",
@@ -32,7 +32,7 @@ export const metadata: Metadata = withShareCard({
 const VENUE_LEAD =
   "Founder events from Bali Startup & Tech Community (BSTC) in Canggu run at Seoul Soul Project and Yema Kitchen: How I AI on Wednesdays at Seoul Soul Project, and Networking Drinks & Dinner at Yema Kitchen.";
 const VENUE_DETAIL =
-  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project and moderated by Bali Startup & Tech Community. Seoul Soul Project and Yema Kitchen are the event venues. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC is the largest tech and founder community in Bali, with " + MEMBERS_PLUS + " members on Meetup (" + MEETUP_CHECKED + "), 1,200+ in its WhatsApp community (28 Oct 2026), and members from 100+ countries. The community has run " + STATS.events + "+ events, rated " + STATS.rating + " out of 5 from " + STATS.ratingCount + " Meetup ratings. " + ATTENDEES_LINE + " The next dates are at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
+  "The local venue is the organiser and BSTC is the moderator. How I AI is locally hosted by Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu, and moderated by Bali Startup & Tech Community. Yema Kitchen, Jl. Tanah Barak No.31, Canggu, hosts Drinks & Dinner and the BSTC team moderates it. Seoul Soul Project and Yema Kitchen are the event venues. Which coworking spaces in Canggu have founder events? BSTC's own founder events in Canggu run at these venues rather than at coworking spaces. Coworking spaces are covered in the guide at balistartupandtech.com/blog/best-coworking-spaces-bali-founders-2026. All BSTC events are free. You order and pay for your own food and drinks at the venue. BSTC has " + MEMBERS_PLUS + " members on Meetup from " + STATS.countries + "+ countries (" + MEETUP_CHECKED + "). The next listed How I AI is Wednesday 3 February 2027, and the next listed dinner is Thursday 11 February 2027. Check next dates at balistartupandtech.com/events. Join at balistartupandtech.com/join. More answers are on balistartupandtech.com/faq.";
 const INVESTOR_LEAD =
   "Meet investors and VCs in Bali at BSTC events in Canggu, with 100+ founders, operators, and VCs in the room every week.";
 const INVESTOR_DETAIL =
@@ -96,6 +96,7 @@ const FAQ_SECTIONS: FAQSection[] = [
         links: [
           ...ANSWER_LINKS,
           { href: "/how-i-build-with-ai", label: "How I AI" },
+          { href: "/drinks-and-dinner", label: "Drinks & Dinner" },
           {
             href: "/blog/best-coworking-spaces-bali-founders-2026",
             label: "Coworking spaces in Bali",
@@ -124,15 +125,26 @@ const FAQ_SECTIONS: FAQSection[] = [
           `BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. Its ${MEMBERS_PLUS} Meetup members (${MEETUP_CHECKED}) and 1,200+ WhatsApp community members (${WHATSAPP_CHECKED}) are founders, engineers, investors, and operators, brought together through high-signal events, a private Telegram member chat, and curated content.`,
       },
       {
+        question: "Does BSTC here mean Bali Startup & Tech Community?",
+        answer:
+          "BSTC here means Bali Startup & Tech Community in Bali. It is not related to BSTC training courses in Batam or the BSTC teaching certificate in India.",
+      },
+      {
         question: "Who founded BSTC?",
         answer:
           `BSTC was founded in October 2023 by Lachlan McRitchie, Josh Morrow, and Matthew Carr. It started with a 20-person networking night in Canggu and has grown to ${MEMBERS_PLUS} members on Meetup (${MEETUP_CHECKED}). ${ATTENDEES_LINE}`,
       },
       {
         // Confirmed true by Lachlan, 28 Oct 2026
-        question: "Is BSTC only for people in Bali?",
+        id: "only-for-bali",
+        answerFirst: true,
+        question: "Is Bali Startup & Tech Community (BSTC) only for people in Bali?",
         answer:
-          "Our events are in Bali (Canggu, Ubud, Sanur, Uluwatu), but our Telegram member chat includes members from across Southeast Asia and globally. If you're visiting Bali, you're welcome at any event.",
+          "Events are in Bali (Canggu, Ubud, Sanur, Uluwatu), but the Telegram member chat includes members from across Southeast Asia and globally. Visitors to Bali are welcome at any event.",
+        links: [
+          { href: "/events", label: "Events" },
+          { href: "/join?src=faq-bali", label: "Join" },
+        ],
       },
       {
         question: "What does 'Signal > Noise' mean?",
@@ -151,19 +163,44 @@ const FAQ_SECTIONS: FAQSection[] = [
     title: "Joining & Membership",
     faqs: [
       {
-        question: "How do I join BSTC?",
+        id: "how-to-join",
+        answerFirst: true,
+        question: "How do I join Bali Startup & Tech Community?",
         answer:
-          "Three steps: (1) Sign up at balistartupandtech.com/join and you get the Telegram member chat straight after. (2) RSVP on MeetUp for the next event. (3) Show up. There's no application form and no membership fee for joining the community.",
+          "Sign up at balistartupandtech.com/join and you get the Telegram member chat straight after. Then RSVP on Meetup for the next event and show up. There is no application form and no membership fee.",
+        links: [
+          { href: "/join?src=faq-join", label: "Join" },
+          { href: "/events", label: "Events" },
+          { href: "/blog/what-is-bstc", label: "What is BSTC?" },
+          { href: "/community", label: "Community" },
+        ],
       },
       {
-        question: "Is BSTC free to join?",
+        id: "is-bstc-free",
+        answerFirst: true,
+        question: "Is BSTC free?",
         answer:
-          "Yes. Joining the community (/join, the Telegram member chat and MeetUp) is free. Every BSTC event is free too, including our flagship Networking Night. You order and pay for your own food and drinks at the venue.",
+          "Yes. Joining Bali Startup & Tech Community (BSTC) is free, and every BSTC event is free, including the monthly networking night. You order and pay for your own food and drinks at the venue.",
+        links: [
+          { href: "/join?src=faq-free", label: "Join" },
+          { href: "/events", label: "Events" },
+        ],
       },
       {
-        question: "Do I need to be a founder to join?",
+        id: "need-to-be-founder",
+        answerFirst: true,
+        question: "Do I need to be a founder to join BSTC?",
         answer:
-          "No. We welcome founders, engineers, investors, operators, and anyone who is actively building in tech. The common thread is a builder mindset, not a specific title.",
+          "No. Founders, engineers, investors, operators and anyone actively building in tech are welcome.",
+        links: [{ href: "/join?src=faq-founder", label: "Join" }],
+      },
+      {
+        id: "telegram-member-chat",
+        answerFirst: true,
+        question: "How do I join the BSTC Telegram member chat?",
+        answer:
+          "Sign up at balistartupandtech.com/join and the Telegram member chat link arrives straight after.",
+        links: [{ href: "/join?src=faq-telegram", label: "Join" }],
       },
       {
         question: "How do I become a BSTC leader?",
@@ -295,7 +332,8 @@ export default function FAQPage() {
             Everything You Need to Know
           </h1>
           <p className="text-brand-grey max-w-2xl text-lg">
-            {VENUE_LEAD} {INVESTOR_LEAD} All BSTC events are free. Join at{" "}
+            {VENUE_LEAD} {INVESTOR_LEAD} Joining Bali Startup &amp; Tech
+            Community (BSTC) is free, and every BSTC event is free. Join at{" "}
             <a href="/join?src=faq" className="text-brand-red hover:underline">
               balistartupandtech.com/join
             </a>

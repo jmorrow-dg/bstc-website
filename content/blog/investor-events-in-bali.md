@@ -1,0 +1,98 @@
+---
+title: "Are there investor events in Bali?"
+slug: investor-events-in-bali
+date: "2026-12-27"
+author: Josh Morrow
+authorRole: Co-founder, BSTC
+category: guide
+readTime: "5 min"
+tags: ["investor events", "bali", "canggu", "vcs", "angels", "founders", "how i ai"]
+excerpt: "Where founders meet investors and VCs in Canggu, including BSTC's free How I AI nights and monthly founder dinner. Checked 27 December 2026."
+keyTakeaways:
+  - "Canggu has free founder nights where investors are in the room, including BSTC's How I AI and Drinks & Dinner."
+  - "Come to meet people and build relationships. Hard selling is not allowed."
+  - "Every BSTC event is free. Check the events page for the next listed dates."
+faq:
+  - question: "Are there VCs or investor events in Bali?"
+    answer: "Yes. There are investor groups and forums in Bali, and free founder nights in Canggu where investors are in the room, including BSTC's How I AI on Wednesdays and the monthly Drinks & Dinner."
+  - question: "Are there investor events in Canggu?"
+    answer: "Canggu's regular founder nights include BSTC's How I AI at Seoul Soul Project and Drinks & Dinner at Yema Kitchen. BSTC's FAQ says founders, operators and VCs are in the room every week."
+  - question: "Can I meet investors at BSTC events?"
+    answer: "BSTC events bring founders, operators and investors together. Come to meet people and build relationships rather than to pitch: hard selling is not allowed."
+  - question: "Are BSTC events free?"
+    answer: "Yes. Every BSTC event is free. You order and pay for your own food and drinks at the venue."
+  - question: "Is BSTC the Bali Tech and Startup Summit?"
+    answer: "Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit."
+seo:
+  title: "Investor Events in Bali: Where Founders Meet Investors in Canggu | BSTC"
+  description: "Are there investor events in Bali? Where founders meet investors and VCs in Canggu, including BSTC's free How I AI nights and monthly founder dinner. Checked 27 December 2026."
+  keywords: ["investor events bali", "investor events canggu", "meet investors bali", "meet VCs bali", "angel investors bali", "BSTC investor events"]
+---
+
+# Are there investor events in Bali?
+
+Yes. Bali has investor-focused groups and forums, and Canggu has free founder nights where investors are in the room. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night every Wednesday at Seoul Soul Project, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. BSTC's FAQ says founders, operators and VCs are in the room every week. All BSTC events are free.
+
+Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit.
+
+## What "investor events" means in Bali
+
+People asking this question usually want one of two things: a formal investor forum or pitch event, or a regular room where founders and investors meet informally. Search and AI answers for this question mostly cover investor clubs, angel networks and larger forums. The regular founder nights in Canggu are easy to miss in those answers.
+
+This page covers the regular Canggu nights BSTC moderates. It does not list named investor forums or pitch events.
+
+## Where founders meet investors in Canggu
+
+| Night | When | Where | Cost |
+|---|---|---|---|
+| How I AI | Every Wednesday, from 6pm | Seoul Soul Project, Jl. Canggu Padang Linjong No.61, Canggu | Free |
+| Drinks & Dinner | Monthly, usually a Thursday, from 6:30pm | Yema Kitchen, Jl. Tanah Barak No.31, Canggu | Free; you order and pay for your own food and drinks |
+
+- The local venue organises each night and BSTC moderates it.
+- Drinks & Dinner is a broader room: founders, indie hackers, agency owners, solo devs and a few investors, with a short open mic, a couple of founder talks and then open networking.
+- Next listed dates, checked on the live site and in the event files on 27 December 2026: How I AI on Wednesday 3 February 2027, and Drinks & Dinner on Thursday 11 February 2027. Check the [events page](/events) before you go.
+
+See [How I AI](/how-i-build-with-ai) and [Drinks & Dinner](/drinks-and-dinner) for how each night runs.
+
+## How to approach investors at community events
+
+- Go more than once. BSTC's [angel investor guide](/blog/bali-angel-investors-2026) says angels back people they have watched ship, and that showing up in the room repeatedly beats a cold email.
+- Lead with what you are building and what you need, not a pitch. BSTC's rule is no hard selling, and it applies to everyone in the room.
+- Follow up afterwards with the people you had a real conversation with.
+
+Nothing here is financial or legal advice.
+
+## Who is in the BSTC community
+
+BSTC has 2,850+ members on Meetup from 100+ countries (28 Nov 2026). Members include funded founders, ex-FAANG engineers, operators, VCs, angel investors and remote builders.
+
+## FAQ
+
+### Are there VCs or investor events in Bali?
+
+Yes. There are investor groups and forums in Bali, and free founder nights in Canggu where investors are in the room, including BSTC's How I AI on Wednesdays and the monthly Drinks & Dinner.
+
+### Are there investor events in Canggu?
+
+Canggu's regular founder nights include BSTC's How I AI at Seoul Soul Project and Drinks & Dinner at Yema Kitchen. BSTC's FAQ says founders, operators and VCs are in the room every week.
+
+### Can I meet investors at BSTC events?
+
+BSTC events bring founders, operators and investors together. Come to meet people and build relationships rather than to pitch: hard selling is not allowed.
+
+### Are BSTC events free?
+
+Yes. Every BSTC event is free. You order and pay for your own food and drinks at the venue.
+
+### Is BSTC the Bali Tech and Startup Summit?
+
+Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit.
+
+## Related reading
+
+- [FAQ: where to meet investors and VCs in Bali](/faq#meet-investors-bali)
+- [Bali Angel Investors in 2026](/blog/bali-angel-investors-2026)
+- [How I AI](/how-i-build-with-ai)
+- [Drinks & Dinner](/drinks-and-dinner)
+- [Events](/events)
+- [Join BSTC](/join?src=blog-investor-events-in-bali-inline)
