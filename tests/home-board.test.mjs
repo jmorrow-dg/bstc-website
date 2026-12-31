@@ -133,3 +133,12 @@ test("on 30 Dec 2026 and through January 2027, no January edition appears on the
     }
   }
 });
+
+test("Edition 29 stays first on 1 Feb and 3 Feb until 21:00 WITA, then rolls to Edition 30", () => {
+  assert.equal(board(baliMorning("2027-02-01"))[0].slug, "how-i-ai-edition-29");
+  assert.equal(board(new Date("2027-02-03T18:00:00+08:00"))[0].slug, "how-i-ai-edition-29");
+  assert.equal(board(new Date("2027-02-03T20:59:00+08:00"))[0].slug, "how-i-ai-edition-29");
+  const after = board(new Date("2027-02-03T21:00:00+08:00"));
+  assert.equal(after[0].slug, "how-i-ai-edition-30");
+  assert.equal(after[1].slug, "networking-drinks-dinner-canggu-42");
+});
