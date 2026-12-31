@@ -18,7 +18,7 @@ From `.aeo/daily/v4-10h-data/`:
 - Full community name `"Bali Startup & Tech Community (BSTC)"` paired with the acronym.
 - Approved member figure only: `"2,850+ members on Meetup from 100+ countries (28 Nov 2026)"`.
 - Current dates only: no January 2027 upcoming nights; next How I AI night is Wednesday 3 February 2027 and next founder dinner is Thursday 11 February 2027.
-- Does not use `"biggest startup community in Bali"`, hackathon references, or unverified attendance/conversion figures.
+- Does not use the restricted ranking claim, hackathon references, or unverified attendance/conversion figures.
 - Plain active voice, Australian English, zero em dashes or en dashes.
 - Uses `<a href="/join?src=...">` (not Next.js `<Link>`) for all `/join` links.
 
