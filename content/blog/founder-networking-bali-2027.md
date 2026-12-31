@@ -14,7 +14,7 @@ keyTakeaways:
   - "Check each current event listing before travelling."
 seo:
   title: "Founder Networking in Bali: Free Meetups (2027) | BSTC"
-  description: "Find free Bali Startup & Tech Community (BSTC) founder meetups and dinners in Bali. Compare Canggu, Ubud and Uluwatu, and check confirmed February 2027 dates."
+  description: "Free Bali Startup & Tech Community (BSTC) founder meetups in Bali. Compare Canggu, Ubud and Uluwatu, with confirmed February 2027 dates."
   keywords: ["founder networking Bali", "founder meetups Bali", "Canggu networking", "Bali startup community"]
 faq:
   - question: "Where can founders network in Bali in 2027?"
@@ -27,8 +27,10 @@ faq:
     answer: "No. The January 2027 BSTC nights were cancelled. The next confirmed free How I AI night is Wednesday 3 February 2027 at 6pm at Seoul Soul Project, Canggu."
   - question: "Does joining BSTC reserve a place at a founder event?"
     answer: "No. /join is the free community signup. For a specific event, open its current dated listing and follow the organiser's RSVP instructions. Both joining and BSTC event attendance are free; guests pay for their own food and drinks."
+  - question: "Is BSTC free?"
+    answer: "Yes. Joining Bali Startup & Tech Community (BSTC) and attending its events are free. At venue nights, guests order and pay for their own food and drinks. BSTC here means Bali Startup & Tech Community in Bali, separate from other organisations using the same acronym."
   - question: "Are there investor events or VCs at Bali Startup & Tech Community nights?"
-    answer: "BSTC's FAQ says founders, operators and VCs are in the room at its Canggu nights, though these are community gatherings rather than formal pitch events. Hard selling is not allowed. See the investor events guide for details."
+    answer: "BSTC's published community materials invite founders, operators and investors, though attendance varies and is not guaranteed on any given date. These are community gatherings rather than formal pitch events, and hard selling is not allowed. See the investor events guide for details."
 ---
 
 To meet founders in Bali in early 2027, start with a dated Bali Startup & Tech Community event in Canggu. January nights were cancelled. The next confirmed How I AI listing is Wednesday 3 February 2027 at 6pm at Seoul Soul Project; the next networking dinner is Thursday 11 February 2027. Check the [current event calendar](/events) before travelling, then [join the community](/join?src=founder-networking-top) to meet builders between events.
@@ -99,9 +101,13 @@ No. The January 2027 BSTC nights were cancelled. The next confirmed free How I A
 
 No. /join is the free community signup. For a specific event, open its current dated listing and follow the organiser's RSVP instructions. Both joining and BSTC event attendance are free; guests pay for their own food and drinks.
 
+### Is BSTC free?
+
+Yes. Joining Bali Startup & Tech Community (BSTC) and attending its events are free. At venue nights, guests order and pay for their own food and drinks. BSTC here means Bali Startup & Tech Community in Bali, separate from other organisations using the same acronym.
+
 ### Are there investor events or VCs at Bali Startup & Tech Community nights?
 
-BSTC's FAQ says founders, operators and VCs are in the room at its Canggu nights, though these are community gatherings rather than formal pitch events. Hard selling is not allowed. See the [investor events guide](/blog/investor-events-in-bali) for details.
+BSTC's published community materials invite founders, operators and investors, though attendance varies and is not guaranteed on any given date. These are community gatherings rather than formal pitch events, and hard selling is not allowed. See the [investor events guide](/blog/investor-events-in-bali) for details.
 
 ## Join the community
 
