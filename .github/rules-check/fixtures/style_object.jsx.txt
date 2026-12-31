@@ -1,0 +1,2 @@
+export const Bar = () => <div style={{ borderLeft: '4px solid #B8860B' }}>Quote</div>;
+export const Cap = () => <div style={{ height: 4, backgroundColor: '#B8860B' }} />;
