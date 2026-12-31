@@ -107,10 +107,10 @@ export default function CommunityPage() {
               <span className="text-brand-red">for Builders</span>
             </h1>
             <p className="text-lg text-brand-grey leading-relaxed">
-              Bali Startup &amp; Tech Community (BSTC) is Southeast Asia&apos;s
-              largest tech community. We connect founders, engineers, investors,
-              and operators through high-signal events and a private community
-              network. No fluff. No noise. Just builders helping builders.
+              BSTC is Southeast Asia&apos;s largest tech community. We connect
+              founders, engineers, investors, and operators through high-signal
+              events and a private community network. No fluff. No noise. Just
+              builders helping builders.
               Every BSTC event is free, and joining is free. You order and pay
               for your own food and drinks at the venue.
             </p>
@@ -126,6 +126,13 @@ export default function CommunityPage() {
               , or read the{" "}
               <Link href="/faq" className="text-brand-red hover:underline">
                 joining and event FAQs
+              </Link>
+              .
+            </p>
+            <p className="mt-3 text-sm text-brand-grey leading-relaxed">
+              Companies exploring sponsorship can review the{" "}
+              <Link href="/sponsors" className="text-brand-red hover:underline">
+                Supporting Sponsor, Community Partner and Strategic Partner tiers
               </Link>
               .
             </p>
