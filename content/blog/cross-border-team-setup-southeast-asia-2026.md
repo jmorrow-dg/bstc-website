@@ -131,3 +131,4 @@ ACRA requires a company secretary within six months of registration and a qualif
 - [Tax residency for Indonesia, Singapore and Thailand founders](/blog/tax-residency-indonesia-singapore-thailand-founders-2026)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
 - [Upcoming BSTC events](/events)
+- [Is BSTC free? Read the FAQ](/faq)

@@ -166,4 +166,5 @@ Write the staffed hours and time zone, supported channels and issue types, named
 - [Bali Startup & Tech Community (BSTC) overview](/community)
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Upcoming BSTC events](/events)
-- [BSTC FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

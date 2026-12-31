@@ -117,4 +117,5 @@ Identify a licensed local clinician or healthcare route that fits your language 
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Digital nomad community in Bali](/blog/digital-nomad-community-bali)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
-- [BSTC FAQ](/faq)
+- [Upcoming BSTC events](/events)
+- [Is BSTC free? Read the FAQ](/faq)

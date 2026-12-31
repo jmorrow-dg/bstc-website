@@ -122,4 +122,5 @@ Bring passport and travel dates, homes and family ties, employment and customer 
 - [Bali founder tax guide (2026)](/blog/bali-founder-tax-guide-2026)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
-- [BSTC FAQ](/faq)
+- [Upcoming BSTC events](/events)
+- [Is BSTC free? Read the FAQ](/faq)

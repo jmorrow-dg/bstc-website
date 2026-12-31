@@ -115,4 +115,6 @@ A Bali location does not itself grant permission to work or run a regulated acti
 - [Are there investor events in Bali?](/blog/investor-events-in-bali)
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
-- [BSTC FAQ](/faq)
+- [Upcoming BSTC events](/events)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

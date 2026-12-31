@@ -129,4 +129,5 @@ Test a defined product and customer, discovery channel, payment path, delivery p
 - [QRIS payments for Indonesian SaaS founders](/blog/indonesia-saas-qris-merchant-payments-guide-2026)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
 - [Upcoming BSTC events](/events)
-- [BSTC FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

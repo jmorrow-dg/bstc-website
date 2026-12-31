@@ -136,4 +136,5 @@ Record the audience, offer, channel, spend or time, qualified conversations, nex
 - [Money and banking in Bali for foreigners: getting paid by overseas clients](/blog/banking-in-bali-for-foreigners)
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
-- [BSTC FAQ](/faq)
+- [Upcoming BSTC events](/events)
+- [Is BSTC free? Read the FAQ](/faq)

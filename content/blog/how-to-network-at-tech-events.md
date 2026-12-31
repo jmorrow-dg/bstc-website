@@ -165,7 +165,7 @@ Leave a conversation when it has run its course, thank the person and give other
 
 ## Networking in Bali without being salesy, as an introvert, and following up
 
-These three situations come up at almost every founder gathering. None relies on a pitch deck or a contact quota.
+These three situations often come up when founders attend a community night. None relies on a pitch deck or a contact quota.
 
 | Situation | What works | What to avoid |
 |---|---|---|

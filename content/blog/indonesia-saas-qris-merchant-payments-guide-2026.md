@@ -123,4 +123,5 @@ Test both against one buyer segment and billing job. Compare actual buyer prefer
 - [Indonesia e-commerce market map (2026)](/blog/indonesia-ecommerce-2026-founder-market-map)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
 - [Upcoming BSTC events](/events)
-- [BSTC FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

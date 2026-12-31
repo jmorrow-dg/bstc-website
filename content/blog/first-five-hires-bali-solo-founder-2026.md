@@ -119,4 +119,5 @@ Yes only through an arrangement lawful for the worker's actual country and role.
 - [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
-- [BSTC FAQ](/faq)
+- [Upcoming BSTC events](/events)
+- [Is BSTC free? Read the FAQ](/faq)

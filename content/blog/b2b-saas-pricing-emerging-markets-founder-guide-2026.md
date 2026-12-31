@@ -153,4 +153,5 @@ Offer an annual term when the buyer can approve it, the product can deliver reli
 - [QRIS payments for Indonesian SaaS founders](/blog/indonesia-saas-qris-merchant-payments-guide-2026)
 - [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
-- [BSTC FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)
