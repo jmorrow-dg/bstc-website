@@ -48,15 +48,15 @@ Keep the existing `<Link className="gl-btn gl-btn-line" href="/sponsors">Partner
 
 Checked via `gh pr list` and direct worktree scans against `origin/main` (`7c8aca49f3885be5520779a8eed0e42819359cec`) on 31 December 2026:
 
-| Draft PR | Branch | Head SHA | CI checks | Stale Jan 2027 dates | Retired figures | Dashes / restricted terms | Held-PR overlap |
+| Draft PR | Branch | Head SHA | CI checks (1 Jan 2027) | Stale Jan 2027 dates | Retired figures | Dashes / restricted terms | Held-PR overlap |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| #136 | `aeo/v4-10h-home-bh1-audit` | `caffc89c66cc0a5bd4e0a64f0bfade25530ec40c` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None used as claims (line 82 lists retired numbers as absent from `page.tsx`/`home.ts`) | 0 hits | None |
-| #138 | `aeo/v4-10h-home-bh2-answer-block` | `89575d57b7ceaea2e99d6047b5c9b3f1a75c8949` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None | 0 hits | None (needs Josh's yes) |
+| #136 | `aeo/v4-10h-home-bh1-audit` | `7254264071df75c55d8fa6cdd454d3112eb1bb20` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None (neutral refs after v6 cleanup) | 0 hits | None |
+| #138 | `aeo/v4-10h-home-bh2-answer-block` | `793249019ff01f2f2c9d5c0efa31aca07008c18f` | Risk tier, Preview Comments: SUCCESS; **Vercel: FAILURE** (doc-only change, recheck); Agent Review: NEUTRAL | None | None | 0 hits | None (needs Josh's yes) |
 | #142 | `aeo/v4-10h-home-bh3-next-events` | `126fbd7ffdcaf3b138602a62e9d1965f5eae733b` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None (adds test blocking Jan 2027 rows) | None | 0 hits | None |
 | #143 | `aeo/v4-10h-home-bh4-internal-links` | `f25193cd690ecb11b11cb6b42168271a48107d27` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None | 0 hits | None |
-| #147 | `aeo/v4-10h-home-bh5-biggest-claim` | `599542720c8d550647a299390f728381aa7f1e18` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None | 0 hits | None (inventory only) |
+| #147 | `aeo/v4-10h-home-bh5-biggest-claim` | `599542720c8d550647a299390f728381aa7f1e18` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None | 0 hits | Held (untouched) |
 | #148 | `aeo/v4-10h-home-bh6-a11y-layout` | `0050738b06f88ff09ecc2589829b38d6a1a3d751` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None | 0 hits | None |
-| #151 | `aeo/v4-10h-home-stretch-faq-parity` | `c0c1e7dc560069b8b87104c91567cb1ce82c36e1` | Risk tier, Vercel, Preview Comments: SUCCESS; Agent Review: NEUTRAL | None | None used as claims (quotes `/faq`'s existing WhatsApp count solely as a cross-lane mismatch for Lane 2) | 0 hits | None |
+| #151 | `aeo/v4-10h-home-stretch-faq-parity` | `f1f9c886694763629751d3f33f1b0659dbacbf4d` | Risk tier, Preview Comments: SUCCESS; **Vercel: FAILURE** (doc-only change, recheck); Agent Review: NEUTRAL | None | None (neutral ref after v6 cleanup) | 0 hits | None |
 
 All 7 PRs remain `draft=true` and `MERGEABLE` against `origin/main` (`7c8aca49f3885be5520779a8eed0e42819359cec`). None were merged, marked ready, rebased or force pushed.
 
