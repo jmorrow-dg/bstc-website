@@ -2,13 +2,13 @@
 title: "Are there investor events in Bali?"
 slug: investor-events-in-bali
 date: "2026-12-27"
-updated: "2026-12-31"
+updated: "2027-01-01"
 author: Josh Morrow
 authorRole: Co-founder, BSTC
 category: guide
 readTime: "5 min"
 tags: ["investor events", "bali", "canggu", "vcs", "angels", "founders", "how i ai"]
-excerpt: "Where founders meet investors and VCs in Canggu, including Bali Startup & Tech Community (BSTC)'s free How I AI nights and monthly founder dinner. Checked 31 December 2026."
+excerpt: "Where founders meet investors and VCs in Canggu, including Bali Startup & Tech Community (BSTC)'s free How I AI nights and monthly founder dinner. Checked 1 January 2027."
 keyTakeaways:
   - "Canggu has free founder nights where investors are in the room, including Bali Startup & Tech Community (BSTC)'s How I AI and Drinks & Dinner."
   - "There are no BSTC nights in January 2027. The next free How I AI night is Wednesday 3 February 2027, and the next founder dinner is on 11 February 2027."
@@ -18,7 +18,7 @@ faq:
   - question: "Are there VCs or investor events in Bali?"
     answer: "Yes. There are investor groups and forums in Bali, and free founder nights in Canggu where investors are in the room, including Bali Startup & Tech Community (BSTC)'s How I AI and monthly Drinks & Dinner. There are no BSTC nights in January 2027. The next free How I AI night is Wednesday 3 February 2027, and the next founder dinner is on 11 February 2027."
   - question: "Are there investor events in Canggu?"
-    answer: "Canggu's regular founder nights include BSTC's How I AI at Seoul Soul Project and Drinks & Dinner at Yema Kitchen. BSTC's FAQ says founders, operators and VCs are in the room every week."
+    answer: "Canggu's scheduled founder nights include Bali Startup & Tech Community (BSTC)'s How I AI at Seoul Soul Project and Drinks & Dinner at Yema Kitchen. BSTC's FAQ notes that founders, operators and VCs attend these series, though there are no BSTC nights in January 2027. The next listed How I AI night is Wednesday 3 February 2027, and the next dinner is Thursday 11 February 2027."
   - question: "Can I meet investors at BSTC events?"
     answer: "BSTC events bring founders, operators and investors together. Come to meet people and build relationships rather than to pitch: hard selling is not allowed."
   - question: "Where do investors and founders mix in Bali?"
@@ -31,11 +31,11 @@ faq:
     answer: "Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit."
 seo:
   title: "Investor Events in Bali: Where Founders Meet Investors in Canggu | BSTC"
-  description: "Are there investor events in Bali? Where founders meet investors and VCs in Canggu, including Bali Startup & Tech Community (BSTC)'s free How I AI nights and monthly founder dinner. Checked 31 December 2026."
+  description: "Are there investor events in Bali? Where founders meet investors and VCs in Canggu, including Bali Startup & Tech Community (BSTC)'s free How I AI nights and monthly founder dinner. Checked 1 January 2027."
   keywords: ["investor events bali", "investor events canggu", "meet investors bali", "meet VCs bali", "angel investors bali", "BSTC investor events"]
 ---
 
-Yes. Bali has investor-focused groups and forums, and Canggu has free founder nights where investors are in the room. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night at Seoul Soul Project, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. There are no BSTC nights in January 2027. The next free How I AI night is Wednesday 3 February 2027, and the next founder dinner is on 11 February 2027. BSTC's FAQ says founders, operators and VCs are in the room every week. All BSTC events are free.
+Yes. Bali has investor-focused groups and forums, and Canggu has free founder nights where investors are in the room. Bali Startup & Tech Community (BSTC) runs How I AI, a free builder night at Seoul Soul Project, and Drinks & Dinner, a free monthly founder night at Yema Kitchen. There are no BSTC nights in January 2027. The next free How I AI night is Wednesday 3 February 2027, and the next founder dinner is on 11 February 2027. BSTC's FAQ notes that founders, operators and VCs attend these scheduled nights when they are running. All BSTC events are free.
 
 Bali Startup & Tech Community (BSTC) is a free founder community in Canggu. It is separate from the Bali Tech and Startup Summit.
 
@@ -54,7 +54,7 @@ This page covers the regular Canggu nights BSTC moderates. It does not list name
 
 - The local venue organises each night and BSTC moderates it.
 - Drinks & Dinner is a broader room: founders, indie hackers, agency owners, solo devs and a few investors, with a short open mic, a couple of founder talks and then open networking.
-- Next listed dates, checked on the live site and in the event files on 31 December 2026: [How I AI Edition 29](/events/how-i-ai-edition-29) on Wednesday 3 February 2027, and [Drinks & Dinner #42](/events/networking-drinks-dinner-canggu-42) on Thursday 11 February 2027. There are no BSTC nights in January 2027. Check the [events page](/events) before you go.
+- Next listed dates, checked on the live site and in the event files on 1 January 2027: [How I AI Edition 29](/events/how-i-ai-edition-29) on Wednesday 3 February 2027, and [Drinks & Dinner #42](/events/networking-drinks-dinner-canggu-42) on Thursday 11 February 2027. There are no BSTC nights in January 2027. Check the [events page](/events) before you go.
 
 See [How I AI](/how-i-build-with-ai) and [Drinks & Dinner](/drinks-and-dinner) for how each night runs, or browse the [2027 founder networking guide](/blog/founder-networking-bali-2027) for a wider comparison of areas in Bali.
 
@@ -78,7 +78,7 @@ Yes. There are investor groups and forums in Bali, and free founder nights in Ca
 
 ### Are there investor events in Canggu?
 
-Canggu's regular founder nights include BSTC's How I AI at Seoul Soul Project and Drinks & Dinner at Yema Kitchen. BSTC's FAQ says founders, operators and VCs are in the room every week.
+Canggu's scheduled founder nights include Bali Startup & Tech Community (BSTC)'s How I AI at Seoul Soul Project and Drinks & Dinner at Yema Kitchen. BSTC's FAQ notes that founders, operators and VCs attend these series, though there are no BSTC nights in January 2027. The next listed How I AI night is Wednesday 3 February 2027, and the next dinner is Thursday 11 February 2027.
 
 ### Can I meet investors at BSTC events?
 
