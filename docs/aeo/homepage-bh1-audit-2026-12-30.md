@@ -79,7 +79,7 @@ Using `src/lib/constants.ts` on `origin/main` (`MEMBERS_PLUS = "2,850+"`, `STATS
 
 - Hero, scoreboard, FAQ visible answers, FAQ JSON-LD, and final CTA all read from `MEMBER_FIGURE`.
 - `ENTITY` in `src/data/home.ts:10` uses the exact same constants in the same word order.
-- Zero retired counts (`2,700`, `2,734`, `2,500+`, `2,900+`, `40+ countries`, `1,200+`) appear in `src/app/page.tsx` or `src/data/home.ts`.
+- Zero retired or separate member counts appear in `src/app/page.tsx` or `src/data/home.ts`.
 
 ## Event dates audit (summary; full check in BH-3)
 
@@ -121,7 +121,7 @@ All join links pass the static `<a href="/join?src=...">` check.
 
 ## Open items
 
-- Josh decision on the `"biggest startup community in Bali"` occurrences (full inventory in BH-5).
+- Josh decision on the restricted ranking claim at `src/app/page.tsx:70,72,263` (full inventory in BH-5).
 - Josh approval on BH-2 answer-first block copy before editing `src/app/page.tsx` or `src/data/home.ts`.
 - Integrator resolution of open PR #69 overlap on `src/app/page.tsx`, `src/data/home.ts`, and `src/app/season.css`.
 - Verify whether `"Edition 29"` should stay in `src/app/page.tsx:273` or match the unnumbered `JANUARY_PAUSE_NOTE` wording.
