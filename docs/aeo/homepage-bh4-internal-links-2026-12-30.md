@@ -101,3 +101,38 @@ The highest-value unlisted posts to place into existing `GUIDE_TOPICS` groups fi
 
 - Because `src/app/page.tsx` renders all 48 unlisted posts inside `"More guides"`, the home page HTML weight and link count grow every time Lane 3 merges a new guide. Consider asking Josh whether `#guides` should show a curated set per topic (linking `"View all posts"` to `/blog`) rather than rendering all 83 posts on `/`.
 - Also verify `/community` and `/how-i-build-with-ai` link back to `/` and `/drinks-and-dinner` (Lane 2 ownership; no edit made here).
+
+## Round-4 continuation (v7-cont) prioritised verified links and beyond-top-30 proposals (1 January 2027, Needs Josh's yes)
+
+All 36 referenced route and content targets checked directly against `origin/main` (`7c8aca4`): **0 missing**.
+
+### Prioritised home link additions (after PR `#69` clears)
+
+| Priority | Target (verified in source) | Category | Proposed home placement |
+| --- | --- | --- | --- |
+| P1 | `/drinks-and-dinner` | Events / founder dinner | `FORMATS[0]` and `HOME_GUIDE_LINKS` |
+| P1 | `/blog/investor-events-in-bali` | Investors (Q14) | `HOME_GUIDE_LINKS` and `GUIDE_TOPICS` (`Investors`) |
+| P1 | `/blog/founder-networking-bali-2027` | Founder networking | `HOME_GUIDE_LINKS` and `GUIDE_TOPICS` (`Events and community`) |
+| P1 | `/blog/banking-in-bali-for-foreigners` | Ranking #4 `"bali bank"` | `HOME_GUIDE_LINKS` (already in `New to Bali`) |
+| P2 | `/blog/how-i-ai-editions-history` | How I AI series archive | `GUIDE_TOPICS` (`Events and community`) |
+| P2 | `/blog/state-of-southeast-asia-venture-capital-2026` | Investors | `GUIDE_TOPICS` (`Investors`) |
+| P2 | `/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026` | Investors | `GUIDE_TOPICS` (`Investors`) |
+| P2 | `/blog/host-tech-event-bali-founder-checklist-2026` | Events and community | `GUIDE_TOPICS` (`Events and community`) |
+| P3 | `/blog/bangkok-for-tech-founders-2026` | Regional founders | `GUIDE_TOPICS` (`City comparisons`) |
+| P3 | `/blog/ho-chi-minh-city-vs-hanoi-founders-2026` | Regional founders | `GUIDE_TOPICS` (`City comparisons`) |
+| P3 | `/blog/manila-vs-cebu-for-founders-2026` | Regional founders | `GUIDE_TOPICS` (`City comparisons`) |
+
+### Beyond-top-30 high-priority queries (`score >= 70`, cached CSV) and owner-page proposals
+
+Proposed metadata and answer hooks for distinct owner pages (for Lane 1 / Lane 2 and Josh; not edited here, all lengths verified):
+
+| Query ID (score) | Target owner page | Proposed `<title>` (<=60) / meta (<=155) | Opening answer hook |
+| --- | --- | --- | --- |
+| `L057` (85), `L096` (76) | `/drinks-and-dinner` | `Drinks & Dinner Canggu \| Free Founder Networking` (48) / `Monthly free founder dinner at Yema Kitchen, Canggu. Next confirmed night: Thursday 11 February 2027 (18:30 to 22:00 WITA). Pay your own tab.` (141) | State next confirmed dinner date (`Thursday 11 February 2027`, Yema Kitchen, Canggu) and free entry in sentence 1. |
+| `L048` (78), `L049` (78) | `/events` | Keep `/events` proposal in PR `#159` (`43` / `140`) | State clearly that January 2027 BSTC nights were cancelled and list `Wednesday 3 February 2027` + `Thursday 11 February 2027` first. |
+| `L065` (78), `L056` (75) | `/how-i-build-with-ai` | Keep PR `#159` meta proposal (`132`) | Answer day/venue directly (`Wednesdays at Seoul Soul Project, Canggu`, paused in January 2027, next confirmed `Wednesday 3 February 2027`). |
+| `L050` (76) | `/blog/founder-networking-bali-2027` | `Founder Networking in Bali: Free 2027 Guide \| BSTC` (50) / `Free founder networking in Bali for 2027. No January BSTC nights; next How I AI is Wed 3 Feb and next dinner is Thu 11 Feb 2027 in Canggu.` (138) | Cross-link `/drinks-and-dinner` and `/how-i-build-with-ai` hubs directly from the opening table. |
+| `L148` (78), `L150` (78) | `/blog/investor-events-in-bali` | `Investor Events in Bali: Where Founders Meet VCs` (48) / `Find investor and VC events in Bali. Meet founders, angels and VCs at free BSTC nights in Canggu starting Wednesday 3 February 2027.` (132) | Keep Q14 disambiguation clear and cross-link `/blog/founder-networking-bali-2027` and `/community`. |
+| `L134` (78) | `/blog/find-technical-cofounder-bali` | `Find a Technical Co-Founder in Bali \| BSTC Guide` (48) / `Meet technical co-founders in Canggu at free Bali Startup & Tech Community (BSTC) builder nights and dinners starting 3 February 2027.` (134) | Lead with free Canggu builder nights and dinners where founders meet engineers. |
+| `L085` (72) | `/faq#founder-event-venues` | Already owned by `/faq` | Clarify Seoul Soul Project and Yema Kitchen are event venues, not coworking spaces. |
+| `L175` (78) | `/community` | Keep `/community` title/desc (Lane 1) | Link chapter-lead registration directly from the Remote Builders section. |
