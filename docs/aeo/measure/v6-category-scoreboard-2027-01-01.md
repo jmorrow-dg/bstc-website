@@ -18,6 +18,20 @@ These are explicit question sets for this scoreboard, not all questions that cou
 
 The top 30 has seven questions with no BSTC mention in either Google AI answer: L160, L155, Q17, Q14, Q11, L102 and L119. The 28 December proxy names BSTC for Q14 and Q11 but not Q17. That is a difference between sources and dates, not evidence of an improvement caused by an unmerged PR. Q05, Q07 and Q14 reused 14 December AI Overview answers under the source cache rule; their AI Mode answers were pulled 26 December.
 
+## Ranked answer gaps for owner review
+
+This is a triage order from the saved 26 December Google baseline, 28 December web search proxy and the `priority_score` in `bstc-longtail-questions-2026-12-26.csv`. A repeat miss across both sources ranks first. Baseline misses with no weekly observation rank next, then baseline misses that the weekly proxy named. Within each group, the saved priority score sets the order. The two methods are not interchangeable, and this ranking is not a traffic forecast or a claim that a draft PR changed an answer.
+
+| Rank | Question and source score | One owner page | Evidence and owner status |
+| ---: | --- | --- | --- |
+| 1 | Q17, free membership, 79 | `/faq` | BSTC absent and uncited in both sources. Schema lane owns the page; #80 is held. #145 updates `/community` as a supporting answer path. |
+| 2 | L160, sponsor application, 90 | `/sponsors/apply` | BSTC absent and uncited in the baseline; no weekly row. This route is unowned for this lane and has no direct open PR. |
+| 3 | L155, sponsorship cost, 86 | `/sponsors` | BSTC absent and uncited in the baseline; no weekly row. This route is unowned for this lane; #157 changes its FAQ schema. |
+| 4 | Q14, investor events, 88 | `/faq#meet-investors-bali` | BSTC absent and uncited in the baseline, but named and cited by the later web search proxy. Schema lane owns the target; #80 is held. |
+| 5 | Q11, coworking and founder events, 76 | `/faq#founder-event-venues` | BSTC absent and uncited in the baseline, but named and cited by the later web search proxy. Schema lane owns the target; #80 is held. |
+
+L156 is already named and cited in the baseline, but its answer misstates the site's sponsorship tiers and mixes in another organisation. The `/sponsors` owner should review answer accuracy alongside L155. No new page fact or price is proposed here.
+
 ## Owner and link actions
 
 - The page targets in the owner map come from `bstc-longtail-questions-2026-12-26.csv`. Direct PR references were checked against the live open PR file list on 1 January 2027. A blank PR cell means no open PR directly changed that target source file at the check time. `#51`, `#71`, `#80`, `#133` and `#69` are held; this lane did not edit their files.
