@@ -14,6 +14,13 @@ function validDate(value) {
   return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
 }
 
+function validTimestamp(value) {
+  return typeof value === 'string' &&
+    /^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/.test(value) &&
+    validDate(value.slice(0, 10)) &&
+    !Number.isNaN(Date.parse(value));
+}
+
 function baliToday() {
   const parts = new Intl.DateTimeFormat('en-US', {
     timeZone: 'Asia/Makassar', year: 'numeric', month: '2-digit', day: '2-digit',
@@ -72,11 +79,19 @@ async function main() {
     catch (error) { errors.push(error.message); continue; }
     if (!validDate(event.date)) errors.push(`${file}: invalid date ${event.date ?? '(missing)'}`);
     if (!event.slug) errors.push(`${file}: missing slug`);
+    else if (event.slug !== file.slice(0, -3)) errors.push(`${file}: slug ${event.slug} does not match filename`);
     else if (slugs.has(event.slug)) errors.push(`${file}: duplicate slug ${event.slug}`);
     else slugs.add(event.slug);
-    if (event.time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.time)) errors.push(`${file}: invalid start time ${event.time}`);
+    if (!event.time || !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.time)) errors.push(`${file}: invalid or missing start time ${event.time ?? '(missing)'}`);
     if (event.endTime && !/^([01]\d|2[0-3]):[0-5]\d$/.test(event.endTime)) errors.push(`${file}: invalid end time ${event.endTime}`);
     if (event.time && event.endTime && event.endTime <= event.time) errors.push(`${file}: end time does not follow start time`);
+    if (event.announced) {
+      if (!validTimestamp(event.announced)) errors.push(`${file}: invalid announced timestamp ${event.announced}`);
+      else if (validDate(event.date) && /^([01]\d|2[0-3]):[0-5]\d$/.test(event.time ?? '') &&
+        Date.parse(event.announced) > Date.parse(`${event.date}T${event.time}:00+08:00`)) {
+        errors.push(`${file}: announcement follows event start`);
+      }
+    }
     if (!validDate(event.date)) continue;
     if (event.date < asOf && event.status === 'upcoming') elapsedWithUpcomingStatus++;
     if (event.date >= asOf && event.status === 'completed') errors.push(`${file}: completed status has a future date`);
