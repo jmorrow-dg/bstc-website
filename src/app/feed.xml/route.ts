@@ -33,7 +33,7 @@ export async function GET() {
       <guid isPermaLink="true">${SITE.url}/blog/${p.slug}</guid>
       <pubDate>${new Date(p.date).toUTCString()}</pubDate>
       <description>${xmlCdata(p.excerpt)}</description>
-      <author>${xmlText(p.author)}</author>
+      <dc:creator>${xmlText(p.author)}</dc:creator>
       <category>${xmlText(p.category)}</category>
     </item>`,
     };
@@ -70,7 +70,7 @@ export async function GET() {
 
   // Confirmed true by Lachlan, 28 Oct 2026
   const feed = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>${feedTitle}</title>
     <link>${SITE.url}</link>
