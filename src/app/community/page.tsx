@@ -47,7 +47,7 @@ const COMMUNITY_FAQS = [
       "It's our core philosophy. Every interaction should add value. We focus on substance over hype, real builders over talkers, and genuine connections over transactional networking.",
   },
   {
-    question: "Is BSTC (Bali Startup & Tech Community) free?",
+    question: "Is BSTC free?",
     answer:
       "Yes. Joining Bali Startup & Tech Community (BSTC) is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
   },
