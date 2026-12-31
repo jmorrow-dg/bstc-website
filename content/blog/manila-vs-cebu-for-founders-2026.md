@@ -30,7 +30,7 @@ faq:
     answer: "The Philippines and Bali both use UTC+8, so the time-zone difference between them is zero. Customer and team locations matter more than the city label. Test a real week of calls, travel and delivery before choosing a base."
 ---
 
-**Choose between Manila and Cebu by the customers you need to see, the work you are permitted to do and the costs you can actually quote.** The December 2026 [Manila](https://www.numbeo.com/cost-of-living/in/Manila) and [Cebu](https://www.numbeo.com/cost-of-living/in/Cebu?displayCurrency=PHP) crowdsourced apartment entries do not show that Cebu is always cheaper. The official [Philippine Startup Week record](https://phsw.startup.gov.ph/) and a [Central Visayas programme report](https://startup.gov.ph/news/view/?id=6a718d985c7aa31a489d985a) show activity in different places, but neither tells you which city will give your business a useful introduction next month.
+**Choose between Manila and Cebu by the customers you need to see, the work you are permitted to do and the costs you can actually quote.** The December 2026 [Manila](https://www.numbeo.com/cost-of-living/in/Manila) and [Cebu](https://www.numbeo.com/cost-of-living/in/Cebu?displayCurrency=PHP) crowdsourced apartment entries do not show that Cebu is always cheaper. The official [Philippine Startup Week record](https://phsw.startup.gov.ph/) and a [Central Visayas programme report](https://startup.gov.ph/news/view/?id=6a718d985c7aa31a489d985a) show activity in different places, but neither tells you which city will give your business a useful introduction in the coming weeks.
 
 This guide is for an English-speaking founder comparing Philippine work bases with Bali and other Southeast Asian cities. [The Philippine Constitution](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/353) names Filipino and English as official languages for communication and instruction; it does not mean every conversation or administrative process will be in English. For another regional option, see the [Bangkok founder guide](/blog/bangkok-for-tech-founders-2026).
 
@@ -104,3 +104,16 @@ Yes. The Philippine Constitution names Filipino and English as official language
 
 ### How do Manila and Cebu compare with Bali for customer hours?
 The Philippines and Bali both use UTC+8, so the time-zone difference between them is zero. Customer and team locations matter more than the city label. Test a real week of calls, travel and delivery before choosing a base.
+
+## Related reading
+
+If you are also comparing Bali as a base, joining Bali Startup & Tech Community (BSTC) and attending its events are free (guests pay for their own food and drinks at venue nights).
+
+- [Hiring software engineers in the Philippines (2026)](/blog/how-to-hire-engineers-philippines-2026)
+- [Philippine company options for overseas founders](/blog/philippine-company-options-overseas-founders-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Upcoming BSTC events](/events)

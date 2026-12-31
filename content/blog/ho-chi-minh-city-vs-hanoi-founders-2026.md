@@ -64,13 +64,15 @@ The [Hanoi high-tech park authority reported approval of a plan to establish the
 
 ## A practical comparison, without invented scores
 
-Use a worksheet with two columns, one for each city. Record the source and date for each item. A blank is a question to resolve, not a zero.
+| Dimension | Ho Chi Minh City | Hanoi | What to verify |
+| --- | --- | --- | --- |
+| Customer proximity | Log named prospects, buyers and pilot sites you will visit in person. | Log named prospects, buyers and pilot sites you will visit in person. | Meeting count and actual decision-maker access. |
+| Hiring needs | Record role, seniority, language and lawful hiring route. | Record role, seniority, language and lawful hiring route. | Current quotes and employment counsel advice. |
+| Public programmes | Match against dated official calls listed in the source links above. | Match against dated official calls listed in the source links above. | Live eligibility and closing dates on each portal. |
+| Operating cost | Collect dated housing, workspace, room-hire and travel quotes. | Collect dated housing, workspace, room-hire and travel quotes. | Quotes for the exact neighbourhood and term. |
+| Personal routine | Test commute, call hours and weekly workload. | Test commute, call hours and weekly workload. | One normal workweek in each city. |
 
-1. **Customer proximity:** named prospects, buying teams, pilot sites and meeting frequency.
-2. **Hiring needs:** the exact role, language, work arrangement and lawful employment route.
-3. **Programme fit:** the public eligibility criteria, application date and intended result.
-4. **Operating cost:** actual housing, workspace, meeting room, transport, insurance and travel quotes.
-5. **Personal routine:** the commute, call hours, health needs and ability to sustain the workweek.
+Use the table as a worksheet with a source and date for each entry. A blank is a question to resolve, not a zero.
 
 Do not use the existence of one government programme to label a whole city "enterprise" or "consumer". The sources above establish particular programmes on particular dates. Your customer interviews and quotes establish whether either city works for your business.
 
@@ -116,3 +118,17 @@ A reliable founder-wide cost ranking is not established here. Get comparable wri
 
 ### How should I test both cities before choosing?
 Spend a normal workweek in each city. Schedule customer meetings, work from a realistic location, test your call hours and travel, check current event eligibility and compare written costs. Record the practical differences that matter to your business.
+
+## Related reading
+
+If you are also comparing Bali as a base, joining Bali Startup & Tech Community (BSTC) and attending its events are free (guests pay for their own food and drinks at venue nights).
+
+- [Hiring software engineers in Vietnam (2026)](/blog/how-to-hire-engineers-vietnam-2026)
+- [Vietnam startup support programmes (2026)](/blog/vietnam-startup-support-programmes-2026)
+- [Vietnam founder visa and company setup](/blog/vietnam-startup-visa-company-setup-founder-guide-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Upcoming BSTC events](/events)
