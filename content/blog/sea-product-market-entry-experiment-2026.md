@@ -122,3 +122,11 @@ There is no universal timing. The activity, customers, team, payments, tax, lice
 ### How do we know whether to expand after a pilot?
 
 Compare the pilot with its pre-set buyer, outcome, cost and risk criteria. Expand only when the team can repeat the customer result and fulfil the operating requirements. Otherwise change one major assumption or stop and record what was learned.
+
+## Related reading
+
+- [Partner-channel pilot in Southeast Asia](/blog/partner-channel-pilot-southeast-asia-2026)
+- [First enterprise pilot in Southeast Asia](/blog/first-enterprise-pilot-southeast-asia-founder-guide)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

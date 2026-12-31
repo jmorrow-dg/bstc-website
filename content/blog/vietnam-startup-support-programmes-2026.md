@@ -122,3 +122,11 @@ A workspace address does not establish a legal applicant, permitted activity, in
 ### Where should a founder look for a current Vietnam startup call?
 
 Check the responsible agency's dated notice and application page, including the National Innovation Center and the Ministry of Science and Technology's startup and technology-enterprise office. Confirm the deadline, applicant criteria and submission channel directly.
+
+## Related reading
+
+- [Vietnam founder visa and company setup](/blog/vietnam-startup-visa-company-setup-founder-guide-2026)
+- [Ho Chi Minh City vs Hanoi for founders (2026)](/blog/ho-chi-minh-city-vs-hanoi-founders-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

@@ -126,3 +126,11 @@ Record eligible buyers introduced, qualified conversations, evaluations, signed 
 ### Can a partner use our customer list for its own outreach?
 
 Do not assume that a partnership permits list sharing. Define the purpose, data, lawful basis or permission, roles, security and deletion before any transfer, and check the rules for the countries and channels involved with qualified advisers.
+
+## Related reading
+
+- [First enterprise pilot in Southeast Asia](/blog/first-enterprise-pilot-southeast-asia-founder-guide)
+- [SEA product market-entry experiment](/blog/sea-product-market-entry-experiment-2026)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

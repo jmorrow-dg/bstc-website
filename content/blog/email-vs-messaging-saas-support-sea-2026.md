@@ -126,3 +126,11 @@ Only after checking whether the same issue types were resolved accurately with a
 ### How should a small SaaS team set support hours across time zones?
 
 Publish staffed hours with the time zone, channels and issue types covered. Define an achievable first-response target during those hours and a separate path for urgent security or access incidents. Assign each handoff an owner, record after-hours cases, and test the promise before putting it in a contract.
+
+## Related reading
+
+- [Multilingual SaaS onboarding in Southeast Asia](/blog/multilingual-saas-onboarding-southeast-asia-2026)
+- [Evaluating AI customer support in Indonesian (2026)](/blog/evaluate-ai-customer-support-indonesian-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

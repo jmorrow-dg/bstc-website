@@ -114,3 +114,11 @@ A Bali address does not determine the Malaysian employer arrangement. Decide whe
 ### How should I evaluate an engineering candidate in Malaysia?
 
 Use the same role-specific criteria and structured questions for candidates. Give a bounded work sample, pay for substantial trial work, review the reasoning and finished result, and restrict access to real systems until the arrangement is agreed.
+
+## Related reading
+
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Hiring software engineers in Singapore (2026)](/blog/how-to-hire-engineers-singapore-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

@@ -135,3 +135,11 @@ No. The Board of Investments describes different capital conditions for domestic
 ### Is SEC registration the same as BIR tax registration for a Philippine startup?
 
 No. The SEC establishes or licenses the company, while the BIR registers the taxpayer and its applicable tax and invoicing obligations. Check whether the Philippine Business Hub or an existing TIN already covers part of the route before submitting a BIR application.
+
+## Related reading
+
+- [Manila vs Cebu for founders (2026)](/blog/manila-vs-cebu-for-founders-2026)
+- [Hiring software engineers in the Philippines (2026)](/blog/how-to-hire-engineers-philippines-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

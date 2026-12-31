@@ -130,3 +130,11 @@ Company registration and an individual's immigration or work-authorisation statu
 ### What is the difference between a Vietnam IRC and ERC?
 
 An investment registration certificate concerns an investment project; an enterprise registration certificate records the enterprise and its registration details. The 2026 Investment Law can change their order for a qualifying foreign investor, but it does not make the two certificates interchangeable or remove every project requirement.
+
+## Related reading
+
+- [Vietnam startup support programmes (2026)](/blog/vietnam-startup-support-programmes-2026)
+- [Hiring software engineers in Vietnam (2026)](/blog/how-to-hire-engineers-vietnam-2026)
+- [Ho Chi Minh City vs Hanoi for founders (2026)](/blog/ho-chi-minh-city-vs-hanoi-founders-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

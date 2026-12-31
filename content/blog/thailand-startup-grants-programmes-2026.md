@@ -138,3 +138,11 @@ No programme listing alone answers immigration, company licensing or work-author
 ### Is Thai BOI digital promotion the same as an NIA or depa startup grant?
 
 No. BOI investment promotion assesses a specific eligible activity and project for a promotion certificate and its stated privileges. NIA and depa publish separate funding calls with their own applicants, deadlines and award terms. Check each route independently and do not add incentive ceilings together.
+
+## Related reading
+
+- [Bangkok for tech founders (2026)](/blog/bangkok-for-tech-founders-2026)
+- [Hiring software engineers in Thailand (2026)](/blog/how-to-hire-engineers-thailand-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

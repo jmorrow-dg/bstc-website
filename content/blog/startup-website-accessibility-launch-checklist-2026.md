@@ -118,3 +118,11 @@ Start before the form, use Tab and Shift-Tab to reach every control, check visib
 ### Does this checklist certify WCAG 2.2 conformance?
 
 No. It is a first review of a defined journey. A conformance claim needs a complete evaluation against the applicable WCAG success criteria at the chosen level, including content and interactive states, with issues repaired and retested.
+
+## Related reading
+
+- [Multilingual SaaS onboarding in Southeast Asia](/blog/multilingual-saas-onboarding-southeast-asia-2026)
+- [Remote founder team cybersecurity basics](/blog/remote-founder-team-cybersecurity-basics-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

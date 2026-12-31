@@ -119,3 +119,11 @@ A Bali address does not answer who may employ the person in Singapore. Define th
 ### How should I test a Singapore engineering candidate?
 
 Use a role-specific work sample, consistent questions and a written scorecard. Review the finished change, tests, trade-offs and collaboration. Pay for substantial trial work and limit access to sensitive systems during evaluation.
+
+## Related reading
+
+- [Singapore startup grants and programmes (2026)](/blog/singapore-startup-grants-programmes-2026)
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

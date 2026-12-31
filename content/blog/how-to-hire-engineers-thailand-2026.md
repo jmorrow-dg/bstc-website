@@ -114,3 +114,11 @@ A foreign national working in Thailand needs an assessment of the applicable vis
 ### How should I evaluate a Thai engineering candidate?
 
 Use a role-specific work sample and the same structured questions for candidates. Assess the finished change, explanation, review and collaboration. Agree on compensation for substantial trial work and check data access before sharing a repository.
+
+## Related reading
+
+- [Bangkok for tech founders (2026)](/blog/bangkok-for-tech-founders-2026)
+- [Thailand startup support programmes (2026)](/blog/thailand-startup-grants-programmes-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

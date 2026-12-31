@@ -133,3 +133,11 @@ No. The government portal is a discovery and registration point. Each agency pub
 ### How does a founder verify an Innovative Startup Act benefit?
 
 Identify the specific host agency and benefit, then read its current call, applicant criteria, budget, selection route and written award terms. The Startup Philippines portal says verification may open eligibility, but registration or verification does not guarantee a grant or another individual benefit.
+
+## Related reading
+
+- [Philippine company options for overseas founders](/blog/philippine-company-options-overseas-founders-2026)
+- [Manila vs Cebu for founders (2026)](/blog/manila-vs-cebu-for-founders-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

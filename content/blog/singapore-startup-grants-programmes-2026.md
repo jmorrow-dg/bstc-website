@@ -120,3 +120,11 @@ No. The official programme describes government investment alongside qualified p
 ### Does a programme approval give a foreign founder a Singapore work pass?
 
 No. The Ministry of Manpower assesses work-pass eligibility separately. EntrePass has its own venture-backed or innovative-technology tests, company shareholding and evidence requirements; programme participation alone does not establish approval.
+
+## Related reading
+
+- [Hiring software engineers in Singapore (2026)](/blog/how-to-hire-engineers-singapore-2026)
+- [State of Southeast Asia venture capital (2026)](/blog/state-of-southeast-asia-venture-capital-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

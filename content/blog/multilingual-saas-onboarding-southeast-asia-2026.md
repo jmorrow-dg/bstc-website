@@ -149,3 +149,11 @@ Test the first-value task on a real target device and network, then repeat with 
 ### How should a SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese?
 
 Recruit target users for each language, give them the same first-value task, and ask them to explain instructions, permissions, errors and billing in their own words. Log completion and misunderstandings by locale, review with local language experts, and retest corrected messages.
+
+## Related reading
+
+- [Indonesian-language user research guide](/blog/indonesian-language-user-research-startup-guide)
+- [Email vs messaging SaaS support in SEA](/blog/email-vs-messaging-saas-support-sea-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)
