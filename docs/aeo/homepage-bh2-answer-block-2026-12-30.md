@@ -44,16 +44,16 @@ export const HOME_ANSWERS: {
   {
     question: "Where do startup founders meet in Bali?",
     answer:
-      "BSTC gathers in Canggu for How I AI builder nights at Seoul Soul Project and monthly networking drinks and dinner at Yema Kitchen. There are no BSTC nights in January 2027; the next How I AI night is Wednesday 3 February 2027, and the next dinner is Thursday 11 February 2027.",
+      "Bali Startup & Tech Community (BSTC) gathers in Canggu for How I AI builder nights at Seoul Soul Project and monthly networking drinks and dinner at Yema Kitchen. There are no BSTC nights in January 2027; the next confirmed How I AI night is Wednesday 3 February 2027 (18:00 to 21:00 WITA), and the next confirmed dinner is Thursday 11 February 2027 (18:30 to 22:00 WITA).",
     href: "/events",
     linkLabel: "See upcoming events",
   },
   {
     question: "Is Bali Startup & Tech Community (BSTC) free?",
     answer:
-      "Yes. Joining Bali Startup & Tech Community (BSTC) and attending every BSTC event are free. You order and pay for your own food and drinks at the venue. BSTC here is the Bali founder community, not BSTC Training in Batam or the Indian teaching certificate.",
-    href: "/join?src=home-answers-free",
-    linkLabel: "Join BSTC free",
+      "Yes. Joining Bali Startup & Tech Community (BSTC) and attending every BSTC event are free. You order and pay for your own food and drinks at the venue. BSTC here is the founder and tech community in Canggu, Bali, not BSTC Training in Batam or the Indian teaching certificate.",
+    href: "/faq#is-bstc-free",
+    linkLabel: "Read the free-membership FAQ",
   },
   {
     question: "How do I join Bali Startup & Tech Community?",
@@ -90,3 +90,17 @@ If four cards are approved, update desktop to `repeat(2, minmax(0, 1fr))` (clean
 - Venues verified against `content/events/how-i-ai-edition-29.md` (Seoul Soul Project, Canggu) and `content/events/networking-drinks-dinner-canggu-42.md` (Yema Kitchen, Canggu).
 - Disambiguation line matches `src/app/faq/page.tsx:128-131` (existing approved wording on `origin/main`).
 - Friction to watch: the four-card answer grid adds roughly 180px of vertical height on mobile before the scoreboard, so Josh should approve the card count versus staying at three cards.
+
+## Consistent current-events and disambiguation link set (round 4 / v7, Needs Josh's yes)
+
+To keep Q17 (`"Is BSTC free?"`) and current-events routing identical across `HOME_ANSWERS` and `HOMEPAGE_FAQS` (and aligned word-for-word with PR #151, without touching PR #159's sponsor band, PR #69, or PR #147):
+
+- **Exact disambiguation sentence**: `"BSTC here is the founder and tech community in Canggu, Bali, not BSTC Training in Batam or the Indian teaching certificate."`
+- **How I AI**: link `/how-i-build-with-ai` and `/events/how-i-ai-edition-29` (`Wednesday 3 February 2027`, `18:00 to 21:00 WITA`, Seoul Soul Project, Canggu).
+- **Drinks & Dinner**: link `/drinks-and-dinner` and `/events/networking-drinks-dinner-canggu-42` (`Thursday 11 February 2027`, `18:30 to 22:00 WITA`, Yema Kitchen, Canggu).
+- **All upcoming events**: link `/events`.
+- **Investor events (Q14)**: link `/blog/investor-events-in-bali` and `/faq#meet-investors-bali`.
+- **2027 founder networking**: link `/blog/founder-networking-bali-2027`.
+- **Free-membership owner FAQ (Q17)**: link `/faq#is-bstc-free` from `HOME_ANSWERS` card 3 (keeping `<a href="/join?src=home-answers-join">` in card 4 and `HOMEPAGE_FAQS` join links).
+
+Note: `Vercel` preview deployment `dpl_4p8W9MzEkaQfwqvkoTgBM8rAcqky` on the previous doc-only commit (`7932490`) failed after ~19.6 minutes with no GitHub error detail while `Risk tier` passed. Recheck Vercel after this push.
