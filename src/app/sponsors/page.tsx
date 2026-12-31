@@ -12,7 +12,7 @@ import {
   Utensils,
   ExternalLink,
 } from "lucide-react";
-import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, MEMBERS_PLUS } from "@/lib/constants";
+import { MEETUP_CHECKED, STATS, SPONSOR_CONFIG, MEMBERS_PLUS, SITE } from "@/lib/constants";
 import { FadeIn, FadeInStagger, FadeInItem } from "@/components/ui/AnimatedSection";
 import { roomShareImage, withShareCard } from "@/lib/og";
 import { HERO_PHOTOS, SPONSOR_STRIP, photosByName } from "@/lib/event-photos";
@@ -153,7 +153,7 @@ const formatPrice = (n: number) =>
 // Rechecked against the live /sponsors tier cards on 27 Dec 2026.
 // FAQ and FAQ JSON-LD read the same SPONSOR_CONFIG.tiers values as the cards.
 const SPONSOR_PRICES_CHECKED = "27 Dec 2026";
-const SPONSOR_PRICE_FAQ = `This page lists ${formatPrice(SPONSOR_CONFIG.tiers.event.price)} ${SPONSOR_CONFIG.tiers.event.period} for a Supporting Sponsor, ${formatPrice(SPONSOR_CONFIG.tiers.quarterly.price)} ${SPONSOR_CONFIG.tiers.quarterly.period} for a Community Partner, and ${formatPrice(SPONSOR_CONFIG.tiers.annual.price)} ${SPONSOR_CONFIG.tiers.annual.period} for a Strategic Partner, limited to 2 per year. Prices checked ${SPONSOR_PRICES_CHECKED}.`;
+const SPONSOR_PRICE_FAQ = `Bali Startup & Tech Community (BSTC) lists three priced tiers at ${SITE.url}/sponsors: Supporting Sponsor at ${formatPrice(SPONSOR_CONFIG.tiers.event.price)} ${SPONSOR_CONFIG.tiers.event.period}, Community Partner at ${formatPrice(SPONSOR_CONFIG.tiers.quarterly.price)} ${SPONSOR_CONFIG.tiers.quarterly.period}, and Strategic Partner at ${formatPrice(SPONSOR_CONFIG.tiers.annual.price)} ${SPONSOR_CONFIG.tiers.annual.period}, limited to 2 per year. Prices checked ${SPONSOR_PRICES_CHECKED}.`;
 
 const FAQS = [
   {
@@ -161,16 +161,16 @@ const FAQS = [
     a: "Contact Bali Startup & Tech Community through the sponsor enquiry form at /sponsors/apply, or use the enquiry options on this page.",
   },
   {
-    q: "How much does it cost to sponsor Bali Startup & Tech Community?",
+    q: "How much does it cost to sponsor BSTC (Bali Startup & Tech Community)?",
     a: SPONSOR_PRICE_FAQ,
   },
   {
-    q: "What sponsorship packages does Bali Startup & Tech Community offer?",
-    a: "Supporting Sponsor (per event), Community Partner (quarterly) and Strategic Partner (annual), plus a How I Build with AI series sponsorship and custom packages.",
+    q: "What sponsorship packages does BSTC (Bali Startup & Tech Community) offer?",
+    a: `Bali Startup & Tech Community (BSTC) lists three priced tiers: Supporting Sponsor per event, Community Partner per quarter, and Strategic Partner per year. See ${SITE.url}/sponsors for current prices and inclusions. The page also describes a separate How I Build with AI series sponsorship and custom packages.`,
   },
   {
-    q: "How do I apply to sponsor Bali Startup & Tech Community?",
-    a: "Use the form at /sponsors/apply and choose the tier you are interested in. The form asks for your name, email, company, website, the tier and your primary goal. BSTC says it will get back to you within 48 hours.",
+    q: "How do I apply to sponsor BSTC (Bali Startup & Tech Community)?",
+    a: `Review the Supporting Sponsor, Community Partner and Strategic Partner tiers at ${SITE.url}/sponsors, then use ${SITE.url}/sponsors/apply and choose the tier you are interested in. The form asks for your name, email, company, website, the tier and your primary goal. BSTC says it will get back to you within 48 hours.`,
   },
   {
     q: "Can my company sponsor the How I AI series in Canggu?",
@@ -226,6 +226,8 @@ const ctaHref = (tierSlug?: string) => {
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": `${SITE.url}/sponsors#faq`,
+  about: { "@id": `${SITE.url}#organization` },
   mainEntity: FAQS.map((f) => ({
     "@type": "Question",
     name: f.q,
