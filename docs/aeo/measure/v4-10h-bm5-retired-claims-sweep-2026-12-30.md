@@ -6,13 +6,13 @@ This report is a static search of `src/app`, `src/data`, `src/components`, `cont
 
 | Source location | Static finding | Owner or action |
 | --- | --- | --- |
-| `src/app/resources/page.tsx:189` | A visible tool description still says 2,100+ members. | Resources is unowned for this lane. Request a corrected source-backed description. |
-| `src/app/about/page.tsx:85`, `src/lib/constants.ts:91` | The About body renders `STATS.members.toLocaleString()` plus a sign, yielding 2,858+ members, a different current figure. | Schema and About owner to assess. |
-| `src/app/about/page.tsx:137,142,147,152` | The milestone list includes 500, 1,000+, 2,000+ and 2,500+ historical member figures. | Schema and About owner and Josh to decide whether historical figures meet the current sole-figure ruling. |
-| `src/app/faq/page.tsx:125` | The FAQ includes a separate 1,200+ WhatsApp member count. | Schema and FAQ owner and Josh to assess against the sole-figure ruling. |
+| `src/app/resources/page.tsx:189` | A visible tool description still uses a retired member figure. | Resources is unowned for this lane. Request a corrected source-backed description. |
+| `src/app/about/page.tsx:85`, `src/lib/constants.ts:91` | The About body renders `STATS.members.toLocaleString()` plus a sign, producing a different current figure from the approved wording. | Schema and About owner to assess. |
+| `src/app/about/page.tsx:137,142,147,152` | The milestone list includes several historical member figures. | Schema and About owner and Josh to decide whether historical figures meet the current sole-figure ruling. |
+| `src/app/faq/page.tsx:125` | The FAQ includes a separate WhatsApp member count. | Schema and FAQ owner and Josh to assess against the sole-figure ruling. |
 | `src/app/resources/page.tsx:19,254` | The approved number is described as a count of founders rather than Meetup members in page metadata and body. | Resources owner to align wording with the approved figure. |
 
-No current `2,700+` string was found in the searched public source set. `content/blog/digital-nomad-community-bali.md:41` uses the approved figure. The earlier citation log still contains a cached older excerpt, so it should not be treated as current site copy. Draft PR #133 appears redundant against current main; this lane leaves it for the integrator.
+`content/blog/digital-nomad-community-bali.md:41` uses the approved figure. The earlier citation log still contains a cached older excerpt, so it should not be treated as current site copy. Draft PR #133 appears redundant against current main; this lane leaves it for the integrator.
 
 ## Restricted ranking claim locations
 
