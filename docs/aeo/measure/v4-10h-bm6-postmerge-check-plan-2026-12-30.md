@@ -22,6 +22,12 @@ These were live open draft heads at the 10:28 AEDT read, not merge approvals. Re
 | #159, home decision pack | `1e49bf4c8b28a650421c841aca24fc1d64a2eb6e` | Keep the sponsor-band proposal in review documents pending Josh's decision; do not treat it as approved page copy. |
 | #163, five SEA guides | `80ff3129f4236d9a83aa476de9c569ff32604bc6` | Check route, title, description, canonical and visible FAQ parity for each changed guide after a permitted merge. |
 
+### Cross-PR route dependencies from added links
+
+- #139 links to `/blog/founder-networking-bali-2027`, whose source is absent on current main and added by draft #135 at `0685566cffa2bf63393532c232083dc0b0c9aa5c`. Check #135 before #139, or verify an authorised combined release. A preview of #139 alone cannot establish that this destination resolves.
+- #163 links to `/blog/cross-border-team-setup-southeast-asia-2026`, added by #139, and to five pages added by draft #158 at `80194201c7bae0999016f745540727bf6d254594`: the Thailand engineering and grants guides, the Philippine company options guide, and the Vietnam startup support and visa guides. Check #139 and #158 before #163, or verify an authorised combined release.
+- These are source dependencies, not approval to merge any PR. Recheck exact heads and HTTP route results on the permitted composition after Josh's typed SHIP. The added links inspected in #139 and #163 had no other unresolved source target at this checkpoint.
+
 ## Post merge acceptance checks on a CI runner or approved preview
 
 | Check | Expected result | Evidence to retain |
