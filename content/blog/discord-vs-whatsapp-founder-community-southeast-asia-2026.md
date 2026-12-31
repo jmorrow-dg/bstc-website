@@ -120,9 +120,12 @@ Do not add people from an event, RSVP or member list to a platform without their
 
 ## Related reading
 
+**Is Bali Startup & Tech Community (BSTC) free?** Yes. Joining Bali Startup & Tech Community and attending its events are free; at venue nights, guests order and pay for their own food and drinks. Read the full answer on the [BSTC FAQ](/faq) (BSTC here means Bali Startup & Tech Community in Bali, separate from other organisations using the same acronym).
+
 - [Bali Startup & Tech Community (BSTC) overview](/community)
 - [Digital nomad community in Bali](/blog/digital-nomad-community-bali)
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
 - [Upcoming BSTC events](/events)
-- [Sponsor Bali Startup & Tech Community (BSTC)](/sponsors)
-- [BSTC FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

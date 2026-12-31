@@ -132,9 +132,11 @@ Ask the venue to verify entry, seating, toilets, sound and an access contact; pu
 
 ## Related reading
 
+Companies interested in sponsoring Bali Startup & Tech Community (BSTC) events can review the three sponsorship tiers on the [sponsors page](/sponsors) and apply directly through its route. Sponsorship is separate from attending: every BSTC event is free for guests, who order and pay for their own food and drinks.
+
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Are there investor events in Bali?](/blog/investor-events-in-bali)
 - [How to network at tech events](/blog/how-to-network-at-tech-events)
-- [Sponsor Bali Startup & Tech Community (BSTC)](/sponsors)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
 - [BSTC community overview](/community)
-- [BSTC FAQ](/faq)
+- [Is BSTC free? Read the FAQ](/faq)
