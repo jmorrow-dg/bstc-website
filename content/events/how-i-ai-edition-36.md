@@ -49,6 +49,6 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-See the [How I AI series page](/how-i-build-with-ai), the [2027 founder networking guide](/blog/founder-networking-bali-2027), the [investor events guide](/blog/investor-events-in-bali), the [community overview](/community) and the [BSTC FAQ](/faq) before attending.
+See the [How I AI series page](/how-i-build-with-ai), the [How I AI edition history](/blog/how-i-ai-editions-history), the [2027 founder networking guide](/blog/founder-networking-bali-2027), the [investor events guide](/blog/investor-events-in-bali), the [community overview](/community), the [BSTC FAQ](/faq) and [sponsorship tiers](/sponsors) before attending.
 
 Free entry. Please order and pay for your own dinner and/or drinks to support the venue that supports the community. [RSVP on Luma](https://luma.com/hmwpfasw), then [join the BSTC community](/join?src=event-how-i-ai-edition-36-inline) for the community chat and a free member profile.

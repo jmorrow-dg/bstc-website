@@ -51,4 +51,4 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-The published invitation offered free entry and asked guests to order and pay for their own dinner and/or drinks. See the [How I AI series page](/how-i-build-with-ai), [upcoming BSTC events](/events), the [community overview](/community) and the [FAQ](/faq), or [join BSTC through its website](/join?src=event-how-i-ai-edition-24-archive) to connect with the community.
+The published invitation offered free entry and asked guests to order and pay for their own dinner and/or drinks. See the [How I AI series page](/how-i-build-with-ai), the [How I AI edition history](/blog/how-i-ai-editions-history), [upcoming BSTC events](/events), the [2027 founder networking guide](/blog/founder-networking-bali-2027), the [community overview](/community) and the [FAQ](/faq), or [join BSTC through its website](/join?src=event-how-i-ai-edition-24-archive) to connect with the community.
