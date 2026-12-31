@@ -24,9 +24,9 @@ These were live open draft heads at the 10:28 AEDT read, not merge approvals. Re
 
 ### Cross-PR route dependencies from added links
 
-- #139 links to `/blog/founder-networking-bali-2027`, whose source is absent on current main and added by draft #135 at `0685566cffa2bf63393532c232083dc0b0c9aa5c`. Check #135 before #139, or verify an authorised combined release. A preview of #139 alone cannot establish that this destination resolves.
-- #163 links to `/blog/cross-border-team-setup-southeast-asia-2026`, added by #139, and to five pages added by draft #158 at `80194201c7bae0999016f745540727bf6d254594`: the Thailand engineering and grants guides, the Philippine company options guide, and the Vietnam startup support and visa guides. Check #139 and #158 before #163, or verify an authorised combined release.
-- These are source dependencies, not approval to merge any PR. Recheck exact heads and HTTP route results on the permitted composition after Josh's typed SHIP. The added links inspected in #139 and #163 had no other unresolved source target at this checkpoint.
+- #139 links to `/blog/founder-networking-bali-2027`, added only by draft #135 at `0685566cffa2bf63393532c232083dc0b0c9aa5c`. #135 links back to `/blog/state-of-southeast-asia-venture-capital-2026`, added only by #139. This is a reciprocal route dependency. Neither draft alone has all linked routes on current main; their owners need a coordinated exact-head release or a link change before either is accepted as route-complete.
+- #158 at `80194201c7bae0999016f745540727bf6d254594` links to four guides added only by #139: cross-border team setup, distribution from Bali, the first enterprise pilot and Indonesian press coverage. #163 links to the cross-border team guide in #139 and to five guides added only by #158: Thailand engineering and grants, Philippine company options, and Vietnam startup support and visa. After the #135 and #139 cycle is resolved, verify #139's routes before #158, then #139 and #158 routes before #163.
+- These are source dependencies, not approval to merge any PR. Recheck exact heads and HTTP route results on the permitted composition after Josh's typed SHIP. The other added targets inspected in #135, #139, #158 and #163 had source on main or in their own draft at this checkpoint.
 
 ## Post merge acceptance checks on a CI runner or approved preview
 
