@@ -69,7 +69,7 @@ Plan access changes as part of onboarding and offboarding. A person joining gets
 | Code and deployment | Technical owner, role-limited builders, second factor, backup administrator and review date |
 | Customer records | Data owner, approved delivery roles, second factor, restore procedure and review date |
 
-Use the table as a template, not an assertion that BSTC or another startup has these controls already. Write actual names and evidence in a private internal record.
+Use the table as a template, not an assertion that Bali Startup & Tech Community (BSTC) or another startup has these controls already. Write actual names and evidence in a private internal record.
 
 ## Protect devices and remote sessions
 

@@ -92,7 +92,7 @@ Use a bounded work sample such as a small pull-request review, test failure anal
 
 Before sending an offer, check the contract, pay, CPF and tax handling, work pass if relevant, benefits, confidentiality, intellectual property, notice and work location with qualified advisers. Ask references with the candidate's permission and keep the hiring decision grounded in the same criteria used for others.
 
-Give the new engineer a first-month milestone, a named reviewer, a safe development environment and a path to customer context. Grant only necessary access and document how to raise a blocker. For a distributed team, agree on response hours and written handoffs; the [BSTC remote-team guide](/blog/remote-team-management-from-bali) provides a simple operating plan.
+Give the new engineer a first-month milestone, a named reviewer, a safe development environment and a path to customer context. Grant only necessary access and document how to raise a blocker. For a distributed team, agree on response hours and written handoffs; the [Bali Startup & Tech Community (BSTC) remote-team guide](/blog/remote-team-management-from-bali) provides a simple operating plan.
 
 Review after the first milestone: did the product work move forward, what support was needed, and does the role still match the agreement? Adjust the plan with the engineer. That feedback is more useful than a general claim about one country's engineering talent.
 

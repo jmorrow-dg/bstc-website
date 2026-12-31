@@ -121,7 +121,7 @@ When the first-value event changes mid-test, freeze the old definition. Record t
 
 When a B2B account reaches first value, connect that evidence to the [pilot end-decision worksheet](/blog/first-enterprise-pilot-southeast-asia-founder-guide). Activation is useful only if the buyer's real outcome and commercial decision also move. A small team can manage this in a shared document before investing in a heavier analytics stack.
 
-For peer feedback while building from Bali, [join BSTC for free](/join?src=blog-pre-seed-product-analytics-southeast-asia-2026-inline) and check a current [BSTC event](/events). Guests pay for their own food and drinks. Share metric definitions and methods with peers without exposing customer personal data.
+For peer feedback while building from Bali, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-pre-seed-product-analytics-southeast-asia-2026-inline) and check a current [BSTC event](/events). Guests pay for their own food and drinks. Share metric definitions and methods with peers without exposing customer personal data.
 
 ## Frequently asked questions
 

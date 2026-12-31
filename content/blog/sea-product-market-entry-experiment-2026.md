@@ -33,7 +33,7 @@ faq:
 
 **A Southeast Asian product launch should begin with one buyer, one problem and a small test of whether the team can sell and deliver legally in a specific market.** The [ASEANstats Data Portal](https://data.aseanstats.org/about), checked 14 December 2026, offers official regional indicators, but trade, investment and population figures do not prove demand for a particular product. The [World Bank B-READY methodology](https://www.worldbank.org/en/businessready/methodology) assesses parts of the business environment, not a startup's product-market fit. Treat both as context, then ask buyers and local advisers about the actual transaction.
 
-This is a source-led experiment plan for a founder working from Bali or elsewhere in the region. It does not recommend a universal first country or claim that BSTC has measured a winning entry route. For a more focused buyer-interview process, use the [Southeast Asian customer-discovery guide](/blog/customer-discovery-southeast-asia-founders).
+This is a source-led experiment plan for a founder working from Bali or elsewhere in the region. It does not recommend a universal first country or claim that Bali Startup & Tech Community (BSTC) has measured a winning entry route. For a more focused buyer-interview process, use the [Southeast Asian customer-discovery guide](/blog/customer-discovery-southeast-asia-founders).
 
 ## TL;DR
 

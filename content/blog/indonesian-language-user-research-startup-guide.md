@@ -99,7 +99,7 @@ Prioritise issues by the harm they cause in the target workflow. A confusing pri
 
 A language test can show whether people understand and complete a task. It cannot by itself show willingness to pay, procurement approval or market size. Link the result back to buyer interviews and a bounded pilot. The [first enterprise-pilot guide](/blog/first-enterprise-pilot-southeast-asia-founder-guide) covers those next commercial decisions.
 
-If you work from Bali, [BSTC's current events](/events) offer founder conversations about how others test products. [Join BSTC](/join?src=blog-indonesian-language-user-research-startup-guide-inline) for the community route. Joining and events are free; guests pay for their own food and drinks. Recruit research participants by the task and consent, not by assuming everyone at an event is a target user.
+If you work from Bali, [Bali Startup & Tech Community (BSTC)'s current events](/events) offer founder conversations about how others test products. [Join BSTC](/join?src=blog-indonesian-language-user-research-startup-guide-inline) for the community route. Joining and events are free; guests pay for their own food and drinks. Recruit research participants by the task and consent, not by assuming everyone at an event is a target user.
 
 ## Frequently asked questions
 

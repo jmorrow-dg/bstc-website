@@ -33,7 +33,7 @@ faq:
 
 **To start customer discovery in Southeast Asia, choose one country, one buyer and one task before booking interviews.** Ask people to describe a recent instance of that task, its cost and the workaround they used. Then test the same question in the next market. The [2026 e-Conomy SEA country reports](https://economysea.withgoogle.com/) distinguish Indonesia, the Philippines and Vietnam; a regional digital-economy estimate is not evidence that your particular buyer has the same problem in all three.
 
-This is a field plan for founders, not a claim about BSTC member interviews. [Y Combinator's advice on talking to users](https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/) favours specific accounts of the problem over pitching an idea. The [BSTC regional AI market guide](/blog/state-of-ai-southeast-asia-2026) explains why a broad market figure must be separated from a product's own demand evidence.
+This is a field plan for founders, not a claim about Bali Startup & Tech Community (BSTC) member interviews. [Y Combinator's advice on talking to users](https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/) favours specific accounts of the problem over pitching an idea. The [BSTC regional AI market guide](/blog/state-of-ai-southeast-asia-2026) explains why a broad market figure must be separated from a product's own demand evidence.
 
 Once a product has users, the [pre-seed analytics guide](/blog/pre-seed-product-analytics-southeast-asia-2026) turns interview findings into a defined first-value event, cohort checks and a weekly product decision.
 
