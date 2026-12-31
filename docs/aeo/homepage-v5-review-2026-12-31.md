@@ -62,5 +62,36 @@ All 7 PRs remain `draft=true` and `MERGEABLE` against `origin/main` (`7c8aca49f3
 
 ## Scan of `origin/main` lane-4 files for retired member figures
 
-- `src/app/page.tsx`, `src/data/home.ts`, `src/app/season.css`, `src/app/globals.css`, `tailwind.config.ts`, `src/components/season/LiveClock.tsx`, `src/components/ui/AnimatedCounter.tsx`: zero retired `2,500+`, `2,700+`, `2,734`, `2,900+`, `40+ countries`, or `1,200+` claims.
-- Claim locations left untouched on `origin/main` for Josh's decision: `src/app/page.tsx` lines `70`, `72`, `263` (plus `src=home-biggest` at line `267`), coupled assertions in `tests/aeo-homepage-schema.test.mjs` lines `31`, `35`, and cross-lane hits in `content/blog/tech-communities-in-bali.md` lines `18`, `156`.
+- `src/app/page.tsx`, `src/data/home.ts`, `src/app/season.css`, `src/app/globals.css`, `tailwind.config.ts`, `src/components/season/LiveClock.tsx`, `src/components/ui/AnimatedCounter.tsx`: zero retired or separate member counts found.
+- Restricted ranking claim locations left untouched on `origin/main` for Josh's decision: `src/app/page.tsx` lines `70`, `72`, `263` (plus `src=home-biggest` at line `267`), coupled assertions in `tests/aeo-homepage-schema.test.mjs` lines `31`, `35`, and cross-lane hits in `content/blog/tech-communities-in-bali.md` lines `18`, `156`.
+
+## Consolidated round-3 (v6) proposed home changes (1 January 2027)
+
+All items below preserve existing content (zero deletions) and wait for Josh's yes plus PR #69 overlap resolution before editing `src/app/page.tsx`, `src/data/home.ts`, or `src/app/season.css`.
+
+### 1. Search and AI targets (from `.aeo/daily/v4-10h-data/`)
+- `"startup bali"` (ID pos 10, vol 50, AI Overview + local pack): spell out `"Bali Startup & Tech Community (BSTC)"` in the `HOME_ANSWERS` proposal (PR #138) using approved facts only.
+- `"startup di bali"` (ID pos 11, vol 0, AI Overview + local pack): Indonesian query; keep `/` in English and ask Josh whether a separate Indonesian guide is wanted later.
+- Q17 `"Is BSTC free?"` (`baseline-top30.csv` row B21: `/` at organic #5, missed in both AI answers due to Rajasthan BSTC / `bstc-training.com` collision): add one-line entity disambiguation inside the free-membership answer (PR #138 and PR #151).
+- Sponsorship L154, L155, L156, L160 (`baseline-top30.csv` rows B02, B03, B04, B19): use the proposed dynamic `SPONSOR_CONFIG.tiers` paragraph in `#partners` above. Do not confirm `currency: "US$"` (`src/lib/constants.ts:144`) or alter prices without Josh.
+
+### 2. Stale 2026 and January 2027 wording check (`main`, `#69`, `#142`, `#148`)
+- `src/app/page.tsx` (`origin/main`): zero stale 2026 event dates in visible copy. Only line `272` says `"How I AI is paused in January 2027. The next confirmed builder night is Edition 29 on {januaryPauseReturn} at Seoul Soul Project in Canggu."` Proposed tightening once `januaryPause` ends on 1 Feb 2027: gate the pause sentence with `januaryPause && ...` or change `"is paused"` to `"was paused"` while `nextHowIAI?.slug === "how-i-ai-edition-29"` (through 3 Feb 2027). Keep Edition 29 vs unnumbered `JANUARY_PAUSE_NOTE` question open for Josh.
+- `src/data/home.ts`: `-2026` strings are existing indexed blog URL slugs (`cost-of-living-bali-founder-2026`, `best-coworking-spaces-bali-founders-2026`, `bali-angel-investors-2026`, and others). Do not rename slugs without redirects.
+- PR `#69` (`page.tsx`, `home.ts`, `season.css` hunks), PR `#142`, and PR `#148`: zero stale 2026 or January 2027 upcoming event claims found.
+
+### 3. Heading order, link labels, and duplicate sections (content-preserving)
+- `src/app/page.tsx:890` (`#blog` featured article): change `<h2 id="signal-title">` to `<h3 id="signal-title">` (visual style comes from `.gl-signal-title`).
+- `src/app/page.tsx:649` (`#members`): two sections use `"Members"` in their H2 (`#meet` `"Members you'll meet"` vs `#members` `"Members"`, which shows co-founders and directory CTA). Propose renaming `#members` H2 to `"Co-founders and member directory"` while keeping `id="members"` unchanged so `/#members` links keep working.
+- `src/app/page.tsx:964-966` (`#guides` bottom tile): `/events` is mislabelled `"Past events"`. Propose `"All events"` (`"Upcoming and past nights, with recaps where we have them."`).
+- `src/data/home.ts:59` (`FORMATS[0]`): `"See upcoming dinners"` links to `/events` instead of `/drinks-and-dinner`. Propose `href: "/drinks-and-dinner"`, `linkLabel: "About Drinks & Dinner"` (BH-4, PR #143).
+- `src/app/season.css:28`: add `clip-path: inset(50%);` alongside deprecated `clip: rect(0 0 0 0);` (BH-6, PR #148).
+- Duplicate `HOME_ANSWERS`, `ENTITY`, hero lede, and `HOMEPAGE_FAQS`: retain every section (never delete or thin content); align copy only after Josh approves PR #138. All six `"Join the community"` links keep distinct `src=` attribution parameters.
+
+### 4. Competing pages (owner-page recommendations for other lanes)
+- **L155 (`"How much does it cost to sponsor BSTC?"`)**: `baseline-top30.csv` row B19 shows `/blog/how-to-run-tech-hackathon-bali-operator-playbook` ranking organic #3 while `/sponsors` is absent from top 10. Owner page should be `/sponsors` (align internal links and review PR #157).
+- **Q17 (`"Is BSTC free?"`)**: row B21 shows `/` at organic #5. Owner page is `/faq` (with `/` reinforcing via the disambiguation line).
+- **Q11 (`"Which coworking spaces in Canggu have founder events?"`)**: row B25 shows `/` at organic #9. Owner page is `/blog/best-coworking-spaces-bali-founders-2026`.
+
+### 5. Unowned PR #157 review note (read-only)
+- Draft PR #157 (`src/app/sponsors/page.tsx`) cleanly connects `FAQPage` `@id` and `about` to `${SITE.url}#organization`, spells out `"Bali Startup & Tech Community (BSTC)"`, and keeps prices tied to `SPONSOR_CONFIG.tiers`. Minor note for Lane 1/Josh: line `169` uses `"How I Build with AI"` while event pages use `"How I AI"`.
