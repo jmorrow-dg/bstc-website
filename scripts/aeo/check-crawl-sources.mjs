@@ -42,7 +42,7 @@ function robotsGroups(source) {
   return groups;
 }
 
-function frontmatterDate(source, key) {
+function frontmatterValue(source, key) {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
   if (!match) return null;
   const line = match[1].split(/\r?\n/).find((entry) => entry.startsWith(`${key}:`));
@@ -89,8 +89,10 @@ async function main() {
   const files = (await readdir(blogDir)).filter((file) => file.endsWith('.md'));
   for (const file of files) {
     const source = await readFile(join(blogDir, file), 'utf8');
-    const date = frontmatterDate(source, 'date');
-    const updated = frontmatterDate(source, 'updated');
+    const slug = frontmatterValue(source, 'slug');
+    const date = frontmatterValue(source, 'date');
+    const updated = frontmatterValue(source, 'updated');
+    if (slug !== file.slice(0, -3)) errors.push(`${file}: slug ${slug ?? '(missing)'} does not match filename`);
     if (!validDate(date)) errors.push(`${file}: invalid publication date ${date ?? '(missing)'}`);
     if (updated && !validDate(updated)) errors.push(`${file}: invalid update date ${updated}`);
     if (validDate(date) && date > asOf) errors.push(`${file}: future publication date ${date}`);
