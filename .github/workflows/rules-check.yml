@@ -1,0 +1,37 @@
+name: Rules check
+
+# Report only. Runs the D&G rules checker (.github/rules-check/rules_check.py)
+# on the lines a pull request adds or changes, and reports what it finds as
+# annotations and a job summary. It never fails because of a finding, and
+# continue-on-error means even a crash of the script cannot block a pull request.
+# This is not a required check: do not add it to branch protection or rulesets.
+# To make it blocking later, Josh adds --strict to the run line in a SHIPped PR.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rules-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  rules-check:
+    name: Rules check (report only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    continue-on-error: true
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run the rules checker in report mode
+        continue-on-error: true
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 -I .github/rules-check/rules_check.py --base "$BASE_SHA" --head "$HEAD_SHA"
