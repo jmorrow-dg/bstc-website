@@ -105,3 +105,11 @@ No. An official recordal documents the submitted claim; it does not replace the 
 
 ### How long is Indonesian computer-program copyright protected?
 DJKI's copyright FAQ gives a 50-year term from the first publication of a computer program. Check the exact work, publication evidence and applicable law with a qualified adviser before using a term in a contract or investor disclosure.
+
+## Related reading
+
+- [Indonesian trademark search and filing guide](/blog/indonesia-trademark-search-filing-startup-guide-2026)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

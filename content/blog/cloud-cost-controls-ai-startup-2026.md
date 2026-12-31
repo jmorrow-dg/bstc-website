@@ -122,3 +122,11 @@ Divide the direct delivery costs for a defined period by the number of successfu
 ### When should a startup change its AI infrastructure?
 
 Change it after a measured workload shows the likely saving exceeds migration, quality, security and operating costs. Test on representative customer tasks and record the before-and-after cost and outcome quality before committing.
+
+## Related reading
+
+- [Evaluating AI customer support in Indonesian (2026)](/blog/evaluate-ai-customer-support-indonesian-2026)
+- [Remote founder team cybersecurity basics](/blog/remote-founder-team-cybersecurity-basics-2026)
+- [How I AI builder nights](/how-i-build-with-ai)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

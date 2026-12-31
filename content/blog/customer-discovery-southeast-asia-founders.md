@@ -133,3 +133,11 @@ Record only when the participant understands the purpose, agrees to the recordin
 ### Do positive interviews prove customers will pay?
 
 No. An interview can show a problem and a possible buyer, but payment requires a specific offer and a purchasing decision. Test a small paid pilot with clear scope and record actual payment and delivery cost.
+
+## Related reading
+
+- [AI founder customer interview synthesis](/blog/ai-founder-customer-interview-synthesis-2026)
+- [Indonesian-language user research guide](/blog/indonesian-language-user-research-startup-guide)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

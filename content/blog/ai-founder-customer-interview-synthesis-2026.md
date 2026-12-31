@@ -136,3 +136,11 @@ Record the finding, evidence references, counterevidence, confidence limits, dec
 ### What should a Vietnam startup check before collecting user-research data?
 
 Map the personal data, purpose, notice and permission route, access, retention, deletion and any transcription or overseas vendor. Vietnam's Personal Data Protection Law and implementing decree took effect in 2026; obtain current local advice for the actual research design before recording or transferring participant information.
+
+## Related reading
+
+- [Customer discovery in Southeast Asia](/blog/customer-discovery-southeast-asia-founders)
+- [Cloud cost controls for early-stage AI startups](/blog/cloud-cost-controls-ai-startup-2026)
+- [How I AI builder nights](/how-i-build-with-ai)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

@@ -126,3 +126,11 @@ Compare each recording with its stated purpose and reviewed retention schedule. 
 ### What should I measure in a language usability test?
 
 Observe whether a participant can complete the real task, where wording causes hesitation or error, what they expected and how much help they needed. Record the product version and language used so a later change can be retested.
+
+## Related reading
+
+- [Evaluating AI customer support in Indonesian (2026)](/blog/evaluate-ai-customer-support-indonesian-2026)
+- [Customer discovery in Southeast Asia](/blog/customer-discovery-southeast-asia-founders)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

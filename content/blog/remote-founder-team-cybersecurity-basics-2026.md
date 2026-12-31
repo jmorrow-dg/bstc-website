@@ -142,3 +142,11 @@ Map which personal data leaves Indonesia, who controls and processes it, the des
 ### What should a remote founder team test in a backup-restore drill?
 
 Restore a representative recovery point into a safe test location. Check that files, application data and settings work together, permissions are correct, a real task completes, and the runbook works without the usual administrator. Record elapsed time, missing dependencies and the next retest date.
+
+## Related reading
+
+- [Cloud cost controls for early-stage AI startups](/blog/cloud-cost-controls-ai-startup-2026)
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

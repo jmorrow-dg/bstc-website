@@ -116,3 +116,11 @@ Write what the product actually supplies, then search DJKI's official goods-and-
 
 ### How long does an Indonesian registered trademark last?
 DJKI says a registered mark is protected for ten years from the application receipt date and may be renewed. That duration applies to a registered mark; an application alone is not a registration or a promise of protection.
+
+## Related reading
+
+- [Indonesian software copyright recordal guide](/blog/indonesia-software-copyright-recordal-startup-guide-2026)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)
