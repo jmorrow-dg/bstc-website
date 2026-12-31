@@ -2,7 +2,7 @@
 title: "How to Host a Tech Event in Bali: Founder Checklist"
 slug: host-tech-event-bali-founder-checklist-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2027-01-01"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -34,7 +34,7 @@ faq:
 
 **To host a useful tech event in Bali, define the participant outcome, confirm a room and its terms, and publish only what is actually arranged.** A simple discussion that helps builders meet the right people can outperform an elaborate programme with no clear audience, but there is no universal format or attendance target. The organiser's job is to make the invitation accurate and the experience safe, accessible and easy to follow.
 
-This is a checklist for a founder or community organiser, not a claim that BSTC offers event-production services. BSTC's [dated event listings](/events), checked 14 December 2026, show one public model: free admission, with guests ordering and paying for their own food and drinks. The [hackathon planning guide](/blog/how-to-run-tech-hackathon-bali-operator-playbook) covers a different, longer build format with judging, equipment and prize questions.
+This is a checklist for a founder or community organiser, not a claim that Bali Startup & Tech Community (BSTC) offers event-production services. BSTC's [dated event listings](/events), checked 1 January 2027, show one public model: free admission, with guests ordering and paying for their own food and drinks. There are no BSTC nights in January 2027; the next listed [How I AI night is Wednesday 3 February 2027](/events/how-i-ai-edition-29) and the next listed [Drinks & Dinner is Thursday 11 February 2027](/events/networking-drinks-dinner-canggu-42). The [hackathon planning guide](/blog/how-to-run-tech-hackathon-bali-operator-playbook) covers a different, longer build format with judging, equipment and prize questions.
 
 ## TL;DR
 

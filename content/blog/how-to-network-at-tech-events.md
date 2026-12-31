@@ -5,8 +5,8 @@ date: "2026-03-26"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
-excerpt: "A practical guide to meeting builders at a free BSTC event: ask about their work, offer a useful connection and follow up only when invited."
-updated: "2026-12-16"
+excerpt: "A practical guide to meeting builders at free Bali Startup & Tech Community (BSTC) events: avoid sales pitches, navigate as an introvert and follow up with consent."
+updated: "2027-01-01"
 keyTakeaways:
   - "Ask what someone is building before explaining your own project."
   - "Make a specific, relevant offer only if the other person wants it."
@@ -20,7 +20,7 @@ tags:
   - soft skills
 seo:
   title: "How to Network at Tech Events: The Builder's Playbook | BSTC"
-  description: "How to meet builders at tech events in Bali: start a useful conversation, follow up respectfully and find BSTC's next free Canggu gathering."
+  description: "How to network at tech events in Bali without being salesy, as an introvert, and how to follow up respectfully after Bali Startup & Tech Community nights."
   keywords:
     - how to network at tech events
     - networking tips founders
@@ -41,6 +41,12 @@ faq:
     answer: "Check the current listing so you know the format, then arrive in time for the welcome and ask the host where a new guest can join a conversation. Bring one genuine question about what you are building. You do not need a pitch or a list of people to collect."
   - question: "How should I plan a first BSTC event visit after coworking in Canggu?"
     answer: "Open the specific dated event listing and verify its live status, venue address, start time and RSVP route. Check the real route from your workspace on the day, allow for your own travel and food order, and ask the organiser if listings disagree. Do not use a generic weekly schedule or an old travel-time estimate."
+  - question: "How do I network in Bali as a founder without being salesy?"
+    answer: "Ask what the other person is building and listen before sharing your own project. Keep your introduction to one sentence about the problem you work on, follow the no-hard-selling rule at BSTC events, and offer help or an introduction only when it is relevant."
+  - question: "How do I network at tech events in Bali if I am an introvert?"
+    answer: "Check the event format in advance, arrive in time for the welcome, and ask the host where a new guest can join a small conversation. Aim for one or two genuine exchanges rather than collecting contacts, and step outside for a quiet break whenever you need one."
+  - question: "What is the best way to follow up after a networking event in Bali?"
+    answer: "Follow up only with people who agreed to stay in touch. Reference the specific topic you discussed, deliver any resource or introduction you offered, and never add an acquaintance to a newsletter or sales sequence without consent."
   - question: "When does an event introduction become a lead?"
     answer: "A conversation alone is an introduction. For your company, record the problem discussed, who agreed to follow up, the permitted contact route and the next action before calling it a qualified opportunity. For BSTC measurement, only a completed owned signup through /join counts as a signup; attendance and informal introductions are separate facts."
 ---
@@ -157,6 +163,16 @@ BSTC's current event pages give a date, venue and format, so a guest can choose 
 
 Leave a conversation when it has run its course, thank the person and give others room to speak. A good night can be one useful exchange; there is no quota of cards or contacts.
 
+## Networking in Bali without being salesy, as an introvert, and following up
+
+These three situations come up at almost every founder gathering. None relies on a pitch deck or a contact quota.
+
+| Situation | What works | What to avoid |
+|---|---|---|
+| Not being salesy | Ask what they are building, share your project in one sentence, and offer help only if wanted. | Launching into a pitch or pushing cards on arrival. |
+| Attending as an introvert | Check the format beforehand, arrive for the welcome, ask the host for a friendly group, and aim for one or two real conversations. | Treating a free meetup like a speed-networking quota. |
+| Following up afterwards | Message only if invited, mention the specific topic you discussed, and send any promised link promptly. | Adding event acquaintances to a newsletter or CRM without consent. |
+
 ## After a coworking day in Canggu
 
 If you spent the day at a desk, use the [Canggu coworking guide](/blog/best-coworking-spaces-bali-founders-2026) for workspace terms and the [BSTC event calendar](/events) for a dated gathering. The [Bali digital-nomad community guide](/blog/digital-nomad-community-bali) compares working space with founder events for someone new to the island. A desk and an event are separate choices. Joining BSTC is free; attendees order and pay for their own food and drinks.
@@ -185,6 +201,15 @@ Check the current listing so you know the format, then arrive in time for the we
 ### How should I plan a first BSTC event visit after coworking in Canggu?
 Open the specific dated event listing and verify its live status, venue address, start time and RSVP route. Check the real route from your workspace on the day, allow for your own travel and food order, and ask the organiser if listings disagree. Do not use a generic weekly schedule or an old travel-time estimate.
 
+### How do I network in Bali as a founder without being salesy?
+Ask what the other person is building and listen before sharing your own project. Keep your introduction to one sentence about the problem you work on, follow the no-hard-selling rule at BSTC events, and offer help or an introduction only when it is relevant.
+
+### How do I network at tech events in Bali if I am an introvert?
+Check the event format in advance, arrive in time for the welcome, and ask the host where a new guest can join a small conversation. Aim for one or two genuine exchanges rather than collecting contacts, and step outside for a quiet break whenever you need one.
+
+### What is the best way to follow up after a networking event in Bali?
+Follow up only with people who agreed to stay in touch. Reference the specific topic you discussed, deliver any resource or introduction you offered, and never add an acquaintance to a newsletter or sales sequence without consent.
+
 ### When does an event introduction become a lead?
 A conversation alone is an introduction. For your company, record the problem discussed, who agreed to follow up, the permitted contact route and the next action before calling it a qualified opportunity. For BSTC measurement, only a completed owned signup through /join counts as a signup; attendance and informal introductions are separate facts.
 
@@ -193,6 +218,7 @@ A conversation alone is an introduction. For your company, record the problem di
 - [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
 - [Are there investor events in Bali?](/blog/investor-events-in-bali)
 - [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Sponsor Bali Startup & Tech Community (BSTC)](/sponsors)
 - [BSTC FAQ](/faq)
 
 ---
