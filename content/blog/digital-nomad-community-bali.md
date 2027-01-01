@@ -32,6 +32,8 @@ If you're in Bali to build a business rather than just travel, look past the big
 
 Both kinds of community are useful. They're just useful for different things. A social group finds you a scooter, a flatmate or a surf buddy. A builder community finds you a developer, a first customer, an honest read on your pricing, and people at your stage who'll still be answering your messages after you've left the island.
 
+How many digital nomads are in Bali? There's no official count that we could find, and the estimates run from more than 3,000 to 63,000 people. Remote Builders lists each estimate it found, with who published it and what it counts, on [how many digital nomads live in Bali](https://remotebuilders.io/research/digital-nomads-in-bali/) (checked 1 January 2027).
+
 ## Two kinds of nomad community
 
 **Social nomad groups.** Freaking Nomads' Bali directory lists 18 groups. The ones shown on its first page are almost all Telegram, WhatsApp, Facebook and Reddit groups tagged "Digital Nomads" and "Social", with one tagged Web3 and one for car rentals ([Freaking Nomads](https://freakingnomads.com/communities/bali), checked 25 Oct 2026). Nomads.com lists 51 past Canggu meetups (coffees, drinks, coworking days and the like), but its most recent was a coffee on 25 March 2026 with five people, and the page said "No upcoming meetups in Canggu yet" ([Nomads.com Canggu meetups](https://nomads.com/meetups/canggu), checked 25 Oct 2026).
