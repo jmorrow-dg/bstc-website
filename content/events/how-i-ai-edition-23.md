@@ -27,7 +27,7 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI, Edition 23.** BSTC's builder series at Seoul Soul Project. Check the [current BSTC event calendar](/events) for the next confirmed date.
+**How I AI, Edition 23 (archived, 9 December 2026).** This Bali Startup & Tech Community (BSTC) listing at Seoul Soul Project has passed. There are no BSTC nights in January 2027; the next listed night is [How I AI Edition 29](/events/how-i-ai-edition-29) on Wednesday 3 February 2027. Check the [current BSTC event calendar](/events) for live dates.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
@@ -49,4 +49,4 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-The [archived Luma listing](https://luma.com/irlzzq3t) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The schedule above is the published plan, not a verified recap of the talks. See [upcoming BSTC events](/events) and [join the community](/join?src=event-how-i-ai-edition-23-archive) for current dates.
+The [archived Luma listing](https://luma.com/irlzzq3t) marks this date as past. Entry was free; the invitation asked guests to order and pay for their own food and drinks. The schedule above is the published plan, not a verified recap of the talks. See the [How I AI series page](/how-i-build-with-ai), the [How I AI edition history](/blog/how-i-ai-editions-history), [upcoming BSTC events](/events), the [2027 founder networking guide](/blog/founder-networking-bali-2027), the [community overview](/community) and the [FAQ](/faq), or [join the community](/join?src=event-how-i-ai-edition-23-archive) for current dates.

@@ -27,13 +27,13 @@ seo:
     - Canggu AI meetup
 ---
 
-**How I AI, Edition 34.** The listing is for Wednesday 10 March 2027 at Seoul Soul Project, Canggu. Check the current RSVP page before travelling.
+**How I AI, Edition 34.** Wednesday 10 March 2027, 6pm at Seoul Soul Project, Canggu. Bali Startup & Tech Community (BSTC)'s free builder series. Check the [current BSTC event calendar](/events) before travelling.
 
 Locally hosted by Seoul Soul Project · Moderated by Bali Startup & Tech Community.
 
 Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 
-**The rough schedule:**
+## How the builder night runs
 - 6:00 PM: Doors open. Informal chat, drinks, settle in
 - 6:30 PM: Welcome + The Money Round: share what you've been building or shipping with AI this week, 1 minute each
 - 7:00 PM: AI Intel Drop: Josh Morrow breaks down the week in AI
@@ -41,10 +41,12 @@ Signal > Noise. No theory. No hype. No "AI will change everything" keynotes.
 - 7:30 PM: Builder Spotlights: two builders, 10 minutes each + Q&A. Real tools, real numbers
 - 8:00 PM onwards: Dinner, drinks & open networking
 
-**Who this is for:**
+## Who the builder night is for
 - Founders integrating AI into their products
 - Engineers building AI-powered features
 - Operators automating workflows with AI
 - Anyone who wants to stop reading about AI and start profiting from it
 
-Free entry. Guests order and pay for their own food and drinks to support the venue. [RSVP on Luma](https://luma.com/y66fvo1g), then [join the BSTC community](https://www.balistartupandtech.com/join?src=event-how-i-ai-edition-34-body) for the community chat and a free member profile.
+See the [How I AI series page](/how-i-build-with-ai), the [How I AI edition history](/blog/how-i-ai-editions-history), the [2027 founder networking guide](/blog/founder-networking-bali-2027), the [investor events guide](/blog/investor-events-in-bali), the [community overview](/community), the [BSTC FAQ](/faq) and [sponsorship tiers](/sponsors) before attending.
+
+Free entry. Guests order and pay for their own food and drinks to support the venue. [RSVP on Luma](https://luma.com/y66fvo1g), then [join the BSTC community](/join?src=event-how-i-ai-edition-34-body) for the community chat and a free member profile.
