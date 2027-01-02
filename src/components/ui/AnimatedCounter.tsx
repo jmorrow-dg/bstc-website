@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 
 interface AnimatedCounterProps {
   value: number;
@@ -18,16 +18,21 @@ export default function AnimatedCounter({
 }: AnimatedCounterProps) {
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-50px" });
-  const [count, setCount] = useState(0);
+  const prefersReducedMotion = useReducedMotion();
+  const [count, setCount] = useState(value);
 
   useEffect(() => {
-    if (!isInView) return;
+    if (!isInView || prefersReducedMotion || value <= 0) {
+      setCount(value);
+      return;
+    }
 
     let start = 0;
     const end = value;
-    const stepTime = (duration * 1000) / end;
     const increment = Math.max(1, Math.floor(end / 60));
+    const stepTime = (duration * 1000) / end;
 
+    setCount(0);
     const timer = setInterval(() => {
       start += increment;
       if (start >= end) {
@@ -39,18 +44,18 @@ export default function AnimatedCounter({
     }, stepTime * increment);
 
     return () => clearInterval(timer);
-  }, [isInView, value, duration]);
+  }, [isInView, prefersReducedMotion, value, duration]);
 
   return (
     <motion.div
       ref={ref}
-      initial={{ opacity: 0, y: 20 }}
-      animate={isInView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.5 }}
+      initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
+      animate={isInView || prefersReducedMotion ? { opacity: 1, y: 0 } : {}}
+      transition={{ duration: prefersReducedMotion ? 0 : 0.5 }}
       className="text-center"
     >
       <div className="text-3xl md:text-4xl font-display font-bold text-brand-white">
-        {isInView ? count.toLocaleString() : "0"}
+        {prefersReducedMotion || isInView ? count.toLocaleString() : value.toLocaleString()}
         <span className="text-brand-red">{suffix}</span>
       </div>
       <div className="text-sm text-brand-grey mt-1">{label}</div>
