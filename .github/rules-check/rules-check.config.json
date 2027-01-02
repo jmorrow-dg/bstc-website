@@ -1,0 +1,16 @@
+{
+  "_about": "Settings for .github/rules-check/rules_check.py. Paths are relative to the repo root. A path ending in / covers the folder; other entries are glob patterns. skip_paths_extra adds to the built-in skip list. allow lists paths where a rule is not reported. phrases lists extra banned phrases as regular expressions (case is ignored), each with an optional message and optional paths. This repo is public, so keep client names and internal-only wording out of this file.",
+  "repo": "jmorrow-dg/bstc-website",
+  "en_dash": false,
+  "skip_paths_extra": [
+    ".github/rules-check/fixtures/"
+  ],
+  "allow": {
+    "us-spelling": [
+      ".github/",
+      ".claude/",
+      "docs/"
+    ]
+  },
+  "phrases": []
+}
