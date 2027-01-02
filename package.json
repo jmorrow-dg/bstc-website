@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "node --test scripts/*.test.mjs tests/*.test.mjs"
+    "test": "node --test scripts/*.test.mjs tests/*.test.mjs",
+    "check:public-figures": "node scripts/check-public-member-figures.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.19",
