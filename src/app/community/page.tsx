@@ -18,18 +18,18 @@ import HeroPhoto from "@/components/ui/HeroPhoto";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 
 export const metadata: Metadata = withShareCard({
-  title: "Community",
+  title: { absolute: "Bali Startup & Tech Community (BSTC) | Free to Join" },
   description:
-    `${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}). Explore BSTC's free events, values and ways to join.`,
+    `Join Bali Startup & Tech Community (BSTC) for free. ${MEMBERS_PLUS} members on Meetup from 100+ countries (${MEETUP_CHECKED}). Explore free events and ways to take part.`,
   openGraph: { images: [roomShareImage()] },
   alternates: { canonical: "/community" },
 });
 
 const COMMUNITY_FAQS = [
   {
-    question: "How do I join BSTC?",
+    question: "How do I join Bali Startup & Tech Community (BSTC)?",
     answer:
-      "Sign up at balistartupandtech.com/join and you'll get the Telegram community link straight after. Then check each dated event page for its current RSVP link. Joining is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
+      "Join Bali Startup & Tech Community (BSTC) for free at balistartupandtech.com/join. You'll get the Telegram community link straight after. Then check each dated event page for its current RSVP link. Every BSTC event is free. You order and pay for your own food and drinks at the venue.",
   },
   {
     question: "Is BSTC only for people in Bali?",
@@ -47,9 +47,9 @@ const COMMUNITY_FAQS = [
       "It's our core philosophy. Every interaction should add value. We focus on substance over hype, real builders over talkers, and genuine connections over transactional networking.",
   },
   {
-    question: "Are events free?",
+    question: "Is BSTC free?",
     answer:
-      "Every BSTC event is free, and joining is free. You order and pay for your own food and drinks at the venue.",
+      "Yes. Joining Bali Startup & Tech Community (BSTC) is free, and every BSTC event is free. You order and pay for your own food and drinks at the venue.",
   },
 ];
 
@@ -79,7 +79,11 @@ export default function CommunityPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getFAQSchema(COMMUNITY_FAQS)),
+          __html: JSON.stringify({
+            ...getFAQSchema(COMMUNITY_FAQS),
+            "@id": `${SITE.url}/community#faq`,
+            about: { "@id": `${SITE.url}#organization` },
+          }),
         }}
       />
 
@@ -122,6 +126,13 @@ export default function CommunityPage() {
               , or read the{" "}
               <Link href="/faq" className="text-brand-red hover:underline">
                 joining and event FAQs
+              </Link>
+              .
+            </p>
+            <p className="mt-3 text-sm text-brand-grey leading-relaxed">
+              Companies exploring sponsorship can review the{" "}
+              <Link href="/sponsors" className="text-brand-red hover:underline">
+                Supporting Sponsor, Community Partner and Strategic Partner tiers
               </Link>
               .
             </p>
@@ -389,7 +400,7 @@ export default function CommunityPage() {
       <section className="py-16 md:py-24">
         <div className="max-w-site mx-auto px-6">
           <h2 className="text-3xl font-display font-bold mb-8 text-center">
-            Frequently Asked Questions
+            Bali Startup &amp; Tech Community FAQs
           </h2>
           <div className="max-w-2xl mx-auto space-y-4">
             {COMMUNITY_FAQS.map((faq) => (
