@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import JoinSrcCarry from "@/components/layout/JoinSrcCarry";
+import VisitCount from "@/components/layout/VisitCount";
 import PageTransition from "@/components/layout/PageTransition";
 import MotionProvider from "@/components/layout/MotionProvider";
 import ReadingProgress from "@/components/ui/ReadingProgress";
@@ -109,6 +110,7 @@ export default function RootLayout({
         </MotionProvider>
         <Analytics />
         <SpeedInsights />
+        <VisitCount />
       </body>
     </html>
   );
