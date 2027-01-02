@@ -99,7 +99,7 @@ Bring four items to a short review: the latest reconciled bill, this week's prov
 
 Keep a decision log with the workload definition, allocation rule, period, data source and change made. If the definition of a successful outcome changes, start a new series or annotate the break. If the product moves from one-off reports to subscriptions, review cost per account-month as well as per report. The unit should follow the business decision, not the easiest chart to produce.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-cloud-cost-controls-ai-startup-2026-inline) and check a current [BSTC event](/events) to compare cost-control methods with peers. Guests pay for the food and drinks they order. Discuss a worksheet structure or anonymised lesson without exposing customer data, account bills or confidential infrastructure.
+Founders building from Bali can [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-cloud-cost-controls-ai-startup-2026-inline) and check a current [BSTC event](/events) to compare cost-control methods with peers. Guests pay for the food and drinks they order. Discuss a worksheet structure or anonymised lesson without exposing customer data, account bills or confidential infrastructure.
 
 ## Frequently asked questions
 
@@ -122,3 +122,11 @@ Divide the direct delivery costs for a defined period by the number of successfu
 ### When should a startup change its AI infrastructure?
 
 Change it after a measured workload shows the likely saving exceeds migration, quality, security and operating costs. Test on representative customer tasks and record the before-and-after cost and outcome quality before committing.
+
+## Related reading
+
+- [Evaluating AI customer support in Indonesian (2026)](/blog/evaluate-ai-customer-support-indonesian-2026)
+- [Remote founder team cybersecurity basics](/blog/remote-founder-team-cybersecurity-basics-2026)
+- [How I AI builder nights](/how-i-build-with-ai)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

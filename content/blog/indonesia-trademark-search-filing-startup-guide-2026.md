@@ -95,7 +95,7 @@ Keep a single record of the mark file, PDKI searches, filing receipt, official n
 
 For a product announcement, the [Indonesian press-pitch guide](/blog/indonesian-press-coverage-startup-founder-guide-2026) helps separate a verified launch fact from a promotional claim. A founder can say an application has been filed when that is supported by its receipt; saying a mark is registered calls for the official registered status. Those words may appear in pitch decks and investor diligence as well as on a product page.
 
-Founders working through these checks can meet other builders at [current free BSTC events](/events), then use the [owned community signup](/join?src=blog-indonesia-trademark-search-filing-inline) if the conversation is useful. Guests order and pay for their own food and drinks. A peer can help test whether a product name is clear; only the official record and qualified advice can answer the filing risk.
+Founders working through these checks can meet other builders at [current free Bali Startup & Tech Community (BSTC) events](/events), then use the [owned community signup](/join?src=blog-indonesia-trademark-search-filing-inline) if the conversation is useful. Guests order and pay for their own food and drinks. A peer can help test whether a product name is clear; only the official record and qualified advice can answer the filing risk.
 
 ## Frequently asked questions
 
@@ -116,3 +116,11 @@ Write what the product actually supplies, then search DJKI's official goods-and-
 
 ### How long does an Indonesian registered trademark last?
 DJKI says a registered mark is protected for ten years from the application receipt date and may be renewed. That duration applies to a registered mark; an application alone is not a registration or a promise of protection.
+
+## Related reading
+
+- [Indonesian software copyright recordal guide](/blog/indonesia-software-copyright-recordal-startup-guide-2026)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

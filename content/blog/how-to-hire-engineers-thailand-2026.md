@@ -87,7 +87,7 @@ For a work sample, choose a bounded task that resembles the job. It could be rev
 
 Before an offer, compare the candidate's skills with the original brief, confirm references with permission and ask whether the working arrangement fits their needs. Have the employer agreement and any local compliance steps checked. Record salary, currency, pay frequency, benefits, equipment, intellectual-property and confidentiality terms, work location, notice and probation questions as applicable. Qualified advisers should confirm the terms rather than a blog checklist deciding them.
 
-Plan the first month around a small useful change, a named reviewer and access appropriate to the task. Give the engineer the customer problem and a way to ask why a decision was made. A remote engineer also needs clear response and handoff expectations; the [BSTC remote-team guide](/blog/remote-team-management-from-bali) provides a simple written template.
+Plan the first month around a small useful change, a named reviewer and access appropriate to the task. Give the engineer the customer problem and a way to ask why a decision was made. A remote engineer also needs clear response and handoff expectations; the [Bali Startup & Tech Community (BSTC) remote-team guide](/blog/remote-team-management-from-bali) provides a simple written template.
 
 If the founder is in Bali and the engineer is in Thailand, calendar real overlapping hours before committing. Bali is UTC+8 and Thailand UTC+7, but both parties' working days and holidays matter more than the one-hour offset. Review the arrangement after the first milestone using delivery, review quality and team experience, not a country stereotype.
 
@@ -114,3 +114,11 @@ A foreign national working in Thailand needs an assessment of the applicable vis
 ### How should I evaluate a Thai engineering candidate?
 
 Use a role-specific work sample and the same structured questions for candidates. Assess the finished change, explanation, review and collaboration. Agree on compensation for substantial trial work and check data access before sharing a repository.
+
+## Related reading
+
+- [Bangkok for tech founders (2026)](/blog/bangkok-for-tech-founders-2026)
+- [Thailand startup support programmes (2026)](/blog/thailand-startup-grants-programmes-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

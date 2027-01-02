@@ -97,7 +97,7 @@ If the founder plans to live and work in Singapore, write down the actual duties
 6. Confirm whether the project may start or a supplier may be paid before application or approval.
 7. Save the official terms, application acknowledgement, milestones and claim records with their dates.
 
-If Singapore is one candidate among several Southeast Asian bases, [join BSTC for free](/join?src=blog-singapore-startup-grants-programmes-2026-inline) to compare founder questions and check our current [BSTC events](/events). Guests order and pay for their own food and drinks. Peer experience can help prepare a better official enquiry; it cannot establish programme eligibility.
+If Singapore is one candidate among several Southeast Asian bases, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-singapore-startup-grants-programmes-2026-inline) to compare founder questions and check our current [BSTC events](/events). Guests order and pay for their own food and drinks. Peer experience can help prepare a better official enquiry; it cannot establish programme eligibility.
 
 ## Frequently asked questions
 
@@ -120,3 +120,11 @@ No. The official programme describes government investment alongside qualified p
 ### Does a programme approval give a foreign founder a Singapore work pass?
 
 No. The Ministry of Manpower assesses work-pass eligibility separately. EntrePass has its own venture-backed or innovative-technology tests, company shareholding and evidence requirements; programme participation alone does not establish approval.
+
+## Related reading
+
+- [Hiring software engineers in Singapore (2026)](/blog/how-to-hire-engineers-singapore-2026)
+- [State of Southeast Asia venture capital (2026)](/blog/state-of-southeast-asia-venture-capital-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

@@ -35,7 +35,7 @@ faq:
 
 **Email and messaging should be compared by whether customers get a correct, usable resolution with a sustainable amount of team work.** A fast first reply is useful only if the issue is understood and solved. Neither channel is automatically best for all Southeast Asian SaaS buyers. The [Australian Cyber Security Centre's 2026 small business threat guidance](https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/common-cyber-threats-to-small-businesses) warns that impersonation and unusual payment requests can arrive through business communications, so the channel test must include identity and escalation rules.
 
-This guide is a small pilot plan. It does not report BSTC customer-support results or regional usage shares. Start with the product's actual users and tasks. For an Indonesian-language AI-assisted support test, the [review-first evaluation guide](/blog/evaluate-ai-customer-support-indonesian-2026) provides a separate answer-quality rubric; channel choice and AI drafting are different decisions.
+This guide is a small pilot plan. It does not report Bali Startup & Tech Community (BSTC) customer-support results or regional usage shares. Start with the product's actual users and tasks. For an Indonesian-language AI-assisted support test, the [review-first evaluation guide](/blog/evaluate-ai-customer-support-indonesian-2026) provides a separate answer-quality rubric; channel choice and AI drafting are different decisions.
 
 ## TL;DR
 
@@ -126,3 +126,11 @@ Only after checking whether the same issue types were resolved accurately with a
 ### How should a small SaaS team set support hours across time zones?
 
 Publish staffed hours with the time zone, channels and issue types covered. Define an achievable first-response target during those hours and a separate path for urgent security or access incidents. Assign each handoff an owner, record after-hours cases, and test the promise before putting it in a contract.
+
+## Related reading
+
+- [Multilingual SaaS onboarding in Southeast Asia](/blog/multilingual-saas-onboarding-southeast-asia-2026)
+- [Evaluating AI customer support in Indonesian (2026)](/blog/evaluate-ai-customer-support-indonesian-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

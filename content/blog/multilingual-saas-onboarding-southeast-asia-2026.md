@@ -102,7 +102,7 @@ For Indonesian, Filipino and Vietnamese versions, give comparable users the same
 
 Use a test account to report a possible account takeover or loss of access through the actual support entry point in each launch language. Check whether the user can describe the issue in that language, see the staffed hours and find the urgent route. Follow the case to a named on-duty owner, preserving the original message, language choice and relevant account context. The responder should use the approved identity-check workflow before changing access, without asking for a password or verification code in chat. Record the handoff, acknowledgement, next action and the fallback when the first owner is unavailable; stop before making a live customer-account change.
 
-Repeat outside staffed hours and with an interrupted connection. If the case is lost, silently translated into a different meaning or sent to a queue without an owner, fix the route and run the exercise again before promising urgent coverage. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) explains how to publish staffed hours and test escalation. This exercise is a proposed check for a product team, not a result that BSTC has measured for a particular service.
+Repeat outside staffed hours and with an interrupted connection. If the case is lost, silently translated into a different meaning or sent to a queue without an owner, fix the route and run the exercise again before promising urgent coverage. The [support-channel guide](/blog/email-vs-messaging-saas-support-sea-2026) explains how to publish staffed hours and test escalation. This exercise is a proposed check for a product team, not a result that Bali Startup & Tech Community (BSTC) has measured for a particular service.
 
 ## Measure first value and support load
 
@@ -149,3 +149,11 @@ Test the first-value task on a real target device and network, then repeat with 
 ### How should a SaaS team test onboarding messages in Indonesian, Filipino and Vietnamese?
 
 Recruit target users for each language, give them the same first-value task, and ask them to explain instructions, permissions, errors and billing in their own words. Log completion and misunderstandings by locale, review with local language experts, and retest corrected messages.
+
+## Related reading
+
+- [Indonesian-language user research guide](/blog/indonesian-language-user-research-startup-guide)
+- [Email vs messaging SaaS support in SEA](/blog/email-vs-messaging-saas-support-sea-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

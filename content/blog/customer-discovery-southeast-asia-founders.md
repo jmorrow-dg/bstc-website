@@ -33,7 +33,7 @@ faq:
 
 **To start customer discovery in Southeast Asia, choose one country, one buyer and one task before booking interviews.** Ask people to describe a recent instance of that task, its cost and the workaround they used. Then test the same question in the next market. The [2026 e-Conomy SEA country reports](https://economysea.withgoogle.com/) distinguish Indonesia, the Philippines and Vietnam; a regional digital-economy estimate is not evidence that your particular buyer has the same problem in all three.
 
-This is a field plan for founders, not a claim about BSTC member interviews. [Y Combinator's advice on talking to users](https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/) favours specific accounts of the problem over pitching an idea. The [BSTC regional AI market guide](/blog/state-of-ai-southeast-asia-2026) explains why a broad market figure must be separated from a product's own demand evidence.
+This is a field plan for founders, not a claim about Bali Startup & Tech Community (BSTC) member interviews. [Y Combinator's advice on talking to users](https://www.ycombinator.com/blog/startup-school-week-1-recap-kevin-hale-and-eric-migicovsky/) favours specific accounts of the problem over pitching an idea. The [BSTC regional AI market guide](/blog/state-of-ai-southeast-asia-2026) explains why a broad market figure must be separated from a product's own demand evidence.
 
 Once a product has users, the [pre-seed analytics guide](/blog/pre-seed-product-analytics-southeast-asia-2026) turns interview findings into a defined first-value event, cohort checks and a weekly product decision.
 
@@ -133,3 +133,11 @@ Record only when the participant understands the purpose, agrees to the recordin
 ### Do positive interviews prove customers will pay?
 
 No. An interview can show a problem and a possible buyer, but payment requires a specific offer and a purchasing decision. Test a small paid pilot with clear scope and record actual payment and delivery cost.
+
+## Related reading
+
+- [AI founder customer interview synthesis](/blog/ai-founder-customer-interview-synthesis-2026)
+- [Indonesian-language user research guide](/blog/indonesian-language-user-research-startup-guide)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

@@ -121,7 +121,7 @@ When the first-value event changes mid-test, freeze the old definition. Record t
 
 When a B2B account reaches first value, connect that evidence to the [pilot end-decision worksheet](/blog/first-enterprise-pilot-southeast-asia-founder-guide). Activation is useful only if the buyer's real outcome and commercial decision also move. A small team can manage this in a shared document before investing in a heavier analytics stack.
 
-For peer feedback while building from Bali, [join BSTC for free](/join?src=blog-pre-seed-product-analytics-southeast-asia-2026-inline) and check a current [BSTC event](/events). Guests pay for their own food and drinks. Share metric definitions and methods with peers without exposing customer personal data.
+For peer feedback while building from Bali, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-pre-seed-product-analytics-southeast-asia-2026-inline) and check a current [BSTC event](/events). Guests pay for their own food and drinks. Share metric definitions and methods with peers without exposing customer personal data.
 
 ## Frequently asked questions
 
@@ -152,3 +152,11 @@ Map each personal-data field to a specific purpose and show the relevant notice 
 ### What if the activation event changes during a product test?
 
 Record the old and new event definitions, code release time, affected cohorts and reason for the change. Mark a break in the activation series. Recalculate both periods from the same retained raw events only if the data and rules allow it; otherwise start a new baseline and do not claim a before-and-after lift.
+
+## Related reading
+
+- [Pre-seed to Series A Southeast Asia playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026)
+- [Customer discovery in Southeast Asia](/blog/customer-discovery-southeast-asia-founders)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

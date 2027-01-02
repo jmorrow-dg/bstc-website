@@ -103,7 +103,7 @@ The founder should also test whether customers, team meetings and delivery work 
 5. Confirm banking, capital, employment and tax responsibilities with the relevant advisers.
 6. Set dates to review the plan before travel, hiring and the first customer contract.
 
-For founder conversations while based in Bali, [join BSTC](/join?src=blog-vietnam-startup-visa-company-setup-inline) and check a current [BSTC event](/events). Joining and events are free; guests pay for the food and drinks they order. A peer's experience can suggest questions, but it cannot establish the current Vietnamese route for your project.
+For founder conversations while based in Bali, [join Bali Startup & Tech Community (BSTC)](/join?src=blog-vietnam-startup-visa-company-setup-inline) and check a current [BSTC event](/events). Joining and events are free; guests pay for the food and drinks they order. A peer's experience can suggest questions, but it cannot establish the current Vietnamese route for your project.
 
 ## Frequently asked questions
 
@@ -130,3 +130,11 @@ Company registration and an individual's immigration or work-authorisation statu
 ### What is the difference between a Vietnam IRC and ERC?
 
 An investment registration certificate concerns an investment project; an enterprise registration certificate records the enterprise and its registration details. The 2026 Investment Law can change their order for a qualifying foreign investor, but it does not make the two certificates interchangeable or remove every project requirement.
+
+## Related reading
+
+- [Vietnam startup support programmes (2026)](/blog/vietnam-startup-support-programmes-2026)
+- [Hiring software engineers in Vietnam (2026)](/blog/how-to-hire-engineers-vietnam-2026)
+- [Ho Chi Minh City vs Hanoi for founders (2026)](/blog/ho-chi-minh-city-vs-hanoi-founders-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

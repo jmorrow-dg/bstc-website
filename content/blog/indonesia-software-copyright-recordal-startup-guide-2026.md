@@ -87,7 +87,7 @@ Store the letter alongside the exact submitted version, creator list, assignment
 
 DJKI's [copyright FAQ](https://www.dgip.go.id/index.php/faq/daftar-faq/hak-cipta/Hc-umum) states that computer-program protection lasts **50 years from first publication**. That is not the same as a software subscription term or a promise that every element of an app is protected for one period. Keep evidence of the publication date and ask qualified counsel how the rule applies to the identified work before putting a duration into a deal document.
 
-A founder can compare the questions with other builders at [current free BSTC events](/events) and use the [owned community signup](/join?src=blog-indonesia-software-copyright-recordal-inline). Guests order and pay for their own food and drinks. Peer experience can reveal a missing document, but only the actual agreements and competent legal review can settle the company's rights.
+A founder can compare the questions with other builders at [current free Bali Startup & Tech Community (BSTC) events](/events) and use the [owned community signup](/join?src=blog-indonesia-software-copyright-recordal-inline). Guests order and pay for their own food and drinks. Peer experience can reveal a missing document, but only the actual agreements and competent legal review can settle the company's rights.
 
 ## Frequently asked questions
 
@@ -105,3 +105,11 @@ No. An official recordal documents the submitted claim; it does not replace the 
 
 ### How long is Indonesian computer-program copyright protected?
 DJKI's copyright FAQ gives a 50-year term from the first publication of a computer program. Check the exact work, publication evidence and applicable law with a qualified adviser before using a term in a contract or investor disclosure.
+
+## Related reading
+
+- [Indonesian trademark search and filing guide](/blog/indonesia-trademark-search-filing-startup-guide-2026)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

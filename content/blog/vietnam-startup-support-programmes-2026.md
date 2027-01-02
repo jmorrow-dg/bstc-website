@@ -99,7 +99,7 @@ For a foreign founder, include a legal-status worksheet: which entity owns the I
 6. What evidence is needed for selection and for each later payment or milestone?
 7. Who issues the decision, and where will it be published or sent?
 
-Save the response with the call PDF and proposal version. If a current route is absent, keep doing customer research rather than putting a speculative grant in the runway plan. For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-vietnam-startup-support-programmes-2026-inline) and check a current [BSTC event](/events). Guests pay for their food and drinks. Peer experiences may reveal a useful organiser, but the organiser sets eligibility.
+Save the response with the call PDF and proposal version. If a current route is absent, keep doing customer research rather than putting a speculative grant in the runway plan. For founder conversations while based in Bali, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-vietnam-startup-support-programmes-2026-inline) and check a current [BSTC event](/events). Guests pay for their food and drinks. Peer experiences may reveal a useful organiser, but the organiser sets eligibility.
 
 ## Frequently asked questions
 
@@ -122,3 +122,11 @@ A workspace address does not establish a legal applicant, permitted activity, in
 ### Where should a founder look for a current Vietnam startup call?
 
 Check the responsible agency's dated notice and application page, including the National Innovation Center and the Ministry of Science and Technology's startup and technology-enterprise office. Confirm the deadline, applicant criteria and submission channel directly.
+
+## Related reading
+
+- [Vietnam founder visa and company setup](/blog/vietnam-startup-visa-company-setup-founder-guide-2026)
+- [Ho Chi Minh City vs Hanoi for founders (2026)](/blog/ho-chi-minh-city-vs-hanoi-founders-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

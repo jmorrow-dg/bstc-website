@@ -106,7 +106,7 @@ If the founder is comparing Philippine and Indonesian programmes, use the [Indon
 6. Record other funding to prevent double granting and check the grant agreement before spending.
 7. Keep the submission acknowledgement and ask the programme office about the next review and decision date.
 
-For founder conversations while based in Bali, [join BSTC for free](/join?src=blog-philippines-startup-grants-programmes-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. A conversation can help refine a pitch, but only the agency can confirm eligibility or an award.
+For founder conversations while based in Bali, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-philippines-startup-grants-programmes-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. A conversation can help refine a pitch, but only the agency can confirm eligibility or an award.
 
 ## Frequently asked questions
 
@@ -133,3 +133,11 @@ No. The government portal is a discovery and registration point. Each agency pub
 ### How does a founder verify an Innovative Startup Act benefit?
 
 Identify the specific host agency and benefit, then read its current call, applicant criteria, budget, selection route and written award terms. The Startup Philippines portal says verification may open eligibility, but registration or verification does not guarantee a grant or another individual benefit.
+
+## Related reading
+
+- [Philippine company options for overseas founders](/blog/philippine-company-options-overseas-founders-2026)
+- [Manila vs Cebu for founders (2026)](/blog/manila-vs-cebu-for-founders-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

@@ -33,7 +33,7 @@ faq:
 
 **A partner channel is worth testing when a trusted organisation can introduce a defined buyer to a product that solves a real problem, and both sides can measure what happens next.** The [ICC's short-form agency and distributorship overview](https://iccwbo.org/business-solutions/model-contracts-clauses/icc-short-form-model-contracts-agency-distributorship/) shows that international channel arrangements require an explicit relationship and terms. It also warns that a short form does not cover every sophisticated issue. A founder should begin with a bounded pilot and qualified review, not a promise of regional coverage.
 
-This is a channel experiment for a Southeast Asian B2B startup led from Bali. It does not claim that BSTC has run or endorsed a specific partner programme. A partner introduction is one route among several; the [US distribution from Bali guide](/blog/distribution-from-bali-us-customers-2026) gives a broader buyer and channel test that can be adapted to another target market.
+This is a channel experiment for a Southeast Asian B2B startup led from Bali. It does not claim that Bali Startup & Tech Community (BSTC) has run or endorsed a specific partner programme. A partner introduction is one route among several; the [US distribution from Bali guide](/blog/distribution-from-bali-us-customers-2026) gives a broader buyer and channel test that can be adapted to another target market.
 
 ## TL;DR
 
@@ -126,3 +126,11 @@ Record eligible buyers introduced, qualified conversations, evaluations, signed 
 ### Can a partner use our customer list for its own outreach?
 
 Do not assume that a partnership permits list sharing. Define the purpose, data, lawful basis or permission, roles, security and deletion before any transfer, and check the rules for the countries and channels involved with qualified advisers.
+
+## Related reading
+
+- [First enterprise pilot in Southeast Asia](/blog/first-enterprise-pilot-southeast-asia-founder-guide)
+- [SEA product market-entry experiment](/blog/sea-product-market-entry-experiment-2026)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

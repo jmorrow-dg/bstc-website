@@ -35,7 +35,7 @@ faq:
 
 **Customer interview synthesis should connect a product decision back to what people actually did and said, while preserving the limits of the sample.** The [UK Government Service Manual's research analysis guidance](https://www.gov.uk/service-manual/user-research/analyse-a-research-session), checked 14 December 2026, moves from observations to themes, findings and actions. Its [recording guidance](https://www.gov.uk/service-manual/user-research/taking-notes-and-recording-user-research-sessions) treats notes and recordings as personal data that need appropriate consent and secure handling. AI founders can use those principles without letting an automated summary become the evidence itself.
 
-This is a workflow for a small startup team, not a report of BSTC interviews. If you have not yet recruited and interviewed the right people, start with the [Southeast Asian customer-discovery guide](/blog/customer-discovery-southeast-asia-founders). The synthesis below begins once the team has lawful, usable notes from a defined research question.
+This is a workflow for a small startup team, not a report of Bali Startup & Tech Community (BSTC) interviews. If you have not yet recruited and interviewed the right people, start with the [Southeast Asian customer-discovery guide](/blog/customer-discovery-southeast-asia-founders). The synthesis below begins once the team has lawful, usable notes from a defined research question.
 
 ## TL;DR
 
@@ -136,3 +136,11 @@ Record the finding, evidence references, counterevidence, confidence limits, dec
 ### What should a Vietnam startup check before collecting user-research data?
 
 Map the personal data, purpose, notice and permission route, access, retention, deletion and any transcription or overseas vendor. Vietnam's Personal Data Protection Law and implementing decree took effect in 2026; obtain current local advice for the actual research design before recording or transferring participant information.
+
+## Related reading
+
+- [Customer discovery in Southeast Asia](/blog/customer-discovery-southeast-asia-founders)
+- [Cloud cost controls for early-stage AI startups](/blog/cloud-cost-controls-ai-startup-2026)
+- [How I AI builder nights](/how-i-build-with-ai)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

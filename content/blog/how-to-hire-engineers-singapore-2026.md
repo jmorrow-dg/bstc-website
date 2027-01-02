@@ -92,7 +92,7 @@ Use a bounded work sample such as a small pull-request review, test failure anal
 
 Before sending an offer, check the contract, pay, CPF and tax handling, work pass if relevant, benefits, confidentiality, intellectual property, notice and work location with qualified advisers. Ask references with the candidate's permission and keep the hiring decision grounded in the same criteria used for others.
 
-Give the new engineer a first-month milestone, a named reviewer, a safe development environment and a path to customer context. Grant only necessary access and document how to raise a blocker. For a distributed team, agree on response hours and written handoffs; the [BSTC remote-team guide](/blog/remote-team-management-from-bali) provides a simple operating plan.
+Give the new engineer a first-month milestone, a named reviewer, a safe development environment and a path to customer context. Grant only necessary access and document how to raise a blocker. For a distributed team, agree on response hours and written handoffs; the [Bali Startup & Tech Community (BSTC) remote-team guide](/blog/remote-team-management-from-bali) provides a simple operating plan.
 
 Review after the first milestone: did the product work move forward, what support was needed, and does the role still match the agreement? Adjust the plan with the engineer. That feedback is more useful than a general claim about one country's engineering talent.
 
@@ -119,3 +119,11 @@ A Bali address does not answer who may employ the person in Singapore. Define th
 ### How should I test a Singapore engineering candidate?
 
 Use a role-specific work sample, consistent questions and a written scorecard. Review the finished change, tests, trade-offs and collaboration. Pay for substantial trial work and limit access to sensitive systems during evaluation.
+
+## Related reading
+
+- [Singapore startup grants and programmes (2026)](/blog/singapore-startup-grants-programmes-2026)
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

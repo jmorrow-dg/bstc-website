@@ -115,7 +115,7 @@ In week one, define category, source, reviewer, exclusion and rubric. Assemble t
 
 At the end, decide one of three outcomes: continue manual support and fix the knowledge base, keep a reviewed drafting assistant for the narrow category, or test a carefully scoped expansion. Record the evidence and the next review date. A failed pilot can be a good result if it prevents automated misinformation and shows which help content needs work.
 
-For founder discussion while building from Bali, [join BSTC for free](/join?src=blog-evaluate-ai-customer-support-indonesian-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. Discuss anonymised methods and learnings, not customer tickets or account details.
+For founder discussion while building from Bali, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-evaluate-ai-customer-support-indonesian-2026-inline) and check a current [BSTC event](/events). Guests pay for the food and drinks they order. Discuss anonymised methods and learnings, not customer tickets or account details.
 
 ## Frequently asked questions
 
@@ -146,3 +146,11 @@ Expand only after a representative test and a limited live pilot show acceptable
 ### How should a team compare manual support cost with AI draft cost?
 
 Sample comparable resolved tickets by issue type. Add agent handling, specialist escalation, correction and review time, then multiply by the team's loaded hourly cost. For AI drafts, also count tool charges, setup, source maintenance and human review. Compare cost per correct resolution with the same service hours and issue mix.
+
+## Related reading
+
+- [Indonesian-language user research guide](/blog/indonesian-language-user-research-startup-guide)
+- [Cloud cost controls for early-stage AI startups](/blog/cloud-cost-controls-ai-startup-2026)
+- [How I AI builder nights](/how-i-build-with-ai)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

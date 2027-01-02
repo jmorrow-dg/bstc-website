@@ -95,7 +95,7 @@ Prioritise barriers that prevent the task: unreachable actions, unlabelled field
 
 If the site offers several languages, repeat the key checks for each: translated text may change layout, labels and error messages. If the product is about to add a new form field or modal, include accessibility in the release review rather than treating the first launch check as a permanent certificate. Use the actual [WCAG 2.2 criteria](https://www.w3.org/TR/WCAG22/) and a qualified evaluation process before making any conformance claim.
 
-Founders building from Bali can [join BSTC for free](/join?src=blog-startup-accessibility-launch-checklist-inline) and check a current [BSTC event](/events) to discuss practical website QA. Guests pay for the food and drinks they order. Share reproducible methods and fixes without exposing test users' personal data.
+Founders building from Bali can [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-startup-accessibility-launch-checklist-inline) and check a current [BSTC event](/events) to discuss practical website QA. Guests pay for the food and drinks they order. Share reproducible methods and fixes without exposing test users' personal data.
 
 ## Frequently asked questions
 
@@ -118,3 +118,11 @@ Start before the form, use Tab and Shift-Tab to reach every control, check visib
 ### Does this checklist certify WCAG 2.2 conformance?
 
 No. It is a first review of a defined journey. A conformance claim needs a complete evaluation against the applicable WCAG success criteria at the chosen level, including content and interactive states, with issues repaired and retested.
+
+## Related reading
+
+- [Multilingual SaaS onboarding in Southeast Asia](/blog/multilingual-saas-onboarding-southeast-asia-2026)
+- [Remote founder team cybersecurity basics](/blog/remote-founder-team-cybersecurity-basics-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

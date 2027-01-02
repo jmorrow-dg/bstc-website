@@ -87,7 +87,7 @@ A work sample can be a small code review, bug diagnosis or design explanation. S
 
 Have the contract, location, pay, benefits, contributions, confidentiality, intellectual property, notice and any foreign-worker steps checked before sending the offer. Record who is responsible for payroll and equipment. References can be useful when requested with the candidate's permission; do not substitute an informal introduction for a role-based assessment.
 
-Set a first-month milestone that gives the engineer a real but bounded contribution. Provide architecture notes, a named reviewer, access only to necessary systems and a way to raise blockers. For a distributed team, write response and handoff rules. The [BSTC remote-team guide](/blog/remote-team-management-from-bali) gives an example.
+Set a first-month milestone that gives the engineer a real but bounded contribution. Provide architecture notes, a named reviewer, access only to necessary systems and a way to raise blockers. For a distributed team, write response and handoff rules. The [Bali Startup & Tech Community (BSTC) remote-team guide](/blog/remote-team-management-from-bali) gives an example.
 
 Review the hire against the agreed work, support burden and candidate experience after the initial milestone. If the role has changed, update the agreement and expectations with advice rather than assuming the first job post covers every future task.
 
@@ -114,3 +114,11 @@ A Bali address does not determine the Malaysian employer arrangement. Decide whe
 ### How should I evaluate an engineering candidate in Malaysia?
 
 Use the same role-specific criteria and structured questions for candidates. Give a bounded work sample, pay for substantial trial work, review the reasoning and finished result, and restrict access to real systems until the arrangement is agreed.
+
+## Related reading
+
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Hiring software engineers in Singapore (2026)](/blog/how-to-hire-engineers-singapore-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Upcoming BSTC events](/events)

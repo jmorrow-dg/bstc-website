@@ -111,7 +111,7 @@ Thailand's company and work rules require their own assessment. A programme sele
 6. Keep the submitted version, acknowledgement and decision dates.
 7. Recheck eligibility if ownership, product or customer activity changes.
 
-If you are comparing Thailand with Bali as a build base, [join BSTC for free](/join?src=blog-thailand-startup-grants-programmes-2026-inline) and check a current [BSTC event](/events) to exchange founder questions. Guests pay for their own food and drinks. Peers can suggest contacts, but the programme organiser decides its own rules.
+If you are comparing Thailand with Bali as a build base, [join Bali Startup & Tech Community (BSTC) for free](/join?src=blog-thailand-startup-grants-programmes-2026-inline) and check a current [BSTC event](/events) to exchange founder questions. Guests pay for their own food and drinks. Peers can suggest contacts, but the programme organiser decides its own rules.
 
 ## Frequently asked questions
 
@@ -138,3 +138,11 @@ No programme listing alone answers immigration, company licensing or work-author
 ### Is Thai BOI digital promotion the same as an NIA or depa startup grant?
 
 No. BOI investment promotion assesses a specific eligible activity and project for a promotion certificate and its stated privileges. NIA and depa publish separate funding calls with their own applicants, deadlines and award terms. Check each route independently and do not add incentive ceilings together.
+
+## Related reading
+
+- [Bangkok for tech founders (2026)](/blog/bangkok-for-tech-founders-2026)
+- [Hiring software engineers in Thailand (2026)](/blog/how-to-hire-engineers-thailand-2026)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
