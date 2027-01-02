@@ -2,7 +2,7 @@
 title: "How to Host a Tech Event in Bali: Founder Checklist"
 slug: host-tech-event-bali-founder-checklist-2026
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2027-01-01"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -34,7 +34,7 @@ faq:
 
 **To host a useful tech event in Bali, define the participant outcome, confirm a room and its terms, and publish only what is actually arranged.** A simple discussion that helps builders meet the right people can outperform an elaborate programme with no clear audience, but there is no universal format or attendance target. The organiser's job is to make the invitation accurate and the experience safe, accessible and easy to follow.
 
-This is a checklist for a founder or community organiser, not a claim that BSTC offers event-production services. BSTC's [dated event listings](/events), checked 14 December 2026, show one public model: free admission, with guests ordering and paying for their own food and drinks. The [hackathon planning guide](/blog/how-to-run-tech-hackathon-bali-operator-playbook) covers a different, longer build format with judging, equipment and prize questions.
+This is a checklist for a founder or community organiser, not a claim that Bali Startup & Tech Community (BSTC) offers event-production services. BSTC's [dated event listings](/events), checked 1 January 2027, show one public model: free admission, with guests ordering and paying for their own food and drinks. There are no BSTC nights in January 2027; the next listed [How I AI night is Wednesday 3 February 2027](/events/how-i-ai-edition-29) and the next listed [Drinks & Dinner is Thursday 11 February 2027](/events/networking-drinks-dinner-canggu-42). The [hackathon planning guide](/blog/how-to-run-tech-hackathon-bali-operator-playbook) covers a different, longer build format with judging, equipment and prize questions.
 
 ## TL;DR
 
@@ -129,3 +129,14 @@ State the date, venue, format and only outcomes you can verify. Distinguish regi
 
 ### How should a Bali event organiser plan accessibility and photo consent?
 Ask the venue to verify entry, seating, toilets, sound and an access contact; publish confirmed details and a way to request help. State where photos may appear, give guests a practical no-photo route, and obtain specific permission before posting identifiable close-ups or named quotes. Review the applicable privacy rules with qualified advice.
+
+## Related reading
+
+Companies interested in sponsoring Bali Startup & Tech Community (BSTC) events can review the three sponsorship tiers on the [sponsors page](/sponsors) and apply directly through its route. Sponsorship is separate from attending: every BSTC event is free for guests, who order and pay for their own food and drinks.
+
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [How to network at tech events](/blog/how-to-network-at-tech-events)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [BSTC community overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)

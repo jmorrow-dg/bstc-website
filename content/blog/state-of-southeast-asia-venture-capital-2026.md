@@ -2,7 +2,7 @@
 title: "Southeast Asia VC in 2026: Funding and Fund Fit"
 slug: state-of-southeast-asia-venture-capital-2026
 date: "2026-12-14"
-updated: "2026-12-16"
+updated: "2027-01-01"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -32,7 +32,7 @@ faq:
 
 **Southeast Asia's 2026 venture funding headline is stronger than its deal-count picture.** [DealStreetAsia's H1 report, published 25 September](https://media.dealstreetasia.com/reports/southeast-asia-startup-funding-report-h1-2026), recorded **US$7.25 billion across 217 equity transactions**. It says a single **US$4.5 billion Series C round** lifted the total and that transaction count was the lowest since at least 2018. Its [Q3 report, published 24 November](https://media.dealstreetasia.com/reports/southeast-asia-deal-review-q3-2026), recorded **US$2.15 billion across 91 equity deals**, the first quarter below 100 in its dataset beginning in 2019. The data describes completed deals, not how much capital is available to your company.
 
-For a founder, the useful question is: **which investor's current stage, geography and thesis match a specific company milestone?** This guide uses dated market reports and the funds' own descriptions. The H1 and Q3 reports and investor pages were checked 14 December 2026; Jungle First Cheque was rechecked and the November funding note was added 16 December. It does not rank investors, predict a cheque, or claim that a particular fund backs Bali companies. For a fund-contact checklist, see the [Singapore VC routes guide](/blog/singapore-vcs-guide-southeast-asia-founders-2026); for a community-first path to formal applications, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026).
+For a founder, the useful question is: **which investor's current stage, geography and thesis match a specific company milestone?** This guide uses dated market reports and the funds' own descriptions. The H1 and Q3 reports and investor pages were checked 14 December 2026; Jungle First Cheque was rechecked and the November funding note was added 16 December. It does not rank investors, predict a cheque, or claim that a particular fund backs Bali companies. For a fund-contact checklist, see the [Singapore VC routes guide](/blog/singapore-vcs-guide-southeast-asia-founders-2026). For a community-first path to formal applications, see [Bali angel investors and pitch routes](/blog/bali-angel-investors-2026) and [investor events in Bali](/blog/investor-events-in-bali). Bali Startup & Tech Community (BSTC) has no nights in January 2027; check [current events](/events) for the next listed dates (How I AI on Wednesday 3 February 2027 and Drinks & Dinner on Thursday 11 February 2027).
 
 ## TL;DR
 
@@ -108,3 +108,12 @@ A Bali base alone does not decide fund eligibility. Check whether the fund's pub
 
 ### How should a founder use a regional funding statistic?
 Check the source, period, geography, deal type and treatment of large rounds before comparing figures. A total raised by other companies is not a likely cheque, valuation or fundraising timeline for yours. Use fund-specific criteria and your own milestone plan.
+
+## Related reading
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Pre-seed to Series A Southeast Asia founder playbook](/blog/pre-seed-to-series-a-southeast-asia-founder-playbook-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Sponsor Bali Startup & Tech Community (BSTC)](/sponsors)
+- [BSTC FAQ](/faq)

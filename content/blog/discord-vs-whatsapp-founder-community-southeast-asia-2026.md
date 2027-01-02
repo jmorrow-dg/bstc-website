@@ -2,7 +2,7 @@
 title: "Discord vs WhatsApp for SEA Founder Communities"
 slug: discord-vs-whatsapp-founder-community-southeast-asia-2026
 date: "2026-12-14"
-updated: "2026-12-24"
+updated: "2027-01-01"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -32,7 +32,7 @@ faq:
 
 **Choose Discord or WhatsApp for a founder community by the conversations members need, the privacy they expect and the moderation capacity available.** WhatsApp [Communities](https://faq.whatsapp.com/495856382464992) organise announcements and topic groups. Discord [Community Servers](https://support.discord.com/hc/en-us/articles/33023827550359-Discord-Server-Setup-Guide) offer channels, roles, onboarding and moderation tools. Neither feature list proves a better outcome for a particular community in Southeast Asia. Test the member job first.
 
-This is a product and governance comparison, not an announcement that BSTC is moving platforms. BSTC's owned signup remains [/join](/join?src=blog-discord-whatsapp-founder-community-intro). Never treat an event RSVP or a chat invite as a replacement for consent or an owned signup.
+This is a product and governance comparison, not an announcement that Bali Startup & Tech Community (BSTC) is moving platforms. BSTC's owned signup remains [/join](/join?src=blog-discord-whatsapp-founder-community-intro). Never treat an event RSVP or a chat invite as a replacement for consent or an owned signup.
 
 ## TL;DR
 
@@ -117,3 +117,15 @@ Only if each has a distinct job and an owner. Duplicate announcements and conver
 
 ### Can I import an event attendee list into a community?
 Do not add people from an event, RSVP or member list to a platform without their clear choice. Explain the purpose, visibility and rules before they join. Keep the owned signup separate from platform membership and use contact data only as authorised.
+
+## Related reading
+
+**Is Bali Startup & Tech Community (BSTC) free?** Yes. Joining Bali Startup & Tech Community and attending its events are free; at venue nights, guests order and pay for their own food and drinks. Read the full answer on the [BSTC FAQ](/faq) (BSTC here means Bali Startup & Tech Community in Bali, separate from other organisations using the same acronym).
+
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Digital nomad community in Bali](/blog/digital-nomad-community-bali)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Upcoming BSTC events](/events)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

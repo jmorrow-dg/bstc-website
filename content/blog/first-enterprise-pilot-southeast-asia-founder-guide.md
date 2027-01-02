@@ -160,3 +160,11 @@ Keep a dated control inventory with owners and proof of what actually operates: 
 ### How can a first enterprise pilot define support before procurement?
 
 Write the staffed hours and time zone, supported channels and issue types, named owner, escalation route, buyer dependencies and end date in the pilot brief. Test the response process with a practice case and price the actual coverage. Keep any unmeasured uptime or response guarantee out of the proposal.
+
+## Related reading
+
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Upcoming BSTC events](/events)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

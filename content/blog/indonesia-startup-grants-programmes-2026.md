@@ -121,3 +121,15 @@ BRIN describes RIIM Startup as support for ventures commercialising research res
 ### Can a foreign founder use an Indonesian programme through a Bali presence?
 
 A Bali address alone does not establish eligibility. Check the current programme's applicant, Indonesian entity, ownership, research or student status and work-permission rules with the organiser and qualified local advisers.
+
+## Related reading
+
+Government grants and formal investor programmes are separate from regular founder nights. To meet founders, operators and investors informally in Canggu, see [investor events in Bali](/blog/investor-events-in-bali) and check [current BSTC events](/events). Bali Startup & Tech Community (BSTC) has no nights in January 2027; the next listed How I AI night is Wednesday 3 February 2027 and the next dinner is Thursday 11 February 2027.
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Upcoming BSTC events](/events)
+- [Money and banking in Bali for foreigners](/blog/banking-in-bali-for-foreigners)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)

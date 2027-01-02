@@ -2,7 +2,7 @@
 title: "Pre-Seed to Series A in SEA: Founder Playbook"
 slug: pre-seed-to-series-a-southeast-asia-founder-playbook-2026
 date: "2026-12-14"
-updated: "2026-12-27"
+updated: "2027-01-01"
 author: Josh Morrow
 authorRole: Founder, BSTC
 category: guide
@@ -32,7 +32,7 @@ faq:
 
 **The path from pre-seed to Series A in Southeast Asia is a sequence of investor-fit and evidence decisions, not three standard cheque sizes.** [Surge's current FAQ](https://surge.peakxv.com/faqs), checked 14 December 2026, says founders can apply at idea stage. [BANSEA's investment criteria](https://www.bansea.org/invest) explicitly exclude ideation and describe seed through Series A operating companies with a clear model, plan, governance and team. Those two first-party pages are enough to show why a founder must match the **specific investor** before setting a fundraising target.
 
-This playbook helps a founder plan each application and the milestone between rounds. It does not give a valuation, legal structure or expected timeline. The [2026 Southeast Asia VC market guide](/blog/state-of-southeast-asia-venture-capital-2026) explains why regional funding totals do not predict an individual raise; [what regional investors look for](/blog/what-investors-look-for-southeast-asia) goes deeper on customer evidence.
+This playbook helps a founder plan each application and the milestone between rounds. It does not give a valuation, legal structure or expected timeline. The [2026 Southeast Asia VC market guide](/blog/state-of-southeast-asia-venture-capital-2026) explains why regional funding totals do not predict an individual raise; [what regional investors look for](/blog/what-investors-look-for-southeast-asia) goes deeper on customer evidence. Founders based in Bali can also read [investor events in Bali](/blog/investor-events-in-bali) for Bali Startup & Tech Community (BSTC)'s regular Canggu nights (paused in January 2027; next How I AI night Wednesday 3 February 2027, next dinner Thursday 11 February 2027).
 
 ## TL;DR
 
@@ -119,3 +119,12 @@ A Bali address alone does not decide eligibility or the right company structure.
 
 ### What records should be ready before investor diligence?
 Keep current company and ownership records, founder agreements, customer and revenue evidence, product and intellectual-property records, financial statements, material contracts and a clear use-of-funds plan. Give investors only authorised access and ask counsel which jurisdiction-specific filings and disclosures apply.
+
+## Related reading
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [State of Southeast Asia venture capital (2026)](/blog/state-of-southeast-asia-venture-capital-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Sponsor Bali Startup & Tech Community (BSTC)](/sponsors)
+- [BSTC FAQ](/faq)

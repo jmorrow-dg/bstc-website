@@ -109,3 +109,11 @@ A broad identical blast is unlikely to explain why a story matters to each newsr
 
 ### When is a press release worth sending?
 Send one when a change is real, dated, relevant and supported by facts a journalist can verify. A product launch, material partnership or original research may qualify if the evidence is available; a routine marketing milestone may be better for your own channels.
+
+## Related reading
+
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)

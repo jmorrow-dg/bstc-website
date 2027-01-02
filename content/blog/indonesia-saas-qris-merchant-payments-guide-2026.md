@@ -116,3 +116,12 @@ Bank Indonesia says an existing QRIS code may receive payments from tourists usi
 
 ### Should an Indonesian SaaS team launch cards or QRIS first?
 Test both against one buyer segment and billing job. Compare actual buyer preference, merchant eligibility, checkout completion, fees, settlement, refunds, disputes and repeat-payment support under the provider's current terms. A QRIS scan and a stored-card subscription are different flows; neither is universally first.
+
+## Related reading
+
+- [Money and banking in Bali for foreigners: cards, Wise, QRIS and local accounts](/blog/banking-in-bali-for-foreigners)
+- [Indonesia e-commerce market map (2026)](/blog/indonesia-ecommerce-2026-founder-market-map)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Upcoming BSTC events](/events)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Is BSTC free? Read the FAQ](/faq)
