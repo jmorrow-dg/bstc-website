@@ -18,6 +18,8 @@ const COMMUNITY: FooterLink[] = [
   { label: "Drinks & Dinner", href: "/drinks-and-dinner" },
   { label: "How I Build with AI", href: "/how-i-build-with-ai" },
   { label: "Tech events in Bali", href: "/blog/best-tech-events-bali" },
+  { label: "Investor events in Bali", href: "/blog/investor-events-in-bali" },
+  { label: "Coworking spaces in Bali", href: "/blog/best-coworking-spaces-bali-founders-2026" },
   { label: "Tech communities in Bali", href: "/blog/tech-communities-in-bali" },
   { label: "About the community", href: "/community" },
   { label: "About", href: "/about" },

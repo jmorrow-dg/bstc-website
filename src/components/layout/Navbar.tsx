@@ -54,6 +54,9 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
+          <Link href="/faq" aria-current={isActive(pathname, "/faq") ? "page" : undefined}>
+            FAQ
+          </Link>
         </nav>
 
         {SIGN_IN && (
