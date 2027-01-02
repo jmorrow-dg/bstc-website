@@ -1,0 +1,74 @@
+{
+  "src/app/faq/page.tsx: 1,200": [
+    "`BSTC (Bali Startup & Tech Community) is the largest founder-led tech community in Bali and Southeast Asia. Its ${MEMBERS_PLUS} Meetup members (${MEETUP_CHECKED}) and 1,200+ WhatsApp community members (${WHATSAPP_CHECKED}) are founders, engineers, investors, and operators, brought together through high-signal events, a private Telegram member chat, and curated content.`,"
+  ],
+  "src/app/resources/page.tsx: 2,100": [
+    "\"Event listing and RSVP management. Where our 2,100+ members discover and register for events.\","
+  ],
+  "src/app/sponsors/page.tsx: 1,200": [
+    "metric: `1,200+ members (${WHATSAPP_CHECKED})`,",
+    "{ num: \"1,200+\", label: `WhatsApp Members, ${WHATSAPP_CHECKED}` },"
+  ],
+  "content/blog/ai-tools-founders-2026.md: 2,700": [
+    "*[See upcoming \"How I Build with AI\" sessions](/how-i-build-with-ai) or [join the BSTC community](/join?src=blog-ai-tools-founders-2026-inline) to connect with 2,700+ founders and builders (Meetup, 25 Oct 2026).*"
+  ],
+  "content/blog/bali-tech-ecosystem-2026-guide.md: 2,700": [
+    "- **BSTC (Bali Startup & Tech Community)**: 2,700+ members on Meetup (25 Oct 2026). Monthly networking nights, founder roundtables, builder sessions, and the \"How I Build with AI\" series. The largest founder-led tech community on the island."
+  ],
+  "content/blog/bali-vs-jakarta-for-founders-2026.md: 2,700": [
+    "Want to talk to founders who have actually built in both Bali and Jakarta in 2025 and 2026? The BSTC community has 2,700+ members (Meetup, 25 Oct 2026) across Southeast Asia, including funded founders, engineers, and investors operating in both cities. [Join the community](/join?src=blog-bali-vs-jakarta-for-founders-2026-inline) to get weekly intel on who is doing what, where, and what is actually working."
+  ],
+  "content/blog/best-tech-events-bali.md: 2,700": [
+    "*BSTC runs the highest-signal tech events in Bali. [See our event calendar](/events) or [join the community](/join?src=blog-best-tech-events-bali-inline): 2,700+ founders and builders (Meetup, 25 Oct 2026) across Southeast Asia.*"
+  ],
+  "content/blog/digital-nomad-community-bali.md: 2,700": [
+    "- **Bali Start-ups and Tech Community (BSTC), Canggu.** Weekly How I AI nights and a roughly monthly networking drinks and dinner. 2,700+ members on Meetup, rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026). Hosted by Josh Morrow and Lachlan McRitchie."
+  ],
+  "content/blog/ecommerce-business-from-bali.md: 2,700": [
+    "RSVP on the [events page](/events), and see [how to meet founders in Bali](/blog/meet-founders-in-bali) for a first-week plan. BSTC's Meetup group has 2,700+ members (25 Oct 2026). To get the community chat before you land, [sign up here](/join?src=blog-ecommerce-business-from-bali-inline). For tax, start with the [Bali tax guide](/blog/bali-founder-tax-guide-2026) and [tax residency for remote founders](https://remotebuilders.io/guides/tax-residency-for-remote-founders/?src=bstc-ecommerce-business-from-bali)."
+  ],
+  "content/blog/founder-spotlight-building-from-bali.md: 2,700": [
+    "*[See upcoming events](/events) or [join the community](/join?src=blog-founder-spotlight-building-from-bali-inline) to connect with 2,700+ founders (Meetup, 25 Oct 2026) building from Bali and Southeast Asia.*"
+  ],
+  "content/blog/how-to-network-at-tech-events.md: 2,700": [
+    "*[See upcoming BSTC events](/events) or [join the community](/join?src=blog-how-to-network-at-tech-events-inline) to connect with 2,700+ builders (Meetup, 25 Oct 2026) across Southeast Asia.*"
+  ],
+  "content/blog/new-to-bali-first-week-checklist.md: 2,700": [
+    "Bali Startup & Tech (BSTC) is a founder-led community for startup founders, builders and tech people in Bali, with 2,700+ on Meetup (25 Oct 2026). RSVP on the [events page](/events), and [sign up](/join?src=blog-new-to-bali-first-week-checklist-inline) before you land so you can say hello in the community chat. For a day-by-day plan see [how to meet founders in Bali](/blog/meet-founders-in-bali), and for every other group, [startup and tech communities in Bali](/blog/tech-communities-in-bali)."
+  ],
+  "content/blog/rise-of-ai-agencies-bali.md: 2,700": [
+    "**The talent ecosystem is right.** Bali's tech community (BSTC has 2,700+ members on Meetup, 25 Oct 2026) includes people who've built these exact pipelines. The knowledge sharing at events like \"How I Build with AI\" accelerates learning dramatically."
+  ],
+  "content/blog/running-an-agency-from-bali.md: 2,700": [
+    "BSTC's Meetup group has 2,700+ members (25 Oct 2026). Don't pitch at the table. Ask what people are building and go back the next week; referrals come from people who've seen you more than once. For the community chat before you land, [sign up here](/join?src=blog-running-an-agency-from-bali-inline)."
+  ],
+  "content/blog/singapore-vcs-guide-southeast-asia-founders-2026.md: 2,700": [
+    "If you are preparing to raise from Singapore VCs in the next 12 months, the highest-leverage work is not the deck. It is the 10-to-15 warm-intro pipeline you build in the 12 months before the raise. BSTC has 2,700+ members (Meetup, 25 Oct 2026) across Southeast Asia including founders who have raised from every fund listed above, operators who can make warm intros, and angel investors writing SEA cheques in 2026."
+  ],
+  "content/blog/state-of-ai-southeast-asia-2026.md: 2,700": [
+    "*BSTC connects 2,700+ founders and builders (Meetup, 25 Oct 2026) across Southeast Asia. [Join the community](/join?src=blog-state-of-ai-southeast-asia-2026-inline) to be part of the conversation shaping AI in the region.*"
+  ],
+  "content/blog/tech-communities-in-bali.md: 2,700": [
+    "answer: \"BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed.\"",
+    "- **Size:** 3,900+ across Meetup and WhatsApp: 2,700+ members on Meetup (2,735 on 27 Oct 2026) and 1,200+ in the WhatsApp community (28 Oct 2026), plus a Telegram member chat. Rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).",
+    "BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed."
+  ],
+  "content/blog/tech-communities-in-bali.md: 1,200": [
+    "answer: \"BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed.\"",
+    "- **Size:** 3,900+ across Meetup and WhatsApp: 2,700+ members on Meetup (2,735 on 27 Oct 2026) and 1,200+ in the WhatsApp community (28 Oct 2026), plus a Telegram member chat. Rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).",
+    "BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed."
+  ],
+  "content/blog/tech-communities-in-bali.md: 3,900": [
+    "answer: \"BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed.\"",
+    "- **Size:** 3,900+ across Meetup and WhatsApp: 2,700+ members on Meetup (2,735 on 27 Oct 2026) and 1,200+ in the WhatsApp community (28 Oct 2026), plus a Telegram member chat. Rated 4.7 from 155 ratings, 54 past Meetup events ([Meetup group](https://www.meetup.com/bali-start-ups-tech-community/), checked 25 Oct 2026).",
+    "BSTC has the biggest reach: 2,700+ members on Meetup (2,735 on 27 Oct 2026) plus 1,200+ in its WhatsApp community (28 Oct 2026), 3,900+ across the two. GDG Bali's chapter page lists 2,869 members (checked 25 Oct 2026). Membership isn't the same as activity, so check which groups have a dated event coming up. On 25 October 2026, BSTC was the only group in this list with upcoming in-person Bali events listed."
+  ],
+  "content/blog/what-is-bstc.md: 2,700": [
+    "excerpt: \"2,700+ founders, engineers, and VCs (Meetup, 25 Oct 2026). Monthly events. Zero noise. Here's what BSTC is, how it works, and why builders keep coming back.\"",
+    "description: \"Discover BSTC: Bali Startup & Tech Community. 2,700+ members on Meetup (25 Oct 2026), monthly events, and the highest-signal founder network in Southeast Asia.\"",
+    "**BSTC (Bali Startup & Tech Community)** is the largest founder-led tech community in Bali and Southeast Asia. Founded in October 2023, we've grown to 2,700+ members on Meetup (25 Oct 2026), plus our WhatsApp community and Telegram member chat."
+  ],
+  "content/blog/why-bali-for-startups.md: 2,700": [
+    "*BSTC connects 2,700+ founders, engineers, and operators (Meetup, 25 Oct 2026) building from Bali and Southeast Asia. [Join the community](/join?src=blog-why-bali-for-startups-inline) or [attend an event](/events) to experience the ecosystem firsthand.*"
+  ]
+}
