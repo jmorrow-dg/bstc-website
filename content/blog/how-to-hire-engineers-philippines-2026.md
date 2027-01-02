@@ -77,6 +77,12 @@ Document the location, overlap hours, availability for incident response, equipm
 
 ## Direct employer, EOR or independent contractor?
 
+| Option | Who signs the contract | Key check before starting |
+| --- | --- | --- |
+| Philippine subsidiary | Your own local entity | Confirm local payroll, statutory obligations and tax filings with Philippine counsel. |
+| Employer of record (EOR) | The EOR's local entity | Confirm which entity employs the worker, who directs the work, registration under DOLE rules and dispute liability. |
+| Independent contractor | The individual or service provider | Check actual supervision and work pattern against DOLE contracting rules and Supreme Court substance tests. |
+
 Before offering a role, identify the entity that will sign the contract and pay wages. If your Philippine subsidiary is the employer, it must operate payroll and meet applicable employment obligations. If a provider proposes an employer-of-record service, ask which local entity employs the person, who directs the work, whether the provider is properly registered for its activity and how disputes and liabilities are allocated.
 
 The [Department of Labor and Employment explains that Department Order 174](https://ble.dole.gov.ph/registration-of-job-contractor/) governs legitimate contracting and subcontracting and requires registration. DOLE also says [labour-only contracting is prohibited](https://dole.gov.ph/news/bello-signs-d-o-on-contracting-and-subcontracting/). The [Philippine Supreme Court has examined the actual employment relationship](https://lawphil.net/judjuris/juri2024/aug2024/gr_257821_2024.html) rather than accepting a contract label as the whole answer. This does not mean every EOR or service arrangement is unlawful; it means the particular structure and work must be checked by Philippine counsel. Do not assume that a provider fee removes all employment or tax exposure.
@@ -110,3 +116,15 @@ No. The legal employer, who controls the work, contract terms and statutory obli
 
 ### Where should a founder look for Philippine software engineers?
 Use a precise role brief on a current specialist job board, relevant referrals and, when needed, a local recruiter. Jobstreet displays current engineering roles in Manila, Cebu and remote arrangements. Use the same job-related assessment across channels and keep candidate data within the hiring process.
+
+## Related reading
+
+- [Manila vs Cebu for founders (2026)](/blog/manila-vs-cebu-for-founders-2026)
+- [Philippine company options for overseas founders](/blog/philippine-company-options-overseas-founders-2026)
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Upcoming BSTC events](/events)

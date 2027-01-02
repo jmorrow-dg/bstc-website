@@ -79,6 +79,12 @@ References can help verify a specific claim about past work, but get the candida
 
 ## Direct entity, EOR or service contract?
 
+| Option | Who signs the contract | Key check before starting |
+| --- | --- | --- |
+| Vietnamese entity | Your own local subsidiary | Confirm lawful employment agreements, payroll, statutory insurance and tax duties. |
+| Employer of record (EOR) | The EOR's local entity | Note there is no dedicated EOR statute in Vietnam; verify which entity signs, directs work, insures and holds liability. |
+| Independent service contract | The service provider | Check real supervision and economic relationship under Vietnam's Labour Code substance test. |
+
 The legal structure is a decision before the offer. Vietnam's [Labour Code English text hosted by the ILO](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/110469/VNM110469%20Eng.pdf) defines an employment contract by the substance of paid work and the employer's management or supervision, even if a document has another title. Calling someone a contractor does not settle the classification. The code also sets requirements for employment contracts and labour subleasing.
 
 If your own Vietnamese entity employs the engineer, your local team needs to handle a lawful employment agreement, payroll, statutory insurance and tax obligations. If a provider offers an employer-of-record arrangement, ask exactly which entity signs the contract, directs work, pays salary, registers insurance and handles disputes. A [Vietnamese legal analysis of EOR](https://www.dentonsluatviet.com/en/insights/articles/2025/november/25/employer-of-record-in-vietnam) notes that there is no dedicated EOR statute and that the structure must be assessed under existing law. A provider's marketing label is not a legal conclusion, and an EOR does not automatically remove corporate-tax or other exposure from the foreign client.
@@ -112,3 +118,15 @@ No. In an EOR arrangement a local provider may be the named legal employer under
 
 ### How should I assess a remote engineer in Vietnam?
 Use a short, paid task based on the real role, a structured technical discussion and a collaboration exercise with the team. Agree on working hours, review practices and communication before the offer. Keep the assessment proportionate and obtain consent before checking references.
+
+## Related reading
+
+- [Ho Chi Minh City vs Hanoi for founders (2026)](/blog/ho-chi-minh-city-vs-hanoi-founders-2026)
+- [Vietnam founder visa and company setup](/blog/vietnam-startup-visa-company-setup-founder-guide-2026)
+- [Cross-border team setup in Southeast Asia](/blog/cross-border-team-setup-southeast-asia-2026)
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Upcoming BSTC events](/events)

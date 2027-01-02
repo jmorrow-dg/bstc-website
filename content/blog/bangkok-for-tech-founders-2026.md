@@ -103,3 +103,16 @@ No. The Board of Investment's 2025 Smart Visa criteria concern a certified start
 
 ### Where can I meet startup people in Bangkok?
 Check the National Innovation Agency's dated event calendar and the Digital Economy Promotion Agency's current startup programme pages. Verify the venue, eligibility and registration route for each listing. A published programme does not guarantee a meeting, pitch slot or funding.
+
+## Related reading
+
+If you are also comparing Bali as a base, joining Bali Startup & Tech Community (BSTC) and attending its events are free (guests pay for their own food and drinks at venue nights).
+
+- [Founder networking in Bali (2027)](/blog/founder-networking-bali-2027)
+- [Are there investor events in Bali?](/blog/investor-events-in-bali)
+- [Hiring software engineers in Thailand (2026)](/blog/how-to-hire-engineers-thailand-2026)
+- [Thailand startup support programmes (2026)](/blog/thailand-startup-grants-programmes-2026)
+- [Bali Startup & Tech Community (BSTC) overview](/community)
+- [Is BSTC free? Read the FAQ](/faq)
+- [Sponsor tiers (three tiers on /sponsors)](/sponsors)
+- [Upcoming BSTC events](/events)
