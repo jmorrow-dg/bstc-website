@@ -1,0 +1,40 @@
+question_id,target_page,owner_lane,open_prs_on_target,top30_named,top30_cited,weekly_named,weekly_cited
+Q05,/events,1 - AEO SCHEMA,#51 held,yes,yes,yes,yes
+L154,/sponsors,Unowned,#157,yes,yes,,
+L156,/sponsors,Unowned,#157,yes,yes,,
+L160,/sponsors/apply,Unowned,,no,no,,
+L019,/blog/new-to-bali-first-week-checklist,2 - EVENTS & BLOG,#51 held; #71 held,yes,yes,,
+L035,/blog/meet-founders-in-bali,2 - EVENTS & BLOG,#51 held,yes,yes,,
+L044,/blog/meet-founders-in-bali,2 - EVENTS & BLOG,#51 held,yes,yes,,
+L045,/how-i-build-with-ai,1 - AEO SCHEMA,#51 held,yes,yes,,
+L070,/drinks-and-dinner,1 - AEO SCHEMA,,yes,yes,,
+L072,/events,1 - AEO SCHEMA,#51 held,yes,yes,,
+L091,/drinks-and-dinner,1 - AEO SCHEMA,,yes,yes,,
+L092,/blog/meet-founders-in-bali,2 - EVENTS & BLOG,#51 held,yes,no,,
+Q07,/events,1 - AEO SCHEMA,#51 held,yes,yes,yes,yes
+Q08,/events,1 - AEO SCHEMA,#51 held,yes,yes,yes,yes
+Q10,/blog/meet-founders-in-bali,2 - EVENTS & BLOG,#51 held,yes,yes,yes,yes
+Q13,/blog/bali-angel-investors-2026,2 - EVENTS & BLOG,#51 held,yes,yes,yes,yes
+Q14,/faq#meet-investors-bali,1 - AEO SCHEMA,#80 held,no,no,yes,yes
+L069,/events,1 - AEO SCHEMA,#51 held,yes,yes,,
+L155,/sponsors,Unowned,#157,no,no,,
+Q16,/join,Off limits,,yes,yes,yes,yes
+Q17,/faq,1 - AEO SCHEMA,#80 held,no,no,no,no
+L051,/how-i-build-with-ai,1 - AEO SCHEMA,#51 held,yes,yes,,
+L133,/blog/find-technical-cofounder-bali,2 - EVENTS & BLOG,#51 held,yes,yes,,
+L138,/blog/find-technical-cofounder-bali,2 - EVENTS & BLOG,#51 held,yes,yes,,
+Q11,/faq#founder-event-venues,1 - AEO SCHEMA,#80 held,no,no,yes,yes
+L152,/faq#meet-investors-bali,1 - AEO SCHEMA,#80 held,yes,yes,,
+L102,/blog/pt-pma-indonesia-founder-playbook-2026,2 - EVENTS & BLOG,#51 held,no,no,,
+L119,/blog/indonesia-startup-visa-guide,2 - EVENTS & BLOG,#51 held,no,no,,
+L174,/community,1 - AEO SCHEMA,#145,yes,yes,,
+L166,/contact,Unowned,,yes,yes,,
+Q01,/blog/tech-communities-in-bali,2 - EVENTS & BLOG,#51 held,,,yes,yes
+Q02,/blog/tech-communities-in-bali,2 - EVENTS & BLOG,#51 held,,,yes,yes
+Q03,/,3 - HOME PAGE,#69 held,,,yes,yes
+Q04,/blog/meet-founders-in-bali,2 - EVENTS & BLOG,#51 held,,,yes,yes
+Q06,/how-i-build-with-ai,1 - AEO SCHEMA,#51 held,,,yes,yes
+Q09,/blog/digital-nomad-community-bali,2 - EVENTS & BLOG,#51 held; #133 held,,,yes,yes
+Q12,/blog/digital-nomad-community-bali,2 - EVENTS & BLOG,#51 held; #133 held,,,yes,yes
+Q15,/blog/bali-angel-investors-2026,2 - EVENTS & BLOG,#51 held,,,yes,yes
+Q18,/how-i-build-with-ai,1 - AEO SCHEMA,#51 held,,,yes,yes
